@@ -8,6 +8,7 @@ PROJECT LINKS:
 
 - GitHub: https://github.com/Lemango-hue/paperaudit
 - Video: https://youtu.be/fSwqLKiml1g
+- Install and run in 60 s: https://youtu.be/__eTl93EyYQ
 
 ──────────────── BODY (paste from here) ────────────────
 

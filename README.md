@@ -2,7 +2,7 @@
 
 AI Robotix Hackathon 2026 · *Build an AI system that reviews scientific papers and traces every finding back to its evidence.*
 
-**Video (3:03):** https://youtu.be/fSwqLKiml1g · **Kaggle writeup:** https://www.kaggle.com/competitions/ai-robotix-hackathon/writeups/paperaudit-a-paper-reviewer-that-shows-its-eviden
+**Video (3:03):** https://youtu.be/fSwqLKiml1g · **Install and run in 60 s:** https://youtu.be/__eTl93EyYQ · **Kaggle writeup:** https://www.kaggle.com/competitions/ai-robotix-hackathon/writeups/paperaudit-a-paper-reviewer-that-shows-its-eviden
 
 `paperaudit` reads each paper of a collection together with its data, supplements and code, checks the main
 claims against that evidence, **recomputes numbers from the data**, and writes one review dossier per paper plus a
@@ -31,18 +31,18 @@ collection/                                  out/
 
 ## Install (one command)
 
-You need **git** and **Python 3.10+** (results were measured with 3.12). The setup script makes its own .venv,
-installs everything in 
-equirements.txt and runs the self-test; it is safe to run again.
+You need **git** and **Python 3.10+** (results were measured with 3.12). The setup script makes its own `.venv`,
+installs everything in `requirements.txt` and runs the self-test; it is safe to run again.
 
-`ash
+```bash
 git clone -c core.longpaths=true https://github.com/Lemango-hue/paperaudit && cd paperaudit
 bash setup.sh                                         # macOS / Linux
 powershell -ExecutionPolicy Bypass -File setup.ps1    # Windows
-`
+```
 
-It ends with SELFTEST PASS and the two commands to use next. Claude is used when ANTHROPIC_API_KEY is set
-(nothing else to configure); without it, reviews run with rules only, at no cost.
+It ends with `SELFTEST PASS` and the two commands to use next. Claude is used when `ANTHROPIC_API_KEY` is set
+(nothing else to configure); without it, reviews run with rules only, at no cost. Watch it done in one minute:
+https://youtu.be/__eTl93EyYQ
 
 ## Check it in 90 seconds
 
