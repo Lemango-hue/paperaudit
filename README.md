@@ -113,6 +113,10 @@ rule-based dossier. Every file is written atomically, and a paper that cannot be
 why — and a paper whose text cannot be read (a scan with no text layer) is marked *not reviewable*, never
 *Accept*. Each dossier states whether its verdicts came from the model or from rules.
 
+## How it should be used
+
+paperaudit is an assistant for a human reviewer, not a judge. It finds where to look and shows the proof, so a person can confirm each finding in seconds. Any verdict that matters, such as an error or a "Verified" claim someone will act on, should be confirmed by that person first. For the same reason, a claim whose own check says its wording overstates the evidence is never labeled Verified.
+
 ## How it works
 
 ```

@@ -513,7 +513,7 @@ function problemPlain(text, scan) {
   }
   m = t.match(/^Statistics do not add up: ([\d.,]+) \(([\d.]+)\): \1 is ([\d.]+)% of the column's ([\d,]+), not ([\d.]+)%/);
   if (m) return { why: (lang === "es" ? `Una cifra de una tabla no cuadra: ${m[1]} es el ${fmtNum(m[3])}% de ${m[4]}, no el ${fmtNum(m[5])}% que pone la tabla.` : `A figure in a table doesn't add up: ${m[1]} is ${m[3]}% of ${m[4]}, not the ${m[5]}% the table shows.`)
-      + (scan ? (lang === "es" ? " Puede que el escaneo del PDF haya cortado la cifra: compruébalo en la página." : " The PDF scan may have cut the number: check it on the page.") : ""), math: "" };
+      + (scan ? (lang === "es" ? ` Parece una errata del artículo: con el ${fmtNum(m[5])}% serían unos ${fmtNum(Math.round(Number(m[5].replace(/,/g, "")) * Number(m[4].replace(/,/g, "")) / 100))}.` : ` It looks like a misprint in the paper: ${m[5]}% would be about ${Math.round(Number(m[5]) * Number(m[4].replace(/,/g, "")) / 100)}.`) : ""), math: "" };
   m = t.match(/^Wording: '([^']+)' is said of ([^;]+?); ([\d.]+%) is not more than half/);
   if (m) return { why: lang === "es" ? `Exagera: llama «${m[1]}» a ${m[2]}, pero ${m[3]} no es más de la mitad.` : `It overstates: it calls ${m[2]} '${m[1]}', but ${m[3]} is not more than half.`, math: "" };
   return { why: t, math: "" };

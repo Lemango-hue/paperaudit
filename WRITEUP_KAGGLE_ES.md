@@ -30,6 +30,10 @@ Cada afirmación recibe una de las tres etiquetas del reto, siempre con la prueb
 
 La regla que manda en todo el diseño es que **nada se cita si el sistema no lo leyó**. Antes de escribir el dossier, el programa vuelve a buscar cada cita en su fuente: la frase en esa página del PDF, la celda en esa fila y columna, la línea en ese archivo de código. La que no aparece se borra. `verify_citations.py` permite a cualquiera repetir esa comprobación sin el pipeline.
 
+## Cómo usarlo
+
+paperaudit es un ayudante del revisor humano, no un juez. Encuentra dónde mirar y enseña la prueba, para que una persona confirme cada hallazgo en segundos. Un veredicto importante, como un error o un «Verified» sobre el que alguien va a actuar, lo debe confirmar esa persona antes. Por lo mismo, una afirmación cuya propia comprobación dice que exagera la evidencia nunca queda como Verified.
+
 ## Cómo funciona
 
 1. **Lectura.** PyMuPDF con fuentes y posiciones produce frases con identificador estable (`p4.s12`), secciones, tablas celda a celda, leyendas y referencias.

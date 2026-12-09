@@ -773,6 +773,7 @@ def refresh_status(d: dict) -> None:
                        if all(x.get("transcription") for x in _data_backing(c)) else "."))
             if note not in why:
                 c["rationale"] = (why + " " + note).strip()
+    _overstated_is_not_verified(claims, d)
     _share_same_statement(claims)
     _link_related_claims(claims)
     for c in claims:
@@ -792,6 +793,34 @@ def refresh_status(d: dict) -> None:
     if claims and rec.get("decision") != NOT_REVIEWABLE:
         decision, conf, reason = _recommend(d, hits, peers)
         d["recommendation"] = {"decision": decision, "confidence": conf, "reason": reason}
+
+
+# the judge's own words that the claim says more than its evidence ("'highly significant' overstates a modest P")
+_OVERSTATED_CLAIM = re.compile(r"(?<!not )(?<!n't )(?<!never )\b(?:overstat\w*|exaggerat\w*|too strong|"
+                               r"goes beyond (?:what|the evidence))", re.I)
+_SIGNIFICANCE = re.compile(r"significan|\bP\s*(?:value|[=<>])|\bZ\b", re.I)
+
+
+def _overstated_is_not_verified(claims: list[dict], d: dict) -> None:
+    """A claim the judge called supported while saying, in the same breath, that its wording overstates the evidence
+    is verified only in part. When the recomputed statistics show the paper UNDERSTATES its significance, a remark
+    that it overstates its significance is unfounded: it is dropped from the rationale and changes nothing."""
+    understated = any(not e.get("consistent", True) and "understates" in str(e.get("direction", "")) + str(e.get("what", ""))
+                      for e in (d.get("data_and_code_check") or {}).get("statistics", []))
+    for c in claims:
+        sents = [s for s in re.split(r"(?<=[.;])\s+", c.get("rationale", "")) if s]
+        if understated:
+            kept = [s for s in sents if not (_OVERSTATED_CLAIM.search(s) and _SIGNIFICANCE.search(s))]
+            if len(kept) < len(sents):
+                c["rationale"] = " ".join(kept)
+                sents = kept
+        if c.get("status") != "VERIFIED":
+            continue
+        said = [s for s in sents + list(c.get("issues") or []) if _OVERSTATED_CLAIM.search(s)
+                and not (understated and _SIGNIFICANCE.search(s))]
+        if said:
+            c["status"] = "CANNOT BE ASSESSED"
+            c["status_detail"] = f"{IN_PART_NOTE}: its wording goes further than its evidence ({said[0].strip().rstrip('.')})"
 
 
 _RANK = {"VERIFIED": 3, "VERIFIED (in part)": 2, "CANNOT BE ASSESSED": 1}

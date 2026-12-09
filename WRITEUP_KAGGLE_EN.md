@@ -24,6 +24,10 @@ Every claim gets one of the three labels, always with the evidence it rests on:
 
 The rule that drives the design is that **nothing is cited that the system did not read**. Before the dossier is written, the program looks up every citation again in its source (the sentence on that PDF page, the cell in that row and column, the line in that code file) and drops any it cannot find. `verify_citations.py` lets anyone repeat that check without the pipeline.
 
+## How it should be used
+
+paperaudit is an assistant for a human reviewer, not a judge. It finds where to look and shows the proof, so a person can confirm each finding in seconds. Any verdict that matters, such as an error or a "Verified" claim someone will act on, should be confirmed by that person first. For the same reason, a claim whose own check says its wording overstates the evidence is never labeled Verified.
+
 ## How it works
 
 1. **Reading.** PyMuPDF with fonts and positions gives sentences with stable ids (`p4.s12`), sections, tables cell by cell, captions and references.

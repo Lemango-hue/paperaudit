@@ -1,4 +1,4 @@
-"""paperaudit app: the same reviewer as review.py, in the browser, for people who do not use a terminal.
+﻿"""paperaudit app: the same reviewer as review.py, in the browser, for people who do not use a terminal.
 
     python app.py          (or double-click start.bat on Windows, start.command on macOS)
 
@@ -95,7 +95,7 @@ def reader_view(d: dict) -> dict:
         if p["text"].startswith("Wording:") or re.search(r"% of the column's", p["text"]):
             p["impact"] = "holds"
         m = re.search(r"([\d,]+) is [\d.]+% of the column's ([\d,]+), not ([\d.]+)%", p["text"])
-        if m:  # a count far too small for its percentage: the scan probably cut the cell's first digits
+        if m:  # a count far too small for its percentage: most likely a misprint of the published table
             n, col, pct = (float(x.replace(",", "")) for x in m.groups())
             if n and pct * col / 100 > 10 * n:
                 p["scan"] = True
