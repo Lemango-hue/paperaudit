@@ -7,7 +7,7 @@ Every finding points to a sentence, a data cell or a code line, and is found aga
 PROJECT LINKS:
 
 - GitHub: https://github.com/Lemango-hue/paperaudit
-- Video: https://youtu.be/3iR3sZCEM14
+- Video: https://youtu.be/fSwqLKiml1g
 
 â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ BODY (paste from here) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
