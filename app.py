@@ -288,7 +288,7 @@ def main() -> None:
     srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     url = f"http://127.0.0.1:{port}/"
     print(f"paperaudit is open at {url}  (close this window to quit)", flush=True)
-    if "--no-browser" not in sys.argv:
+    if "--no-browser" not in sys.argv and not os.environ.get("PAPERAUDIT_NO_BROWSER"):
         threading.Timer(0.6, lambda: webbrowser.open(url)).start()
     try:
         srv.serve_forever()
