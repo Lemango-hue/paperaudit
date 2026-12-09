@@ -2,6 +2,8 @@
 
 **Every finding points to a sentence of the paper or a cell of its data. Nothing is cited that the system did not read.**
 
+Code: https://github.com/Lemango-hue/paperaudit
+
 ## What it does
 
 `python review.py <collection>` reads every paper folder of a collection (PDF, data tables, supplements, code,
@@ -89,7 +91,7 @@ README) and writes one review dossier per paper plus a collection summary:
     supplementary-file DOIs, direct file links, and GitHub/GitLab links whose sentence says they hold the authors'
     code. Cited but unreachable sources (SRA raw reads, dbGaP/EGA/Synapse controlled access, PRIDE, trial registrations,
     "available on request") are listed with the reason, so a CANNOT BE ASSESSED says why. Data is fetched only if the folder has no data tables, code only if
-    it has no code; only tables, text, code and PDF supplements are kept, within 25 MB a file and 80 MB / 150 s a
+    it has no code; only tables, text, code and PDF supplements are kept, within 40 MB a file and 80 MB / 150 s a
     paper. Files land in `fetched/` beside the dossier with `SOURCES.md` (URL and citing sentence), so citations
     into them open. Fetched code is read, never run; no reviews, comments or corrections are ever searched for.
     On the starter collection it fetches the CancerSEEK authors' repository (40 files) named in its README.
@@ -150,7 +152,7 @@ Planted-error tests, errors inserted at random and scored automatically (details
 
 ## Credits
 
-Models: Claude Haiku 5.5 and Claude Opus 5.5 (Anthropic API, `anthropic` SDK). Libraries: PyMuPDF, openpyxl, xlrd,
+Models: Claude Haiku 5.5, Claude Sonnet 5.5 and Claude Opus 5.5 (Anthropic API, `anthropic` SDK). Libraries: PyMuPDF, openpyxl, xlrd,
 requests, NumPy, pytest. Data: the hackathon's starter collection; extra test papers were open-access PLOS and
 arXiv articles (planted errors are ours). All code of `paperaudit/` was written for this project. Fetched
 resources belong to their authors and repositories.

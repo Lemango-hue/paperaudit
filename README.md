@@ -33,6 +33,7 @@ No API key, no GPU, no model: three commands on the hackathon's starter collecti
 competition into `kaggle_data/AI_Robotix_Hackathon_Papers`; it is not redistributed here).
 
 ```bash
+git clone https://github.com/Lemango-hue/paperaudit && cd paperaudit
 pip install -r requirements.txt
 python review.py kaggle_data/AI_Robotix_Hackathon_Papers --out out/ --llm none
 #   done in ~50 s -> out/ (5 dossiers, collection_summary.md, run_details.json); cost $0
@@ -200,7 +201,7 @@ GitHub or GitLab links whose sentence says they hold the authors' code ("the sou
 "using the X package"). What it cites but cannot be fetched is listed with the reason, without any request: SRA/ENA
 raw reads, dbGaP, EGA and Synapse controlled access, PRIDE raw spectra, Mendeley Data, trial registrations (NCT, ISRCTN) and
 "data available on request" — so a claim left CANNOT BE ASSESSED shows on the page why the data is out of reach. Data is fetched only when the folder has no data tables,
-code only when it has no code. Only tables, text, code and PDF supplements are kept (25 MB a file, 80 MB and 150 s
+code only when it has no code. Only tables, text, code and PDF supplements are kept (40 MB a file, 80 MB and 150 s
 a paper; images, raw archives and restricted records are listed as not fetched). The files go to `fetched/` in a
 scratch copy of the folder, are read like supplied files, and are copied beside the dossier
 (`out/<paper>/fetched/`, with `SOURCES.md`: the URL of each file and the sentence of the paper that cites it), so
