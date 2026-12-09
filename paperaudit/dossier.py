@@ -863,6 +863,11 @@ def _share_same_statement(claims: list[dict]) -> None:
             if best is not None:
                 for k in ("status", "basis", "status_detail"):
                     other[k] = best[k]
+                # the evidence that verified the one shows the other too: the reader sees it on both
+                have = {e.get("cite") for e in other.get("evidence") or []}
+                for e in best.get("evidence") or []:
+                    if e.get("found_by") and e.get("cite") not in have:
+                        other.setdefault("evidence", []).append(dict(e))
             for x, y in ((a, b), (b, a)):
                 note = f"Claims {min(a['n'], b['n'])} and {max(a['n'], b['n'])} state the same result; they share one status."
                 if note not in (x.get("notes") or []):
@@ -1817,7 +1822,7 @@ def review_paper(folder: str | Path, llm: LLM | str | None = "auto", max_claims:
             try:
                 from .fullpaper import second_look
 
-                if second_look(llm, doc, out["claims"], pid, paper_rel, targets):
+                if second_look(llm, doc, out["claims"], pid, paper_rel, targets, supp_docs):
                     refresh_status(out)
             except Exception as e:
                 warn(f"full-paper look: {type(e).__name__}: {str(e)[:160]}")

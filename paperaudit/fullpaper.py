@@ -27,7 +27,8 @@ FOUND_BY = "full-paper look"
 DATA_BASES = ("data cell", "recomputed from data", "statistics recomputed", "figure read from the image",
               "rough recomputation")
 
-SYSTEM = """You check claims of a scientific paper against the WHOLE paper. Every sentence is given with its id.
+SYSTEM = """You check claims of a scientific paper against the WHOLE paper and its supplementary files. Every
+sentence is given with its id; a supplement's ids start with its tag ("S1|p2.s4").
 
 For each claim (its number, its text and the ids of the sentences that state it):
 1. Split it into its checkable parts: 1 to 4 short parts that together say everything the claim says, each keeping
@@ -120,7 +121,31 @@ def targets_of(claims: list[dict], circular: str) -> list[int]:
     return out
 
 
-def request(doc: Document, claims: list[dict], targets: list[int]) -> str:
+SUPP_CHARS = 120_000
+
+
+def supp_lines(supp: dict | None) -> str:
+    """The supplementary documents, each sentence id prefixed with the supplement's tag (S1|p2.s4)."""
+    out, n = [], 0
+    for k, (f, d) in enumerate(sorted((supp or {}).items()), 1):
+        out.append(f"\n# SUPPLEMENT S{k}: {f}")
+        for s in d.sentences:
+            if s.kind in (Kind.REFERENCE, Kind.FRAGMENT) or s.section in ("references", "publisher page"):
+                continue
+            line = f"[S{k}|{s.id}] {s.text}"
+            n += len(line)
+            if n > SUPP_CHARS:
+                return "\n".join(out)
+            out.append(line)
+    return "\n".join(out)
+
+
+def _supp_map(supp: dict | None) -> dict:
+    """S1|p2.s4 -> (file, sentence)."""
+    return {f"S{k}|{s.id}": (f, s) for k, (f, d) in enumerate(sorted((supp or {}).items()), 1) for s in d.sentences}
+
+
+def request(doc: Document, claims: list[dict], targets: list[int], supp: dict | None = None) -> str:
     by_n = {c.get("n"): c for c in claims}
     ask = []
     for n in targets:
@@ -129,15 +154,19 @@ def request(doc: Document, claims: list[dict], targets: list[int]) -> str:
             if _data_nums(by_n[n]):
                 a["reproduced_from_data"] = sorted(_data_nums(by_n[n]))
             ask.append(a)
-    return ("PAPER (every sentence with its id):\n" + paper_lines(doc) + "\n\nCLAIMS TO CHECK:\n"
+    extra = supp_lines(supp)
+    return ("PAPER (every sentence with its id):\n" + paper_lines(doc)
+            + (("\n\nSUPPLEMENTARY FILES:" + extra) if extra else "") + "\n\nCLAIMS TO CHECK:\n"
             + json.dumps(ask, ensure_ascii=False))
 
 
-def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, targets: list[int]) -> int:
+def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, targets: list[int],
+          supp: dict | None = None) -> int:
     """Applies a model's answer (see SYSTEM) to the claims in place; returns how many claims it changed. Sets
     c["fullpaper"] = "all" | "some" | "none" for the status rule (see dossier._status)."""
     by_n = {c.get("n"): c for c in claims}
     sents = {s.id: s for s in doc.sentences}
+    smap = _supp_map(supp)
     if isinstance(ans, list):  # some models answer the bare list
         ans = {"claims": ans}
     changed, seen = 0, set()
@@ -149,12 +178,21 @@ def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, tar
         dnums = _data_nums(c)
         own = set(_own_ids(c))
         own_text = " ".join(sents[i].text for i in own if i in sents) or c.get("claim", "")
+        claim_nums = _nums(c.get("claim", ""))
         shown, missing, used = [], [], []
         parts = [p for p in a.get("parts") or [] if isinstance(p, dict) and str(p.get("part", "")).strip()]
         for p in parts:
             ok = []
             for sid in p.get("sentences") or []:
-                s = sents.get(str(sid).strip())
+                sid = str(sid).strip()
+                if sid in smap:  # a sentence of a supplementary file: every part of it reports material
+                    f, s = smap[sid]
+                    if s.kind in (Kind.REFERENCE, Kind.FRAGMENT, Kind.HEADING) or _restates(c.get("claim", ""), s.text):
+                        continue
+                    s.cite_file = f
+                    ok.append(s)
+                    continue
+                s = sents.get(sid)
                 if not s or s.id in own or s.kind in (Kind.REFERENCE, Kind.FRAGMENT, Kind.HEADING):
                     continue
                 if s.section in NOT_EVIDENCE and s.kind not in (Kind.TABLE, Kind.CAPTION):
@@ -177,7 +215,7 @@ def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, tar
         for s in used:
             c.setdefault("evidence", []).append({
                 "quote": s.text, "role": "supports", "found_by": FOUND_BY,
-                "cite": f"[{pid} · {paper_file} · p. {s.page} · {s.section} · sentence {s.id}]"})
+                "cite": f"[{pid} · {getattr(s, 'cite_file', '') or paper_file} · p. {s.page} · {s.section} · sentence {s.id}]"})
         before = c.get("fullpaper")
         if shown and not missing:
             c["fullpaper"] = "all"
@@ -194,13 +232,15 @@ def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, tar
     return changed
 
 
-def second_look(llm, doc: Document, claims: list[dict], pid: str, paper_file: str, targets: list[int]) -> int:
+def second_look(llm, doc: Document, claims: list[dict], pid: str, paper_file: str, targets: list[int],
+                supp: dict | None = None) -> int:
     if not targets or llm is None:
         return 0
     model = getattr(llm, "second", None) or llm
     try:
-        ans = model.complete_json(SYSTEM, request(doc, claims, targets), max_tokens=8000)
+        ans = model.complete_json(SYSTEM, request(doc, claims, targets, supp), max_tokens=8000)
     except Exception as e:
         warn(f"full-paper look: {type(e).__name__}: {str(e)[:160]}")
         return 0
-    return apply(ans, doc, claims, pid, paper_file, targets)
+    return apply(ans, doc, claims, pid, paper_file, targets, supp)
+

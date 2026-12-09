@@ -7,6 +7,20 @@ from paperaudit.dossier import refresh_status
 from paperaudit.fullpaper import apply as fp_apply
 
 
+def supplements(pdf):
+    """Every PDF of the paper's folder except the paper itself, as the pipeline loads them (review_paper)."""
+    from pathlib import Path
+    folder = Path(pdf).parent
+    out = {}
+    for p in sorted(folder.rglob("*.pdf")):
+        if p.resolve() != Path(pdf).resolve():
+            try:
+                out[p.relative_to(folder).as_posix()] = load(p)
+            except Exception:
+                pass
+    return out
+
+
 class Replay:
     def __init__(self, ans): self.ans = ans
     def complete_json(self, system, user, max_tokens=0): return self.ans
@@ -26,7 +40,7 @@ for m in sorted(glob.glob("bench/fullpaper/prompts/*.json")):
     d = json.load(open(meta["dossier"], encoding="utf-8"))
     before = {c["n"]: c["status"] for c in d["claims"]}
     doc = load(meta["pdf"])
-    n = fp_apply(ans, doc, d["claims"], pid, d["paper_file"], meta["targets"])
+    n = fp_apply(ans, doc, d["claims"], pid, d["paper_file"], meta["targets"], supplements(meta["pdf"]))
     refresh_status(d)
     sents = {s.id: s.text for s in doc.sentences}
     changed = []
