@@ -71,6 +71,7 @@ The rule that drives the design is that **nothing is cited that the system did n
 - **Starter collection (5 papers):** 347 s and $1.41 in total.
 - **Without a model:** `--llm none` reviews with rules only, in about a minute and a half, at $0 and without an API key.
 - **Requirements:** Python 3.12; R is optional and only needed to run the authors' scripts.
+- **App, no terminal:** double-click `start.bat` (Windows) or `start.command` (macOS). It installs on first run and opens a local page: paste a key (optional), drop papers, press Review, open each dossier or download all.
 
 ## Credits
 

@@ -386,7 +386,11 @@ function renderDone(s) {
   ].join("");
   const note = sm && sm.note && s.engine === "claude" && /rules|fall|unavailable|failed|switched/i.test(sm.note) ? sm.note : "";
   $("notice").hidden = !note;
-  $("notice").textContent = note ? `Claude could not be used: ${note}` : "";
+  $("notice").textContent = !note ? "" : /Authentication|401|invalid x-api-key/i.test(note)
+    ? "The API key was not accepted, so these reviews used rules only. Check the key and review again."
+    : /credit|billing|402/i.test(note) ? "The Anthropic account has no credit left, so these reviews used rules only."
+    : /Connection|Timeout|network/i.test(note) ? "Claude could not be reached (no internet?), so these reviews used rules only."
+    : `Claude could not be used, so these reviews used rules only (${note}).`;
   $("openSummary").hidden = !(sm && sm.html);
   if (sm && sm.html) $("openSummary").href = sm.html;
   $("download").href = `/runs/${s.run}/download`;
@@ -404,8 +408,8 @@ function renderDone(s) {
           <span class="cites">${p.confirmed} of ${p.cited} citations confirmed</span></div>
         <div class="counts"><span class="c-ok"><b>${v}</b>verified</span><span class="c-bad"><b>${x}</b>contradicted</span><span class="c-na"><b>${na}</b>cannot be assessed</span></div>
       </div>
-      <a class="btn ghost open" href="${esc(p.dossier)}" target="_blank" rel="noopener">Open dossier</a>
       ${p.finding ? `<p class="finding">${esc(p.finding)}</p>` : ""}
+      <a class="btn ghost open" href="${esc(p.dossier)}" target="_blank" rel="noopener">Open dossier</a>
     </li>`;
   }).join("");
   $("failLog").hidden = s.state !== "failed";

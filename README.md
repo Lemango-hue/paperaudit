@@ -29,6 +29,15 @@ collection/                                  out/
 | Example output on the starter collection | [`examples/starter_collection_claude/`](examples/starter_collection_claude/) |
 | Example output on 10 new papers from 10 fields, with R / Python / MATLAB / Stata code | [`examples/ten_new_papers_claude/`](examples/ten_new_papers_claude/) |
 
+## App (no terminal needed)
+
+Download the repository (**Code → Download ZIP** on GitHub, then unzip) and double-click **`start.bat`** on Windows or
+**`start.command`** on macOS. The first time it installs itself (about a minute; it needs Python 3.10+), then a page
+opens in your browser: paste an Anthropic API key if you have one, drop paper folders or PDFs, press **Review**. Each
+paper gets its recommendation, its verdict counts and a link to its dossier; **Download all** saves everything as a
+zip. It is the same `review.py`, run on your computer (`app.py`, Python standard library only, bound to
+127.0.0.1); the key stays in memory and is never written to disk.
+
 ## Install (one command)
 
 You need **git** and **Python 3.10+** (results were measured with 3.12). The setup script makes its own `.venv`,
