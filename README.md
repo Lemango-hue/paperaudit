@@ -2,7 +2,7 @@
 
 AI Robotix Hackathon 2026 · *Build an AI system that reviews scientific papers and traces every finding back to its evidence.*
 
-**Video (3:03):** https://youtu.be/fSwqLKiml1g · **Install and run in 60 s:** https://youtu.be/__eTl93EyYQ · **Kaggle writeup:** https://www.kaggle.com/competitions/ai-robotix-hackathon/writeups/paperaudit-a-paper-reviewer-that-shows-its-eviden
+**Video (3:03):** https://youtu.be/fSwqLKiml1g · **Install and run in 60 s:** https://youtu.be/__eTl93EyYQ · **Use the app, no terminal (1:01):** https://youtu.be/vUmAmYq0uBk · **Kaggle writeup:** https://www.kaggle.com/competitions/ai-robotix-hackathon/writeups/paperaudit-a-paper-reviewer-that-shows-its-eviden
 
 `paperaudit` reads each paper of a collection together with its data, supplements and code, checks the main
 claims against that evidence, **recomputes numbers from the data**, and writes one review dossier per paper plus a
@@ -33,10 +33,13 @@ collection/                                  out/
 
 Download the repository (**Code → Download ZIP** on GitHub, then unzip) and double-click **`start.bat`** on Windows or
 **`start.command`** on macOS. The first time it installs itself (about a minute; it needs Python 3.10+), then a page
-opens in your browser: paste an Anthropic API key if you have one, drop paper folders or PDFs, press **Review**. Each
-paper gets its recommendation, its verdict counts and a link to its dossier; **Download all** saves everything as a
-zip. It is the same `review.py`, run on your computer (`app.py`, Python standard library only, bound to
-127.0.0.1); the key stays in memory and is never written to disk.
+opens in your browser. Drop a paper (a PDF, or its folder with the data), choose the **free check** (rules only, no
+key) or the **deeper check with Claude** (about $0.30 a paper; paste an Anthropic API key), and press **Check**. Each
+paper gets one plain answer and two parts (do the numbers add up; how was the study done), what matters most in plain
+English or Spanish, and every claim with its reason; **Where it says it** opens the real PDF page with the sentence or
+table row highlighted. Past checks stay in **Previous checks**; the technical dossier and a zip of all files are one
+click away. Video: https://youtu.be/vUmAmYq0uBk. It is the same `review.py`, run on your computer (`app.py`, Python
+standard library only, bound to 127.0.0.1); the key stays in memory and is never written to disk.
 
 ## Install (one command)
 
