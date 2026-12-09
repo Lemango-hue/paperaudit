@@ -29,6 +29,21 @@ collection/                                  out/
 | Example output on the starter collection | [`examples/starter_collection_claude/`](examples/starter_collection_claude/) |
 | Example output on 10 new papers from 10 fields, with R / Python / MATLAB / Stata code | [`examples/ten_new_papers_claude/`](examples/ten_new_papers_claude/) |
 
+## Install (one command)
+
+You need **git** and **Python 3.10+** (results were measured with 3.12). The setup script makes its own .venv,
+installs everything in 
+equirements.txt and runs the self-test; it is safe to run again.
+
+`ash
+git clone -c core.longpaths=true https://github.com/Lemango-hue/paperaudit && cd paperaudit
+bash setup.sh                                         # macOS / Linux
+powershell -ExecutionPolicy Bypass -File setup.ps1    # Windows
+`
+
+It ends with SELFTEST PASS and the two commands to use next. Claude is used when ANTHROPIC_API_KEY is set
+(nothing else to configure); without it, reviews run with rules only, at no cost.
+
 ## Check it in 90 seconds
 
 No API key, no GPU, no model: three commands on the hackathon's starter collection (download it from the
