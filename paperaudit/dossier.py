@@ -1823,6 +1823,9 @@ def review_paper(folder: str | Path, llm: LLM | str | None = "auto", max_claims:
                 from .fullpaper import second_look
 
                 if second_look(llm, doc, out["claims"], pid, paper_rel, targets, supp_docs):
+                    from .fullpaper import figure_look
+
+                    figure_look(llm, paper, doc, out["claims"], pid, paper_rel)  # parts only a figure shows
                     refresh_status(out)
             except Exception as e:
                 warn(f"full-paper look: {type(e).__name__}: {str(e)[:160]}")

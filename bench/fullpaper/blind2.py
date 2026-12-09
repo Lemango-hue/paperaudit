@@ -13,7 +13,10 @@ for f in sorted(glob.glob("bench/fullpaper/after/*.json")):
         ev = [{"where": e.get("cite", ""), "text": e.get("quote", "")} for e in c.get("evidence") or []
               if str(e.get("role", "")).startswith(("supports", "reports", "contradicts"))][:6]
         data = [{"number": x.get("number"), "how": x.get("how"), "where": x.get("cite", "")} for x in c.get("data") or []][:4]
-        items.append({"claim": c["claim"], "tool_says": c["status"], "evidence": ev, "data": data,
+        figs = [{"figure": x.get("figure"), "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/" + pid + "__" + "figure_" + x.get("figure", "").split()[-1].rstrip("ABCDEFGHIJ").lower() + ".png",
+                 "what_the_tool_read": x.get("seen"), "for_part": x.get("part", "")}
+                for x in c.get("figure_checks") or [] if x.get("found_by")]
+        items.append({"claim": c["claim"], "tool_says": c["status"], "evidence": ev, "data": data, "figure_readings": figs,
                       "tool_reason": str(c.get("rationale", ""))[:400], "_n": c["n"], "_fp": c.get("fullpaper", ""),
                       "_basis": c.get("basis", "")})
     random.shuffle(items)
