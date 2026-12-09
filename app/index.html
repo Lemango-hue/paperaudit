@@ -262,7 +262,8 @@ function groups() {
 }
 function paperGroups() {
   // a row is a paper only if it holds a PDF; loose notes (README.md, sources.csv) still upload, as context
-  return new Map([...groups().entries()].filter(([, fs]) => fs.some((f) => /\.pdf$/i.test(f.path))));
+  return new Map([...groups().entries()].filter(([, fs]) => fs.some((f) => /\.pdf$/i.test(f.path)))
+    .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true })));
 }
 function refreshQueue() {
   const g = paperGroups();
