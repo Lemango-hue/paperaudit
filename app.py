@@ -23,6 +23,7 @@ import threading
 import time
 import webbrowser
 import zipfile
+from html import unescape as html_unescape
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
@@ -57,6 +58,23 @@ class Run:
         self.started = self.ended = 0.0
         self.engine = "rules"
         self.state = "uploading"  # uploading -> running -> done | failed | stopped
+
+    @classmethod
+    def load(cls, run_dir: Path) -> "Run | None":
+        """A finished run from an earlier session of the app, read back from disk."""
+        out = run_dir / "out"
+        if not (out / "run_details.json").exists():
+            return None
+        r = cls.__new__(cls)
+        r.id, r.dir, r.collection, r.out = run_dir.name, run_dir, run_dir / "collection", out
+        r.proc, r.lines = None, []
+        r.order = sorted(p.parent.name for p in out.glob("*/dossier.json"))
+        r.papers = {p: {"id": p, "stage": "done"} for p in r.order}
+        details = json.loads((out / "run_details.json").read_text(encoding="utf-8"))
+        r.engine = "rules" if details.get("backend") == "rules" else "claude"
+        r.started, r.ended = 0.0, float(details.get("total_seconds") or 0)
+        r.state = "done"
+        return r
 
     def tidy(self) -> None:
         """A single bare PDF becomes a paper folder of its own (review.py would read the upload folder as the paper)."""
@@ -147,6 +165,55 @@ class Run:
                               if (self.out / "collection_summary.html").exists() else ""}
         return res
 
+    def report(self, pid: str) -> dict:
+        """One paper in plain terms: every claim in one of three buckets, with its reason and its evidence."""
+        base = self.out / pid
+        f = base / "dossier.json"
+        if pid not in self.order or not f.exists():
+            return {"error": "not found"}
+        d = json.loads(f.read_text(encoding="utf-8"))
+        url = f"/runs/{self.id}/out/{pid}/"
+        ev: dict = {}
+        h = base / "dossier.html"
+        if h.exists():  # the dossier's own evidence: page images with the cited words' boxes, or a table/code excerpt
+            t = h.read_text(encoding="utf-8")
+            m = re.search(r"<script[^>]*id=.?evdata.?[^>]*>(.*?)</script>", t, re.S)
+            data = json.loads(m[1]) if m else []
+            for i, txt in re.findall(r"<a class=.?cite.?[^>]*data-ev=.?(\d+).?[^>]*>(.*?)</a>", t):
+                cite = html_unescape(re.sub(r"<[^>]+>", "", txt)).strip()
+                if int(i) < len(data) and cite not in ev:
+                    e = dict(data[int(i)])
+                    if e.get("img"):
+                        e["img"] = url + e["img"]
+                    ev[cite] = e
+        problems = (d.get("reporting_gaps") or {}).get("documented_problems") or []
+
+        def why(c: dict) -> str:
+            st = c.get("status", "")
+            if st == "CONTRADICTED":
+                for p in problems:
+                    if re.search(rf"\bclaim {c.get('n')}\b", p.get("text", "")):
+                        return re.sub(r"\s*\(claim \d+: CONTRADICTED\)\.?$", "", p["text"])
+                return c.get("status_detail") or c.get("rationale", "")
+            if st == "CANNOT BE ASSESSED":
+                return c.get("why_not_assessed") or c.get("status_detail") or c.get("rationale", "")
+            return c.get("rationale", "")
+
+        def where(c: dict) -> str:
+            cites = list(c.get("stated_at") or [])
+            if c.get("status") == "VERIFIED":
+                cites = [e["cite"] for e in c.get("evidence") or [] if e.get("role") == "supports"] + cites
+            return next((x for x in cites if x in ev), cites[0] if cites else "")
+
+        claims = [{"n": c.get("n"), "text": c.get("claim", ""), "status": c.get("status", ""), "why": why(c),
+                   "cite": where(c)} for c in d.get("claims") or []]
+        rec, cc = d.get("recommendation") or {}, d.get("citation_check") or {}
+        return {"id": pid, "title": d.get("title") or pid, "summary": d.get("summary", ""),
+                "decision": rec.get("decision", ""), "confidence": rec.get("confidence", ""),
+                "counts": d.get("status_counts") or {}, "cited": cc.get("checked", 0), "confirmed": cc.get("confirmed", 0),
+                "claims": claims, "problems": problems, "questions": d.get("questions_for_authors") or [],
+                "evidence": ev, "dossier": url + "dossier.html", "judged_by": d.get("judged_by", "")}
+
     def status(self) -> dict:
         end = self.ended or time.time()
         out = {"run": self.id, "state": self.state, "engine": self.engine, "phase": self.phase(),
@@ -160,6 +227,69 @@ class Run:
 
 
 RUN: Run | None = None
+PLAIN_CACHE: dict = {}
+PLAIN_LOCK = threading.Lock()
+PLAIN_RULES = (
+    "for a reader with no science background. Short sentences, no jargon (explain a term in a few words if it must "
+    "stay), at most two sentences per field. Start each 'why' with what it means in everyday words (for example: the "
+    "paper's own numbers give 5.07, not the 2.44 it reports); a formula, if kept, goes after that sentence. Leave out "
+    "bracketed source references, and never write phrases like 'in plain words' or 'simply put'. Keep every number, name and unit exactly as written. Do not add facts, opinions or "
+    "advice that are not in the original, and do not soften or strengthen any finding. Keep the same JSON shape, the "
+    "same keys and the same 'n' values. Reply with the JSON only.")
+
+
+def _rewrite(client, part: dict, language: str) -> dict:
+    prompt = f"Rewrite every text value in this JSON in plain {language} {PLAIN_RULES}\n\n" + json.dumps(part, ensure_ascii=False)
+    for attempt in range(2):
+        try:
+            msg = client.messages.create(model="claude-haiku-5-5", max_tokens=6000,
+                                         messages=[{"role": "user", "content": prompt}])
+            text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+            return json.loads(text[text.find("{"): text.rfind("}") + 1])
+        except Exception:
+            if attempt:
+                raise
+    return {}
+
+
+def plain(rep: dict, lang: str) -> dict:
+    """The report's words rewritten for someone with no science background, by Claude Haiku, in a few small requests
+    sent at once. Numbers are kept as they are and nothing is added; the technical dossier keeps the original wording.
+    Cached per run, paper and language (two calls for the same report wait for one answer)."""
+    key = (rep.get("run"), rep["id"], lang)
+    with PLAIN_LOCK:
+        slot = PLAIN_CACHE.setdefault(key, {"done": threading.Event(), "value": None, "error": None, "owner": None})
+        mine = slot["owner"] is None
+        if mine:
+            slot["owner"] = threading.get_ident()
+    if not mine:
+        slot["done"].wait(240)
+        if slot["error"]:
+            raise RuntimeError(slot["error"])
+        return slot["value"]
+    try:
+        import anthropic  # noqa: PLC0415
+        from concurrent.futures import ThreadPoolExecutor  # noqa: PLC0415
+
+        client = anthropic.Anthropic(api_key=STATE["key"])
+        language = "Spanish" if lang == "es" else "English"
+        claims = [{"n": c["n"], "text": c["text"], "why": c["why"]} for c in rep["claims"]]
+        parts = [{"title": rep["title"], "summary": rep["summary"],
+                  "problems": [p.get("text", "") for p in rep["problems"]],
+                  "questions": [q if isinstance(q, str) else q.get("text", "") for q in rep["questions"]]}]
+        parts += [{"claims": claims[k:k + 4]} for k in range(0, len(claims), 4)]
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            done = list(ex.map(lambda part: _rewrite(client, part, language), parts))
+        out = {**done[0], "claims": [c for d in done[1:] for c in d.get("claims", [])]}
+        slot["value"] = out
+        return out
+    except Exception as e:
+        slot["error"] = type(e).__name__
+        with PLAIN_LOCK:
+            PLAIN_CACHE.pop(key, None)  # a later click may try again
+        raise
+    finally:
+        slot["done"].set()
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -205,6 +335,27 @@ class Handler(BaseHTTPRequestHandler):
             if not self._authed():
                 return
             return self._json(RUN.status() if RUN else {"state": "idle"})
+        if u.path == "/api/report":
+            if not self._authed():
+                return
+            q = parse_qs(u.query)
+            if not RUN or q.get("run", [""])[0] != RUN.id:
+                return self._json({"error": "not found"}, 404)
+            return self._json(RUN.report(q.get("paper", [""])[0]))
+        if u.path == "/api/plain":
+            if not self._authed():
+                return
+            q = parse_qs(u.query)
+            if not RUN or q.get("run", [""])[0] != RUN.id or not STATE["key"]:
+                return self._json({"error": "unavailable"}, 404)
+            rep = RUN.report(q.get("paper", [""])[0])
+            if rep.get("error"):
+                return self._json(rep, 404)
+            rep["run"] = RUN.id
+            try:
+                return self._json(plain(rep, "es" if q.get("lang", ["en"])[0] == "es" else "en"))
+            except Exception as e:  # the plain words are a convenience: the report stands without them
+                return self._json({"error": type(e).__name__}, 502)
         m = re.match(r"^/runs/([\w-]+)/download$", u.path)
         if m:
             d = RUNS / m[1] / "out"
@@ -283,7 +434,12 @@ def free_port(start: int = 8770) -> int:
 
 
 def main() -> None:
+    global RUN
     RUNS.mkdir(exist_ok=True)
+    for d in sorted((p for p in RUNS.iterdir() if p.is_dir()), reverse=True):  # show the last finished review again
+        RUN = Run.load(d)
+        if RUN:
+            break
     port = free_port()
     srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     url = f"http://127.0.0.1:{port}/"

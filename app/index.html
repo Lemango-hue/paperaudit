@@ -13,6 +13,7 @@
   --color-paper: oklch(97.5% 0.008 85);
   --color-paper-2: oklch(94.5% 0.011 85);
   --color-paper-3: oklch(91% 0.014 85);
+  --color-card: oklch(99.3% 0.004 85);
   --color-ink: oklch(23% 0.012 80);
   --color-ink-2: oklch(46% 0.012 80);
   --color-ink-3: oklch(62% 0.01 80);
@@ -20,17 +21,23 @@
   --color-marker: oklch(86% 0.15 92);
   --color-marker-soft: oklch(94% 0.07 92);
   --color-ok: oklch(50% 0.12 150);
+  --color-ok-soft: oklch(95% 0.04 150);
   --color-bad: oklch(52% 0.17 28);
+  --color-bad-soft: oklch(95% 0.04 28);
   --color-warn: oklch(55% 0.12 70);
+  --color-warn-soft: oklch(95% 0.05 80);
   --color-na: oklch(50% 0.035 250);
+  --color-na-soft: oklch(95% 0.012 250);
   --color-on-ink: oklch(98% 0.005 85);
+  --color-scrim: oklch(20% 0.01 80 / 0.72);
+  --color-hl: oklch(88% 0.17 95);
   --color-focus: oklch(55% 0.16 255);
   --font-display: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
   --font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
   --font-mono: "Cascadia Mono", Consolas, ui-monospace, "SF Mono", monospace;
   --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.375rem; --text-xl: 2.25rem;
   --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
-  --radius-sm: 6px; --radius-md: 10px;
+  --radius-sm: 6px; --radius-md: 10px; --radius-lg: 14px;
   --rule: 1px solid var(--color-rule);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
@@ -38,35 +45,35 @@
 }
 * { box-sizing: border-box; }
 html, body { overflow-x: clip; }
-body {
-  margin: 0; background: var(--color-paper); color: var(--color-ink);
-  font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased;
-}
-.wrap { max-width: 780px; margin: 0 auto; padding: var(--space-lg) var(--space-lg) var(--space-2xl); }
-header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: var(--rule); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 800px; margin: 0 auto; padding: var(--space-lg) var(--space-lg) var(--space-2xl); }
+header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: var(--rule); }
 .wordmark { font: 700 1.375rem/1 var(--font-display); letter-spacing: -0.01em; }
+.hright { display: flex; align-items: center; gap: var(--space-md); }
 .engine { font-size: var(--text-sm); color: var(--color-ink-2); display: flex; align-items: center; gap: var(--space-xs); white-space: nowrap; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--color-ink-3); flex: none; }
 .engine[data-on="1"] .dot { background: var(--color-ok); }
+.lang { display: inline-flex; border: var(--rule); border-radius: var(--radius-sm); overflow: hidden; }
+.lang button { border: 0; border-radius: 0; background: transparent; padding: 6px 10px; font-size: var(--text-xs); color: var(--color-ink-2); }
+.lang button[aria-pressed="true"] { background: var(--color-ink); color: var(--color-on-ink); }
 h1 { font: 600 var(--text-xl)/1.15 var(--font-display); letter-spacing: -0.015em; margin: var(--space-xl) 0 var(--space-lg); overflow-wrap: anywhere; }
 h1 .mark { background: linear-gradient(transparent 62%, var(--color-marker) 62%); padding: 0 2px; }
+h2.sec { font: 600 var(--text-lg)/1.25 var(--font-display); margin: var(--space-xl) 0 var(--space-sm); }
 
-/* buttons */
 button, .btn { font: 600 var(--text-sm)/1 var(--font-body); border-radius: var(--radius-sm); cursor: pointer; white-space: nowrap;
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); text-decoration: none;
   transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
 .primary { background: var(--color-ink); color: var(--color-on-ink); border: 1px solid var(--color-ink); padding: 14px 22px; font-size: var(--text-md); }
 .primary:hover { background: oklch(32% 0.012 80); }
-.primary:active { transform: translateY(1px); }
+.primary:active, .ghost:active { transform: translateY(1px); }
 .primary:disabled { background: var(--color-paper-3); border-color: var(--color-paper-3); color: var(--color-ink-3); cursor: not-allowed; transform: none; }
 .ghost { background: transparent; color: var(--color-ink); border: 1px solid var(--color-rule); padding: 10px 14px; }
 .ghost:hover { background: var(--color-paper-2); border-color: var(--color-ink-3); }
-.ghost:active { transform: translateY(1px); }
-.link { background: none; border: 0; padding: 4px 2px; color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-marker); text-decoration-thickness: 3px; text-underline-offset: 4px; font-weight: 600; }
-.link:hover { text-decoration-color: var(--color-ink); }
+.small { padding: 7px 10px; font-size: var(--text-xs); }
+.back { background: none; border: 0; padding: 6px 0; color: var(--color-ink-2); font-weight: 600; }
+.back:hover { color: var(--color-ink); }
 :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
-/* key */
 .key { display: flex; gap: var(--space-xs); margin-bottom: var(--space-md); }
 .key label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .key input { flex: 1; min-width: 0; font: 400 var(--text-sm)/1 var(--font-mono); padding: 11px 12px; border: 1px solid var(--color-rule); border-radius: var(--radius-sm); background: var(--color-paper); color: var(--color-ink); }
@@ -74,15 +81,13 @@ button, .btn { font: 600 var(--text-sm)/1 var(--font-body); border-radius: var(-
 .key input:hover { border-color: var(--color-ink-3); }
 .key[data-set="1"] input { background: var(--color-paper-2); }
 
-/* drop zone */
-.drop { position: relative; border: 1.5px dashed var(--color-ink-3); border-radius: var(--radius-md); padding: var(--space-xl) var(--space-lg);
-  text-align: center; transition: background-color var(--dur-med) var(--ease-out), border-color var(--dur-med) var(--ease-out); }
+.drop { border: 1.5px dashed var(--color-ink-3); border-radius: var(--radius-md); padding: var(--space-xl) var(--space-lg); text-align: center;
+  transition: background-color var(--dur-med) var(--ease-out), border-color var(--dur-med) var(--ease-out); }
 .drop.over { background: var(--color-marker-soft); border-color: var(--color-ink); border-style: solid; }
 .drop strong { display: block; font: 600 var(--text-lg)/1.2 var(--font-display); margin-bottom: var(--space-sm); }
 .drop .or { display: flex; justify-content: center; gap: var(--space-xs); flex-wrap: wrap; }
 .drop input[type=file] { display: none; }
 
-/* lists */
 ul.rows { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top: var(--rule); }
 .rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule); }
 .rows .name { font-weight: 600; overflow-wrap: anywhere; }
@@ -92,7 +97,6 @@ ul.rows { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top:
 .go { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-lg); flex-wrap: wrap; }
 .go .meta { color: var(--color-ink-2); font-size: var(--text-sm); }
 
-/* progress */
 .bar { height: 4px; background: var(--color-paper-3); border-radius: 2px; overflow: hidden; margin: var(--space-md) 0 var(--space-xs); }
 .bar i { display: block; height: 100%; width: 0; background: var(--color-ink); transition: width 400ms var(--ease-in-out); }
 .bar.wait i { width: 30%; animation: slide 1.4s var(--ease-in-out) infinite; }
@@ -100,43 +104,82 @@ ul.rows { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top:
 .phase { display: flex; justify-content: space-between; gap: var(--space-md); color: var(--color-ink-2); font-size: var(--text-sm); }
 .stage { font-size: var(--text-sm); color: var(--color-ink-2); white-space: nowrap; }
 .stage[data-s="done"] { color: var(--color-ink); font-weight: 600; }
-.stage[data-s="draft"] { color: var(--color-ink); }
 .stage[data-s="working"]::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-radius: 50%; background: var(--color-ink-3); animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
-/* results */
+/* verdict words and bucket marks */
+.v-ok { color: var(--color-ok); } .v-small { color: var(--color-ink); } .v-big { color: var(--color-warn); } .v-bad { color: var(--color-bad); }
+.ic { width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  font: 800 0.95rem/1 var(--font-body); color: var(--color-on-ink); }
+.ic.ok { background: var(--color-ok); } .ic.bad { background: var(--color-bad); } .ic.na { background: var(--color-na); }
+
+/* results list */
 .summary { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); color: var(--color-ink-2); font-size: var(--text-sm); }
 .summary b { color: var(--color-ink); font-weight: 600; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin: var(--space-lg) 0 var(--space-md); }
 .notice { margin: var(--space-md) 0 0; padding: var(--space-sm) var(--space-md); border-left: 3px solid var(--color-warn); background: var(--color-paper-2); font-size: var(--text-sm); }
-.papers { list-style: none; margin: var(--space-md) 0 0; padding: 0; border-top: 2px solid var(--color-ink); }
-.paper { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xs) var(--space-lg); padding: var(--space-lg) 0; border-bottom: var(--rule); }
-.paper h2 { grid-column: 1 / -1; margin: 0; font: 600 1.25rem/1.3 var(--font-display); overflow-wrap: anywhere;
+.papers { list-style: none; margin: var(--space-md) 0 0; padding: 0; display: grid; gap: var(--space-md); }
+.pcard { background: var(--color-card); border: var(--rule); border-radius: var(--radius-lg); padding: var(--space-lg); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-sm) var(--space-lg); align-items: center; }
+.pcard h3 { grid-column: 1 / -1; margin: 0; font: 600 1.2rem/1.3 var(--font-display); overflow-wrap: anywhere;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.paper .id { grid-column: 1 / -1; font: 400 var(--text-xs)/1.3 var(--font-mono); color: var(--color-ink-3); overflow-wrap: anywhere; }
-.verdict { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); margin-top: var(--space-xs); }
-.decision { font-weight: 700; }
-.decision[data-d="Accept"] { color: var(--color-ok); }
-.decision[data-d="Major revision"] { color: var(--color-warn); }
-.decision[data-d="Reject"] { color: var(--color-bad); }
-.conf { color: var(--color-ink-2); font-size: var(--text-sm); }
-.counts { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); font-size: var(--text-sm); color: var(--color-ink-2); }
-.counts b { font: 700 var(--text-md)/1 var(--font-body); margin-right: 3px; }
-.c-ok b { color: var(--color-ok); } .c-bad b { color: var(--color-bad); } .c-na b { color: var(--color-na); }
-.finding { grid-column: 1; margin: var(--space-xs) 0 0; color: var(--color-ink-2); font-size: var(--text-sm);
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.open { grid-column: 2; grid-row: 3 / span 2; align-self: center; }
-.cites { font-size: var(--text-xs); color: var(--color-ink-2); }
+.pcard .verdict { font: 700 var(--text-lg)/1.2 var(--font-body); }
+.trio { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-ink-2); }
+.trio span { display: inline-flex; align-items: center; gap: var(--space-xs); }
+.trio b { color: var(--color-ink); font-size: var(--text-md); }
+
+/* report */
+.rhead { margin: var(--space-md) 0 0; }
+.rtitle { font: 600 1.6rem/1.25 var(--font-display); margin: var(--space-sm) 0 var(--space-lg); overflow-wrap: anywhere; }
+.vcard { border-radius: var(--radius-lg); padding: var(--space-lg); background: var(--color-card); border: var(--rule); }
+.vcard .label { font-size: var(--text-sm); color: var(--color-ink-2); }
+.vcard .big { font: 700 1.9rem/1.15 var(--font-display); margin: 2px 0 var(--space-xs); }
+.vcard .sure { font-size: var(--text-sm); color: var(--color-ink-2); }
+.real { display: flex; align-items: center; gap: var(--space-sm); margin-top: var(--space-md); padding-top: var(--space-md); border-top: var(--rule); font-size: var(--text-sm); }
+.real b { font-size: var(--text-md); }
+.tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); margin-top: var(--space-lg); }
+.tab { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-xs); padding: var(--space-md); border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-rule); background: var(--color-card); text-align: left; white-space: normal; font-weight: 600; color: var(--color-ink); }
+.tab .n { font: 700 2rem/1 var(--font-body); }
+.tab .t { font-size: var(--text-sm); line-height: 1.25; }
+.tab:hover { border-color: var(--color-ink-3); }
+.tab[aria-selected="true"][data-k="ok"] { border-color: var(--color-ok); background: var(--color-ok-soft); }
+.tab[aria-selected="true"][data-k="bad"] { border-color: var(--color-bad); background: var(--color-bad-soft); }
+.tab[aria-selected="true"][data-k="na"] { border-color: var(--color-na); background: var(--color-na-soft); }
+.tab[data-k="ok"] .n { color: var(--color-ok); } .tab[data-k="bad"] .n { color: var(--color-bad); } .tab[data-k="na"] .n { color: var(--color-na); }
+.claims { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
+.claim { padding: var(--space-md) 0; border-bottom: var(--rule); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-xs) var(--space-sm); }
+.claim .txt { font-weight: 600; overflow-wrap: anywhere; }
+.claim .why { grid-column: 2; color: var(--color-ink-2); font-size: var(--text-sm); overflow-wrap: anywhere; }
+.claim .why b { color: var(--color-ink); }
+.claim .see { grid-column: 2; justify-self: start; margin-top: var(--space-2xs); }
+.empty { color: var(--color-ink-2); padding: var(--space-md) 0; }
+ul.plain { margin: 0; padding-left: 1.2em; } ul.plain li { margin: var(--space-xs) 0; overflow-wrap: anywhere; }
+.para { color: var(--color-ink); overflow-wrap: anywhere; }
+.plainnote { margin: calc(-1 * var(--space-md)) 0 var(--space-md); font-size: var(--text-xs); color: var(--color-ink-2); }
+.tech { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule); }
+
+/* evidence viewer */
+dialog { border: 0; padding: 0; border-radius: var(--radius-md); max-width: min(980px, 96vw); width: 100%; background: var(--color-card); }
+dialog::backdrop { background: var(--color-scrim); }
+.dtop { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); padding: var(--space-sm) var(--space-md); border-bottom: var(--rule); font-size: var(--text-sm); color: var(--color-ink-2); position: sticky; top: 0; background: var(--color-card); }
+.dbody { padding: var(--space-md); max-height: 80vh; overflow: auto; }
+.pg { position: relative; } .pg img { width: 100%; display: block; border: var(--rule); }
+.mks { position: absolute; inset: 0; opacity: .45; mix-blend-mode: multiply; pointer-events: none; }
+.mk { position: absolute; background: var(--color-hl); }
+table.ev { font: 13px var(--font-mono); border-collapse: collapse; } table.ev td, table.ev th { padding: 2px 8px; text-align: left; }
+table.ev .hl { background: var(--color-hl); font-weight: 700; } table.ev .hlrow td { background: var(--color-marker-soft); }
 pre.log { white-space: pre-wrap; font: 400 var(--text-xs)/1.5 var(--font-mono); background: var(--color-paper-2); padding: var(--space-md); border-radius: var(--radius-sm); overflow-x: auto; }
 [hidden] { display: none !important; }
 
-@media (max-width: 560px) {
+@media (max-width: 600px) {
   .wrap { padding: var(--space-md) var(--space-md) var(--space-xl); }
   h1 { font-size: 1.75rem; margin-top: var(--space-lg); }
-  .paper { grid-template-columns: minmax(0, 1fr); }
-  .open { grid-column: 1; grid-row: auto; justify-self: start; }
-  .key { flex-wrap: wrap; }
-  .key input { flex-basis: 100%; }
+  .engine span:last-child { display: none; }
+  .pcard { grid-template-columns: minmax(0, 1fr); }
+  .pcard .open { justify-self: start; }
+  .tabs { grid-template-columns: minmax(0, 1fr); }
+  .tab { flex-direction: row; align-items: center; gap: var(--space-md); }
+  .key { flex-wrap: wrap; } .key input { flex-basis: 100%; }
   .go .primary { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -148,56 +191,77 @@ pre.log { white-space: pre-wrap; font: 400 var(--text-xs)/1.5 var(--font-mono); 
 <div class="wrap">
   <header>
     <span class="wordmark">paperaudit</span>
-    <span class="engine" id="engine" data-on="0"><span class="dot"></span><span id="engineText">Rules only · free</span></span>
+    <span class="hright">
+      <span class="engine" id="engine" data-on="0"><span class="dot"></span><span id="engineText"></span></span>
+      <span class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lEs" aria-pressed="false">ES</button></span>
+    </span>
   </header>
 
-  <!-- 1 · pick papers -->
   <section id="vPick">
-    <h1>Review papers. <span class="mark">See the evidence.</span></h1>
+    <h1 data-t="hero"></h1>
     <form class="key" id="keyForm" data-set="0" autocomplete="off">
-      <label for="key">Anthropic API key</label>
-      <input id="key" type="password" placeholder="Anthropic API key (optional)" spellcheck="false">
-      <button class="ghost" id="keyBtn" type="submit">Use key</button>
+      <label for="key" data-t="keyLabel"></label>
+      <input id="key" type="password" spellcheck="false">
+      <button class="ghost" id="keyBtn" type="submit"></button>
     </form>
     <div class="drop" id="drop">
-      <strong>Drop paper folders or PDFs</strong>
+      <strong data-t="drop"></strong>
       <div class="or">
-        <button class="ghost" type="button" id="pickDir">Choose folder</button>
-        <button class="ghost" type="button" id="pickPdf">Choose PDFs</button>
+        <button class="ghost" type="button" id="pickDir" data-t="chooseFolder"></button>
+        <button class="ghost" type="button" id="pickPdf" data-t="choosePdfs"></button>
       </div>
       <input type="file" id="inDir" webkitdirectory multiple>
       <input type="file" id="inPdf" accept=".pdf,application/pdf" multiple>
     </div>
     <ul class="rows" id="queue" hidden></ul>
-    <div class="go">
-      <span class="meta" id="queueMeta"></span>
-      <button class="primary" id="start" disabled>Review</button>
-    </div>
+    <div class="go"><span class="meta" id="queueMeta"></span><button class="primary" id="start" disabled></button></div>
   </section>
 
-  <!-- 2 · running -->
   <section id="vRun" hidden>
-    <h1 id="runTitle">Reviewing</h1>
+    <h1 id="runTitle"></h1>
     <div class="phase"><span id="phase"></span><span id="clock">0:00</span></div>
     <div class="bar wait" id="bar"><i></i></div>
     <ul class="rows" id="runRows"></ul>
-    <div class="go"><span></span><button class="ghost" id="stop">Stop</button></div>
+    <div class="go"><span></span><button class="ghost" id="stop" data-t="stop"></button></div>
   </section>
 
-  <!-- 3 · results -->
   <section id="vDone" hidden>
-    <h1 id="doneTitle">Reviewed</h1>
+    <h1 id="doneTitle"></h1>
     <div class="summary" id="summary"></div>
     <p class="notice" id="notice" hidden></p>
-    <div class="actions">
-      <a class="btn primary" id="openSummary" target="_blank" rel="noopener">Collection summary</a>
-      <a class="btn ghost" id="download">Download all (.zip)</a>
-      <button class="ghost" id="again">Review other papers</button>
-    </div>
     <ul class="papers" id="papers"></ul>
+    <div class="actions">
+      <a class="btn ghost" id="openSummary" target="_blank" rel="noopener" data-t="collection"></a>
+      <a class="btn ghost" id="download" data-t="download"></a>
+      <button class="ghost" id="again" data-t="again"></button>
+    </div>
     <pre class="log" id="failLog" hidden></pre>
   </section>
+
+  <section id="vReport" hidden>
+    <div class="rhead"><button class="back" id="back"></button></div>
+    <div class="rtitle" id="rTitle"></div>
+    <p class="plainnote" id="rPlain" hidden></p>
+    <div class="vcard">
+      <div class="label" data-t="verdictLabel"></div>
+      <div class="big" id="rVerdict"></div>
+      <div class="sure" id="rSure"></div>
+      <div class="real" id="rReal"></div>
+    </div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button class="tab" role="tab" data-k="bad"><span class="n" id="nBad">0</span><span class="t" data-t="bucketBad"></span></button>
+      <button class="tab" role="tab" data-k="ok"><span class="n" id="nOk">0</span><span class="t" data-t="bucketOk"></span></button>
+      <button class="tab" role="tab" data-k="na"><span class="n" id="nNa">0</span><span class="t" data-t="bucketNa"></span></button>
+    </div>
+    <ul class="claims" id="claims"></ul>
+    <div id="rProblems"><h2 class="sec" data-t="problems"></h2><ul class="plain" id="problemList"></ul></div>
+    <div id="rQuestions"><h2 class="sec" data-t="questions"></h2><ul class="plain" id="questionList"></ul></div>
+    <div><h2 class="sec" data-t="about"></h2><p class="para" id="rSummary"></p></div>
+    <div class="tech"><a class="btn ghost" id="rDossier" target="_blank" rel="noopener" data-t="technical"></a></div>
+  </section>
 </div>
+
+<dialog id="ev"><div class="dtop"><span id="evWhere"></span><button class="x" id="evClose" aria-label="Close">×</button></div><div class="dbody" id="evBody"></div></dialog>
 
 <script>
 "use strict";
@@ -209,33 +273,121 @@ const api = async (path, opts = {}) => {
   if (!r.ok) throw new Error(j.error || r.statusText);
   return j;
 };
+const noRefs = (s) => String(s ?? "").replace(/\s*\[[^\]]*·[^\]]*\]/g, "").trim();  // "[paper · file · p. 1 · …]" is for experts
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmtSize = (n) => n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(n / 1e6).toFixed(1)} MB`;
 const fmtTime = (s) => { s = Math.round(s || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
-const show = (v) => { for (const id of ["vPick", "vRun", "vDone"]) $(id).hidden = id !== v; };
+const show = (v) => { for (const id of ["vPick", "vRun", "vDone", "vReport"]) $(id).hidden = id !== v; window.scrollTo(0, 0); };
 
-/* ---------- engine / key ---------- */
-let hasKey = false;
+/* ---------- words (English / Spanish) ---------- */
+const T = {
+  en: {
+    hero: 'Check a scientific paper. <span class="mark">See the proof.</span>',
+    keyLabel: "Anthropic API key", keyPh: "Anthropic API key (optional)", keyFound: "Key found on this computer", keyInUse: "Key in use",
+    useKey: "Use key", remove: "Remove", engineOn: "Claude · about $0.30 per paper", engineOff: "Rules only · free",
+    drop: "Drop paper folders or PDFs", chooseFolder: "Choose folder", choosePdfs: "Choose PDFs",
+    review: (n, c) => n ? `Check ${n} ${n === 1 ? "paper" : "papers"}${c ? " with Claude" : ""}` : "Check",
+    files: (n) => `${n} ${n === 1 ? "file" : "files"}`, stop: "Stop", uploading: "Uploading", ofFiles: (a, b) => `${a} of ${b} files`,
+    checking: (n) => `Checking ${n} ${n === 1 ? "paper" : "papers"}`, starting: "Starting",
+    phaseRead: "Reading the papers and fetching the data they cite", phaseClaude: "Claude is checking each claim", phaseRules: "Checking each claim",
+    waiting: "Waiting", working: "Checking", done: (n) => `${n} ${n === 1 ? "paper" : "papers"} checked`,
+    stopped: (a, b) => `Stopped · ${a} of ${b} checked`, failed: "The check stopped with an error",
+    took: "time", cost: "cost", quotesFound: (a, b) => a === b ? `all ${b} quotes found in the original` : `${a} of ${b} quotes found in the original`,
+    collection: "Compare the papers", download: "Download everything (.zip)", again: "Check other papers", seeReport: "See report",
+    back: "← All papers", verdictLabel: "Our verdict",
+    verdicts: { Accept: "Looks sound", "Minor revision": "Needs small fixes", "Major revision": "Needs important fixes", Reject: "Not reliable" },
+    unreadable: "Could not be read",
+    sure: { high: "We are fairly sure.", medium: "We are somewhat sure.", low: "We are not very sure: much of it could not be checked." },
+    real: (a, b) => a === b ? `<b>Every quote is real.</b> All ${b} quotes in this report were found again, word for word, in the original files.`
+      : `<b>${a} of ${b} quotes</b> were found again, word for word, in the original files.`,
+    bucketBad: "Wrong or doesn't add up", bucketOk: "Checked and correct", bucketNa: "Couldn't be checked",
+    emptyBad: "Nothing wrong was found.", emptyOk: "Nothing could be confirmed.", emptyNa: "Everything could be checked.",
+    why: "Why:", see: "See it in the paper", problems: "Problems to fix", questions: "Questions for the authors",
+    about: "What the paper says", technical: "Full technical report (for experts)",
+    notice: {
+      auth: "The API key was not accepted, so these checks used rules only. Check the key and try again.",
+      credit: "The Anthropic account has no credit left, so these checks used rules only.",
+      net: "Claude could not be reached (no internet?), so these checks used rules only.",
+      other: (n) => `Claude could not be used, so these checks used rules only (${n}).` },
+    notReviewed: "not checked", couldNotStart: (m) => `Could not start: ${m}`,
+    simplifying: "Putting it in plain words…", plainBy: "In plain words, by Claude. The technical report keeps the original wording.",
+  },
+  es: {
+    hero: 'Revisa un artículo científico. <span class="mark">Mira la prueba.</span>',
+    keyLabel: "Clave de API de Anthropic", keyPh: "Clave de API de Anthropic (opcional)", keyFound: "Clave encontrada en este equipo", keyInUse: "Clave en uso",
+    useKey: "Usar clave", remove: "Quitar", engineOn: "Claude · unos $0,30 por artículo", engineOff: "Solo reglas · gratis",
+    drop: "Arrastra aquí carpetas de artículos o PDF", chooseFolder: "Elegir carpeta", choosePdfs: "Elegir PDF",
+    review: (n, c) => n ? `Revisar ${n} ${n === 1 ? "artículo" : "artículos"}${c ? " con Claude" : ""}` : "Revisar",
+    files: (n) => `${n} ${n === 1 ? "archivo" : "archivos"}`, stop: "Detener", uploading: "Subiendo", ofFiles: (a, b) => `${a} de ${b} archivos`,
+    checking: (n) => `Revisando ${n} ${n === 1 ? "artículo" : "artículos"}`, starting: "Empezando",
+    phaseRead: "Leyendo los artículos y bajando los datos que citan", phaseClaude: "Claude está revisando cada afirmación", phaseRules: "Revisando cada afirmación",
+    waiting: "En espera", working: "Revisando", done: (n) => `${n} ${n === 1 ? "artículo revisado" : "artículos revisados"}`,
+    stopped: (a, b) => `Detenido · ${a} de ${b} revisados`, failed: "La revisión se detuvo por un error",
+    took: "tiempo", cost: "costo", quotesFound: (a, b) => a === b ? `las ${b} citas están en el original` : `${a} de ${b} citas están en el original`,
+    collection: "Comparar los artículos", download: "Descargar todo (.zip)", again: "Revisar otros artículos", seeReport: "Ver informe",
+    back: "← Todos los artículos", verdictLabel: "Nuestro veredicto",
+    verdicts: { Accept: "Parece sólido", "Minor revision": "Necesita correcciones pequeñas", "Major revision": "Necesita correcciones importantes", Reject: "No es confiable" },
+    unreadable: "No se pudo leer",
+    sure: { high: "Estamos bastante seguros.", medium: "Estamos medianamente seguros.", low: "No estamos muy seguros: mucho no se pudo comprobar." },
+    real: (a, b) => a === b ? `<b>Todas las citas son reales.</b> Las ${b} citas de este informe se encontraron otra vez, palabra por palabra, en los archivos originales.`
+      : `<b>${a} de ${b} citas</b> se encontraron otra vez, palabra por palabra, en los archivos originales.`,
+    bucketBad: "Incorrecto o no cuadra", bucketOk: "Comprobado y correcto", bucketNa: "No se pudo comprobar",
+    emptyBad: "No se encontró nada incorrecto.", emptyOk: "No se pudo confirmar nada.", emptyNa: "Todo se pudo comprobar.",
+    why: "Por qué:", see: "Verlo en el artículo", problems: "Problemas a corregir", questions: "Preguntas para los autores",
+    about: "Qué dice el artículo", technical: "Informe técnico completo (para expertos)",
+    notice: {
+      auth: "La clave no fue aceptada, así que se revisó solo con reglas. Revisa la clave e inténtalo de nuevo.",
+      credit: "La cuenta de Anthropic no tiene saldo, así que se revisó solo con reglas.",
+      net: "No se pudo conectar con Claude (¿sin internet?), así que se revisó solo con reglas.",
+      other: (n) => `No se pudo usar Claude, así que se revisó solo con reglas (${n}).` },
+    notReviewed: "sin revisar", couldNotStart: (m) => `No se pudo empezar: ${m}`,
+    simplifying: "Pasándolo a palabras sencillas…", plainBy: "En palabras sencillas, por Claude. El informe técnico conserva el texto original.",
+  },
+};
+let lang = localStorage.getItem("pa-lang") || ((navigator.language || "en").toLowerCase().startsWith("es") ? "es" : "en");
+const L = () => T[lang];
+const verdictWord = (d) => L().verdicts[d] || (/not review|unread/i.test(d || "") ? L().unreadable : d);
+const verdictClass = (d) => ({ Accept: "v-ok", "Minor revision": "v-small", "Major revision": "v-big", Reject: "v-bad" }[d] || "v-small");
+function applyLang() {
+  document.documentElement.lang = lang;
+  $("lEn").setAttribute("aria-pressed", String(lang === "en"));
+  $("lEs").setAttribute("aria-pressed", String(lang === "es"));
+  for (const el of document.querySelectorAll("[data-t]")) {
+    const v = L()[el.dataset.t];
+    if (typeof v === "string") el.innerHTML = v;
+  }
+  $("back").textContent = L().back;
+  setEngine(hasKey, keyFromEnv);
+  refreshQueue();
+  if (lastStatus && !$("vRun").hidden) renderRun(lastStatus);
+  if (lastStatus && !$("vDone").hidden) renderDone(lastStatus);
+  if (lastReport && !$("vReport").hidden) { renderReport(lastReport); loadPlain(); }
+}
+$("lEn").onclick = () => { lang = "en"; localStorage.setItem("pa-lang", lang); applyLang(); };
+$("lEs").onclick = () => { lang = "es"; localStorage.setItem("pa-lang", lang); applyLang(); };
+
+/* ---------- key ---------- */
+let hasKey = false, keyFromEnv = false;
 function setEngine(on, fromEnv) {
-  hasKey = on;
+  hasKey = on; keyFromEnv = !!fromEnv;
   $("engine").dataset.on = on ? "1" : "0";
-  $("engineText").textContent = on ? "Claude · about $0.30 per paper" : "Rules only · free";
+  $("engineText").textContent = on ? L().engineOn : L().engineOff;
   $("keyForm").dataset.set = on ? "1" : "0";
-  $("key").value = "";
-  $("key").placeholder = on ? (fromEnv ? "Key found on this computer" : "Key in use") : "Anthropic API key (optional)";
-  $("keyBtn").textContent = on ? "Remove" : "Use key";
+  $("key").placeholder = on ? (fromEnv ? L().keyFound : L().keyInUse) : L().keyPh;
+  $("keyBtn").textContent = on ? L().remove : L().useKey;
 }
 $("keyForm").addEventListener("submit", async (e) => {
   e.preventDefault();
   const key = hasKey ? "" : $("key").value.trim();
   if (!hasKey && !key) { $("key").focus(); return; }
   const r = await api("/api/key", { method: "POST", body: JSON.stringify({ key }) });
+  $("key").value = "";
   setEngine(r.has_key, false);
   refreshQueue();
 });
 
 /* ---------- picking files ---------- */
-let files = [];  // {file, path}
+let files = [];
 const skip = (p) => p.split("/").some((s) => s.startsWith(".") || s === "__MACOSX" || s === "Thumbs.db");
 function addFiles(list) {
   const seen = new Set(files.map((f) => f.path));
@@ -243,15 +395,13 @@ function addFiles(list) {
   refreshQueue();
 }
 function groups() {
-  // show one row per paper: top-level entries, or one level deeper when everything sits in one wrapper folder
   const top = new Map();
   for (const f of files) { const k = f.path.split("/")[0]; (top.get(k) || top.set(k, []).get(k)).push(f); }
   if (top.size === 1) {
     const [only] = top.values();
     const inner = new Map();
     for (const f of only) { const p = f.path.split("/"); if (p.length > 2) (inner.get(p[1]) || inner.set(p[1], []).get(p[1])).push(f); }
-    const papers = [...inner.values()].filter((g) => g.some((f) => /\.pdf$/i.test(f.path)));
-    if (papers.length >= 2) {
+    if ([...inner.values()].filter((g) => g.some((f) => /\.pdf$/i.test(f.path))).length >= 2) {
       const prefix = only[0].path.split("/")[0];
       const m = new Map();
       for (const f of only) { const p = f.path.split("/"); const k = p.length > 2 ? `${prefix}/${p[1]}` : f.path; (m.get(k) || m.set(k, []).get(k)).push(f); }
@@ -260,26 +410,20 @@ function groups() {
   }
   return top;
 }
-function paperGroups() {
-  // a row is a paper only if it holds a PDF; loose notes (README.md, sources.csv) still upload, as context
-  return new Map([...groups().entries()].filter(([, fs]) => fs.some((f) => /\.pdf$/i.test(f.path)))
-    .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true })));
-}
+const paperGroups = () => new Map([...groups().entries()].filter(([, fs]) => fs.some((f) => /\.pdf$/i.test(f.path)))
+  .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true })));
 function refreshQueue() {
   const g = paperGroups();
-  const ul = $("queue");
-  ul.hidden = g.size === 0;
-  ul.innerHTML = [...g.entries()].map(([k, fs]) => {
+  $("queue").hidden = g.size === 0;
+  $("queue").innerHTML = [...g.entries()].map(([k, fs]) => {
     const size = fs.reduce((a, f) => a + f.file.size, 0);
-    const pdfs = fs.filter((f) => /\.pdf$/i.test(f.path)).length;
     const name = k.split("/").pop();
-    return `<li><div><div class="name">${esc(name)}</div><div class="sub">${fs.length} file${fs.length > 1 ? "s" : ""} · ${pdfs} PDF · ${fmtSize(size)}</div></div>
-      <button class="x" aria-label="Remove ${esc(name)}" data-k="${esc(k)}">×</button></li>`;
+    return `<li><div><div class="name">${esc(name)}</div><div class="sub">${L().files(fs.length)} · ${fmtSize(size)}</div></div>
+      <button class="x" aria-label="${esc(L().remove)} ${esc(name)}" data-k="${esc(k)}">×</button></li>`;
   }).join("");
-  const n = g.size;
-  $("start").disabled = n === 0;
-  $("start").textContent = n ? `Review ${n} ${n === 1 ? "paper" : "papers"}${hasKey ? " with Claude" : ""}` : "Review";
-  $("queueMeta").textContent = n ? `${files.length} ${files.length === 1 ? "file" : "files"} ·${fmtSize(files.reduce((a, f) => a + f.file.size, 0))}` : "";
+  $("start").disabled = g.size === 0;
+  $("start").textContent = L().review(g.size, hasKey);
+  $("queueMeta").textContent = g.size ? `${L().files(files.length)} · ${fmtSize(files.reduce((a, f) => a + f.file.size, 0))}` : "";
 }
 $("queue").addEventListener("click", (e) => {
   const b = e.target.closest(".x"); if (!b) return;
@@ -291,17 +435,11 @@ $("pickDir").onclick = () => $("inDir").click();
 $("pickPdf").onclick = () => $("inPdf").click();
 $("inDir").onchange = (e) => { addFiles([...e.target.files].map((f) => ({ file: f, path: f.webkitRelativePath || f.name }))); e.target.value = ""; };
 $("inPdf").onchange = (e) => { addFiles([...e.target.files].map((f) => ({ file: f, path: f.name }))); e.target.value = ""; };
-
 async function walk(entry, prefix, out) {
-  if (entry.isFile) {
-    out.push(await new Promise((res, rej) => entry.file((f) => res({ file: f, path: prefix + entry.name }), rej)));
-  } else if (entry.isDirectory) {
-    const reader = entry.createReader();
-    let batch;
-    do {
-      batch = await new Promise((res, rej) => reader.readEntries(res, rej));
-      for (const e of batch) await walk(e, prefix + entry.name + "/", out);
-    } while (batch.length);
+  if (entry.isFile) out.push(await new Promise((res, rej) => entry.file((f) => res({ file: f, path: prefix + entry.name }), rej)));
+  else if (entry.isDirectory) {
+    const reader = entry.createReader(); let batch;
+    do { batch = await new Promise((res, rej) => reader.readEntries(res, rej)); for (const e of batch) await walk(e, prefix + entry.name + "/", out); } while (batch.length);
   }
 }
 const drop = $("drop");
@@ -319,13 +457,13 @@ window.addEventListener("dragover", (e) => e.preventDefault());
 window.addEventListener("drop", (e) => e.preventDefault());
 
 /* ---------- run ---------- */
-let timer = null;
+let timer = null, lastStatus = null, lastReport = null;
 $("start").addEventListener("click", async () => {
   $("start").disabled = true;
   try {
     const { run } = await api("/api/new", { method: "POST" });
     show("vRun");
-    $("runTitle").textContent = "Uploading";
+    $("runTitle").textContent = L().uploading;
     $("runRows").innerHTML = "";
     $("bar").classList.remove("wait");
     let done = 0;
@@ -335,7 +473,7 @@ $("start").addEventListener("click", async () => {
         const f = queue.shift();
         await api(`/api/upload?run=${run}&path=${encodeURIComponent(f.path)}`, { method: "POST", body: f.file });
         done++;
-        $("phase").textContent = `${done} of ${files.length} files`;
+        $("phase").textContent = L().ofFiles(done, files.length);
         $("bar").firstElementChild.style.width = `${(100 * done) / files.length}%`;
       }
     };
@@ -344,78 +482,149 @@ $("start").addEventListener("click", async () => {
     poll();
   } catch (err) {
     show("vPick");
-    $("queueMeta").textContent = `Could not start: ${err.message}`;
+    $("queueMeta").textContent = L().couldNotStart(err.message);
     $("start").disabled = false;
   }
 });
 $("stop").addEventListener("click", () => api("/api/stop", { method: "POST" }));
 $("again").addEventListener("click", () => { files = []; refreshQueue(); show("vPick"); });
 
-function stageText(p, engine) {
-  if (p.stage === "done") return ["done", p.decision];
-  if (p.stage === "draft") return ["working", engine === "claude" ? "Claude checking" : "Checking"];
-  return ["waiting", "Waiting"];
-}
 function renderRun(s) {
-  const n = s.papers.length;
-  const done = s.papers.filter((p) => p.stage === "done").length;
-  $("runTitle").textContent = `Reviewing ${n} ${n === 1 ? "paper" : "papers"}`;
-  $("phase").textContent = s.phase || "Starting";
+  lastStatus = s;
+  const n = s.papers.length, done = s.papers.filter((p) => p.stage === "done").length;
+  const phase = s.phase.startsWith("Reading") ? L().phaseRead : s.phase.startsWith("Claude") ? L().phaseClaude : s.phase ? L().phaseRules : L().starting;
+  $("runTitle").textContent = L().checking(n);
+  $("phase").textContent = phase;
   $("clock").textContent = fmtTime(s.elapsed);
   const started = s.papers.some((p) => p.stage !== "waiting");
   $("bar").classList.toggle("wait", !started);
   $("bar").firstElementChild.style.width = started ? `${Math.max(4, (100 * done) / Math.max(1, n))}%` : "";
   $("runRows").innerHTML = s.papers.map((p) => {
-    const [k, t] = stageText(p, s.engine);
+    const k = p.stage === "done" ? "done" : p.stage === "draft" ? "working" : "waiting";
+    const t = k === "done" ? verdictWord(p.decision) : k === "working" ? L().working : L().waiting;
     return `<li><div class="name">${esc(p.id)}</div><span class="stage" data-s="${k}">${esc(t)}</span></li>`;
   }).join("");
 }
+function noticeText(note) {
+  if (/Authentication|401|invalid x-api-key/i.test(note)) return L().notice.auth;
+  if (/credit|billing|402/i.test(note)) return L().notice.credit;
+  if (/Connection|Timeout|network/i.test(note)) return L().notice.net;
+  return L().notice.other(note);
+}
+function trio(c) {
+  return `<div class="trio">
+    <span><i class="ic bad">✕</i><b>${c.CONTRADICTED || 0}</b> ${esc(L().bucketBad)}</span>
+    <span><i class="ic ok">✓</i><b>${c.VERIFIED || 0}</b> ${esc(L().bucketOk)}</span>
+    <span><i class="ic na">?</i><b>${c["CANNOT BE ASSESSED"] || 0}</b> ${esc(L().bucketNa)}</span></div>`;
+}
 function renderDone(s) {
+  lastStatus = s;
   show("vDone");
   const r = s.results || { papers: [] };
   const ok = r.papers.filter((p) => !p.missing);
-  $("doneTitle").textContent = s.state === "failed" ? "The review stopped with an error"
-    : s.state === "stopped" ? `Stopped · ${ok.length} of ${r.papers.length} reviewed` : `${ok.length} ${ok.length === 1 ? "paper" : "papers"} reviewed`;
+  $("doneTitle").textContent = s.state === "failed" ? L().failed : s.state === "stopped" ? L().stopped(ok.length, r.papers.length) : L().done(ok.length);
   const sm = r.summary;
-  const cit = sm && sm.citations ? (typeof sm.citations === "string" ? sm.citations : sm.citations) : null;
   let checked = 0, confirmed = 0;
   for (const p of ok) { checked += p.cited || 0; confirmed += p.confirmed || 0; }
   $("summary").innerHTML = [
-    `<span><b>${fmtTime(sm ? sm.seconds : s.elapsed)}</b> total</span>`,
-    sm && sm.cost != null ? `<span><b>$${Number(sm.cost).toFixed(2)}</b> API cost</span>` : "",
-    checked ? `<span><b>${confirmed} of ${checked}</b> citations found again in the source files</span>` : "",
+    `<span><b>${fmtTime(sm ? sm.seconds : s.elapsed)}</b> ${L().took}</span>`,
+    sm && sm.cost != null ? `<span><b>$${Number(sm.cost).toFixed(2)}</b> ${L().cost}</span>` : "",
+    checked ? `<span><b>✓</b> ${L().quotesFound(confirmed, checked)}</span>` : "",
   ].join("");
-  const note = sm && sm.note && s.engine === "claude" && /rules|fall|unavailable|failed|switched/i.test(sm.note) ? sm.note : "";
+  const note = sm && sm.note && s.engine === "claude" && /rules used|fall|unavailable|failed|switched|did not answer/i.test(sm.note) ? sm.note : "";
   $("notice").hidden = !note;
-  $("notice").textContent = !note ? "" : /Authentication|401|invalid x-api-key/i.test(note)
-    ? "The API key was not accepted, so these reviews used rules only. Check the key and review again."
-    : /credit|billing|402/i.test(note) ? "The Anthropic account has no credit left, so these reviews used rules only."
-    : /Connection|Timeout|network/i.test(note) ? "Claude could not be reached (no internet?), so these reviews used rules only."
-    : `Claude could not be used, so these reviews used rules only (${note}).`;
-  $("openSummary").hidden = !(sm && sm.html);
+  $("notice").textContent = note ? noticeText(note) : "";
+  $("openSummary").hidden = !(sm && sm.html) || ok.length < 2;
   if (sm && sm.html) $("openSummary").href = sm.html;
   $("download").href = `/runs/${s.run}/download`;
   $("download").hidden = ok.length === 0;
   $("papers").innerHTML = r.papers.map((p) => {
-    if (p.missing) return `<li class="paper"><h2>${esc(p.id)}</h2><div class="id">not reviewed</div></li>`;
-    const c = p.counts || {};
-    const v = c.VERIFIED || 0, x = c.CONTRADICTED || 0, na = c["CANNOT BE ASSESSED"] || 0;
-    return `<li class="paper">
-      <h2>${esc(p.title)}</h2>
-      <div class="id">${esc(p.id)}</div>
-      <div>
-        <div class="verdict"><span class="decision" data-d="${esc(p.decision)}">${esc(p.decision)}</span>
-          <span class="conf">confidence ${esc(p.confidence)}</span>
-          <span class="cites">${p.confirmed} of ${p.cited} citations confirmed</span></div>
-        <div class="counts"><span class="c-ok"><b>${v}</b>verified</span><span class="c-bad"><b>${x}</b>contradicted</span><span class="c-na"><b>${na}</b>cannot be assessed</span></div>
-      </div>
-      ${p.finding ? `<p class="finding">${esc(p.finding)}</p>` : ""}
-      <a class="btn ghost open" href="${esc(p.dossier)}" target="_blank" rel="noopener">Open dossier</a>
+    if (p.missing) return `<li class="pcard"><h3>${esc(p.id)}</h3><span>${esc(L().notReviewed)}</span></li>`;
+    return `<li class="pcard">
+      <h3>${esc(p.title)}</h3>
+      <div><div class="verdict ${verdictClass(p.decision)}">${esc(verdictWord(p.decision))}</div>${trio(p.counts || {})}</div>
+      <button class="primary open" data-paper="${esc(p.id)}">${esc(L().seeReport)}</button>
     </li>`;
   }).join("");
+  if (hasKey && s.state === "done" && !prefetched[s.run + lang]) {  // get the plain words ready before anyone opens a report
+    prefetched[s.run + lang] = true;
+    for (const p of ok) fetch(`/api/plain?run=${encodeURIComponent(s.run)}&paper=${encodeURIComponent(p.id)}&lang=${lang}`, { headers: { "X-Token": TOKEN } }).catch(() => {});
+  }
   $("failLog").hidden = s.state !== "failed";
   $("failLog").textContent = s.state === "failed" ? (s.tail || []).join("\n") : "";
 }
+$("papers").addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-paper]"); if (!b) return;
+  const rep = await api(`/api/report?run=${encodeURIComponent(lastStatus.run)}&paper=${encodeURIComponent(b.dataset.paper)}`);
+  lastReport = rep; tab = null;
+  renderReport(rep);
+  show("vReport");
+  loadPlain();
+});
+$("back").onclick = () => { show("vDone"); };
+
+/* ---------- report ---------- */
+const BUCKET = { bad: "CONTRADICTED", ok: "VERIFIED", na: "CANNOT BE ASSESSED" };
+let tab = null;
+const plainPending = {}, prefetched = {};
+async function loadPlain() {
+  const r = lastReport;
+  if (!hasKey || !r || (r.plain && r.plain[lang]) || plainPending[r.id + lang]) return;
+  plainPending[r.id + lang] = true;
+  renderReport(r);
+  try {
+    const p = await api(`/api/plain?run=${encodeURIComponent(lastStatus.run)}&paper=${encodeURIComponent(r.id)}&lang=${lang}`);
+    r.plain = { ...(r.plain || {}), [lang]: p };
+  } catch { /* the original words stay */ }
+  plainPending[r.id + lang] = false;
+  if (lastReport === r && !$("vReport").hidden) renderReport(r);
+}
+function renderReport(r) {
+  const c = r.counts || {};
+  const P = (r.plain || {})[lang];
+  const pc = new Map(((P && P.claims) || []).map((x) => [x.n, x]));
+  const wrongWhy = r.claims.filter((x) => x.status === "CONTRADICTED").map((x) => (x.why || "").slice(0, 60));
+  const keepProblems = (r.problems || []).map((p, i) => [p, i]).filter(([p]) => !wrongWhy.some((w) => w && (p.text || "").startsWith(w)));
+  $("rPlain").hidden = !(P || plainPending[r.id + lang]);
+  $("rPlain").textContent = P ? L().plainBy : L().simplifying;
+  $("rTitle").textContent = (P && P.title) || r.title;
+  $("rVerdict").textContent = verdictWord(r.decision);
+  $("rVerdict").className = "big " + verdictClass(r.decision);
+  $("rSure").textContent = L().sure[r.confidence] || "";
+  $("rReal").innerHTML = r.cited ? `<i class="ic ${r.confirmed === r.cited ? "ok" : "na"}">✓</i><span>${L().real(r.confirmed, r.cited)}</span>` : "";
+  $("nBad").textContent = c.CONTRADICTED || 0; $("nOk").textContent = c.VERIFIED || 0; $("nNa").textContent = c["CANNOT BE ASSESSED"] || 0;
+  if (!tab) tab = (c.CONTRADICTED || 0) ? "bad" : (c.VERIFIED || 0) ? "ok" : "na";
+  for (const t of document.querySelectorAll(".tab")) t.setAttribute("aria-selected", String(t.dataset.k === tab));
+  const list = r.claims.filter((x) => x.status === BUCKET[tab]);
+  const icon = { bad: '<i class="ic bad">✕</i>', ok: '<i class="ic ok">✓</i>', na: '<i class="ic na">?</i>' }[tab];
+  $("claims").innerHTML = list.length ? list.map((x) => { const p = pc.get(x.n) || {}; const text = p.text || x.text, why = p.why || x.why;
+    return `<li class="claim">${icon}<div class="txt">${esc(text)}</div>
+      ${why ? `<div class="why"><b>${esc(L().why)}</b> ${esc(noRefs(why))}</div>` : ""}
+      ${x.cite && r.evidence[x.cite] ? `<button class="ghost small see" data-cite="${esc(x.cite)}">${esc(L().see)}</button>` : ""}</li>`; }).join("")
+    : `<li class="empty">${esc({ bad: L().emptyBad, ok: L().emptyOk, na: L().emptyNa }[tab])}</li>`;
+  $("rProblems").hidden = !keepProblems.length;
+  $("problemList").innerHTML = keepProblems.map(([p, i]) => `<li>${esc(noRefs((P && P.problems && P.problems[i]) || p.text))}</li>`).join("");
+  $("rQuestions").hidden = !(r.questions || []).length;
+  $("questionList").innerHTML = (r.questions || []).map((q, i) => `<li>${esc(noRefs((P && P.questions && P.questions[i]) || (typeof q === "string" ? q : q.text)))}</li>`).join("");
+  $("rSummary").textContent = (P && P.summary) || r.summary || "";
+  $("rDossier").href = r.dossier;
+}
+$("tabs").addEventListener("click", (e) => { const t = e.target.closest(".tab"); if (!t) return; tab = t.dataset.k; renderReport(lastReport); });
+$("claims").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-cite]"); if (!b) return;
+  const ev = lastReport.evidence[b.dataset.cite]; if (!ev) return;
+  $("evWhere").textContent = ev.where || "";
+  $("evBody").innerHTML = ev.kind === "page"
+    ? `<div class="pg"><img src="${esc(ev.img)}" alt=""><div class="mks">${(ev.rects || []).map((q) =>
+        `<div class="mk" style="left:${q[0] * 100}%;top:${q[1] * 100}%;width:${(q[2] - q[0]) * 100}%;height:${(q[3] - q[1]) * 100}%"></div>`).join("")}</div></div>`
+    : (ev.html || "");
+  $("ev").showModal();
+  const m = $("evBody").querySelector(".mk,.hl,.hlrow");
+  if (m) setTimeout(() => m.scrollIntoView({ block: "center" }), 80);
+});
+$("evClose").onclick = () => $("ev").close();
+$("ev").addEventListener("click", (e) => { if (e.target === $("ev")) $("ev").close(); });
+
 async function poll() {
   clearTimeout(timer);
   try {
@@ -426,9 +635,12 @@ async function poll() {
 }
 
 (async () => {
-  const st = await api("/api/state");
-  setEngine(st.has_key, st.key_from_env);
-  refreshQueue();
+  applyLang();
+  let st = null;
+  for (let i = 0; !st && i < 30; i++) { try { st = await api("/api/state"); } catch { await new Promise((r) => setTimeout(r, 1000)); } }
+  if (!st) return;
+  hasKey = st.has_key; keyFromEnv = st.key_from_env;
+  applyLang();
   if (st.run) { st.run.state === "running" ? (show("vRun"), poll()) : renderDone(st.run); }
 })();
 </script>
