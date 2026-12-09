@@ -1,0 +1,158 @@
+{
+ "pid": "02_Clinical_ANCA_Renal_Survival",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/02_Clinical_ANCA_Renal_Survival.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "All 4 patients with hypocomplementemia had renal involvement.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s23]",
+     "text": "All 4 patients had renal involvement with more frequent ESRD in comparison to the remaining 72 patients (p = 0.019), and had to be treated more frequently with plasma exchange treatment (p = 0.04)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s7]",
+     "text": "Hypocomplementemia group (n = 4): 4 (100%)"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s7]",
+     "text": "Table 2 row — Renal involvement, n (%) | Hypocomplementemia group (n = 4): 4 (100%) | Normal complement level group (n = 72): 46 (63.9%) | p value: 0.3"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s7). Table 2 and the results text both report renal involvement in 4 of 4 hypocomplementemia patients (100%), matching the claim exactly. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 2,
+   "claim": "Patients with hypocomplementemia had more frequent ESRD than the remaining 72 patients (p = 0.019) and needed plasma exchange more often (p = 0.04).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s23]",
+     "text": "All 4 patients had renal involvement with more frequent ESRD in comparison to the remaining 72 patients (p = 0.019), and had to be treated more frequently with plasma exchange treatment (p = 0.04)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s17]",
+     "text": "End-stage renal disease, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 11 (15.3%) | p value: 0.019"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s16]",
+     "text": "Plasma exchange, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 15 (20.8%) | p value: 0.04"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s17]",
+     "text": "Table 2 row — End-stage renal disease, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 11 (15.3%) | p value: 0.019"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s16]",
+     "text": "Table 2 row — Plasma exchange, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 15 (20.8%) | p value: 0.04"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s17, p5.s16). Table 2 gives ESRD 3/4 vs 11/72 (p = 0.019) and plasma exchange 3/4 vs 15/72 (p = 0.04) for the hypocomplementemia group versus the remaining patients, matching the claim's values. The claim is a comparison of counts with small n=4 group, so the statistical fragility is a caveat but not a contradiction. The cited passages state the resul"
+  },
+  {
+   "id": 3,
+   "claim": "Grouping patients by the median C3 or median C4 value did not produce significant differences in renal, relapse-free or overall survival.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 6 · results · sentence p6.s4]",
+     "text": "Renal, relapse-free and overall survival rates were not significantly different between the 2 groups (p = 0.07, p = 0.60 and p = 0.23, respectively, Fig 2)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 6 · results · sentence p6.s7]",
+     "text": "Similar to the median C3 level classification, renal, relapse-free and overall survival rates were not significantly different between the low normal and high normal C4 groups based on median C4 level (p = 0.69, p = 0.20 and p = 0.83, respectively, Fig 3)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 7 · discussion · sentence p7.s1]",
+     "text": "Fig 2. Kaplan-Meier estimate of overall (A’), renal (B’) and relapse-free (C’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C3 levels (relative values) performed before treatment, based on the median value of C3 levels observed in the whole cohort (p = 0.23, 0.07 and 0.60, respectively)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 8 · discussion · sentence p8.s1]",
+     "text": "Fig 3. Kaplan-Meier estimate of overall (A’’), renal (B’’) and relapse-free (C’’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C4 levels (relative values) performed before treatment, based on the median value of C4 levels observed in the whole cohort (p = 0.83, 0.69 and 0.20, respectively)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s1, p8.s1). Both the results text and figure captions report non-significant p-values for renal, relapse-free and overall survival when grouping by median C3 and median C4, matching the claim. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 4,
+   "claim": "Among the 76 AAV patients (43 GPA, 33 MPA), 4 (5%) had hypocomplementemia, and the 72 remaining patients exhibited normal plasma complement levels.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s13]",
+     "text": "Hypocomplementemia group (n = 4):"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s13]",
+     "text": "Normal complement level group (n = 72):"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s12]",
+     "text": "Granulomatosis with polyangiitis, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 42 (58.3%)"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Table 2 confirms the 4 vs 72 split of 76 patients. However, its GPA row gives 3 + 42 = 45 GPA patients, which implies 31 MPA, not the claimed 43 GPA and 33 MPA. The paper's own evidence contradicts the claim."
+  },
+  {
+   "id": 5,
+   "claim": "Among 76 AAV patients (43 GPA, 33 MPA), 4 (5%) had hypocomplementemia, defined as C3 and/or C4 below the lower limit of the normal range at diagnosis.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 4 · results · sentence p4.s11]",
+     "text": "In total, 76 AAV patients were included, including 45 GPA and 31 MPA (Table 2)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Table 2 · sentence p5.s12]",
+     "text": "Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 42 (58.3%)"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s22]",
+     "text": "In total, 4 of the 76 patients (5.3%) had hypocomplementemia:"
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 3 · methods · sentence p3.s20]",
+     "text": "Patients were categorized in the hypocomplementemia group if the C3 and/or C4 levels at diagnosis were below the lower limit of the normal range,"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "The results confirm 4/76 (5.3%) with hypocomplementemia and the definition used. However, the results text and Table 2 give the cohort as 45 GPA and 31 MPA, not the 43 GPA and 33 MPA stated in the claim. The paper's own evidence contradicts the claim."
+  },
+  {
+   "id": 6,
+   "claim": "The association of low complement with worse outcomes held only when hypocomplementemia was defined by absolute values below the lower limit of normal, not by the median value of complement levels.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · Figure 1 · sentence p5.s29]",
+     "text": "according to low or normal plasma complement levels (absolute values) performed before treatment (p = 0.0011, <0.001 and 0.093, respectively)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 5 · results · sentence p5.s25]",
+     "text": "Both overall and renal survival were significantly lower in the hypocomplementemia group of four patients (p = 0.0011 and p<0.001, respectively, Fig 1), but relapse-free survival was similar (p = 0.093) in both groups."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 7 · discussion · sentence p7.s1]",
+     "text": "Fig 2. Kaplan-Meier estimate of overall (A’), renal (B’) and relapse-free (C’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C3 levels (relative values) performed before treatment, based on the median value of C3 levels observed in the whole cohort (p = 0.23, 0.07 and 0.60, respectively)."
+    },
+    {
+     "where": "[02_Clinical_ANCA_Renal_Survival · paper.pdf · p. 8 · discussion · sentence p8.s1]",
+     "text": "Fig 3. Kaplan-Meier estimate of overall (A’’), renal (B’’) and relapse-free (C’’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C4 levels (relative values) performed before treatment, based on the median value of C4 levels observed in the whole cohort (p = 0.83, 0.69 and 0.20, respectively)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s25, p7.s1, p8.s1). The passages show that, with absolute-value hypocomplementemia, overall and renal survival were significantly worse. No median-based analysis is shown, so the \"only\" contrast is not established by the passages."
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "pid": "01_Epidemiology_Lead_Cadmium_Hearing",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/01_Epidemiology_Lead_Cadmium_Hearing.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "A positive association between blood cadmium and lead concentrations was found.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · results · sentence p7.s5]",
+     "text": "Additionally, a positive association between blood cadmium and lead concentrations was found."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · discussion · Table 3 · sentence p7.s36]",
+     "text": "Lead concentration | B: 0.113 | p-Value: <0.001"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 8 · discussion · sentence p8.s17]",
+     "text": "current smoking and lead exposure showed an association with blood cadmium."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · discussion · sentence p7.s36]",
+     "text": "Table 3 row — Variables: Lead concentration | B: 0.113 | p-Value: <0.001"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s36). Table 3 is a regression of blood cadmium on covariates, and lead has a positive coefficient (B=0.113, p<0.001). The discussion confirms that lead exposure was associated with blood cadmium. This establishes a positive association. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 2,
+   "claim": "Current environmental cadmium exposure is statistically significantly associated with the risk of hearing loss in Chinese adults, independent of known risk factors including various types of noise exposures or clinical risk factors.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · results · sentence p7.s1]",
+     "text": "further adjusting for workplace noise exposure (Model B), the association between blood cadmium and hearing loss was still statistically significant,"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 4 · results · sentence p4.s26]",
+     "text": "after adjusting for income, education, hypertension, diabetes, hyperlipidemia, otitis media, migraine, anemia, smoking, alcohol consumption, and daily fruit and vegetable intake (Model A)."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s35]",
+     "text": "Table 2 row — Variables: Q2 (0.54–0.92) | 270/515 | OR (95% CI): 1.869 (1.320,2.646) | 1.932 (1.356,2.751)"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s36]",
+     "text": "Table 2 row — Variables: Q3 (0.93–1.62) | 267/497 | OR (95% CI): 2.086 (1.467,2.968) | 2.036 (1.423,2.914)"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s37]",
+     "text": "Table 2 row — Variables: Q4 (1.63–57.81) | 247/500 | OR (95% CI): 1.490 (1.048,2.119) | 1.495 (1.048,2.133)"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s39]",
+     "text": "Model A is adjusted for income level, education level, hypertension, diabetes, hyperlipidemia, acute and chronic otitis media, migraine, anemia, smoking, alcohol consumption, and fruit and vegetable intake."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s35, p6.s36, p6.s37, p6.s39, p6.s41). Models A and B adjust for clinical factors, lifestyle factors, and workplace noise, and the cadmium association stays significant (P-trend<0.001). That backs the claim of an independent association. Recreational noise was not significantly associated with hearing loss, so its omission from the adjustment is a mino"
+  },
+  {
+   "id": 3,
+   "claim": "Blood lead was not associated with hearing loss.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · results · sentence p7.s2]",
+     "text": "Notably, blood lead showed no association with hearing loss before or after adjusting for workplace noise exposure (Model A and Model B; P-trends>0.05)."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 8 · discussion · sentence p8.s3]",
+     "text": "After adjusting for other variables, we did not find an association between blood lead and hearing loss."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s29]",
+     "text": "Table 2 row — Variables: Q2 (2.67–3.44) | 244/504 | OR (95% CI): 1.166 (0.832,1.635) | 1.135 (0.806,1.599)"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s32]",
+     "text": "Table 2 row — Variables: p-trend | OR (95% CI): 0.992 | 0.900"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s29, p6.s32). The results and discussion both report no association between blood lead and hearing loss, with P-trends above 0.05 in both models. The claim is a plain null finding, and the passages establish it. The cited passages state the result."
+  },
+  {
+   "id": 4,
+   "claim": "We conducted a case-control study with 1008 pairs of participants from a cross-sectional epidemiological survey conducted in Zhejiang Province.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 2 · methods · sentence p2.s28]",
+     "text": "2016 participants (1008 pairs) were selected for the present case-control study with a 1:1 paired design,"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 2 · methods · sentence p2.s25]",
+     "text": "a large study population was enrolled using a multistage stratified cluster random sampling method in Zhejiang Province from 2016 to 2018."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 2 · introduction · sentence p2.s21]",
+     "text": "a survey of hearing loss in Zhejiang Province in China."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 2 · methods · sentence p2.s28]",
+     "text": "From the large study population, 2016 participants (1008 pairs) were selected for the present case-control study with a 1:1 paired design, and the matching criteria included age (within one year), sex, and residence cities."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 2 · methods · sentence p2.s25]",
+     "text": "Previously, a large study population was enrolled using a multistage stratified cluster random sampling method in Zhejiang Province from 2016 to 2018."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p2.s28, p2.s25). The methods state that 1008 pairs were selected from the large Zhejiang population study for a 1:1 paired case-control design, matching the claim. The description of the parent survey as cross-sectional is implied by the survey design rather than stated verbatim in these passages. The cited passages state the result."
+  },
+  {
+   "id": 5,
+   "claim": "Hypertension, hyperlipidemia, diabetes, otitis media, migraine, and anemia were significantly associated with hearing loss.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 4 · results · sentence p4.s22]",
+     "text": "Regarding disease-related factors, hypertension, hyperlipidemia, diabetes, otitis media, migraine, and anemia were significantly associated with hearing loss."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · Table 1 · sentence p6.s4]",
+     "text": "Current hypertension | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · Table 1 · sentence p6.s10]",
+     "text": "Hyperlipidemia | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · Table 1 · sentence p6.s7]",
+     "text": "Diabetes | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s4]",
+     "text": "Table 1 row — Variables: Current hypertension | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s10]",
+     "text": "Table 1 row — Variables: Hyperlipidemia | p-Value: <0.001 a"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s4, p6.s10, p6.s7, p6.s13, p6.s16, p6.s19). Table 1 reports a p-value below 0.05 for each of the six conditions (hypertension, hyperlipidemia, diabetes, otitis media, migraine, anemia) when comparing cases and controls, which matches the claim's list and significance. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 6,
+   "claim": "Workplace noise was significantly associated with hearing loss, whereas recreational noise was not.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 4 · results · sentence p4.s23]",
+     "text": "We also analyzed the correlation between environmental noise and hearing loss, and the results showed that workplace noise was significantly associated with hearing loss, but recreational noise was not."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · Table 1 · sentence p5.s43]",
+     "text": "Workplace noise | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · Table 1 · sentence p5.s47]",
+     "text": "Recreational noise | p-Value: 0.647 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · sentence p5.s43]",
+     "text": "Table 1 row — Variables: Workplace noise | p-Value: <0.001 a"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · sentence p5.s47]",
+     "text": "Table 1 row — Variables: Recreational noise | p-Value: 0.647 a"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s43, p5.s47). The results text states the direction and significance pattern, and Table 1 gives p<0.001 for workplace noise and p=0.647 for recreational noise, matching the claim. The cited passages state the result."
+  },
+  {
+   "id": 7,
+   "claim": "Blood lead levels did not differ significantly between the case group (1.58±0.17 μg/dL) and control group (1.57±0.16 μg/dL).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 4 · results · sentence p4.s18]",
+     "text": "The logarithmic-transformed levels of blood lead showed no significant differences between the case group (1.58±0.17 μg/dL) and control group (1.57±0.16 μg/dL)."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · Table 1 · sentence p5.s9]",
+     "text": "p-Value: 0.408 b"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · sentence p5.s9]",
+     "text": "Table 1 row — Variables: Lead (logarithmic transformed) | N: 2016 | Case n (%): 1.58±0.17 (μg/dL) | Control n (%): 1.57±0.16 (μg/dL) | p-Value: 0.408 b"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s9). The text and Table 1 both report the same log-transformed lead means (1.58±0.17 vs 1.57±0.16 μg/dL) with p = 0.408, consistent with no significant difference. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 8,
+   "claim": "The pure-tone averages of hearing thresholds were significantly higher in the case group (38.21±12.91 dB) than in the control group (18.68±4.93 dB).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 4 · results · sentence p4.s20]",
+     "text": "The PTAs of hearing thresholds were significantly higher in the case group (38.21±12.91 dB) than in the control group (18.68±4.93 dB)."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · Table 1 · sentence p5.s11]",
+     "text": "Pure-tone average | N: 2016 | Case n (%): 38.21±12.91 (dB) | Control n (%): 18.68±4.93 (dB) | p-Value: <0.001 b"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 5 · results · sentence p5.s11]",
+     "text": "Table 1 row — Variables: Pure-tone average | N: 2016 | Case n (%): 38.21±12.91 (dB) | Control n (%): 18.68±4.93 (dB) | p-Value: <0.001 b"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s11). The results text and Table 1 both report the same PTA means and SDs for case and control groups, with p<0.001, directly matching the claim. The cited passages state the result."
+  },
+  {
+   "id": 9,
+   "claim": "No significant association was found between environmental lead exposure and hearing loss in adults.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 7 · results · sentence p7.s2]",
+     "text": "blood lead showed no association with hearing loss before or after adjusting for workplace noise exposure (Model A and Model B; P-trends>0.05)."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 8 · discussion · sentence p8.s3]",
+     "text": "After adjusting for other variables, we did not find an association between blood lead and hearing loss."
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s29]",
+     "text": "Table 2 row — Variables: Q2 (2.67–3.44) | 244/504 | OR (95% CI): 1.166 (0.832,1.635) | 1.135 (0.806,1.599)"
+    },
+    {
+     "where": "[01_Epidemiology_Lead_Cadmium_Hearing · paper.pdf · p. 6 · results · sentence p6.s32]",
+     "text": "Table 2 row — Variables: p-trend | OR (95% CI): 0.992 | 0.900"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s29, p6.s32). The paper reports no association between blood lead and hearing loss in both adjusted models, which is what the claim states. Blood lead is the paper's measure of environmental lead exposure. The cited passages state the result."
+  }
+ ]
+}

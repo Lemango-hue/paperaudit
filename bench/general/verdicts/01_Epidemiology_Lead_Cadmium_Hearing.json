@@ -1,0 +1,11 @@
+{"pid": "01_Epidemiology_Lead_Cadmium_Hearing", "items": [
+{"id": 1, "judgment": "correct", "why": "Table 3 regression of blood cadmium shows lead concentration B=0.113, p<0.001, an independent positive association."},
+{"id": 2, "judgment": "partly", "why": "Table 2 Models A/B support a significant cadmium association, but only workplace noise was adjusted (not 'various types' of noise), the dose-response is non-monotonic (Q4 < Q3), and the sample is Zhejiang only, not Chinese adults generally."},
+{"id": 3, "judgment": "correct", "why": "Table 2 lead quartile ORs all have CIs spanning 1 and p-trends 0.992/0.900 in Models A and B."},
+{"id": 4, "judgment": "correct", "why": "Methods p2.s28 and p2.s25 confirm 1008 matched pairs drawn from a population survey in Zhejiang; the cross-sectional label is implied by the survey design though not restated."},
+{"id": 5, "judgment": "correct", "why": "Table 1 gives p<0.05 for all six conditions (hypertension, diabetes, hyperlipidemia, otitis media <0.001; migraine 0.033; anemia 0.006)."},
+{"id": 6, "judgment": "correct", "why": "Table 1 shows workplace noise p<0.001 and recreational noise p=0.647."},
+{"id": 7, "judgment": "correct", "why": "Table 1 row matches the means and gives p=0.408, consistent with no significant difference."},
+{"id": 8, "judgment": "correct", "why": "Table 1 row reports PTA 38.21+/-12.91 vs 18.68+/-4.93 dB with p<0.001."},
+{"id": 9, "judgment": "correct", "why": "Table 2 lead ORs are non-significant with p-trends 0.992/0.900, with blood lead serving as the exposure measure."}
+]}

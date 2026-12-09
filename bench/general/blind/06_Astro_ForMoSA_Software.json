@@ -1,0 +1,40 @@
+{
+ "pid": "06_Astro_ForMoSA_Software",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/06_Astro_ForMoSA_Software.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "ForMoSA is an open-source Python package that fits spectroscopic and photometric observations using a Bayesian framework.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 3 · body · sentence p3.s5]",
+     "text": "ForMoSA is an end-to-end Bayesian tool that handles all stages of the analysis,"
+    },
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 1 · introduction · sentence p1.s23]",
+     "text": "ForMoSA adopts a forward-modeling approach based on exploring through a nested sampling (Skilling, 2004) the parameter space of pre-computed, self-consistent atmospheric model grids."
+    },
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 1 · introduction · sentence p1.s22]",
+     "text": "ForMoSA was designed to bridge the gap between these observations and atmospheric models by providing a Bayesian framework to robustly compare the two."
+    },
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 3 · body · sentence p3.s3]",
+     "text": "The Python-based code of ForMoSA is organized into several modules, as shown in Figure 1."
+    },
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 3 · body · sentence p3.s10]",
+     "text": "At each iteration of the nested sampling, random parameter values are drawn from the prior distributions."
+    },
+    {
+     "where": "[06_Astro_ForMoSA_Software · paper.pdf · p. 3 · body · sentence p3.s11]",
+     "text": "The sampled parameters are used to interpolate model spectra from the sub-grids, before comparing them to each observation by computing the log-likelihood function."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s3, p3.s10, p3.s11). The passages describe ForMoSA as a Python package (p4.s15 'open-source Python package') implementing a Bayesian nested-sampling fit of atmospheric model grids to observations, including spectroscopic and photometric data, which matches the claim. Open-source status is supported only by the acknowledgment phrasing and the claim's s"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "pid": "03_Review_Fungal_Arf_GTPases",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/03_Review_Fungal_Arf_GTPases.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "The arl1/arl1 mutant is drastically reduced in virulence during oropharyngeal candidiasis.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s31]",
+     "text": "In the OPC model (Fig 2B), Δ/pTetARF2 and arl1/arl1 mutants were also substantially less virulent than the WT, with the oral fungal burden of the infected mice reduced by ~30-fold and greater than 300-fold, respectively."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 2 · introduction · sentence p2.s4]",
+     "text": "Finally, we show that Δ/pTetARF2 and arl1/arl1 mutants have drastically reduced virulence, with ARL1 particularly critical for oropharyngeal candidiasis."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s33]",
+     "text": "The dramatic reduction of arl1/arl1 cell infection of the oropharyngeal cavity appears to be niche-specific"
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s31]",
+     "text": "In the OPC model (Fig 2B), Δ/pTetARF2 and arl1/arl1 mutants were also substantially less virulent than the WT, with the oral fungal burden of the infected mice reduced by ~30-fold and greater than 300-fold, respectively."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s31). The OPC data show a greater than 300-fold reduction in oral fungal burden for arl1/arl1 versus WT, which directly backs 'drastically reduced virulence during oropharyngeal candidiasis'. The main caveat is that the claim's 'virulence' is measured here as fungal burden rather than survival, and the wording is the paper's own. The cited passages st"
+  },
+  {
+   "id": 2,
+   "claim": "The arl1/arl1 hyphal growth defect is unlikely to result from sole mislocalization of the Golgin Imh1, as Imh1 is not required for invasive filamentous growth.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 10 · results · sentence p10.s11]",
+     "text": "Fig 4F and S6B Fig show that hyphal invasive growth and sensitivity to cell wall perturbants were identical in imh1/imh1 and WT cells, suggesting that the arl1/ arl1 defects are unlikely to result from misregulation via Imh1."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 10 · results · sentence p10.s2]",
+     "text": "Arl1-dependent Golgin recruitment is not required for invasive filamentous growth"
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 9 · results · Figure 4 · sentence p9.s1]",
+     "text": "F) Imh1 is not required for hyphal invasive growth."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 10 · results · sentence p10.s11]",
+     "text": "Fig 4F and S6B Fig show that hyphal invasive growth and sensitivity to cell wall perturbants were identical in imh1/imh1 and WT cells, suggesting that the arl1/ arl1 defects are unlikely to result from misregulation via Imh1."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 10 · results · sentence p10.s8]",
+     "text": "While this fusion protein localized as punctae both in WT budding and hyphal cells, little to no punctae were observed in arl1/arl1 and arl3/arl3 budding and hyphal cells (Fig 4E)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s11, p10.s8). The passages show imh1/imh1 cells have invasive hyphal growth identical to WT, and the authors conclude the arl1 defect is unlikely to result from Imh1 misregulation, matching the claim's hedged wording. The claim's 'sole mislocalization' phrasing is an inference from a deletion rather than a direct test of mislocalization, but the hedg"
+  },
+  {
+   "id": 3,
+   "claim": "Repressible ARF2 expression results in defects in filamentous growth, cell wall integrity and virulence, likely due to alteration of the Golgi.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s26]",
+     "text": "Arf2 and Arl1 are critical for invasive filamentous growth and virulence"
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s21]",
+     "text": "the Δ/pTetARF2 mutant did not grow in the presence of fluconazole (Fluco) or caspofungin (Caspo) in the absence of Dox"
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 7 · results · sentence p7.s18]",
+     "text": "It is possible that the Δ/pTetARF2 and/or arl1/arl1 defects result from an alteration of the Golgi."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 8 · results · Figure 3 · sentence p8.s1]",
+     "text": "The number of Golgi cisternae is altered in the Δ/pTetARF2, but not in the arl1/arl1 mutant."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s22]",
+     "text": "After 90 min in the presence of FCS, Δ/pTetARF2 mutant cells formed less than 30% hyphae, compared to approximately 80% for the WT and complemented strains (Fig 1F)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s14]",
+     "text": "The Δ/pTetARF2 mutant formed 25 ± 1.5% hyphae (compared to 74 ± 2.1% and 80 ± 5% for the WT and complemented strains, respectively), 56 ± 5.5% pseudohyphae (compared to 18 ± 3% and 13 ± 5% for the WT and complemented strains, respectively) and 19 ± 4% budding cells (compared to 8 ± 1% and 7 ± 1% in the WT and complemented strains, respectively)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s22, p5.s14, p3.s23, p5.s30, p5.s31, p7.s20). Filamentous growth and cell wall defects with repressed ARF2 are shown, and the Golgi is altered. The Golgi cause is only a hypothesis. The virulence data for ARF2 are not visible in the passages beyond a section heading."
+  },
+  {
+   "id": 4,
+   "claim": "Arf2 is required for viability of Candida albicans.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s11]",
+     "text": "Fig 1A shows that Arf2 is required for viability, as the Δ/pTetARF2 strain did not grow in the presence of the repressor doxycycline (Dox)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s8]",
+     "text": "We succeeded in generating homozygous deletion mutants for all ARF/ARL genes except ARF2."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 14 · discussion · sentence p14.s14]",
+     "text": "Our results show that of these proteins, only Arf2 was required for viability and antifungal drug sensitivity."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s12]",
+     "text": "Reintegration of a copy of ARF2 into this Δ/pTetARF2 strain restored viability in the presence of Dox (S4A Fig)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s11]",
+     "text": "Fig 1A shows that Arf2 is required for viability, as the Δ/pTetARF2 strain did not grow in the presence of the repressor doxycycline (Dox)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s8]",
+     "text": "We succeeded in generating homozygous deletion mutants for all ARF/ARL genes except ARF2."
+    }
+   ],
+   "data": [],
+   "figure_readings": [
+    {
+     "figure": "Figure 1A",
+     "what_the_tool_read": "arf2Δ/pTetARF2 shows no growth on +Dox plates while the wild-type, arf1 and arf3 strains grow."
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s11, p3.s8). Multiple results passages show that repressing ARF2 in the Δ/pTetARF2 strain abolishes growth and that ARF2 could not be deleted in both alleles, with complementation restoring viability, directly supporting essentiality in C. albicans. The cited passages state the result."
+  },
+  {
+   "id": 5,
+   "claim": "Arf2 is critical for cell size regulation during budding growth, in contrast to S. cerevisiae.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s19]",
+     "text": "Together these data indicate that Arf2 is critical for viability and cell size regulation during budding growth, in contrast to S. cerevisiae."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s14]",
+     "text": "the size of the Δ/pTetARF2 mutant cells, grown in the absence of Dox, was increased, with a ~ 2.5-fold larger volume compared to WT cells"
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s15]",
+     "text": "Addition of ARF2 in the Δ/pTetARF2 strain restored the cell size to that of the WT."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s14]",
+     "text": "Strikingly, the size of the Δ/pTetARF2 mutant cells, grown in the absence of Dox, was increased, with a ~ 2.5-fold larger volume compared to WT cells (Fig 1B)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s7]",
+     "text": "Since in S. cerevisiae none of these genes is essential for viability [29, 30], we attempted to generate C. albicans strains in which both alleles were deleted."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s14, p3.s7). The cell size increase in the ARF2 conditional mutant and its rescue by ARF2 support a role for Arf2 in cell size in C. albicans. The contrast with S. cerevisiae is only asserted in general terms and is not shown in these passages."
+  },
+  {
+   "id": 6,
+   "claim": "Arf2 is required for sensitivity to antifungal drugs.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s21]",
+     "text": "S3B Fig and S4D Fig show that the Δ/pTetARF2 mutant did not grow in the presence of fluconazole (Fluco) or caspofungin (Caspo) in the absence of Dox and this defect was complemented by reintroduction of ARF2."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s25]",
+     "text": "deletion of the other ARF/ARL genes resulted in little to no growth alteration in the presence of cell wall stress or antifungal drugs (S3B Fig)."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 14 · discussion · sentence p14.s14]",
+     "text": "only Arf2 was required for viability and antifungal drug sensitivity."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 19 · appendix · sentence p19.s32]",
+     "text": "Reintroduction of ARF2 complements for Δ/pTetARF2 antifungal hypersensitivity."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 3 · results · sentence p3.s21]",
+     "text": "S3B Fig and S4D Fig show that the Δ/pTetARF2 mutant did not grow in the presence of fluconazole (Fluco) or caspofungin (Caspo) in the absence of Dox and this defect was complemented by reintroduction of ARF2."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s21). The results show the repressible ARF2 mutant is hypersensitive to fluconazole and caspofungin, the defect is complemented by ARF2 reintroduction, and other ARF/ARL deletions show little antifungal effect, matching the claim. The cited passages state the result."
+  },
+  {
+   "id": 7,
+   "claim": "Arl1 is required for invasive filamentous growth.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s28]",
+     "text": "Together our results show that both Arf2 and Arl1 are critical for invasive and filamentous growth."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s7]",
+     "text": "The Δ/pTetARF2, arf3/arf3 and arl1/ arl1 mutants are defective in invasive filamentous growth."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 15 · discussion · sentence p15.s2]",
+     "text": "In particular, the arl1/arl1 mutant exhibits shorter hyphae, and attenuated virulence."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 14 · discussion · sentence p14.s15]",
+     "text": "we demonstrated that Arf2 and Arl1 are required for invasive hyphal growth and critical for virulence using different infection assays."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s19]",
+     "text": "were dramatically reduced in invasive growth in response to fetal calf serum (FCS) or the carbon source-poor Spider medium."
+    },
+    {
+     "where": "[03_Review_Fungal_Arf_GTPases · paper.pdf · p. 5 · results · sentence p5.s7]",
+     "text": "D) The Δ/pTetARF2, arf3/arf3 and arl1/ arl1 mutants are defective in invasive filamentous growth."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s19, p5.s7). Multiple results passages report that the arl1/arl1 mutant is defective in invasive filamentous growth, with shorter hyphae, which directly supports the claim that Arl1 is required for it. The cited passages state the result."
+  }
+ ]
+}

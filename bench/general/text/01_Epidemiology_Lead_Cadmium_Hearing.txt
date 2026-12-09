@@ -1,0 +1,293 @@
+
+## front matter
+[p1.s1] RESEARCH ARTICLE Environmental exposure to lead and cadmium and hearing loss in Chinese adults: A case-control study
+[p1.s2] Da-Hui WangID1☯, Hui Xu1☯, Yi-Hua Zheng2, Dong-Sheng Gu3, Ya-Jun Zhu1, Ying Ren1, Shi-Chang Wang1, Lei Yang1, Liang-Wen Xu1* 1 Medical School, Hangzhou Normal University, Hangzhou, Zhejiang, PR China, 2 Jiangshan People’s Hospital, Jiangshan, Zhejiang, PR China, 3 Hospital of Zhejiang Provincial Headquarters of the Chinese People’s Armed Police Force, Jiaxing, Zhejiang, PR China
+[p1.s5] ☯These authors contributed equally to this work. * 93705305@qq.com
+
+## abstract
+[p1.s6] Abstract
+[p1.s7] Hearing loss is the second most common nonfatal problem affecting the Chinese population.
+[p1.s8] Historical studies have suggested an association between exposure to heavy metals, such as cadmium and lead, and hearing loss.
+[p1.s9] Few studies have investigated this relationship in the general population in China.
+[p1.s10] We conducted a case-control study with 1008 pairs of participants from a cross-sectional epidemiological survey conducted in Zhejiang Province.
+[p1.s11] A self-designed questionnaire was adopted to collect information on demographics, chronic diseases, lifestyles and environmental noise.
+[p1.s12] Pure-tone averages of hearing thresholds at frequencies of 0.5, 1, 2, and 4 kHz were computed.
+[p1.s13] Blood lead and cadmium levels were analyzed with an atomic absorption spectrometer.
+[p1.s14] After adjusting for all other potential confounding factors, compared with the lowest blood cadmium quartile (0.00–0.53 μg/L), blood cadmium quartile 2 (0.54–0.92 μg/L), quartile 3 (0.93–1.62 μg/L) and quartile 4 (1.63–57.81 μg/L) exhibited significantly elevated risks for hearing loss, with odds ratios of 1.932 (95% CI: 1.356–2.751), 2.036 (95% CI: 1.423–2.914) and 1.495 (95% CI: 1.048–2.133), respectively (P-trend<0.001).
+[p1.s15] However, an association of lead with hearing loss was not found.
+[p1.s16] Young age (less than 60 years), male sex and current smoking were associated with increased blood cadmium concentration.
+[p1.s17] Additionally, a positive association between blood cadmium and lead concentrations was found.
+[p1.s18] Therefore, we conclude that exposure to environmental cadmium may be a risk factor for hearing loss among the general population in China.
+
+## introduction
+[p1.s28] Introduction
+[p1.s29] Hearing loss is a critical global public health issue [1].
+[p1.s30] Currently, 5% of the adult population in the world has hearing loss, and its prevalence increases to 30% when individuals reach 65 years old [2].
+[p1.s31] Hearing loss may lead to negative consequences, such as disturbed communication, feelings of loneliness and frustration [3], reduced quality of life, and financial loss [4].
+[p2.s1] Ototoxicants, such as heavy metals, organochlorines and drugs, are substances that can induce damage to the structures and nervous system of the inner ear [5].
+[p2.s2] Historically, the ototoxic effects of heavy metals have been overlapped with the dominant effect of noise [6].
+[p2.s3] Environmental cadmium and lead are the most common toxic heavy metals [7, 8].
+[p2.s4] Cadmium is widely used in the production of batteries, solar panels, pigments, and plastic stabilizers [7].
+[p2.s5] Lead exposure among the general population mainly results from gasoline, paint, solder and pipes while occupational exposure results from battery manufacturing, steel welding or cutting operations, printing, and construction [9].
+[p2.s6] Lead and cadmium can reduce blood flow and lipid peroxidation in the cochlea, result in latency in auditory nerve conduction and elevate auditory thresholds [10, 11].
+[p2.s7] Additionally, lead exposure can cause the degeneration of receptor cells in the inner ear [12], while cadmium induces apoptosis of receptor cells in the inner ear and changes their arrangement [7] [13].
+[p2.s8] the Major Scientific and Technological Innovation Projects of Hangzhou (no. 20152013A01) funded by Science and Technology Bureau of Hangzhou (http://kj.hangzhou.gov.cn/).
+[p2.s9] The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s10] Da-Hui Wang obtained the Program (Y201533217) funded by The Education of Zhejiang Province.
+[p2.s11] The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s13] To date, no scientific studies have shown beneficial effects of lead or cadmium on human physiological health, which means that their ideal content in the human body is zero owing to their harmfulness [14].
+[p2.s14] Therefore, studying the effects of low levels of these heavy metals on human health has become meaningful in both occupational workers and the general populations.
+[p2.s15] In a study conducted in 609 lead-acid battery factory workers, blood lead (>10 μg/dL) was significantly correlated with high-frequency hearing loss, with a 3.98-times higher risk in the highest quartile compared to the lowest quartile after adjusting for potential confounders including noise exposure [15].
+[p2.s16] Hwang et al. found that even a low level of blood lead (7 μg/dL) exposure would enhance noise-induced hearing loss in 412 steel workers [16].
+[p2.s17] Choi et al. analyzed the effects of lead and cadmium exposure on hearing loss in 3,698 American adults using the 1999–2004 National Health and Nutrition Examination Survey.
+[p2.s18] They found that low exposure to cadmium and lead can cause hearing loss [17].
+[p2.s19] Shargorodsky et al. also found that high urinary cadmium significantly correlated with a high odds ratio for low-frequency hearing loss [18].
+[p2.s20] In the 25-year Global Burden of Disease study, hearing loss was the second most common nonfatal problem affecting the quality of life of the Chinese population [19].
+[p2.s21] The current study aims to investigate the associations between environmental cadmium and lead exposure with hearing loss in a representative sample of adults who participated in a survey of hearing loss in Zhejiang Province in China.
+[p2.s22] We controlled for potential confounding factors such as demographic characteristics, lifestyle, chronic diseases, ear diseases, and working noise.
+
+## methods
+[p2.s23] Materials and methods
+[p2.s24] Participants
+[p2.s25] Previously, a large study population was enrolled using a multistage stratified cluster random sampling method in Zhejiang Province from 2016 to 2018.
+[p2.s26] Six cities (Hangzhou, Jiangshan, Tonglu, Jiaxing, Anji, and Jinyun) were randomly selected by stratifying according to geographical distribution and city sizes, based on the national nutrition and health survey in Zhejiang in 2012.
+[p2.s27] Then, one healthcare center was randomly selected in each city, and with the coordination of local medical staff, all the participants in each healthcare center were recruited and selected by cluster sampling if they met the inclusion criteria: 1) local residents (living in the area for more than 12 months); 2) workplace noise exposure that did not meet the national noise pollution standards (less than 85 dB); 3) no previous medical history of craniocerebral injury, history of ototoxic drugs or detonation deafness; and (4) no history of inflammation or fever within 30 days before the hearing test.
+[p2.s28] From the large study population, 2016 participants (1008 pairs) were selected for the present case-control study with a 1:1 paired design, and the matching criteria included age (within one year), sex, and residence cities.
+[p3.s2] In the case group, participants had hearing loss while in the control group participants had normal hearing.
+[p3.s3] Audiometric examination
+[p3.s4] Audiometry examinations were performed by trained technicians in a sound-proof chamber with noise levels below 30 dB.
+[p3.s5] The devices utilized in this research were an audiometer (AT235, Interacoustics AS, Assens, Denmark) and standard headphones (TDH-39, Telephonics Corporation, Farmingdale, USA).
+[p3.s6] Pure-tone air conduction hearing thresholds were tested in both ears of the participants at frequencies of 0.5, 1, 2, and 4 kHz over an intensity range of -10 to 110 dB.
+[p3.s7] In the audiometric examination, participants who did not respond at least once were considered nonresponsive.
+[p3.s8] To measure the reliability of participants’ responses, the 1 kHz frequency was tested twice in either ear.
+[p3.s9] It was considered an unreliable response if the results differed by more than 10 dB.
+[p3.s10] Finally, we computed the pure-tone average (PTA) at frequencies of 0.5, 1, 2 and 4 kHz, and hearing loss was defined as PTA >25 dB (HL) in either ear [20].
+[p3.s11] Measurement of lead and cadmium in blood
+[p3.s12] Blood samples for lead and cadmium measurements were collected into trace-metal-free ethylenediaminetetraacetic acid tubes, and specimens were immediately transferred at 2–8˚C to a central laboratory for analysis (Medical School, Hangzhou Normal University, Hangzhou, China).
+[p3.s13] Lead and cadmium concentrations in venous whole blood were measured using graphite furnace atomic absorption spectrometry (Model BH2200S analyzer, BOHUI, China).
+[p3.s14] For internal quality assurance and control, commercial standard reference materials (Whole Blood Lead Control (nos. 20162400100) and Cadmium Control (nos. 20162400101)) were obtained from Beijing BOHUI Innovation Biotechnology Co., Ltd. Beijing, China.
+[p3.s15] Interassay coefficients of variation ranged from 2.23% to 5.98% for blood lead quality control pools and from 3.45% to 6.07% for blood cadmium quality control pools.
+[p3.s16] Questionnaire survey
+[p3.s17] A pilot survey was carried out with an initial version of the questionnaire for validation and improvement, and then the validated questionnaire was used for the formal survey.
+[p3.s18] Prior to the questionnaire survey, investigators received professional training to ensure data collection quality.
+[p3.s19] The information in the questionnaire included demographic information (sex, age, education level, marital status, income level, and residence area), chronic diseases (hypertension, diabetes, hyperlipidemia, otitis media, migraine, and anemia), lifestyle factors (smoking, alcohol consumption, and fruit and vegetable intake), and environmental noise (workplace noise and recreational noise).
+[p3.s20] Participants were classified as never smokers, secondhand smokers, former smokers, or current smokers.
+[p3.s21] Alcohol consumption was classified as never, former, and current.
+[p3.s22] Hypertension, diabetes, hyperlipidemia, otitis media, migraine, and anemia were classified based on a self-reported physician diagnosis.
+[p3.s23] If a participant indicated exposure to loud noise in the workplace at least once a week, then the participant was considered to have workplace noise exposure.
+[p3.s24] If the participant had been exposed to loud noise outside of work (e.g., loud music or power tools) at least once a week, then the participants were considered to have been exposed to recreational noise.
+[p3.s25] To emphasize an important point, the volume of the noise was the subjective feeling of the participant, so if a participant felt that the sound was too loud to feel uncomfortable, then he/she was considered to have been exposed to loud noise. [21]
+[p4.s1] Data analysis
+[p4.s2] The database was established using Epidata 3.0, and analyses were performed using SPSS 22.0 for Windows (SPSS Inc., Chicago, IL, USA).
+[p4.s3] A paired t-test was performed to compare the differences in the means of age, hearing threshold, and concentration of logarithmic transformed lead and cadmium levels between the case and control groups.
+[p4.s4] Paired chi-square tests were used to analyze the distribution of sex, marital status, educational background, household monthly income, smoking, alcohol consumption, fruit and vegetable intake, environmental noise, chronic diseases and ear diseases between the case and control groups.
+[p4.s5] Because the blood lead and cadmium contents were not normally distributed, logarithmic transformation was performed to normalize their distributions.
+[p4.s6] Multivariate conditional logistic regression was used to analyze the relationship of lead, cadmium and other variables with hearing loss.
+[p4.s7] Multiple linear regression was conducted to determine how all of the variables affect blood cadmium concentration.
+[p4.s8] Ethical approval
+[p4.s9] All subjects gave their informed consent for inclusion before they participated in the study.
+[p4.s10] The study was conducted in accordance with the Declaration of Helsinki, and the protocol was approved by the Ethics Committee of Hangzhou Normal University (No. 2017LL107).
+
+## results
+[p4.s11] Results
+[p4.s12] The differences in the participants’ characteristics between the case group and control group are illustrated in Table 1.
+[p4.s13] Due to the case and control matched design, sex composition, age distribution, and residence cities showed no difference between the case group and control group.
+[p4.s14] There were 528 men and 480 women in both groups.
+[p4.s15] The participants’ ages ranged from 21–89 years (52.41±11.58 in the case group and 52.38±11.60 in the control group).
+[p4.s16] Regarding demographic characteristics, the difference in marital status between the groups was not statistically significant (P>0.05).
+[p4.s17] However, educational level and household monthly income showed statistically significant differences (P<0.05).
+[p4.s18] The logarithmic-transformed levels of blood lead showed no significant differences between the case group (1.58±0.17 μg/dL) and control group (1.57±0.16 μg/dL).
+[p4.s19] The logarithmic-transformed levels of blood cadmium were significantly higher in the case group (0.34 ± 0.24 μg/L) than the control group (0.32 ± 0.22 μg/L) (P <0.05).
+[p4.s20] The PTAs of hearing thresholds were significantly higher in the case group (38.21±12.91 dB) than in the control group (18.68±4.93 dB).
+[p4.s21] Between the case group and control group, participants showed significant differences in lifestyle-related factors such as smoking, alcohol consumption, and daily fruit and vegetable intake.
+[p4.s22] Regarding disease-related factors, hypertension, hyperlipidemia, diabetes, otitis media, migraine, and anemia were significantly associated with hearing loss.
+[p4.s23] We also analyzed the correlation between environmental noise and hearing loss, and the results showed that workplace noise was significantly associated with hearing loss, but recreational noise was not.
+[p4.s24] The associations of participants’ blood cadmium and lead levels with hearing loss in all models are displayed in Table 2.
+[p4.s25] We used conditional logistic regression to analyze the influence of blood lead and cadmium on hearing loss in distinct covariate-adjusted models.
+[p4.s26] Associations of blood lead and cadmium levels with hearing loss were analyzed after adjusting for income, education, hypertension, diabetes, hyperlipidemia, otitis media, migraine, anemia, smoking, alcohol consumption, and daily fruit and vegetable intake (Model A).
+[p4.s27] The association between blood cadmium level and hearing loss was statistically significant.
+[p4.s28] Compared with the lowest quartile of blood cadmium concentration, the adjusted odds ratio for hearing
+[p5.s1] Table 1. Differences in hearing loss status according to different variables.
+[p5.s2] Table 1 row — Variables: Sex
+[p5.s3] Table 1 row — Variables: Male | N: 1056 | Case n (%): 528 (52.4) | Control n (%): 528 (52.4) | p-Value: 1.000a
+[p5.s4] Table 1 row — Variables: Female | N: 960 | Case n (%): 480 (47.6) | Control n (%): 480 (47.6)
+[p5.s5] Table 1 row — Variables: Age (year, mean ± SE) | Case n (%): 52.41±11.58 | Control n (%): 52.38±11.60 | p-Value: 0.067b
+[p5.s6] Table 1 row — Variables: 25–44 | N: 463 | Case n (%): 232 (23.0) | Control n (%): 231 (22.9)
+[p5.s7] Table 1 row — Variables: 44–59 | N: 989 | Case n (%): 494 (49.0) | Control n (%): 495 (49.1)
+[p5.s8] Table 1 row — Variables: ≧60 | N: 564 | Case n (%): 282 (28.0) | Control n (%): 282 (28.0)
+[p5.s9] Table 1 row — Variables: Lead (logarithmic transformed) | N: 2016 | Case n (%): 1.58±0.17 (μg/dL) | Control n (%): 1.57±0.16 (μg/dL) | p-Value: 0.408 b
+[p5.s10] Table 1 row — Variables: Cadmium (logarithmic transformed) | N: 2016 | Case n (%): 0.34±0.24 (μg/L) | Control n (%): 0.32±0.22 (μg/L) | p-Value: 0.014 b
+[p5.s11] Table 1 row — Variables: Pure-tone average | N: 2016 | Case n (%): 38.21±12.91 (dB) | Control n (%): 18.68±4.93 (dB) | p-Value: <0.001 b
+[p5.s12] Table 1 row — Variables: Marital status
+[p5.s13] Table 1 row — Variables: Unmarried | N: 47 | Case n (%): 23 (2.3) | Control n (%): 24 (2.5)
+[p5.s14] Table 1 row — Variables: Married | N: 1840 | Case n (%): 920 (93.2) | Control n (%): 920 (94.3) | p-Value: 0.396a
+[p5.s15] Table 1 row — Variables: Divorced or widowed | N: 76 | Case n (%): 44 (4.5) | Control n (%): 32 (3.3)
+[p5.s16] Table 1 row — Variables: Education
+[p5.s17] Table 1 row — Variables: <High school | N: 759 | Case n (%): 412 (42.0) | Control n (%): 347 (35.9)
+[p5.s18] Table 1 row — Variables: High school | N: 545 | Case n (%): 267 (27.2) | Control n (%): 278 (28.8) | p-Value: 0.018a
+[p5.s19] Table 1 row — Variables: >High school | N: 643 | Case n (%): 302 (30.8) | Control n (%): 341 (35.3)
+[p5.s20] Table 1 row — Variables: Household monthly income (yuan)
+[p5.s21] Table 1 row — Variables: <4000 | N: 712 | Case n (%): 384 (41.1) | Control n (%): 328 (34.7)
+[p5.s22] Table 1 row — Variables: 4000–6000 | N: 741 | Case n (%): 350 (37.5) | Control n (%): 391 (41.4) | p-Value: 0.017a
+[p5.s23] Table 1 row — Variables: ≧6000 | N: 426 | Case n (%): 200 (21.4) | Control n (%): 226 (23.9)
+[p5.s24] Table 1 row — Variables: Cities
+[p5.s25] Table 1 row — Variables: Jiangshan | N: 352 | Case n (%): 176 (17.5) | Control n (%): 176 (17.5)
+[p5.s26] Table 1 row — Variables: Tonglu | N: 444 | Case n (%): 222 (22.0) | Control n (%): 222 (22.0)
+[p5.s27] Table 1 row — Variables: Jiaxing | N: 566 | Case n (%): 283 (28.1) | Control n (%): 283 (28.1) | p-Value: 1.000a
+[p5.s28] Table 1 row — Variables: Hangzhou | N: 202 | Case n (%): 101 (10.0) | Control n (%): 101 (10.0)
+[p5.s29] Table 1 row — Variables: Anji | N: 354 | Case n (%): 177 (17.6) | Control n (%): 177 (17.6)
+[p5.s30] Table 1 row — Variables: Jinyun | N: 98 | Case n (%): 49 (4.9) | Control n (%): 49 (4.9)
+[p5.s31] Table 1 row — Variables: Cigarette smoking | p-Value: <0.001a
+[p5.s32] Table 1 row — Variables: Never | N: 880 | Case n (%): 465 (48.1%) | Control n (%): 415 (43.0%)
+[p5.s33] Table 1 row — Variables: Secondhand | N: 466 | Case n (%): 260 (26.9%) | Control n (%): 206 (21.3%)
+[p5.s34] Table 1 row — Variables: Former | N: 108 | Case n (%): 57 (5.6%) | Control n (%): 51 (5.3%)
+[p5.s35] Table 1 row — Variables: Current | N: 478 | Case n (%): 185 (24.8%) | Control n (%): 294 (30.4%)
+[p5.s36] Table 1 row — Variables: Alcohol consumption | p-Value: 0.020 a
+[p5.s37] Table 1 row — Variables: Never | N: 1580 | Case n (%): 763 (77.4) | Control n (%): 817 (81.9)
+[p5.s38] Table 1 row — Variables: Former | N: 43 | Case n (%): 20 (2.0) | Control n (%): 23 (2.3)
+[p5.s39] Table 1 row — Variables: Current | N: 360 | Case n (%): 203 (20.6) | Control n (%): 157 (15.8)
+[p5.s40] Table 1 row — Variables: Daily fruit and vegetable intake | p-Value: <0.001 a
+[p5.s41] Table 1 row — Variables: <500 g | N: 836 | Case n (%): 485 (48.2) | Control n (%): 351 (35.0)
+[p5.s42] Table 1 row — Variables: 500 g | N: 1174 | Case n (%): 521 (51.8) | Control n (%): 653 (65.0)
+[p5.s43] Table 1 row — Variables: Workplace noise | p-Value: <0.001 a
+[p5.s44] Table 1 row — Variables: None or very little | N: 1203 | Case n (%): 553 (55.5) | Control n (%): 650 (65.0)
+[p5.s45] Table 1 row — Variables: At least once a week | N: 560 | Case n (%): 286 (28.7) | Control n (%): 274 (27.4)
+[p5.s46] Table 1 row — Variables: At least once a day | N: 233 | Case n (%): 157 (15.8) | Control n (%): 76 (7.6)
+[p5.s47] Table 1 row — Variables: Recreational noise | p-Value: 0.647 a
+[p5.s48] Table 1 row — Variables: None or very little | N: 1487 | Case n (%): 735 (73.6) | Control n (%): 752 (75.4)
+[p6.s1] Table 1. (Continued)
+[p6.s2] Table 1 row — Variables: At least once a week | N: 334 | Case n (%): 174 (17.4) | Control n (%): 160 (16.0)
+[p6.s3] Table 1 row — Variables: At least once a day | N: 176 | Case n (%): 90 (9.0) | Control n (%): 86 (8.6)
+[p6.s4] Table 1 row — Variables: Current hypertension | p-Value: <0.001 a
+[p6.s5] Table 1 row — Variables: No | N: 1504 | Case n (%): 691 (70.5) | Control n (%): 813 (82.9)
+[p6.s6] Table 1 row — Variables: Yes | N: 457 | Case n (%): 289 (29.5) | Control n (%): 168 (17.1)
+[p6.s7] Table 1 row — Variables: Diabetes | p-Value: <0.001 a
+[p6.s8] Table 1 row — Variables: No | N: 1879 | Case n (%): 924 (94.3) | Control n (%): 955 (97.4)
+[p6.s9] Table 1 row — Variables: Yes | N: 81 | Case n (%): 56 (5.7) | Control n (%): 25 (2.6)
+[p6.s10] Table 1 row — Variables: Hyperlipidemia | p-Value: <0.001 a
+[p6.s11] Table 1 row — Variables: No | N: 1846 | Case n (%): 906 (92.4) | Control n (%): 940 (95.9)
+[p6.s12] Table 1 row — Variables: Yes | N: 114 | Case n (%): 74 (7.6) | Control n (%): 40 (4.1)
+[p6.s13] Table 1 row — Variables: Otitis media | p-Value: <0.001 a
+[p6.s14] Table 1 row — Variables: No | N: 1912 | Case n (%): 939 (95.8) | Control n (%): 973 (99.3)
+[p6.s15] Table 1 row — Variables: Yes | N: 48 | Case n (%): 41 (4.2) | Control n (%): 7 (0.7)
+[p6.s16] Table 1 row — Variables: Migraine | p-Value: 0.033 a
+[p6.s17] Table 1 row — Variables: No | N: 1894 | Case n (%): 938 (95.7) | Control n (%): 956 (97.6)
+[p6.s18] Table 1 row — Variables: Yes | N: 66 | Case n (%): 42 (4.3) | Control n (%): 24 (2.4)
+[p6.s19] Table 1 row — Variables: Anemia | p-Value: 0.006 a
+[p6.s20] Table 1 row — Variables: No | N: 1910 | Case n (%): 945 (96.4) | Control n (%): 965 (98.5)
+[p6.s21] Table 1 row — Variables: Yes | N: 50 | Case n (%): 35 (3.6) | Control n (%): 15 (1.5)
+[p6.s25] Table 2. ORs (95% CIs) for hearing loss by blood cadmium and lead levels (n = 2016).
+[p6.s26] Table 2 row — N | OR (95% CI): Model A | Model B
+[p6.s27] Table 2 row — Variables: Lead quartile (μg/dL)
+[p6.s28] Table 2 row — Variables: Q1 (1.50–2.66) | 250/504 | OR (95% CI): 1 | 1
+[p6.s29] Table 2 row — Variables: Q2 (2.67–3.44) | 244/504 | OR (95% CI): 1.166 (0.832,1.635) | 1.135 (0.806,1.599)
+[p6.s30] Table 2 row — Variables: Q3 (3.45–4.70) | 248/504 | OR (95% CI): 1.069 (0.754,1.515) | 1.038 (0.731,1.475)
+[p6.s31] Table 2 row — Variables: Q4 (4.71–16.50) | 266/504 | OR (95% CI): 1.036 (0.716,1.498) | 1.016 (0.700,1.475)
+[p6.s32] Table 2 row — Variables: p-trend | OR (95% CI): 0.992 | 0.900
+[p6.s33] Table 2 row — Variables: Cadmium quartile (μg/L)
+[p6.s34] Table 2 row — Variables: Q1 (0.00–0.53) | 224/504 | OR (95% CI): 1 | 1
+[p6.s35] Table 2 row — Variables: Q2 (0.54–0.92) | 270/515 | OR (95% CI): 1.869 (1.320,2.646) | 1.932 (1.356,2.751)
+[p6.s36] Table 2 row — Variables: Q3 (0.93–1.62) | 267/497 | OR (95% CI): 2.086 (1.467,2.968) | 2.036 (1.423,2.914)
+[p6.s37] Table 2 row — Variables: Q4 (1.63–57.81) | 247/500 | OR (95% CI): 1.490 (1.048,2.119) | 1.495 (1.048,2.133)
+[p6.s38] Table 2 row — Variables: p-trend | OR (95% CI): <0.001 | <0.001
+[p6.s39] Model A is adjusted for income level, education level, hypertension, diabetes, hyperlipidemia, acute and chronic otitis media, migraine, anemia, smoking, alcohol consumption, and fruit and vegetable intake.
+[p6.s41] Model B is further adjusted for workplace noise.
+[p7.s1] further adjusting for workplace noise exposure (Model B), the association between blood cadmium and hearing loss was still statistically significant, and the adjusted odds ratio for hearing loss was also elevated in blood cadmium quartile 2 (1.932, 95% CI: 1.356–2.751), quartile 3 (2.036, 95% CI: 1.423–2.914) and quartile 4 (1.495, 95% CI: 1.048–2.133) (P-trend<0.001).
+[p7.s2] Notably, blood lead showed no association with hearing loss before or after adjusting for workplace noise exposure (Model A and Model B; P-trends>0.05).
+[p7.s3] The influencing factors of blood cadmium content in Chinese residents were also analyzed.
+[p7.s4] As shown in Table 3, the results of multiple linear regression analyses showed that young age (less than 60 years), male sex and current smoking were associated with increased blood cadmium concentration.
+[p7.s5] Additionally, a positive association between blood cadmium and lead concentrations was found.
+[p7.s6] Current smoking and lead exposure were more related to blood cadmium than other factors.
+
+## discussion
+[p7.s7] Discussion
+[p7.s8] Many experimental studies have shown the harmful effects of lead and cadmium on hearing functions.
+[p7.s9] The cochlear component of hearing is more vulnerable to cadmium toxicity than other parts of the auditory system [13].
+[p7.s10] Cadmium produces reactive oxygen species, leading to mitochondrial membrane depolarization, cell apoptosis and cysteine protease activation and
+[p7.s11] Table 3. Analysis of the influencing factors of blood cadmium.
+[p7.s12] Table 3 row — Variables: Age | B: -0.064 | p-Value: <0.001
+[p7.s13] Table 3 row — Variables: Sex
+[p7.s14] Table 3 row — Variables: Male | B: Reference
+[p7.s15] Table 3 row — Variables: Female | B: -0.089 | p-Value: 0.002
+[p7.s16] Table 3 row — Variables: Monthly income (yuan)
+[p7.s17] Table 3 row — Variables: 4000 | B: Reference
+[p7.s18] Table 3 row — Variables: 4001–6000 | B: -0.014 | p-Value: 0.650
+[p7.s19] Table 3 row — Variables: 6001 | B: 0.030 | p-Value: 0.345
+[p7.s20] Table 3 row — Variables: Education
+[p7.s21] Table 3 row — Variables: <High school | B: Reference
+[p7.s22] Table 3 row — Variables: High school | B: 0.024 | p-Value: 0.414
+[p7.s23] Table 3 row — Variables: >High school | B: 0.035 | p-Value: 0.302
+[p7.s24] Table 3 row — Variables: Cigarette smoking
+[p7.s25] Table 3 row — Variables: Never | B: Reference
+[p7.s26] Table 3 row — Variables: Secondhand | B: -0.078 | p-Value: 0.003
+[p7.s27] Table 3 row — Variables: Former | B: 0.027 | p-Value: 0.296
+[p7.s28] Table 3 row — Variables: Current | B: 0.122 | p-Value: <0.001
+[p7.s29] Table 3 row — Variables: Alcohol consumption
+[p7.s30] Table 3 row — Variables: Never | B: Reference
+[p7.s31] Table 3 row — Variables: Former | B: -0.027 | p-Value: 0.259
+[p7.s32] Table 3 row — Variables: Current | B: -0.047 | p-Value: 0.087
+[p7.s33] Table 3 row — Variables: Daily fruit and vegetable intake
+[p7.s34] Table 3 row — Variables: <500 g | B: Reference
+[p7.s35] Table 3 row — Variables: 500 g | B: -0.009 | p-Value: 0.718
+[p7.s36] Table 3 row — Variables: Lead concentration | B: 0.113 | p-Value: <0.001
+[p8.s1] increasing extracellular signal-regulated kinase activation [13, 22].
+[p8.s2] Cumulative lead exposure may lead to the death of auditory hair cells [20] or can alter the structure and functions of axons in the auditory nucleus of the brainstem [12], eventually leading to impairment of sound conduction [23].
+[p8.s3] After adjusting for other variables, we did not find an association between blood lead and hearing loss.
+[p8.s4] In the present study, the lead concentration ranged from 1.50 to 16.50 μg/dL.
+[p8.s5] Similarly, in 2,535 American adolescents, Josef et al. found that blood lead exposure was not associated with low-frequency hearing loss (0.5, 1 and 2 kHz), and the lead concentration range was within 2 μg/dL [18].
+[p8.s6] Choi et al. also did not find an association between blood lead and hearing loss in Korean adults, and the lead concentration ranged from 0.33 to 26.51 μg/dL [20].
+[p8.s7] The Occupational Safety and Health Administration safety standard is currently 38.6 μg/ dL for lead in the whole blood (Agency for Toxic Substances and Disease Registry reported by Choi et al. (2012) [17].
+[p8.s8] Choi et al. conducted another study in American adults; the lead concentration ranged from 0.20–54.00 μg/dL, and the lead level was found to be positively associated with hearing loss [17].
+[p8.s9] We hypothesize that it is likely that the blood lead concentration in our study was not high enough to trigger detectable ototoxic effects.
+[p8.s10] Our findings showed that increased blood cadmium could elevate the risk for hearing loss in Chinese adults.
+[p8.s11] Compared with the first quartile of blood cadmium, the risk for hearing loss increased in the second and third quartiles but decreased in the fourth quartile, showing an inverse U pattern.
+[p8.s12] This result is different from the findings of previous studies; Choi et al. also found a positive relationship of blood cadmium with hearing loss in the American general population, but the risk for hearing loss was consistently increased with the increase in cadmium concentration [17].
+[p8.s13] After analysis, we found that in the research done by Choi et al. approximately 0.11% of the participants exceeded the cadmium limits (5 μg/L) [17].
+[p8.s14] In our study, 5.8% of the participants (n = 166) exceeded the limits, and all of them were in the highest quartile.
+[p8.s15] We hypothesize that there are some other underlying confounding factors that cannot be explained by our model that induced the differences, which needs further investigation in the future.
+[p8.s16] Additionally, Josef et al. found that increased urinary cadmium exposure was associated with an elevated risk of low-frequency hearing loss in American adolescents [18].
+[p8.s17] In this research, current smoking and lead exposure showed an association with blood cadmium.
+[p8.s18] Cadmium typically enters the body from contaminated food, such as vegetables, grain, and shellfish; water; polluted air, and pollutants emitted during metal smelting and refining, and the production of batteries, alloys, pigments and plastic stabilizers [7, 24].
+[p8.s19] Similarly, environmental lead pollutants mainly result from battery manufacturing, steel welding or cutting operations, construction, gasoline and paint [9].
+[p8.s20] This probably explains the significant association of lead with blood cadmium in our research.
+[p8.s21] In China, the number of smokers exceeds 300 million, and 740 million nonsmokers are exposed to secondhand smoke [8].
+[p8.s22] In our research, 54.45% of the participants were secondhand smokers, former smokers or current smokers.
+[p8.s23] Moreover, cigarette smoking itself has been prevalently verified to be a risk factor for hearing loss in cross-sectional studies or cohort studies [25].
+[p8.s24] The carbon monoxide released from cigarette smoke is considered a potential ototoxin that can shift the hearing threshold [26].
+[p8.s25] Additionally, cigarette smoke is a resource of cadmium pollution [7, 27], and its ototoxic effect is probably attributed to cadmium to some extent, which can be supported by our results.
+[p8.s26] The current study has several strengths.
+[p8.s27] Above all, this study first examined the relationship between blood lead and cadmium levels and hearing loss in a large general Chinese population, rather than focusing on occupational workers or animals.
+[p8.s28] Second, we performed case-control analysis matched for age, sex and residence cities, which can exclude the influences of these factors. For the nonoccupational population, age proved to be the main influential factor for hearing loss [28].
+[p9.s2] Third, the present research adjusted for many potential key confounding factors that have been shown to be associated with hearing loss, such as workplace noise exposure, smoking, hypertension, diabetes, and ear diseases [29, 30, 31].
+[p9.s3] Nonetheless, this study had some limitations.
+[p9.s4] This was a case-control study, and causal relationships between heavy metals and hearing loss cannot be inferred.
+[p9.s5] Second, occupational noise and recreational noise information were obtained from self-reporting, which probably caused potential misclassification.
+[p9.s6] Third, pure-tone air conduction hearing threshold testing was used for hearing loss detection, but some hearing loss caused by nerve conduction latency problems adversely affected by lead and cadmium exposure may need to be detected using a more sensitive method, such as auditory brainstem response (ABR) testing.
+[p9.s7] Last, propensity score matching is a great method for decreasing bias, and this case-control study would have been better if the controls and the cases were matched with this method to include additional factors, such as noise exposure.
+
+## conclusion
+[p9.s8] Conclusions
+[p9.s9] In summary, the present analysis of a well-defined representative sample of Chinese adults found a statistically significant association between current exposure to environmental cadmium and the risk of hearing loss, independent of known risk factors including various types of noise exposures or clinical risk factors.
+[p9.s10] However, we found no significant association between environmental lead exposure and hearing loss in adults.
+[p9.s11] Our findings indicate that knowledge of cadmium exposure may allow for earlier interventions in the public health community and that the government should make efforts to reduce environmental lead and cadmium exposures and conduct interventions for related lifestyles, such as tobacco control, to prevent hearing loss in the general population.
+[p9.s12] Further studies with prospective designs and wide ranges of exposure are needed to confirm the results due to concerns related to causal inferences and potential reverse causality.
+
+## appendix
+[p9.s13] Supporting information
+[p9.s14] S1 Table. ORs (95% CIs) for hearing loss according to different variables (n = 2016). (DOCX)
+
+## acknowledgments
+[p9.s16] Acknowledgments
+[p9.s17] We appreciate the assistance given by the staff members of Hangzhou Hospital for the Prevention and Treatment of Occupational Diseases.
+[p9.s18] We also thank all participants.
+[p9.s19] Author Contributions
+[p9.s20] Conceptualization: Lei Yang, Liang-Wen Xu.
+[p9.s21] Formal analysis: Da-Hui Wang, Hui Xu.
+[p9.s23] Investigation: Hui Xu, Ya-Jun Zhu, Ying Ren, Shi-Chang Wang.
+[p9.s24] Methodology: Da-Hui Wang, Hui Xu, Liang-Wen Xu.
+[p10.s1] Project administration: Lei Yang, Liang-Wen Xu.
+[p10.s2] Resources: Yi-Hua Zheng, Dong-Sheng Gu.
+[p10.s3] Software: Da-Hui Wang, Hui Xu.
+[p10.s4] Supervision: Yi-Hua Zheng, Dong-Sheng Gu.
+[p10.s5] Writing – original draft: Da-Hui Wang, Hui Xu.
+[p10.s6] Writing – review & editing: Da-Hui Wang, Liang-Wen Xu.

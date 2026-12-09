@@ -1,0 +1,40 @@
+{
+ "pid": "04_Retracted_Melanoma_miRNA",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/04_Retracted_Melanoma_miRNA.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Gene targets of dysregulated miRs were identified using publicly available databases and Pearson correlations.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 4 · methods · sentence p4.s25]",
+     "text": "The gene targets of miRs with a significantly decreased expression were identified using the DIANATools miRPath database V.3"
+    },
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 5 · methods · sentence p5.s25]",
+     "text": "Experimentally validated mRNA targets for these differentially expressed miRs were identified using the miRNet database"
+    },
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 6 · methods · sentence p6.s7]",
+     "text": "Pearson correlation analysis was performed between each differentially expressed miR and each differentially expressed mRNA transcript in vaginal or vulvar melanoma."
+    },
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 20 · discussion · sentence p20.s5]",
+     "text": "an assessment of 1-to-1 Pearson correlations between individual miRs and target genes across individual samples."
+    },
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 5 · methods · sentence p5.s25]",
+     "text": "Experimentally validated mRNA targets for these differentially expressed miRs were identified using the miRNet database (https://www.mirnet.ca/) and this list was further restricted to include only those mRNAs that were: 1) confirmed via the present"
+    },
+    {
+     "where": "[04_Retracted_Melanoma_miRNA · paper.pdf · p. 6 · methods · sentence p6.s10]",
+     "text": "From this list of miR-mRNA pairs with a significant inverse correlation, the microRNA target filter function in the Ingenuity Pathway Analysis, RRID:SCR_008653 (IPA) software (Qiagen) was used to select for predicted (based on TargetScan database) or experimentally validated (based on miRTarBase database) target genes for each differentially expressed miR."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s25, p6.s10, p6.s7, p6.s8). The methods describe identifying miR gene targets via public databases (DIANA-mirPath, miRNet) and computing Pearson correlations between differentially expressed miRs and mRNAs, which matches the claim's description of the approach. The paper states this; the tool found nothing independent to check it against."
+  }
+ ]
+}

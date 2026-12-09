@@ -1,0 +1,242 @@
+{
+ "pid": "08_Clinical_Radiodermatitis",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/08_Clinical_Radiodermatitis.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Strong correlations were observed between the parameters for irradiated breasts at RT7days and skin doses, and between those parameters and the parameters at RTafter, with statistical significance.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 1 · results · sentence p1.s29]",
+     "text": "These parameters showed the longitudinal changes in color space parameters within each group and between groups over time with statistical significance. Strong correlations of the parameters for irradiated breasts at RT7days with skin doses and those at RTafter were observed with statistical significance."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 9 · results · sentence p9.s21]",
+     "text": "All the color space parameters for the irradiated breasts at RT7 days and RT14 days showed moderate correlations with those at RTafter, with r > 0.540 and r > 0.555, respectively, except for the L\u0003 of the L\u0003a\u0003b\u0003 model and the Y of the YCbCr model."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 9 · results · sentence p9.s22]",
+     "text": "In terms of correlations between RT7 days and RTafter and between RT14 days and RTafter, the highest r values were observed for the b\u0003 of the L\u0003a\u0003b\u0003 model (r = 0.734 with p <0.001, and r = 0.895 with p < 0.001, respectively)."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 12 · discussion · sentence p12.s15]",
+     "text": "Nevertheless, strong correlations between the color space parameters and skin dose values were observed."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 8 · results · sentence p8.s24]",
+     "text": "The R of the RGB model and the S and V of the HSV model showed statistically significant correlations with the skin dose values for all three longitudinal measurement points (RT7 days, RT14 days, and RTafter), with r > 0.450."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 8 · results · sentence p8.s28]",
+     "text": "Table 5 row — RGB(R) | RT7 days: 0.583 | 0.008 | RT14 days: 0.567 | 0.010 | RTafter: 0.499 | 0.027"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s24, p8.s28, p8.s33, p9.s21, p9.s3, p9.s7). Strong skin-dose correlations are asserted in the discussion, but the Table 5 values are not shown. The RT7days vs RTafter correlations are described as moderate overall, with only the best parameter (b of Lab, r = 0.734) clearly strong."
+  },
+  {
+   "id": 2,
+   "claim": "Owing to radiation-induced skin damage, the R value of the RGB model as well as the S and V values of the HSV model for irradiated breasts increased significantly.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 1 · results · sentence p1.s28]",
+     "text": "Owing to radiation-induced skin damage, R value of RGB model as well as S and V values of the HSV model for irradiated breasts increased significantly, while those for unirradiated breasts showed smaller increases."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s18]",
+     "text": "For irradiated breasts, the R value of RGB model, S and V values of HSV model, a\u0003 value of L\u0003a\u0003b\u0003 model, and Cr value of YCbCr model increased over time, while the other values of the models decreased over time."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s24]",
+     "text": "All color space parameters exhibited statistical significances of longitudinal changes in the values within and between groups over time, except for the b\u0003 value of the L\u0003a\u0003b\u0003 model and the Y and Cb values of the YCbCr model."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "Table 3 row — RGB(R) | Irradiated breast: 188.822 ± 6.293 | 192.193 ± 6.447 | 196.722 ± 7.493 | 200.269 ± 10.087 | Unirradiated breast: 186.020 ± 4.987 | 185.867 ± 4.514 | 186.511 ± 5.724 | 187.507 ± 6.838"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s32]",
+     "text": "Table 3 row — HSV(S) | Irradiated breast: 0.264 ± 0.062 | 0.277 ± 0.054 | 0.304 ± 0.065 | 0.336 ± 0.077 | Unirradiated breast: 0.239 ± 0.053 | 0.250 ± 0.053 | 0.263 ± 0.058 | 0.261 ± 0.066"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s33]",
+     "text": "Table 3 row — HSV(V) | Irradiated breast: 0.743 ± 0.021 | 0.755 ± 0.023 | 0.772 ± 0.028 | 0.786 ± 0.039 | Unirradiated breast: 0.733 ± 0.016 | 0.733 ± 0.014 | 0.734 ± 0.020 | 0.739 ± 0.023"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s28, p7.s32, p7.s33, p6.s25, p8.s2, p8.s6). The passages report that R, S and V increased over time in irradiated breasts and that these longitudinal changes were statistically significant, which matches the claim. The causal attribution ('owing to radiation-induced skin damage') is inferred from a longitudinal design with no separate causal test, so "
+  },
+  {
+   "id": 3,
+   "claim": "For longitudinal analysis, the images were acquired before radiotherapy (RTbefore), approximately 7 days after the first fraction of radiotherapy (RT7days), RT14days, and approximately 10 days after radiotherapy completion (RTafter).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 4 · results · sentence p4.s26]",
+     "text": "The first measurement procedures were performed before radiotherapy (RTbefore), and subsequent measurements were obtained approximately 7 and 14 days after the first fraction of radiotherapy (RT7 days and RT14 days, respectively)."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 4 · results · sentence p4.s27]",
+     "text": "The final measurements were obtained approximately 10 days after radiotherapy completion (RTafter)."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 4 · results · sentence p4.s26]",
+     "text": "The first measurement procedures were performed before radiotherapy (RTbefore), and subsequent measurements were obtained approximately 7 and 14 days after the first fraction of radiotherapy (RT7 days and RT14 days, respectively)."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 4 · results · sentence p4.s27]",
+     "text": "The final measurements were obtained approximately 10 days after radiotherapy completion (RTafter)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s26, p4.s27). The methods/results passages explicitly state the four longitudinal time points (before RT, ~7 and ~14 days after the first fraction, and ~10 days after completion), matching the claim. The cited passages state the result."
+  },
+  {
+   "id": 4,
+   "claim": "For unirradiated breasts, the R, S and V values showed smaller increases than those for irradiated breasts.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 1 · results · sentence p1.s28]",
+     "text": "Owing to radiation-induced skin damage, R value of RGB model as well as S and V values of the HSV model for irradiated breasts increased significantly, while those for unirradiated breasts showed smaller increases."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · Table 3 · sentence p7.s28]",
+     "text": "RGB(R) | Irradiated breast: 188.822 ± 6.293 | 192.193 ± 6.447 | 196.722 ± 7.493 | 200.269 ± 10.087 | Unirradiated breast: 186.020 ± 4.987 | 185.867 ± 4.514 | 186.511 ± 5.724 | 187.507 ± 6.838"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · Table 3 · sentence p7.s32]",
+     "text": "HSV(S) | Irradiated breast: 0.264 ± 0.062 | 0.277 ± 0.054 | 0.304 ± 0.065 | 0.336 ± 0.077 | Unirradiated breast: 0.239 ± 0.053 | 0.250 ± 0.053 | 0.263 ± 0.058 | 0.261 ± 0.066"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s21]",
+     "text": "its changes in values over time were smaller than those for irradiated breasts."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "Table 3 row — RGB(R) | Irradiated breast: 188.822 ± 6.293 | 192.193 ± 6.447 | 196.722 ± 7.493 | 200.269 ± 10.087 | Unirradiated breast: 186.020 ± 4.987 | 185.867 ± 4.514 | 186.511 ± 5.724 | 187.507 ± 6.838"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s32]",
+     "text": "Table 3 row — HSV(S) | Irradiated breast: 0.264 ± 0.062 | 0.277 ± 0.054 | 0.304 ± 0.065 | 0.336 ± 0.077 | Unirradiated breast: 0.239 ± 0.053 | 0.250 ± 0.053 | 0.263 ± 0.058 | 0.261 ± 0.066"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s28, p7.s32, p7.s33). The reported means in Table 3 show R rising about 11 units in irradiated breasts versus about 1.5 in unirradiated breasts, and S rising about 0.07 versus about 0.02, consistent with the claim; text on p6.s21 states the same. The V values are not shown in the passages, and no formal test of the difference in increases is cited, so"
+  },
+  {
+   "id": 5,
+   "claim": "For irradiated breasts, the R value of the RGB model, S and V values of the HSV model, a value of the Lab model, and Cr value of the YCbCr model increased over time.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s18]",
+     "text": "For irradiated breasts, the R value of RGB model, S and V values of HSV model, a\u0003 value of L\u0003a\u0003b\u0003 model, and Cr value of YCbCr model increased over time, while the other values of the models decreased over time."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 1 · results · sentence p1.s28]",
+     "text": "R value of RGB model as well as S and V values of the HSV model for irradiated breasts increased significantly,"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · Table 3 · sentence p7.s39]",
+     "text": "YCbCr(Cr) | Irradiated breast: 136.340 ± 4.116 | 138.785 ± 4.094 | 141.711 ± 4.428 | 144.367 ± 6.824"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "Table 3 row — RGB(R) | Irradiated breast: 188.822 ± 6.293 | 192.193 ± 6.447 | 196.722 ± 7.493 | 200.269 ± 10.087 | Unirradiated breast: 186.020 ± 4.987 | 185.867 ± 4.514 | 186.511 ± 5.724 | 187.507 ± 6.838"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s32]",
+     "text": "Table 3 row — HSV(S) | Irradiated breast: 0.264 ± 0.062 | 0.277 ± 0.054 | 0.304 ± 0.065 | 0.336 ± 0.077 | Unirradiated breast: 0.239 ± 0.053 | 0.250 ± 0.053 | 0.263 ± 0.058 | 0.261 ± 0.066"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s35]",
+     "text": "Table 3 row — L\u0003a\u0003b\u0003(a\u0003) | Irradiated breast: -0.841 ± 3.697 | 1.828 ± 3.826 | 4.475 ± 3.964 | 6.496 ± 6.259 | Unirradiated breast: -2.207 ± 2.368 | -2.224 ± 1.858 | -2.259 ± 1.923 | -1.979 ± 3.126"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s28, p7.s32, p7.s35, p7.s39). The results text and the abstract-level passage state the increases for R, S, V, Lab a, and Cr in irradiated breasts, and Table 3 shows Cr rising from 136.34 to 144.37 over the four time points. Increases for R, S and V are also described in p1.s28. The a-value increase rests only on the summary statement, since no a-valu"
+  },
+  {
+   "id": 6,
+   "claim": "The R parameter of the RGB model and the S and V parameters of the HSV model performed better than the other parameters in evaluating acute radiation dermatitis.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 11 · discussion · sentence p11.s13]",
+     "text": "the R of the RGB model and the S and V of the HSV model achieved more noticeable performances than the other parameters did."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 9 · results · sentence p9.s23]",
+     "text": "the strongest correlations among the values of the color space parameters at RTafter were observed for the R of RGB model and the S and V of the HSV model for both RT7 days and RT14 days."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 8 · results · sentence p8.s24]",
+     "text": "The R of the RGB model and the S and V of the HSV model showed statistically significant correlations with the skin dose values for all three longitudinal measurement points (RT7 days, RT14 days, and RTafter), with r > 0.450."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 9 · results · sentence p9.s23]",
+     "text": "Comprehensively, the strongest correlations among the values of the color space parameters at RTafter were observed for the R of RGB model and the S and V of the HSV model for both RT7 days and RT14 days."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s24, p9.s23). The discussion and results passages directly state that R of RGB and S and V of HSV had the strongest correlations and performed best across the parameters, matching the claim. However, the support is qualitative and comes from correlation analyses, and one passage shows S of HSV correlating less well than V with skin dose. The paper sta"
+  },
+  {
+   "id": 7,
+   "claim": "The mean dose delivered to the skin per patient was at least 214.9 cGy.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s14]",
+     "text": "The mean dose delivered to the skin per patient was at least 214.9 cGy."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · Table 2 · sentence p7.s9]",
+     "text": "Patient ID: 8 | Upper (cGy): 228.5 | Lower (cGy): 224.7 | Inner (cGy): 186.7 | Outer (cGy): 219.8 | Mean (cGy): 214.9"
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 7 · results · sentence p7.s9]",
+     "text": "Table 2 row — Patient ID: 8 | Upper (cGy): 228.5 | Lower (cGy): 224.7 | Inner (cGy): 186.7 | Outer (cGy): 219.8 | Mean (cGy): 214.9"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s9). All 16 per-patient means in Table 2 are 214.9 cGy or higher, with patient 8 the minimum at exactly 214.9, so the claim holds read per patient. The cited passages state the result."
+  },
+  {
+   "id": 8,
+   "claim": "The color space parameters increase or decrease in a dose-dependent manner.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 2 · results · sentence p1.s29]",
+     "text": "Strong correlations of the parameters for irradiated breasts at RT7days with skin doses and those at RTafter were observed with statistical significance."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 6 · results · sentence p6.s18]",
+     "text": "For irradiated breasts, the R value of RGB model, S and V values of HSV model, a\u0003 value of L\u0003a\u0003b\u0003 model, and Cr value of YCbCr model increased over time, while the other values of the models decreased over time."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 8 · results · sentence p8.s23]",
+     "text": "The Cr of the YCbCr model for RT14 days was strongly correlated with the skin dose values (r = 0.690 with p < 0.005)."
+    },
+    {
+     "where": "[08_Clinical_Radiodermatitis · paper.pdf · p. 8 · results · sentence p8.s24]",
+     "text": "The R of the RGB model and the S and V of the HSV model showed statistically significant correlations with the skin dose values for all three longitudinal measurement points (RT7 days, RT14 days, and RTafter), with r > 0.450."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s18, p8.s23, p8.s24). Significant dose correlations are reported for irradiated breasts at specific time points, which supports dose-dependence for some parameters. The generalization to all parameters and time points is not established."
+  }
+ ]
+}

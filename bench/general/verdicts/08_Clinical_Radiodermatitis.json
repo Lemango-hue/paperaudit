@@ -1,0 +1,10 @@
+{"pid": "08_Clinical_Radiodermatitis", "items": [
+{"id": 1, "judgment": "partly", "why": "Tables 5-6 show significant but mostly moderate correlations (RT7 vs dose only for R, S, V with r 0.45-0.61; RT7 vs RTafter r 0.54-0.73, which the paper itself calls moderate), so 'strong' rests on restatements (p1.s29, p12.s15)."},
+{"id": 2, "judgment": "correct", "why": "Table 3 shows R, S and V rising across all time points in irradiated breasts, and Table 4 plus RM-ANOVA flags give significant differences against the unirradiated contralateral control."},
+{"id": 3, "judgment": "correct", "why": "Methods sentences p4.s26-27 independently give the four acquisition time points exactly as claimed."},
+{"id": 4, "judgment": "correct", "why": "Table 3 shows much smaller changes in unirradiated breasts (R +1.5 vs +11.4, S +0.02 vs +0.07, V +0.006 vs +0.04), consistent with p6.s21."},
+{"id": 5, "judgment": "correct", "why": "Table 3 rows show monotonic increases in irradiated breasts for R, S, V, a* and Cr from RTbefore to RTafter."},
+{"id": 6, "judgment": "partly", "why": "R, S and V are the only parameters significantly correlated with dose at all three time points, but in Table 6 b* and Cb exceed R and V and Cr has the top dose correlation at RT14, so 'better than the others' is an author interpretation that is only partly supported."},
+{"id": 7, "judgment": "correct", "why": "In Table 2 the per-patient means for all 20 patients are at least 214.9 cGy, and patient 8 has the minimum of 214.9."},
+{"id": 8, "judgment": "partly", "why": "Table 5 shows significant dose correlations only for R, S, V, a* and Cr; G, B, H, L*, b*, Y and Cb show none, so the claim about color space parameters in general goes beyond the evidence."}
+]}

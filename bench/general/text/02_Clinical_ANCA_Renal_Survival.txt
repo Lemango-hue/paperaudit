@@ -1,0 +1,244 @@
+
+## front matter
+[p1.s1] RESEARCH ARTICLE Hypocomplementemia is associated with worse renal survival in ANCA-positive granulomatosis with polyangiitis and microscopic polyangiitis
+[p1.s2] Samuel Deshayes1, Achille Aouba1, Kathy Khoy2, Delphine Mariotte2, Thierry Lobbedez3, Nicolas Martin Silva1* 1 Department of Internal Medicine, CHU de Caen, Caen, France, 2 Department of Immunology, CHU de Caen, Caen, France, 3 Department of Nephrology, CHU de Caen, Caen, France
+
+## abstract
+[p1.s6] Abstract
+[p1.s7] Recent data suggest the existence of a complement alternative pathway activation in the pathogenesis of antineutrophilic cytoplasmic antibody (ANCA)-associated vasculitis (AAV), a condition that remains poorly understood.
+[p1.s8] This study aims to assess the clinical characteristics and outcomes of granulomatosis with polyangiitis (GPA) and microscopic polyangiitis (MPA) patients with regard to their plasma complement levels at diagnosis.
+[p1.s9] A retrospective monocentric study carried out at Caen University Hospital led to the identification of proteinase-3- or myeloperoxidase-ANCA-positive GPA and MPA patients from January 2000 to June 2016 and from September 2011 to June 2016, respectively.
+[p1.s10] All patients with available C3 and C4 levels at diagnosis were included.
+[p1.s11] Patients were categorized in the hypocomplementemia group if their C3 and/or C4 levels at diagnosis were below the lower limit of the normal range.
+[p1.s12] Among the 76 AAV patients (43 GPA, 33 MPA), 4 (5%) had hypocomplementemia, and the 72 remaining patients exhibited normal plasma complement levels.
+[p1.s13] All 4 hypocomplementemia patients had renal involvement.
+[p1.s14] Hypocomplementemia was followed in 1 patient whose post-treatment complement level normalized within 1 month.
+[p1.s15] Among all clinical and ANCA specificity, including relapse-free survival (p = 0.093), only overall and renal survival rates were significantly lower in the hypocomplementemia group (p = 0.0011 and p<0.001, respectively).
+[p1.s16] Hypocomplementemia with low C3 and/or C4 levels at GPA or MPA diagnosis may be responsible for worse survival and renal prognosis.
+[p1.s17] These results argue for larger and prospective studies to better determine the epidemiology of the disease and to assess complement-targeting therapy in these patients.
+
+## introduction
+[p1.s27] Introduction
+[p1.s28] Among primitive systemic vasculitis associated with antineutrophilic cytoplasmic antibody (ANCA), granulomatosis with polyangiitis (GPA), microscopic polyangiitis (MPA) and
+[p2.s1] eosinophilic granulomatosis with polyangiitis (EGPA) have been distinguished based on different clinical and pathophysiologic features that remain poorly understood [1].
+[p2.s2] There is, however, growing evidence through in vitro, murine models and immunopathological data supporting the involvement of complement alternative pathway activation in both GPA and MPA [2].
+[p2.s3] The first evidence for this finding came from in vitro studies.
+[p2.s4] Proteinase-3 (PR3)-ANCA or myeloperoxidase (MPO)-ANCA-activated neutrophils can release complement alternative pathway activating factors [3,4].
+[p2.s5] C5a, resulting from complement activation via the cleavage of C5, allows neutrophil priming by engaging C5a receptors, leading to the attraction of additional neutrophils and the surface expression of ANCA antigens, thereby enabling neutrophils to be further activated by ANCA [4,5].
+[p2.s6] As a result, plasma and urinary levels of C5a are significantly higher in patients with active ANCA-associated vasculitis (AAV) compared to those in remission [6].
+[p2.s7] ANCA-induced neutrophil extracellular trap formation induces alternative complement pathway activation, which, at least in part, mediates endothelial cell damage [7].
+[p2.s8] Additional evidence comes from animal models of MPO-ANCA AAV.
+[p2.s9] Mice with impaired complement alternative pathway are protected from anti-MPO-induced disease, including mice receiving anti-C5 or complement depletion treatment, or mice with genetic knock-out of C5, C5a receptor or Factor B, while knock-out mice for C4 or C6 are not protected [3,4,8,9].
+[p2.s10] Similarly, treatment with the human C5a receptor antagonist CCX168 (avacopan) leads to improvement in anti-MPO-induced lesions in mice carrying the corresponding knocked-in complement activated component [9].
+[p2.s11] Finally, mild deposits of immunoglobulins and/or complement components in glomeruli and small arteries on renal biopsies of AAV patients can be found in up to 54% of patients [10–12].
+[p2.s12] Additionally, systemic complement activation stigmas are observed with increased plasma and urine levels of C3a, C5a, and soluble C5b-9, increased plasma levels of Bb (but not C4d) and decreased plasma levels of properdin in AAV patients with active disease, in comparison to those in remission and healthy controls [13,14].
+[p2.s13] Moreover, the plasma level of factor Bb in patients with active AAV is correlated to the Birmingham Vasculitis Activity Score (BVAS) and the proportion of crescents at renal biopsy [13].
+[p2.s14] Bb deposits on renal biopsies are also correlated with renal lesions as measured by the extent of interstitial infiltrate, interstitial fibrosis and tubular atrophy [14].
+[p2.s15] Moreover, plasma complement factor H levels are significantly lower in active AAV; are inversely correlated with initial serum creatinine, BVAS, proportion of total crescents and cellular crescents in renal biopsies; and are independently associated with the composite outcome of end-stage renal disease (ESRD) or death [15].
+[p2.s16] The functional activities of factor H are also diminished in AAV patients through a decreased binding affinity for C3b; a decrease in decay-accelerating activity and cofactor activity for the factor I-mediated cleavage of C3b; and less efficient binding to monomeric C-reactive protein and endothelial cells [16].
+[p2.s17] In contrast, the expression levels of the membrane-bound complement regulatory proteins CD46, CD55, and CD59 are significantly lower in renal biopsy specimens of AAV patients compared to controls [17].
+[p2.s18] Taken together, the rationale for complement-targeted therapy shows promising results in GPA and MPA with positive ANCA.
+[p2.s19] Eculizumab, the first engineered anti-C5a monoclonal antibody, has thus been tried with success as a rescue treatment in an AAV patient with clear activation of the complement alternative pathway [18].
+[p2.s20] Avacopan (CCX168), a C5a receptor (C5aR) inhibitor, also recently showed excellent and safe preliminary outcomes in replacing high-dose glucocorticoids in AAV patients in a randomized, placebo-controlled trial [19].
+[p2.s21] Nevertheless, few AAV patients among those tested show hypocomplementemia at diagnosis.
+[p2.s22] However, recent studies have correlated low complement levels to unfavourable outcomes [10,20–24].
+[p2.s23] We therefore aimed to assess the correlation between the clinical characteristics and treatment outcomes as well as the levels of plasma complement at diagnosis of our AAV patient cohort.
+
+## methods
+[p3.s2] Materials and methods
+[p3.s3] Study design
+[p3.s4] A single-centre retrospective monocentric study was performed at Caen University Hospital to identify an AAV cohort of patients with low plasma complement levels.
+[p3.s5] All patients who tested positive for PR3-ANCA or MPO-ANCA from January 2000 to June 2016 and from September 2011 to June 2016, respectively, were included.
+[p3.s6] The demographic, clinical, and treatment outcome data were collected from the patients’ clinical files.
+[p3.s7] The patients’ data were anonymized in databases before the authors were granted access.
+[p3.s8] Given that the data were extracted from patients’ files, written informed consent was not required.
+[p3.s9] In accordance with the French Public Health Law (Art.
+[p3.s10] L 1121-1-1, Art. L 1121-1-2), formal approval from an Ethics Committee was not required for this type of study.
+[p3.s11] The study was conducted in accordance with the recommendations of the Declaration of Helsinki and complied with the requirements of the French Commission Nationale de l’Informatique et des Liberte´s (DC-2008-559).
+[p3.s12] Patient selection and disease dual classification according to clinical
+[p3.s13] parameters and complement levels
+[p3.s14] All patients were diagnosed as having AAV based on the Chapel Hill Consensus Conference criteria [1].
+[p3.s15] AAV patients were classified as either GPA or MPA according to the European Medicines Agency vasculitis algorithm [25], and as the limited or severe form according to the Wegener’s Granulomatosis Etanercept Trial Research Group [26].
+[p3.s16] ESRD was defined as the onset of chronic dialysis or renal transplantation.
+[p3.s17] PR3- and MPO-ANCA were determined by ELISA.
+[p3.s18] C3 and C4 levels were assessed by nephelometry (Behring BNII nephelometer).
+[p3.s19] Only GPA and MPA patients with available C3 and C4 plasma levels that were obtained before any immunosuppressive treatment were included.
+[p3.s20] Patients were categorized in the hypocomplementemia group if the C3 and/or C4 levels at diagnosis were below the lower limit of the normal range, as supplied by the manufacturer (750–1,400 mg/l and 100–340 mg/l, respectively); otherwise, they were categorized in the normal complementemia group.
+[p3.s21] Moreover, because both C3 and C4 are acute phase proteins and therefore are synthesized at increased levels during inflammation, which is common in AAV, their levels may be artificially normal, thereby masking a real increased complement activation in this setting.
+[p3.s22] Therefore, we also divided AAV patients into two other groups according to the median level of serum complement levels observed in the whole cohort for C3 and C4, as previously reported [20].
+[p3.s23] The ANCA-associated vasculitis activity was determined using BVAS version 3 [27].
+[p3.s24] Treatment classification and outcomes
+[p3.s25] Treatment was defined as follows: 1) “standard regimen” corresponding to the usual biphasic schedule with induction of remission with cyclophosphamide or rituximab associated with corticosteroids followed by maintenance immunosuppressive therapy 2) “moderate regimen” where patients did not receive a usual induction therapy, and was limited to methotrexate, azathioprine or mycophenolate mofetil, with or without association with corticosteroids and corticosteroids alone.
+[p3.s26] Relapse was defined as the reactivation of vasculitis in any organ system that required a change in therapy.
+[p4.s1] Statistical methods
+[p4.s2] Categorical variables were reported as percentages and compared using the χ2 or Fisher’s tests, according to expected frequencies.
+[p4.s3] Continuous variables were expressed as medians and interquartile ranges (IQR) and analysed using Student’s t-test.
+[p4.s4] Patient data were censored at the time of relapse, death, or last follow-up visit, whichever occurred first.
+[p4.s5] Associations between global survival, death-censored renal survival and relapse-free survival, and low plasma complement levels were analysed using Kaplan-Meier survival curves, and between-group differences were evaluated by the log-rank test.
+[p4.s6] A p-value <0.05 was considered statistically significant.
+
+## results
+[p4.s7] Results
+[p4.s8] Among the 157 AAV patients identified during the prespecified period, 81 were excluded (8 EGPA, 73 lacking C3 and C4 determinations before treatment initiation, Table 1).
+[p4.s9] GPA and MPA excluded patients were younger (p = 0.03), had more frequently renal involvement (p = 0.04), were more likely to require dialysis (p = 0.003) and were followed longer (62 months, IQR 35–111 compared to 38 months, IQR 16–74.5, p = 0.02) than included patients.
+[p4.s10] Renal survival was significantly lower in the excluded patients (p = 0.03), but overall and relapse-free survival were similar (p = 0.93 and 0.33, respectively, data not shown).
+[p4.s11] In total, 76 AAV patients were included, including 45 GPA and 31 MPA (Table 2).
+[p4.s12] The median age at diagnosis was 65 years old (IQR, 53–71.5), with a sex ratio of 1.
+[p4.s13] Clinical presentations included constitutional symptoms (56, 73.7%), pulmonary (53, 69.7%), renal (50, 65.8%), rheumatologic (43, 56.6%), and ear, nose or throat (38, 50%) involvement.
+[p4.s14] The median BVAS was 18 (IQR, 14–22).
+[p4.s15] After a median follow-up of 38 months (IQR, 16–74.5), 42 relapses in 27 patients (35.5%) and 12 deaths (15.8%) were noted.
+[p4.s16] Table 1. Comparison of clinical characteristics and ANCA specificity between patients included or excluded, based on the availability of C3 and C4 plasma levels obtained before any immunosuppressive treatment (M/F: male/female; IQR: interquartile ranges).
+[p4.s17] Table 1 row — Sex-ratio | Patients included (n = 76): 1 | Patients excluded (n = 73): 1.5 | p value: 0.21
+[p4.s18] Table 1 row — Age at diagnosis (years), median (IQR) | Patients included (n = 76): 65 (53–71.5) | Patients excluded (n = 73): 60 (47–70) | p value: 0.03
+[p4.s19] Table 1 row — BVAS, median (IQR) | Patients included (n = 76): 18 (14–22) | Patients excluded (n = 73): 18 (14–22) | p value: 0.75
+[p4.s20] Table 1 row — Constitutional symptoms, n (%) | Patients included (n = 76): 56 (73.7%) | Patients excluded (n = 73): 54 (74%) | p value: 0.97
+[p4.s21] Table 1 row — Pulmonary involvement, n (%) | Patients included (n = 76): 53 (69.7%) | Patients excluded (n = 73): 53 (72.6%) | p value: 0.7
+[p4.s22] Table 1 row — Renal involvement, n (%) | Patients included (n = 76): 50 (65.8%) | Patients excluded (n = 73): 59 (80.8%) | p value: 0.04
+[p4.s23] Table 1 row — Rheumatologic involvement, n (%) | Patients included (n = 76): 43 (56.6%) | Patients excluded (n = 73): 36 (49.3%) | p value: 0.38
+[p4.s24] Table 1 row — Ear-nose-throat involvement, n (%) | Patients included (n = 76): 38 (50%) | Patients excluded (n = 73): 36 (49.3%) | p value: 0.94
+[p4.s25] Table 1 row — Skin involvement, n (%) | Patients included (n = 76): 14 (18.4%) | Patients excluded (n = 73): 14 (19.2%) | p value: 0.91
+[p4.s26] Table 1 row — Neurologic involvement, n (%) | Patients included (n = 76): 12 (15.8%) | Patients excluded (n = 73): 19 (26%) | p value: 0.13
+[p4.s27] Table 1 row — Granulomatosis with polyangiitis, n (%) | Patients included (n = 76): 45 (59.2%) | Patients excluded (n = 73): 47 (64.4%) | p value: 0.52
+[p4.s28] Table 1 row — PR3-ANCA, n (%) | Patients included (n = 76): 45 (59.2%) | Patients excluded (n = 73): 39 (53.4%) | p value: 0.48
+[p4.s29] Table 1 row — Limited disease, n (%) | Patients included (n = 76): 20 (26.3%) | Patients excluded (n = 73): 13 (17.8%) | p value: 0.22
+[p4.s30] Table 1 row — No usual induction treatment, n (%) | Patients included (n = 76): 16 (21.1%) | Patients excluded (n = 73): 13 (17.8%) | p value: 0.62
+[p4.s31] Table 1 row — Plasma exchange, n (%) | Patients included (n = 76): 18 (23.7%) | Patients excluded (n = 73): 17 (23.3%) | p value: 0.96
+[p4.s32] Table 1 row — End-stage renal disease, n (%) | Patients included (n = 76): 14 (18.4%) | Patients excluded (n = 73): 30 (41.1%) | p value: 0.003
+[p4.s33] Table 1 row — Death, n (%) | Patients included (n = 76): 12 (15.8%) | Patients excluded (n = 73): 17 (23.3%) | p value: 0.25
+[p4.s34] Table 1 row — Relapse, n (%) | Patients included (n = 76): 27 (35.5%) | Patients excluded (n = 73): 30 (41.1%) | p value: 0.49
+[p4.s35] Table 1 row — Follow-up (months), median (IQR) | Patients included (n = 76): 38 (16–74.5) | Patients excluded (n = 73): 62 (35–111) | p value: 0.02
+[p5.s1] Table 2. Clinical characteristics and ANCA specificity of granulomatosis with polyangiitis and microscopic polyangiitis patients, according to low or normal plasma complement levels (absolute values) performed before treatment (M/F: male/female; IQR: interquartile ranges).
+[p5.s2] Table 2 row — Sex-ratio | Hypocomplementemia group (n = 4): 1 | Normal complement level group (n = 72): 1 | p value: 1
+[p5.s3] Table 2 row — Age at diagnosis (years), median (IQR) | Hypocomplementemia group (n = 4): 71.5 (66–78.75) | Normal complement level group (n = 72): 65 (52.5–71) | p value: 0.18
+[p5.s4] Table 2 row — BVAS, median (IQR) | Hypocomplementemia group (n = 4): 20.5 (18.5–23.5) | Normal complement level group (n = 72): 18 (13.75–22) | p value: 0.38
+[p5.s5] Table 2 row — Constitutional symptoms, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 53 (73.6%) | p value: 1
+[p5.s6] Table 2 row — Pulmonary involvement, n (%) | Hypocomplementemia group (n = 4): 4 (100%) | Normal complement level group (n = 72): 49 (68.1%) | p value: 0.31
+[p5.s7] Table 2 row — Renal involvement, n (%) | Hypocomplementemia group (n = 4): 4 (100%) | Normal complement level group (n = 72): 46 (63.9%) | p value: 0.3
+[p5.s8] Table 2 row — Rheumatologic involvement, n (%) | Hypocomplementemia group (n = 4): 2 (50%) | Normal complement level group (n = 72): 41 (56.9%) | p value: 1
+[p5.s9] Table 2 row — Ear-nose-throat involvement, n (%) | Hypocomplementemia group (n = 4): 2 (50%) | Normal complement level group (n = 72): 36 (50%) | p value: 1
+[p5.s10] Table 2 row — Skin involvement, n (%) | Hypocomplementemia group (n = 4): 0 | Normal complement level group (n = 72): 26 (36.1%) | p value: 0.3
+[p5.s11] Table 2 row — Neurologic involvement, n (%) | Hypocomplementemia group (n = 4): 1 (25%) | Normal complement level group (n = 72): 21 (29.2%) | p value: 1
+[p5.s12] Table 2 row — Granulomatosis with polyangiitis, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 42 (58.3%) | p value: 0.65
+[p5.s13] Table 2 row — PR3-ANCA, n (%) | Hypocomplementemia group (n = 4): 2 (50%) | Normal complement level group (n = 72): 43 (59.7%) | p value: 1
+[p5.s14] Table 2 row — Limited disease, n (%) | Hypocomplementemia group (n = 4): 0 | Normal complement level group (n = 72): 20 (27.8%) | p value: 0.57
+[p5.s15] Table 2 row — No usual induction treatment, n (%) | Hypocomplementemia group (n = 4): 0 | Normal complement level group (n = 72): 16 (22.2%) | p value: 0.58
+[p5.s16] Table 2 row — Plasma exchange, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 15 (20.8%) | p value: 0.04
+[p5.s17] Table 2 row — End-stage renal disease, n (%) | Hypocomplementemia group (n = 4): 3 (75%) | Normal complement level group (n = 72): 11 (15.3%) | p value: 0.019
+[p5.s18] Table 2 row — Death, n (%) | Hypocomplementemia group (n = 4): 2 (50%) | Normal complement level group (n = 72): 10 (13.9%) | p value: 0.12
+[p5.s19] Table 2 row — Relapse, n (%) | Hypocomplementemia group (n = 4): 1 (25%) | Normal complement level group (n = 72): 26 (36.1%) | p value: 1
+[p5.s20] Table 2 row — Follow-up (months), median (IQR) | Hypocomplementemia group (n = 4): 9 (1–17) | Normal complement level group (n = 72): 42.5 (16–76.25) | p value: 0.07
+[p5.s22] In total, 4 of the 76 patients (5.3%) had hypocomplementemia: 1 patient had isolated low C3 level, 1 had isolated low C4 level, and 2 had both.
+[p5.s23] All 4 patients had renal involvement with more frequent ESRD in comparison to the remaining 72 patients (p = 0.019), and had to be treated more frequently with plasma exchange treatment (p = 0.04).
+[p5.s24] At AAV diagnosis these patients had hematuria (n = 3) and proteinuria (n = 3, between 1.6 and 3.2 g/d), with elevated creatinine levels (234, 600, 654 and 1080 μmol/l, corresponding to creatinine clearance of 16, 7.1, 5.2 and 3.8 ml/min/1.73m2 according to the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) equation, respectively).
+[p5.s25] Both overall and renal survival were significantly lower in the hypocomplementemia group of four patients (p = 0.0011 and p<0.001, respectively, Fig 1), but relapse-free survival was similar (p = 0.093) in both groups.
+[p5.s26] There were no other significant differences between the groups (Table 2) for various types of organ involvement, ANCA type, disease clinical classification as severe or limited or the type of treatment, which is dependent on severe versus limited status.
+[p5.s27] The initial low level of complement, controlled in 1 patient, became normal 1 month after treatment was initiated.
+[p5.s28] No clinical thrombotic microangiopathy or infectious features were found in the 4 patients with initial
+[p5.s29] Fig 1. Kaplan-Meier estimate of overall (A), renal (B) and relapse-free (C) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to low or normal plasma complement levels (absolute values) performed before treatment (p = 0.0011, <0.001 and 0.093, respectively).
+[p6.s1] hypocomplementemia. Two patients had a kidney biopsy, and both revealed crescentic glomerulonephritis, with tubular necrosis and interstitial fibrosis (50% of the cortical interstitium) in one patient.
+[p6.s2] On the contrary, no histologic features of thrombotic microangiopathy were observed on the two kidney biopsies.
+[p6.s3] There were no statistically significant differences between the clinical characteristics, ANCA specificity and treatment when comparing the groups based on median C3 level, except for a lower rate of intensive regimen treatment in the group with the low normal C3 level (Table 3).
+[p6.s4] Renal, relapse-free and overall survival rates were not significantly different between the 2 groups (p = 0.07, p = 0.60 and p = 0.23, respectively, Fig 2).
+[p6.s5] When comparing the groups according to median C4 level, the low normal C4 group was associated with a higher BVAS score (p = 0.04).
+[p6.s6] There were no other statistically significant differences between the groups with regard to the other study parameters (Table 4).
+[p6.s7] Similar to the median C3 level classification, renal, relapse-free and overall survival rates were not significantly different between the low normal and high normal C4 groups based on median C4 level (p = 0.69, p = 0.20 and p = 0.83, respectively, Fig 3).
+
+## discussion
+[p6.s8] Discussion
+[p6.s9] This study found, first, a low proportion of approximately 5% of patients with hypocomplementemia at diagnosis among 76 GPA and MPA patients, and second, that these patients had a worse overall and death-censored renal survival rates.
+[p6.s10] Moreover, these features corresponded to patients who exhibited hypocomplementemia as determined by the absolute values of C3 and/or C4 falling below the lower limit of the normal range, but not when patients were categorized based on the median value of complement levels.
+[p6.s11] Apart from the worse renal survival
+[p6.s12] Table 3. Clinical characteristics and ANCA specificity of granulomatosis with polyangiitis and microscopic polyangiitis patients, according to the low normal or high normal plasma C3 levels (relative values) performed before treatment, based on the median value of C3 levels observed in the whole cohort (M/F: male/female; IQR: interquartile ranges).
+[p6.s13] Table 3 row — Sex-ratio (M/F) | Low normal C3 levels (n = 38): 1.24 | High normal C3 levels (n = 38): 0.81 | p value: 1
+[p6.s14] Table 3 row — Age at diagnosis (years), median (IQR) | Low normal C3 levels (n = 38): 66.5 (54.25–74.75) | High normal C3 levels (n = 38): 65 (51–70.5) | p value: 0.48
+[p6.s15] Table 3 row — BVAS, median (IQR) | Low normal C3 levels (n = 38): 17 (13.25–21) | High normal C3 levels (n = 38): 18.5 (14–23) | p value: 0.28
+[p6.s16] Table 3 row — Constitutional symptoms, n (%) | Low normal C3 levels (n = 38): 25 (65.8%) | High normal C3 levels (n = 38): 31 (81.6%) | p value: 0.12
+[p6.s17] Table 3 row — Pulmonary involvement, n (%) | Low normal C3 levels (n = 38): 23 (60.5%) | High normal C3 levels (n = 38): 30 (78.9%) | p value: 0.09
+[p6.s18] Table 3 row — Renal involvement, n (%) | Low normal C3 levels (n = 38): 26 (68.4%) | High normal C3 levels (n = 38): 24 (63.2%) | p value: 0.63
+[p6.s19] Table 3 row — Rheumatologic involvement, n (%) | Low normal C3 levels (n = 38): 19 (50%) | High normal C3 levels (n = 38): 24 (63.2%) | p value: 0.25
+[p6.s20] Table 3 row — Ear-nose-throat involvement, n (%) | Low normal C3 levels (n = 38): 15 (39.5%) | High normal C3 levels (n = 38): 23 (60.5%) | p value: 0.07
+[p6.s21] Table 3 row — Skin involvement, n (%) | Low normal C3 levels (n = 38): 12 (31.6%) | High normal C3 levels (n = 38): 14 (36.8%) | p value: 0.63
+[p6.s22] Table 3 row — Neurologic involvement, n (%) | Low normal C3 levels (n = 38): 10 (26.3%) | High normal C3 levels (n = 38): 12 (31.6%) | p value: 0.62
+[p6.s23] Table 3 row — Granulomatosis with polyangiitis, n (%) | Low normal C3 levels (n = 38): 19 (50%) | High normal C3 levels (n = 38): 26 (68.4%) | p value: 0.11
+[p6.s24] Table 3 row — PR3-ANCA, n (%) | Low normal C3 levels (n = 38): 19 (50%) | High normal C3 levels (n = 38): 26 (68.4%) | p value: 0.11
+[p6.s25] Table 3 row — Limited disease, n (%) | Low normal C3 levels (n = 38): 12 (31.6%) | High normal C3 levels (n = 38): 8 (21.1%) | p value: 0.30
+[p6.s26] Table 3 row — No usual induction treatment, n (%) | Low normal C3 levels (n = 38): 12 (31.6%) | High normal C3 levels (n = 38): 4 (10.5%) | p value: 0.03
+[p6.s27] Table 3 row — Plasma exchange, n (%) | Low normal C3 levels (n = 38): 8 (21.1%) | High normal C3 levels (n = 38): 10 (26.3%) | p value: 0.59
+[p6.s28] Table 3 row — End-stage renal disease, n (%) | Low normal C3 levels (n = 38): 10 (26.3%) | High normal C3 levels (n = 38): 4 (10.1%) | p value: 0.08
+[p6.s29] Table 3 row — Death, n (%) | Low normal C3 levels (n = 38): 8 (21.1%) | High normal C3 levels (n = 38): 4 (10.1%) | p value: 0.21
+[p6.s30] Table 3 row — Relapse, n (%) | Low normal C3 levels (n = 38): 14 (36.8%) | High normal C3 levels (n = 38): 13 (34.2%) | p value: 0.82
+[p6.s31] Table 3 row — Follow-up (months), median (IQR) | Low normal C3 levels (n = 38): 39 (9.5–74) | High normal C3 levels (n = 38): 38 (16.25–75.25) | p value: 0.98
+[p7.s1] Fig 2. Kaplan-Meier estimate of overall (A’), renal (B’) and relapse-free (C’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C3 levels (relative values) performed before treatment, based on the median value of C3 levels observed in the whole cohort (p = 0.23, 0.07 and 0.60, respectively).
+[p7.s3] in patients with low plasma C3 and/or C4 levels, no other clinical or biological differences were found that could explain the worse overall survival.
+[p7.s4] Although the low normal C4 level group exhibited a higher BVAS score than that of the high normal C4 level group, no significant clinical or survival differences were found between the two groups.
+[p7.s5] Worse renal survival may be related to higher rates of thrombotic microangiopathy, immune complex deposits and/or chronic lesions in renal biopsies in AAV patients with hypocomplementemia [10,23].
+[p7.s6] Our limited number of patients with hypocomplementemia and of those who underwent renal biopsy in this setting does not allow us to assess these hypotheses, but that of thrombotic microangiopathy appears unlikely because it is typically easy to recognize.
+[p7.s7] Because of the retrospective design of this study, less than half of our patients had C3 and C4 level determination at diagnosis, which could have resulted in a selection bias. Indeed, as
+[p7.s8] Table 4. Clinical characteristics and ANCA specificity of granulomatosis with polyangiitis and microscopic polyangiitis patients, according to the low normal or high normal plasma C4 levels (relative values) performed before treatment, based on the median value of C4 levels observed in the whole cohort (M/F: male/female; IQR: interquartile ranges).
+[p7.s9] Table 4 row — Sex-ratio (M/F) | Low normal C4 levels (n = 38): 1.1 | High normal C4 levels (n = 38): 0.9 | p value: 0.65
+[p7.s10] Table 4 row — Age at diagnosis (years), median (IQR) | Low normal C4 levels (n = 38): 67.5 (56.25–77) | High normal C4 levels (n = 38): 62 (50.75–69.75) | p value: 0.07
+[p7.s11] Table 4 row — BVAS, median (IQR) | Low normal C4 levels (n = 38): 21 (14–24) | High normal C4 levels (n = 38): 16.5 (12.25–21) | p value: 0.04
+[p7.s12] Table 4 row — Constitutional symptoms, n (%) | Low normal C4 levels (n = 38): 31 (81.6%) | High normal C4 levels (n = 38): 25 (65.8%) | p value: 0.12
+[p7.s13] Table 4 row — Pulmonary involvement, n (%) | Low normal C4 levels (n = 38): 29 (76.3%) | High normal C4 levels (n = 38): 24 (63.2%) | p value: 0.22
+[p7.s14] Table 4 row — Renal involvement, n (%) | Low normal C4 levels (n = 38): 28 (73.7%) | High normal C4 levels (n = 38): 22 (57.9%) | p value: 0.15
+[p7.s15] Table 4 row — Rheumatologic involvement, n (%) | Low normal C4 levels (n = 38): 21 (55.3%) | High normal C4 levels (n = 38): 22 (57.9%) | p value: 0.82
+[p7.s16] Table 4 row — Ear-nose-throat involvement, n (%) | Low normal C4 levels (n = 38): 18 (47.4%) | High normal C4 levels (n = 38): 20 (52.6%) | p value: 0.65
+[p7.s17] Table 4 row — Skin involvement, n (%) | Low normal C4 levels (n = 38): 15 (39.5%) | High normal C4 levels (n = 38): 11 (28.9%) | p value: 0.34
+[p7.s18] Table 4 row — Neurologic involvement, n (%) | Low normal C4 levels (n = 38): 11 (28.9%) | High normal C4 levels (n = 38): 11 (28.9%) | p value: 1
+[p7.s19] Table 4 row — Granulomatosis with polyangiitis, n (%) | Low normal C4 levels (n = 38): 25 (65.8%) | High normal C4 levels (n = 38): 20 (52.6%) | p value: 0.25
+[p7.s20] Table 4 row — PR3-ANCA, n (%) | Low normal C4 levels (n = 38): 25 (65.8%) | High normal C4 levels (n = 38): 20 (52.6%) | p value: 0.25
+[p7.s21] Table 4 row — Limited disease, n (%) | Low normal C4 levels (n = 38): 9 (23.7%) | High normal C4 levels (n = 38): 11 (28.9%) | p value: 0.61
+[p7.s22] Table 4 row — No usual induction treatment, n (%) | Low normal C4 levels (n = 38): 5 (13.2%) | High normal C4 levels (n = 38): 11 (28.9%) | p value: 0.10
+[p7.s23] Table 4 row — Plasma exchange, n (%) | Low normal C4 levels (n = 38): 10 (26.3%) | High normal C4 levels (n = 38): 8 (21.1%) | p value: 0.59
+[p7.s24] Table 4 row — End-stage renal disease, n (%) | Low normal C4 levels (n = 38): 8 (21.1%) | High normal C4 levels (n = 38): 6 (15.8%) | p value: 0.56
+[p7.s25] Table 4 row — Death, n (%) | Low normal C4 levels (n = 38): 7 (18.4%) | High normal C4 levels (n = 38): 5 (13.2%) | p value: 0.53
+[p7.s26] Table 4 row — Relapse, n (%) | Low normal C4 levels (n = 38): 17 (44.7%) | High normal C4 levels (n = 38): 10 (26.3%) | p value: 0.10
+[p7.s27] Table 4 row — Follow-up (months), median (IQR) | Low normal C4 levels (n = 38): 49 (17.5–93) | High normal C4 levels (n = 38): 30 (10.75–50) | p value: 0.04
+[p8.s1] Fig 3. Kaplan-Meier estimate of overall (A’’), renal (B’’) and relapse-free (C’’) survival rates in patients with granulomatosis with polyangiitis or microscopic polyangiitis, according to the low normal or high normal plasma C4 levels (relative values) performed before treatment, based on the median value of C4 levels observed in the whole cohort (p = 0.83, 0.69 and 0.20, respectively).
+[p8.s3] shown in Table 1, the excluded population was not similar to the included patients, mainly with more frequent renal involvement, more patients requiring dialysis and a worse renal survival.
+[p8.s4] The median follow-up period was short (38 months).
+[p8.s5] Another limitation is related to the method of patient selection that excluded those with ANCA-negative AAV.
+[p8.s6] Therefore, patients with limited disease, which may be more frequently ANCA-negative, may be under-represented in this study [28].
+[p8.s7] However, as hypocomplementemia was associated with worse overall and death-censored renal survival rates in our study, the inclusion of ANCA-negative patients, assuming they exhibit the limited pattern of the diseases, would not change these two findings.
+[p8.s8] Still, this assumption should be analysed in further studies.
+[p8.s9] However, a different proportion of patients with hypocomplementemia could be found using a different typology of included patients.
+[p8.s10] Indeed, a previous Japanese study of 81 AAV patients that also included 11 EGPA and 3 renal-limited vasculitis patients found a higher proportion of 20% of patients with hypocomplementemia (using absolute values) and no association between the hypocomplementemia status and worse renal prognosis [10].
+[p8.s11] Moreover, unlike our study, hypocomplementemia was associated with a higher rate of skin lesions, diffuse alveolar haemorrhage, thrombotic microangiopathy, and immune complex deposits in renal biopsies.
+[p8.s12] Also in this Japanese study, complement level remained low under treatment in 7 out of 11 patients who exhibited hypocomplementemia at diagnosis.
+[p8.s13] Nevertheless, this study found similar results to ours in that hypocomplementemia at AAV diagnosis was not associated with worse relapse-free survival but with worse overall survival [10].
+[p8.s14] In another French retrospective study on 45 cases of AAV, no patient exhibited hypocomplementemia.
+[p8.s15] Therefore, patients were divided into two groups according to the median C3 level.
+[p8.s16] Patients in the low normal C3 level group also had lower C4 levels, lower eGFR at diagnosis, and poorer long-term and death-censored renal survival, but no difference in relapsefree survival.
+[p8.s17] Conversely, such associations were not found when patients were analysed according to serum C4 levels [20].
+[p8.s18] An Israeli study of 30 AAV patients that also included 7 EGPA patients found 20% and 3.3% of patients with low C3 and low C4 levels, respectively, which normalized under treatment [21].
+[p8.s19] A low C3 level, unlike in our study, was associated with older age, anti-MPO antibodies, a higher rate of GPA, antinuclear antibody positivity, higher C-reactive protein levels, lower haemoglobin levels, lower estimated glomerular filtration rate (eGFR) at presentation, and lower eGFR at last visit.
+[p8.s20] A low C3 level was also associated with decreased renal function at the last study visit (defined as eGFR <60 ml/min/1.73 m2) and patient survival, similar to our results [21].
+[p8.s21] In an Italian study of 46 AAV patients with renal involvement, a low C3 level was found in 14/40 (35%) patients, and a low C4 level was found in 1 patient (2%) [22].
+[p8.s22] If patients with a low C3 level were older, unlike our study, they similarly exhibited a worse death-censored renal survival.
+[p9.s1] A study by Villacorta et al. on 111 AAV Spanish patients (including 58 with renal limited vasculitis) found a low proportion of 8.1% of patients with a low C3 level at diagnosis, which is close to that of our study.
+[p9.s2] Patients were divided into three tertiles according to C3 concentration [23].
+[p9.s3] The group with the lowest C3 levels was associated with a higher need for dialysis and the lowest response rate to treatment as well as the highest presence of chronic lesions at the initial biopsy.
+[p9.s4] The lowest C3 level appeared to be an independent risk factor for ESRD and death.
+[p9.s5] Conversely, no difference was found in renal and overall survival rates between patients with respect to C4 level [23].
+[p9.s6] Finally, a recent Croatian study by Crnogorac et al. also found in 77 consecutive patients with pauci-immune crescentic glomerulonephritis (including 13 with renal limited vasculitis) a low percentage (12%) of patients with a low C3 level at diagnosis, which was associated with lower overall and renal survival rates (hazard ratio: 4.315 [1.350–3.799] and 3.679 [1.144– 11.827] on multivariate analysis, respectively), similar to our study [24].
+[p9.s7] In all of these studies, including ours, the C4 level does not appear to influence overall or organ outcomes, contrary to what was found with the C3 level.
+[p9.s8] However, very few AAV patients exhibit a low C4 level at diagnosis.
+[p9.s9] In addition to the alternative pathway, these findings would support the involvement of another complement pathway in the pathogeny of some AAV cases, possibly including a pathological activation of the classical pathway.
+[p9.s10] Indeed, the urinary level of C1q has been found to be significantly higher in some patients with active AAV compared to controls [14].
+[p9.s11] To conclude, hypocomplementemia related to low C3 and C4 levels at diagnosis appears to be associated with worse overall and death-censored renal survival rates in ANCA-positive GPA and MPA patients, but it is not associated with the intensity of disease activity as it is currently assessed.
+[p9.s12] This particular phenotype may confer a poorer effectiveness to usual immunosuppressive approaches.
+[p9.s13] Corresponding patients may greatly benefit from complementtargeting therapy, as in other complement-mediated diseases such as thrombotic microangiopathies that also frequently exhibit renal involvement.
+[p9.s14] These results therefore argue for larger and prospective studies.
+
+## acknowledgments
+[p9.s15] Author Contributions
+[p9.s16] Conceptualization: Samuel Deshayes, Achille Aouba, Nicolas Martin Silva.
+[p9.s17] Data curation: Samuel Deshayes, Kathy Khoy, Delphine Mariotte, Nicolas Martin Silva.
+[p9.s18] Formal analysis: Samuel Deshayes, Achille Aouba, Nicolas Martin Silva.
+[p9.s19] Investigation: Kathy Khoy.
+[p9.s20] Methodology: Samuel Deshayes, Achille Aouba, Kathy Khoy, Delphine Mariotte, Nicolas
+[p9.s21] Martin Silva.
+[p9.s22] Supervision: Achille Aouba, Thierry Lobbedez, Nicolas Martin Silva.
+[p9.s23] Validation: Achille Aouba, Thierry Lobbedez, Nicolas Martin Silva.
+[p9.s24] Writing – original draft: Samuel Deshayes, Nicolas Martin Silva.
+[p9.s25] Writing – review & editing: Samuel Deshayes, Achille Aouba, Kathy Khoy, Delphine Mariotte, Thierry Lobbedez, Nicolas Martin Silva.

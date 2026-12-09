@@ -1,0 +1,8 @@
+{"pid": "02_Clinical_ANCA_Renal_Survival", "items": [
+{"id": 1, "judgment": "correct", "why": "Table 2 row p5.s7 independently shows renal involvement in 4/4 (100%) of the hypocomplementemia group."},
+{"id": 2, "judgment": "correct", "why": "Table 2 rows p5.s17 and p5.s16 give ESRD 3/4 vs 11/72 (p=0.019) and plasma exchange 3/4 vs 15/72 (p=0.04), matching the claim."},
+{"id": 3, "judgment": "correct", "why": "Results p6.s4/p6.s7 and the Fig 2 and Fig 3 captions report non-significant p-values for all three outcomes under both median C3 and median C4 splits."},
+{"id": 4, "judgment": "correct", "why": "Abstract says 43 GPA/33 MPA, but Table 2 GPA row gives 3+42=45 (and results p4.s11 says 45 GPA, 31 MPA), a real internal inconsistency."},
+{"id": 5, "judgment": "correct", "why": "Results p4.s11 states 45 GPA and 31 MPA and Table 2 sums to 45 GPA, contradicting the abstract's 43/33 split; the 4/76 count and definition are confirmed."},
+{"id": 6, "judgment": "correct", "why": "Fig 1 shows significant overall/renal survival differences with absolute-value grouping (p=0.0011, <0.001), while Fig 2/3 captions show none with median grouping; the tool's reason wrongly says no median analysis is shown, but the cited evidence does support the verdict."}
+]}

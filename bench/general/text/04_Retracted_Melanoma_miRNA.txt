@@ -1,0 +1,236 @@
+
+## front matter
+[p1.s1] RESEARCH ARTICLE Expression of microRNAs and their target genes in melanomas originating from gynecologic sites
+[p1.s2] Mallory J. DiVincenzo1,2☯, Colin D. Angell1☯, Lorena P. Suarez-Kelly3, Casey Ren1, Zoe BarricklowID1, Maribelle MoufawadID1, Paolo Fadda1, Lianbo Yu1, Floor J. BackesID4, Kari Ring5, Anne Mills6, Craig Slingluff7, Catherine Chung1, Alejandro A. Gru6, William E. Carson, IIIID1,3* 1 The Arthur G. James Cancer Hospital and Solove Research Institute, The Ohio State University, Columbus, OH, United States of America, 2 Department of Veterinary Biosciences, The Ohio State University, Columbus, OH, United States of America, 3 Division of Surgical Oncology, The Ohio State University, Columbus, OH, United States of America, 4 Division of Gynecologic Oncology, The Ohio State University, Columbus, OH, United States of America, 5 Division of Gynecologic Oncology, University of Virginia, Charlottesville, VA, United States of America, 6 Department of Pathology, University of Virginia, Charlottesville, VA, United States of America, 7 Department of Surgery, University of Virginia, Charlottesville, VA, United States of America
+[p1.s5] ☯These authors contributed equally to this work. * william.carson@osumc.edu
+
+## abstract
+[p1.s8] Abstract
+[p1.s9] Melanomas from gynecologic sites (MOGS) are rare and have poor survival.
+[p1.s10] MicroRNAs (miRs) regulate gene expression and are dysregulated in cancer.
+[p1.s11] We hypothesized that MOGS would display unique miR and mRNA expression profiles.
+[p1.s12] The miR and mRNA expression profile in RNA from formalin fixed, paraffin embedded vaginal melanomas (relative to vaginal mucosa) and vulvar melanomas (relative to cutaneous melanoma) were measured with the Nanostring Human miRNA assay and Tumor Signaling mRNA assay.
+[p1.s13] Differential patterns of expression were identified for 21 miRs in vaginal and 47 miRs in vulvar melanoma (fold change >2, p<0.01).
+[p1.s14] In vaginal melanoma, miR-145-5p (tumor suppressor targeting TLR4, NRAS) was downregulated and miR-106a-5p, miR-17-5p, miR-20b-5p (members of miR-17-92 cluster) were upregulated.
+[p1.s15] In vulvar melanoma, known tumor suppressors miR- 200b-3p and miR-200a-3p were downregulated, and miR-20a-5p and miR-19b-3p, from the miR-17-92 cluster, were upregulated.
+[p1.s16] Pathway analysis showed an enrichment of “proteoglycans in cancer”.
+[p1.s17] Among differentially expressed mRNAs, topoisomerase IIα (TOP2A) was upregulated in both MOGS.
+[p1.s18] Gene targets of dysregulated miRs were identified using publicly available databases and Pearson correlations.
+[p1.s19] In vaginal melanoma, suppressor of cytokine signaling 3 (SOCS3) was downregulated, was a validated target of miR-19b-3p and miR-20a- 5p and trended toward a significant inverse Pearson correlation with miR-19b-3p (p = 0.093).
+[p1.s20] In vulvar melanoma, cyclin dependent kinase inhibitor 1A (CDKN1A) was downregulated, was the validated target of 22 upregulated miRs, and had a significant inverse Pearson correlation with miR-503-5p, miR-130a-3p, and miR-20a-5p (0.005 < p < 0.026).
+[p1.s21] These findings support microRNAs as mediators of gene expression in MOGS.
+
+## introduction
+[p2.s1] Introduction
+[p2.s2] Institute of Immuno-oncology (PIIO) at The Ohio State University.
+[p2.s3] This research was also supported by Award Number UM1CA186712 from the National Cancer Institute and The John B. and Jane T. McCoy Chair in Cancer Research Endowment.
+[p2.s4] The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s5] Melanoma is the fifth most common cancer in men and sixth most common cancer in women, accounting for 7 and 4% of all cancer diagnoses in each sex, respectively [1].
+[p2.s6] While melanoma most usually occurs in cutaneous sites, 6.8% of melanoma cases occur in non-cutaneous locations [2].
+[p2.s7] Mucosal surfaces are among the most commonly affected sites and account for up to 3.7% of all melanoma cases [3, 4].
+[p2.s8] Women are at an almost two times greater risk of developing mucosal melanoma compared to men [5].
+[p2.s9] This gender discordance is influenced by the reported frequency of vulvar and vaginal melanoma, accounting for over 50% of mucosal melanomas in women [2].
+[p2.s11] Melanomas originating from gynecologic sites (MOGS) are a unique subset of melanoma tumors arising from regions of mucosa lining the female reproductive tract including the vagina and cervix, as well as the vulva.
+[p2.s12] MOGS are rare, comprising only 1 to 3% of all melanoma cases diagnosed in women [6, 7].
+[p2.s13] MOGS are reported to occur most frequently in the vulva and vagina, representing about 75% and 20% of mucosal melanoma cases, respectively [2].
+[p2.s14] Presentation of MOGS at the cervix is rare in comparison, encompassing only 3–9% of MOGS cases [8].
+[p2.s15] MOGS are associated with a poor clinical outcome and low survival rates, which may be due to a lack of accepted screening methods for early detection [8, 9].
+[p2.s16] Patients with MOGS frequently present at an advanced disease stage due to their internal location.
+[p2.s17] Pelvic and/or inguinal nodal involvement is an important prognostic factor and is reported in 25 to 50% of cases [10–12].
+[p2.s18] Surgical excision can be challenging given the proximity of affected tissues to anatomic structures of importance, such as the rectum and bladder [6, 8, 13].
+[p2.s19] Although novel, minimally invasive approaches are being utilized for gynecologic malignancies, such as neuropelveology, [14, 15] MOGS frequently require vulvectomy, radical vaginectomy, inguinofemoral and/or pelvic lymphadenectomy and even total pelvic exenteration.
+[p2.s20] However, the primary location of these tumors and aggressive nature of MOGS often require non-surgical management with systemic and/or local therapies.
+[p2.s21] Unfortunately, there is a paucity of active agents, and novel targeted therapy is urgently needed to improve outcomes for this very rare and difficult to treat disease.
+[p2.s22] Novel therapies must also minimize the psychological impact of treatment and preserve quality of life, which can be severely impaired during the treatment of gynecologic malignancies [16–18].
+[p2.s23] Previous reports have determined that MOGS have a lower frequency of oncogenic mutations in BRAF and NRAS than is observed in cutaneous melanoma not associated with chronic UV-damage [10].
+[p2.s24] Sequencing of frequently mutated oncogenes associated with melanoma demonstrates that these variants are infrequently observed in MOGS.
+[p2.s25] In MOGS, BRAF and NRAS mutations occur at an incidence of 2.6% and 5.3%, respectively, compared to 59–65% and 20% in cutaneous melanoma [7, 10, 19]. c-KIT mutations are observed with slightly higher frequency in mucosal melanomas with an estimated incidence of 22.2 to 25%.
+[p2.s26] The use of KIT inhibitors such as imatinib has resulted in only a 16% response rate among these patients [7, 10].
+[p2.s27] Thus, there is a need for characterization of MOGS beyond mutational status of known oncogenes found in cutaneous melanoma to determine the unique molecular features that may contribute to MOGS progression.
+[p2.s28] The rarity of MOGS has hindered development of a consensus regarding the standard management of these tumors [6].
+[p2.s29] Some phase III trials using ipilimumab or BRAFV600E targeting agents have excluded patients with primary mucosal or vulvovaginal melanomas [10].
+[p2.s30] One study that compared survival of patients with mucosal melanoma receiving immunotherapy to cutaneous melanoma receiving immunotherapy found that patients with vulvovaginal melanoma had a median overall survival of 8.6 months, while the median overall survival in patients with cutaneous melanoma was 14.5 months [20].
+[p2.s31] Additionally, some trials that did not specifically exclude these patients did not collect details pertaining to the primary tumor site [10].
+[p3.s2] Therefore, the potential response of MOGS to current cutaneous melanoma therapies, as well as the correlation of gene expression with response to therapy, has not been thoroughly assessed [21].
+[p3.s3] microRNAs (miRs) are non-coding RNA sequences 20 to 23 nucleotides in length that function to regulate expression of gene targets by binding with mRNA transcripts, resulting in mRNA degradation and/or translational inhibition [22]. miR expression profiling by our group and others has demonstrated that specific miRs are overexpressed in cutaneous melanocytic lesions and metastatic melanoma and can contribute to disease progression. miR profiling could be of prognostic and diagnostic value, including distinguishing MOGS from other gynecologic lesions [23–26].
+[p3.s4] Additionally, therapeutic approaches to modulate miRs in cancer are currently being developed [27, 28].
+[p3.s5] However, a review of the literature reveals no reports evaluating miR expression specifically in MOGS [23, 24, 29–35].
+[p3.s6] Therefore, the role of miRs in the development and progression of MOGS is unknown.
+[p3.s7] We aimed to determine the miR expression profile of MOGS and its potential effects on tumor signal transduction and gene expression.
+[p3.s8] In the present study, miR and mRNA expression profiles were analyzed in melanomas originating from the vagina relative to patient matched, normal adjacent vaginal mucosal tissue using the Nanostring platform [36].
+[p3.s9] Relative miR and mRNA expression patterns in vulvar melanoma tissue were determined relative to primary cutaneous, nongynecologic melanoma as a means of evaluating the importance of the comparator tissue.
+[p3.s10] The correlation between miR expression and mRNA expression of predicted and known target genes and the potential functional impact of their interaction in MOGS were then examined.
+
+## methods
+[p3.s11] Methods
+[p3.s12] Sample selection and tissue collection
+[p3.s13] 6 samples of vaginal melanoma with paired vaginal mucosa and 22 samples of vulvar melanoma tissue with 9 samples of primary cutaneous melanoma were included in the analysis.
+[p3.s14] De-identified samples of formalin fixed, paraffin embedded (FFPE) vaginal melanoma and adjacent normal vaginal mucosal tissue, as well as vulvar melanoma tissue were selected from the tissue archive at the University of Virginia for use under an approved IRB protocol no. 2007C0054.
+[p3.s15] FFPE samples of vulvar melanoma and primary cutaneous melanoma were also obtained from the pathology core facility tissue archive at the Ohio State University under IRB protocol no. 2007C0015.
+[p3.s16] Melanoma tissue storage was registered with ClinicalTrials.gov (ClinicalTrials.gov Identifier: NCT04567706).
+[p3.s17] Eligible patients were those that had histologically confirmed vaginal or vulvar melanoma treated with surgery prior to receiving systemic therapy.
+[p3.s18] Given that the goal of the study was to understand overall MOGS biology, no other criteria were applied.
+[p3.s19] For vaginal melanoma samples, 2 mm diameter cylindrical punch samples of the FFPE tumor tissue and adjacent vaginal mucosa were isolated from the paraffin blocks using sterile technique.
+[p3.s20] Regions of interest selected for tissue collection were identified based on review of hematoxylin and eosin-stained tissue sections by a dermatopathologist (CC).
+[p3.s21] For vulvar melanoma and primary cutaneous melanoma samples, four, 20 μm thick scrolls were collected from the tissue block for each sample.
+[p3.s22] Biopsy samples were identified for inclusion based on review of hematoxylin and eosinstained sections by a dermatopathologist (CC).
+[p3.s23] RNA isolation
+[p3.s24] Two methods of RNA isolation were employed to optimize use of available and appropriate control tissues for comparison of miR expression in each tumor site. For vaginal melanoma and adjacent mucosal tissues, RNA was isolated from punch samples of formalin fixed, paraffin embedded (FFPE) melanoma or normal adjacent vaginal mucosal tissue using a modified Qiagen miRNeasy FFPE kit protocol (Qiagen, Hilden, Germany).
+[p4.s2] Briefly, paraffin was washed from samples of FFPE tissue with xylene and 100% ethanol prior to Proteinase K digestion overnight at 50˚C with constant agitation.
+[p4.s3] Samples were then incubated at 80˚C, then centrifuged at maximum speed.
+[p4.s4] DNA digestion was then performed on the supernatant.
+[p4.s5] The resulting solution was then added to an RNeasy MinElute spin column, washed and dried by centrifugation prior to RNA elution in nuclease-free water.
+[p4.s6] Isolated RNA was stored at -80˚C and assessed for concentration and purity by Nanodrop and Qubit analysis.
+[p4.s7] For vulvar melanoma and primary cutaneous melanoma samples, RNA was isolated from FFPE tissue scrolls using the Invitrogen RecoverAll Total Nucleic Acid Isolation Kit according to manufacturer’s instructions (Invitrogen, Carlsbad, CA).
+[p4.s8] Briefly, four 20 μm-thick tissue scrolls were washed with xylene and 100% ethanol prior to protease and DNAse digestion and sample elution.
+[p4.s9] The isolated RNA was then further concentrated using the Norgen RNA Clean up and Concentration kit according to manufacturer’s instructions (Norgen, Thorold, ON, Canada).
+[p4.s10] All RNA was stored at -80˚C and assessed for concentration and purity by Nanodrop and Qubit analysis.
+[p4.s11] NanoString microRNA expression assay
+[p4.s12] Isolated and purified RNA (100 ng) was loaded onto a NanoString nCounter (NanoString Technologies, Seattle, WA) cartridge and quantification of miR expression was carried out as previously described [37].
+[p4.s13] The fluorescence of each hybridized miR-probe complex was analyzed by an nCounter Digital analyzer (NanoString Technologies, Seattle, WA) via high-density scan with 600 fields of view.
+[p4.s14] The investigation included 5 positive, 5 negative, and 5 housekeeping genes provided by the manufacturer.
+[p4.s15] Nanostring microRNA assay analysis
+[p4.s16] All vaginal melanoma and vaginal mucosa samples were included on a single cartridge.
+[p4.s17] For vulvar melanoma, both vulvar melanoma and cutaneous melanoma samples were included on each cartridge and distributed across three cartridges.
+[p4.s18] Negative control miR targets included in the panel were used to assess background hybridization and filter out target miRs with low expression. miRs with mean expression levels lower than the highest detected negative control sample were removed from the analysis.
+[p4.s19] The upper quartile normalization method was then used to normalize across biological samples.
+[p4.s20] Differential expression of miRs between vaginal melanoma and normal vaginal mucosa or vulvar melanoma and primary cutaneous melanoma was detected using linear models and a moderated t-test while considering variation from cartridge effect [38].
+[p4.s21] Significance was adjusted using a Bonferroni procedure to control the mean number of false positives [39].
+[p4.s22] Statistical software SAS 9.4 and R 3.6 was used for analysis, with an α of 0.01 and fold change of at least 2 used to identify differentially expressed miRs.
+[p4.s23] Pathway enrichment analysis for differentially expressed miRs
+[p4.s24] Pathway enrichment analysis was performed to assess the impact of miRs on canonical signaling pathways [40].
+[p4.s25] The gene targets of miRs with a significantly decreased expression were identified using the DIANATools miRPath database V.3 (DIANA-mirPath, RRID: SCR_017354) (http://snf-515788.vm.okeanos.grnet.gr/).
+[p4.s26] These genes were then used to identify which Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways may be impacted by downregulated miRs [40, 41].
+[p4.s27] Pathways significantly enriched by miRs with decreased expression in vaginal or vulvar tumors were identified based on experimentally validated interactions listed in TarBase, using Fisher’s Exact Test (hypergeometric distribution, p-value threshold = 0.05).
+[p5.s2] The Benjamini-Hochberg procedure was used to control error rate (false discovery rate) due to multiple comparisons.
+[p5.s3] This procedure for KEGG pathway enrichment was repeated for upregulated miRs in vaginal and vulvar melanoma [42].
+[p5.s4] Nanostring mRNA expression assay
+[p5.s5] Expression of 780 mRNA transcripts and 20 housekeeping genes was then assessed in samples of RNA isolated from vaginal melanomas and normal vaginal mucosa, or vulvar melanoma and primary cutaneous melanoma using the Nanostring nCounter Tumor Signaling 360 assay (Nanostring Technologies, Seattle, WA).
+[p5.s6] RNA concentration and purity was confirmed using both Nanodrop spectrophotometry and Qubit High Sensitive RNA Assay (Thermo Fisher Scientific).
+[p5.s7] Normalized quantitation of RNA for loading into the nCounter1 system was determined using the percentage of RNA fragments that are larger than 200 nucleotides in size (DV200), using a 2200 Tapestation (Agilent) with an RNA Screentape kit.
+[p5.s9] Quantification of mRNA expression was performed according to the manufacturer’s instructions.
+[p5.s10] Two standard control RNA samples supplied by the manufacturer were included in the assay to permit normalization of mRNA expression in samples across multiple cartridges.
+[p5.s11] Six positive and eight negative control targets were included on each cartridge to assess background hybridization and remove target mRNAs with low expression.
+[p5.s12] The 780 mRNA targets included in this assay are as defined by the manufacturer.
+[p5.s13] All mRNAs that demonstrated mean expression below that of the highest detected negative control samples were removed from the analysis.
+[p5.s14] The upper quartile normalization method was used to normalize across biological samples.
+[p5.s15] Differentially expressed mRNAs were identified as those demonstrating a minimum of 2-fold change in expression with an adjusted p-value of 0.01, determined using a t-test followed by a Bonferroni correction for multiple comparisons.
+[p5.s16] Pathway enrichment analysis and functional annotation for differentially
+[p5.s17] expressed mRNA transcripts in gynecologic melanoma tissue
+[p5.s18] Ingenuity Pathway Analysis, RRID:SCR_008653 (IPA, Qiagen) was employed for identification of the canonical signaling pathways that were significantly enriched by differentially expressed mRNA transcripts in vaginal and vulvar melanoma tissue.
+[p5.s19] This platform was also used to identify the functional annotations for each differentially expressed gene.
+[p5.s20] Both pathway enrichment and functional annotation enrichment were performed using the Core Analysis function in IPA (p-value cutoff = 0.05).
+[p5.s21] The reference gene set used for both canonical pathway enrichment and functional annotation was comprised of all genes assessed for mRNA expression in the Nanostring nCounter Tumor Signaling 360 panel to minimize enrichment of false positive annotations and pathways.
+[p5.s22] Identification of differentially expressed mRNAs with predicted regulation
+[p5.s23] by multiple differentially expressed microRNAs
+[p5.s24] Differentially expressed miRs were determined based on mean normalized expression across all vaginal or vulvar melanoma samples relative to normal vaginal mucosa or primary cutaneous melanoma samples.
+[p5.s25] Experimentally validated mRNA targets for these differentially expressed miRs were identified using the miRNet database (https://www.mirnet.ca/) and this list was further restricted to include only those mRNAs that were: 1) confirmed via the present
+[p6.s1] Nanostring analysis; 2) inversely correlated in the analysis; and 3) were the target of at least two differentially expressed miRs [43].
+[p6.s2] A miR-gene target interaction network was then generated in miRNet for each set of downregulated miRs and their corresponding upregulated target genes in vaginal and vulvar melanoma.
+[p6.s3] This procedure was repeated to generate separate miRgene target interaction networks for significantly upregulated miRs and downregulated target genes [42].
+[p6.s4] Pairwise correlation analysis of microRNA and mRNA expression within
+[p6.s5] melanomas originating from gynecologic sites
+[p6.s6] An alternative bioinformatics approach was also employed in order to explore potential one-toone miR-mRNA interactions within and across individual tumor samples.
+[p6.s7] Pearson correlation analysis was performed between each differentially expressed miR and each differentially expressed mRNA transcript in vaginal or vulvar melanoma.
+[p6.s8] Expression of each possible miRmRNA pair was assessed within all individual tissue samples for evidence of a significant inverse correlation in expression within the group that would support a direct inhibitory effect of the miR on expression of the target gene mRNA transcript.
+[p6.s9] A Pearson correlation coefficient (“r”, ranging from -1 to 1) was determined for each pair, with those less than 0 considered consistent with an inverse correlation in expression.
+[p6.s10] From this list of miR-mRNA pairs with a significant inverse correlation, the microRNA target filter function in the Ingenuity Pathway Analysis, RRID:SCR_008653 (IPA) software (Qiagen) was used to select for predicted (based on TargetScan database) or experimentally validated (based on miRTarBase database) target genes for each differentially expressed miR.
+[p6.s11] The strength of the correlation for each miR-mRNA pair was determined by the Pearson correlation coefficient, as described above.
+[p6.s12] Significance of each Pearson correlation was determined using a t-test for linear regression, based on an α of 0.05 [44].
+
+## results
+[p6.s13] Results
+[p6.s14] microRNA expression in melanomas originating from gynecologic sites
+[p6.s15] Differential expression of miRs between vaginal melanoma and normal vaginal mucosa or vulvar melanoma and primary cutaneous melanoma was detected using the NanoString nCounter (NanoString Technologies, Seattle, WA).
+[p6.s16] In vaginal melanoma tissue, 5 miRs had significantly decreased expression: these were miR-145-5p, miR-99a-5p, miR-1972, miR-451a, and let-7c-5p, listed in order of decreasing fold change in expression relative to normal vaginal mucosa.
+[p6.s17] Additionally, 14 miRs had significantly increased expression including miR-106a-5p+miR-17-5p, miR-19b-3p, miR-20a-5p+miR-20b-5p, miR-106b-5p, miR-1246, miR-15b-5p, miR-15a-5p, miR-93-5p, miR-514a-3p, miR-191a-5p, miR-494-3p, miR-378e, miR-25-3p, and miR-579-3p, listed in order of decreasing fold change in expression relative to normal vaginal mucosa (fold change > 2, p < 0.01 for all, Fig 1A, Table 1).
+[p6.s18] In vulvar melanoma, 3 miRs had significantly decreased expression, namely miR-200b-3p, miR-494-3p, and miR-200a-3p, and 44 miRs had increased expression. miR-20a-5p+miR-20b-5p, miR-146a-5p, miR-19b-3p, miR-106a-5p+miR- 17-5p, miR-93-5p, miR-21-5p, miR-16-5p, miR-130a-3p, miR-19a-3p, and miR-450a-5p were the top ten differentially expressed miRs with increased expression, listed in order of decreasing fold change relative to primary cutaneous melanoma (fold change > 2, p < 0.01 for all, Fig 2A).
+[p6.s19] A complete list of differentially expressed miRs in vulvar melanoma is available in Table 2.
+
+## discussion
+[p20.s1] Discussion
+[p20.s2] The rarity of MOGS has resulted in poor molecular characterization, particularly relative to cutaneous melanoma.
+[p20.s3] In the current study, microRNA and mRNA expression were characterized in vaginal and vulvar melanoma using high throughput assays for assessment of hundreds of miR and mRNA targets per sample.
+[p20.s4] The potential impact of miR and mRNA expression in MOGS was examined using two unique approaches.
+[p20.s5] These included identification of genes with potential regulation by multiple predicted miRs and also an assessment of 1-to-1 Pearson correlations between individual miRs and target genes across individual samples.
+[p20.s6] Together, these two approaches permitted the identification of the miR-mRNA pairs that have the greatest potential to interact in a functional manner in the setting of MOGS.
+[p20.s7] Among the 5 downregulated miRs in vaginal melanoma, miR-145-5p has been shown to function as a tumor suppressor miR in cutaneous melanoma via inhibition of TLR4 and NRAS expression and subsequent regulation of the downstream NF-κB and MAPK signaling pathways that contribute to tumor proliferation, migration, and invasion [45, 46].
+[p21.s2] There were 14 significantly upregulated miRs in vaginal melanoma and miR-106a-5p, miR-17-5p, and miR- 20b-5p displayed the greatest fold change.
+[p21.s3] Elevated expression of miR-17-5p and miR-106a-5p has previously been detected in the plasma of stage III-IV melanoma patients by our group [47]. miR-17-5p, a member of the miR-17-92 microRNA cluster, has been described as an oncomiR in melanoma based on its ability to enhance cell proliferation in patient-derived primary melanoma cultures [48].
+[p21.s4] In a similar fashion, miR-106a-5p and miR-20b-5p are both members of the miR-106a-363 cluster, which has been associated with cell cycle progression in melanoma [49]. miR-579-3p displayed a smaller increase in vaginal melanoma (log2(fold change) = 2.7368).
+[p21.s5] Low expression of miR-579-3p has been previously reported to be a negative prognostic marker in cutaneous melanoma, where decreased expression has been hypothesized to promote resistance to BRAF and MEK inhibitors [50].
+[p21.s6] Here we report the opposite finding (increased expression in vaginal melanoma), which may reflect the intrinsic differences between cutaneous melanoma and MOGS.
+[p21.s7] Of the 3 miRs with significantly decreased expression in vulvar melanoma, two are of interest, namely miR-200b-3p and miR-200a-3p. miR-200b and miR-200a have been shown to function as tumor suppressor miRs in melanoma [51, 52].
+[p21.s8] Thus, it is not surprising to learn that their expression is directly inhibited in melanoma cell lines by an overexpressed long noncoding RNA lncRNA-HEIH that binds to their promoter [52].
+[p21.s9] This inhibition of miR-200b and miR-200a has been shown to result in increased proliferation, migration, and invasion of melanoma cells.
+[p21.s10] Among the 44 miRs with increased expression in vulvar melanoma, miR-20a- 5p+20b-5p and miR-19b-3p had the greatest increase in expression. miR-20a-5p and miR- 19b-3p are members of the miR-17-92 cluster mentioned above, and their upregulation suggests the involvement of this miR group in pathogenesis of both vulvar and vaginal melanoma.
+[p21.s11] Indeed, an increase in expression of these two miRs contributed to the significant enrichment of the “proteoglycans in cancer” pathway, which was the most significantly enriched pathway among miRs with increased expression in both vaginal and vulvar melanoma.
+[p21.s12] Proteoglycans provide a contact link between the cell membrane and the surrounding extracellular matrix and play a central role in role in cancer cell adhesion and migration [53].
+[p21.s13] Descriptions of miR- 17-92 cluster members as contributors to melanoma tumorigenesis or progression have been limited in cutaneous melanoma, but there are reports of its role in non-cutaneous cancers [54].
+[p21.s14] In order to characterize the impact of microRNA expression patterns in gynecologic melanoma, mRNA expression was also evaluated.
+[p21.s15] Topoisomerase IIα (TOP2A) had significantly increased mRNA expression in both vaginal and vulvar melanoma relative to normal vaginal mucosa and primary cutaneous melanoma, respectively.
+[p21.s16] TOP2A is critical for accurate chromosome segregation during mitosis and is commonly altered at the genome level in a variety of human cancers [55].
+[p21.s17] Significantly increased expression of TOP2A was also previously identified in vulvovaginal melanoma by immunohistochemistry in a study of 51 cases relative to 2253 non-gynecologic melanomas [56].
+[p21.s18] Several other genes with increased expression in vulvar melanoma have not been previously described as being upregulated in this setting.
+[p21.s19] Examples are DLL3, NUF2, AURKA, and RFC3.
+[p21.s20] NUF2 and AURKA are both involved in cell division and both contributed to the enrichment of the top four functional categories in vulvar melanoma (“cell cycle”, “cellular assembly and organization”, “DNA replication, recombination, and repair”, and "cell morphology”) (Table 6).
+[p21.s21] In order to determine how differentially expressed (DE) miRs may function together, experimentally validated targets of multiple miRs were evaluated using miRNet.
+[p21.s22] Through this approach, MCM4 was identified as an upregulated (log2(fold change = 2.9789), validated target gene of two significantly downregulated miRs in vaginal melanoma (let-7c-5p and miR- 99a-5p) (Fig 5A and 5B).
+[p22.s2] The MCM4 gene (minichromosome maintenance protein 4) codes for a protein with helicase activity that, when assembled into an MCM protein complex, functions in DNA replication [57].
+[p22.s3] MCM4 expression also contributed to the significant enrichment of two of the top three functional annotations in vaginal melanoma based on gene expression: “cellular growth and proliferation”, and “DNA replication, recombination, and repair”.
+[p22.s4] Increased MCM4 expression has a significant association with reduced overall survival in both cutaneous melanoma and non-melanoma tumors arising from gynecologic sites [58, 59].
+[p22.s5] The prognostic significance of increased expression of MCM4 is worthy of further study.
+[p22.s6] FOS and SOCS3 had significantly decreased expression in vaginal melanoma tissue (fold change = -3.121 and -2.7946, p = 0.00279 and 0.00978) and are validated target genes of multiple miRs that were significantly upregulated in vaginal melanoma.
+[p22.s7] SOCS3 also had an inverse trending Pearson correlation across individual samples with miR-19b-3p (p = 0.093, r = -0.73).
+[p22.s8] SOCS3 (suppressor of cytokine signaling 3) is suspected to have an anti-oncogenic role via its ability to suppress STAT3 activation in the JAK-STAT pathway that mediates signal transduction for the interferons [60].
+[p22.s9] In vulvar melanoma, this same approach identified 5 upregulated genes (BUB1, NME1, RRM2, CCNE1, and KPNA2) that are validated targets of downregulated miRs, with each target gene regulated by two of the three downregulated miRs in vulvar tumors.
+[p22.s10] Among these genes, NME1 is a validated target of miR-200a-3p and miR-494-3p (both significantly downregulated) (Fig 7B).
+[p22.s11] NME1 functions as a driver of cell proliferation and expression of stem-like markers in melanoma cell lines when expression is high [61].
+[p22.s12] CCNE1, a stem-like marker, was also elevated in vulvar melanoma relative to primary cutaneous melanoma.
+[p22.s13] Therefore, loss of miR-200a-3p and miR-494-3p together with increased expression of their target gene NME1 may play a role in MOGS stemness [61].
+[p22.s14] Conversely, 25 downregulated genes were identified as experimentally validated targets of two or more miRs with increased expression in vulvar melanoma.
+[p22.s15] Among them, CDKN1A (cyclin dependent kinase inhibitor 1A) was significantly downregulated (log2(fold change) = -1.173) and found to be a validated target gene for 22 miRs with increased expression in vulvar melanoma.
+[p22.s16] CDKN1A also specifically demonstrated a significant inverse Pearson correlation in expression across individual samples with three miRs predicted or validated to regulate its expression: miR-503-5p, miR-20a-5p, and miR-130a-3p.
+[p22.s17] CDKN1A encodes for p21, a cyclin dependent kinase regulator for the G1/S checkpoint of the cell cycle. p21 can function as either a tumor suppressor or an oncogene depending on subcellular localization of the protein [62].
+[p22.s18] Of particular importance in melanoma is the role of p21 (CDKN1A) as a principal effector of p53-mediated cell senescence.
+[p22.s19] The current study is the first to examine the unique miR expression profile MOGS.
+[p22.s20] The use of two bioinformatics approaches for data analysis permitted the identification of the miRmRNA pairs that have the greatest potential to interact in a functional manner in the setting of MOGS.
+[p22.s21] A few limitations are noted.
+[p22.s22] The small sample sizes used in this study are a function of the rarity of these tumors.
+[p22.s23] Inter-chip variability for assessment of microRNA and mRNA expression in vulvar melanoma is also considered a limitation of the Nanostring platform but was limited through the inclusion of replicate samples on each chip.
+[p22.s24] Additionally, the tissues used for comparison to tumor tissue expression differed between groups.
+[p22.s25] In particular, vaginal melanoma was compared to adjacent healthy vaginal mucosa, while vulvar melanoma was compared to primary cutaneous, non-gynecologic melanoma as a means of comparing the importance of the comparator tissue.
+[p22.s26] While there was some overlap in the microRNAs identified when reference groups were switched, additional work is needed to identify the best control tissue to characterize these rare types of melanoma.
+[p22.s27] Additional work is also needed to determine if the miR profiles identified here correlate with survival or are predictive of therapeutic response.
+[p23.s2] Due to the use of bulk tissue RNA, spatial heterogeneity of miR and mRNA expression cannot be determined from the current study.
+[p23.s3] Lastly, the current study is limited to the expression of miRs and their target genes at the mRNA level only, and therefore confirmation of changes at the protein level will be pursued in future studies.
+[p23.s4] The current study has demonstrated unique patterns of miR and mRNA expression associated with both vaginal and vulvar melanoma.
+[p23.s5] The identification of both novel and welldescribed genes and their oncogenic pathways provides targets of potential therapeutic utility for future investigation in the treatment of MOGS. miR profiles could thus be employed in the characterization of gynecologic pigmented lesions.
+[p23.s6] They could also be used in the setting of socalled liquid biopsies where plasma levels of a miR could help to make the diagnosis of MOGS or follow the response to systemic therapy.
+[p23.s7] The identification of miR-mRNA pathways common to MOGS in multiple patients could provide a rationale for future therapeutic approaches with targeted agents.
+[p23.s8] Also, miR antagonists are available that could be delivered either systemically or intra-tumorally in an experimental setting.
+[p23.s9] However, additional work is needed to further investigate the specific miRs and miR-mRNA interactions identified here to evaluate their potential therapeutic utility in the setting of MOGS.
+
+## acknowledgments
+[p23.s10] Acknowledgments
+[p23.s11] The authors thank the patients and their families, the investigators, research nurses, study coordinators, and operations staff who contributed to this study.
+[p23.s12] We would also like to acknowledge the Biomedical Informatics, Biostatistics, and Genomics Shared Resource, Comprehensive Cancer Center, The Ohio State University, for their assistance with data analysis.
+[p23.s13] Author Contributions
+[p23.s14] Conceptualization: Mallory J. DiVincenzo, Casey Ren, Alejandro A. Gru, William E. Carson,
+[p23.s15] III.
+[p23.s16] Data curation: Mallory J. DiVincenzo, Lorena P. Suarez-Kelly, Casey Ren, Paolo Fadda, Kari
+[p23.s17] Ring, Anne Mills, Craig Slingluff, Catherine Chung.
+[p23.s18] Formal analysis: Mallory J. DiVincenzo, Colin D. Angell, Lorena P. Suarez-Kelly, Paolo
+[p23.s19] Fadda, Lianbo Yu.
+[p23.s21] Investigation: Mallory J. DiVincenzo, Colin D. Angell, Lorena P. Suarez-Kelly, Casey Ren,
+[p23.s22] Zoe Barricklow, Maribelle Moufawad, Paolo Fadda, Kari Ring, Anne Mills, Craig Slingluff, William E. Carson, III.
+[p23.s23] Methodology: Mallory J. DiVincenzo, Paolo Fadda, Lianbo Yu.
+[p23.s24] Project administration: Mallory J. DiVincenzo, William E. Carson, III.
+[p23.s25] Resources: Kari Ring, Anne Mills, Craig Slingluff, Catherine Chung, William E. Carson, III.
+[p23.s26] Supervision: William E. Carson, III.
+[p23.s27] Validation: Mallory J. DiVincenzo, Colin D. Angell, Lianbo Yu.
+[p23.s28] Visualization: Mallory J. DiVincenzo, Colin D. Angell, Lorena P. Suarez-Kelly, Lianbo Yu.
+[p23.s29] Writing – original draft: Mallory J. DiVincenzo, Colin D. Angell, Paolo Fadda, Lianbo Yu,
+[p23.s30] William E. Carson, III.
+[p24.s1] Writing – review & editing: Mallory J. DiVincenzo, Colin D. Angell, Lorena P. Suarez-Kelly,
+[p24.s2] Casey Ren, Zoe Barricklow, Maribelle Moufawad, Paolo Fadda, Lianbo Yu, Floor J. Backes, Catherine Chung, Alejandro A. Gru, William E. Carson, III.

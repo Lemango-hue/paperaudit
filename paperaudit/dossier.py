@@ -809,6 +809,10 @@ def refresh_status(d: dict) -> None:
     if claims and rec.get("decision") != NOT_REVIEWABLE:
         decision, conf, reason = _recommend(d, hits, peers)
         d["recommendation"] = {"decision": decision, "confidence": conf, "reason": reason}
+    if d.get("retracted") and (d.get("recommendation") or {}).get("decision") != NOT_REVIEWABLE:
+        d["recommendation"] = {"decision": "Reject", "confidence": "high",
+                               "reason": "The paper is marked as retracted: its findings should not be relied on, "
+                                         "whatever the checks of its claims say."}
 
 
 # the judge's own words that the claim says more than its evidence ("'highly significant' overstates a modest P")
@@ -1584,6 +1588,13 @@ def review_paper(folder: str | Path, llm: LLM | str | None = "auto", max_claims:
 
     # ---------------- reporting gaps: documented problems vs missing information
     problems, missing = [], []
+    # a retracted paper: the PDF says so on its first page ("RETRACTED: ...", a retraction notice)
+    retracted = next((s for s in doc.sentences if s.page <= 1 and (re.search(r"\bRETRACTED\b", s.text) or re.search(
+        r"\b(?:this|the) (?:article|paper) (?:has been|was|is) retracted\b|\bretraction notice\b", s.text, re.I))),
+        None) or (re.search(r"\bRETRACTED\b", doc.title or "") and doc.sentences[0] if doc.sentences else None)
+    if retracted:
+        problems.append({"text": "The paper is marked as retracted: its findings should not be relied on.",
+                         "cite": cite_sentence(pid, doc, retracted.id, paper_rel)})
     for c in checks:
         for d in c.data:
             if str(d.get("how", "")).startswith("conflict"):
@@ -1802,6 +1813,7 @@ def review_paper(folder: str | Path, llm: LLM | str | None = "auto", max_claims:
         "claims": [c.__dict__ for c in checks],
         "status_counts": {s: 0 for s in STATUSES},
         "data_and_code_check": data_check,
+        "retracted": bool(retracted),
         "reporting_gaps": {"documented_problems": problems, "missing_information": missing,
                            "methods_concerns": [{"kind": m.kind, "text": m.text, "severity": m.severity,
                                                  "cites": m.cites} for m in mconc]},

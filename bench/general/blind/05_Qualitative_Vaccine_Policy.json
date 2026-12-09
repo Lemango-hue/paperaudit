@@ -1,0 +1,254 @@
+{
+ "pid": "05_Qualitative_Vaccine_Policy",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/05_Qualitative_Vaccine_Policy.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Institutional stakeholders identified persistent challenges including limited local data and weak surveillance systems, which constrain timely evidence use.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s11]",
+     "text": "A recurring concern was the lack of robust local disease burden data, which often delays decisions despite global WHO recommendations:"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s12]",
+     "text": "having local evidence is one of the challenges most of the time when you introduce a vaccine…."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 10 · results · sentence p10.s22]",
+     "text": "ISs underlined the need to strengthen NPHIs and surveillance systems to improve the quality, timeliness, and completeness of data."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s10]",
+     "text": "ISs also underscored challenges in generating and applying evidence to guide timely vac cine adoption."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s11]",
+     "text": "A recurring concern was the lack of robust local disease burden data, which often delays decisions despite global WHO recommendations:"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s14]",
+     "text": "Beyond availability, ISs raised concerns about the quality, timeliness, and completeness of surveillance data, which undermined confidence in policy decisions."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s11, p6.s14). Multiple institutional stakeholder passages report limited local data and the need to strengthen surveillance, tied to timely evidence use. The claim's 'weak surveillance systems' is a slight paraphrase of 'need to strengthen' surveillance, and causal framing ('constrain') is modestly stronger than the passages' wording. The cited passag"
+  },
+  {
+   "id": 2,
+   "claim": "Community representatives were less involved in national policy processes than institutional stakeholders.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s20]",
+     "text": "CPs, by contrast, reported little or no involvement in national policy processes."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s2]",
+     "text": "ISs across Ethiopia, Kenya, and Malawi reported varying levels of involvement in vaccine policy processes, most often through technical working groups (TWGs) such as NITAGs,"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s20]",
+     "text": "CPs, by contrast, reported little or no involvement in national policy processes."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s2]",
+     "text": "ISs across Ethiopia, Kenya, and Malawi reported varying levels of involvement in vaccine policy processes, most often through technical working groups (TWGs) such as NITAGs, drafting policy documents, providing expert consultations, and conducting research to inform MoH policy decisions."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s20, p6.s2). The results explicitly contrast CPs' little or no national policy involvement with ISs' involvement through TWGs, drafting documents and consultations, directly matching the comparison claim. The claim is comparative and qualitative, with no numeric comparison, but the passages state the contrast clearly. The cited passages state the resu"
+  },
+  {
+   "id": 3,
+   "claim": "• Sustained efforts to improve vaccine communication strategies are essential, with a focus on addressing misconcep tions and leveraging trusted messengers.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · results · sentence p11.s10]",
+     "text": "both ISs and CPs emphasised the need for improved communication and knowledge mobilisation strategies."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 10 · results · sentence p10.s2]",
+     "text": "leverage trusted community intermediaries to ensure that evidence is effectively mobilised for vaccine policy and uptake."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s5]",
+     "text": "they consistently identified health workers, community leaders, and religious figures as their most trusted sources of vaccine information."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · results · sentence p11.s14]",
+     "text": "broader community education campaigns and advocacy strategies delivered through trusted local intermediaries such as health workers and community organisations."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · results · sentence p11.s14]",
+     "text": "CPs, meanwhile, highlighted the importance of broader community education campaigns and advocacy strategies delivered through trusted local intermediaries such as health workers and community organisations."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p11.s14). The qualitative findings repeatedly call for improved communication strategies and leveraging trusted intermediaries such as health workers and religious leaders; the passages support the communication and trusted-messenger parts. Misconception-addressing is only weakly evidenced, and the 'essential/sustained' framing is normative rather than a"
+  },
+  {
+   "id": 4,
+   "claim": "Institutional stakeholders noted the absence of diarrhoeal disease-specific technical working groups in their countries and advocated for their establishment.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · results · sentence p11.s2]",
+     "text": "Fourthly, ISs recommended prioritising diarrhoeal diseases and establishing dedicated TWGs within MoHs."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · discussion · sentence p11.s24]",
+     "text": "Key gaps include limited diarrhoeal disease-focused technical working groups"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 6 · results · sentence p6.s18]",
+     "text": "ISs also pointed to structural barriers, including the absence of diarrhoeal disease–specific TWGs within MoHs, mean ing diarrhoeal evidence was not systematically reviewed alongside higher-profile diseases like HIV, malaria, or tuberculo sis."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 11 · results · sentence p11.s2]",
+     "text": "Fourthly, ISs recommended prioritising diarrhoeal diseases and establishing dedicated TWGs within MoHs."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s18, p11.s2). Results state that institutional stakeholders recommended establishing dedicated TWGs within MoHs, and the discussion notes limited diarrhoeal-focused TWGs as a gap, which matches the claim's substance. The explicit 'absence in their countries' wording is only implied by 'limited', so a small gap remains. The paper states this; the tool "
+  },
+  {
+   "id": 5,
+   "claim": "Community representatives expressed vaccine acceptance but stressed the importance of clear communication of information delivered by trusted health workers and leaders.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s8]",
+     "text": "“I feel like if other vaccines are introduced, people would be happy......."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s5]",
+     "text": "they consistently identified health workers, community leaders, and religious figures as their most trusted sources of vaccine information."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s12]",
+     "text": "The community doesn’t know the purpose of the vaccine and doesn’t know the side effects, and that is because the health workers don’t explain the side effects.”"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s13]",
+     "text": "“I don’t think there would be obstacles."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s8]",
+     "text": "“I feel like if other vaccines are introduced, people would be happy......."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 9 · results · sentence p9.s5]",
+     "text": "While CPs did not frame “evidence” in technical terms, they consistently identified health workers, community leaders, and religious figures as their most trusted sources of vaccine information."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s13, p9.s8, p9.s5, p11.s14). Trusted health workers and leaders as information sources, and the need for clear information, are well supported. Vaccine acceptance rests on a single weak quote, and it is not framed as a general finding for community representatives."
+  },
+  {
+   "id": 6,
+   "claim": "Institutional stakeholders emphasised the need for robust, localised evidence on disease burden, vaccine efficacy, safety, cost-effectiveness, and programmatic feasibility, alongside structured mechanisms to integrate evidence into policy.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 7 · results · sentence p7.s4]",
+     "text": "ISs consistently highlighted the importance of robust local data on disease burden, including pathogen type, serotypes, morbidity, hospitalisation, and mortality."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s1]",
+     "text": "from the vaccine side, safety, effectiveness, and efficacy are quite important."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s23]",
+     "text": "with ISs emphasising the need to assess EPI capacity including funding, supply chains, cold chain capacity, health worker training, and surveillance infrastructure."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 10 · results · sentence p10.s7]",
+     "text": "ISs emphasised the timely provision of policy-relevant evidence, tailored to different stages of the policy cycle."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 7 · results · sentence p7.s4]",
+     "text": "Across all three countries, ISs consistently highlighted the importance of robust local data on disease burden, including pathogen type, serotypes, morbidity, hospitalisation, and mortality."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 7 · results · sentence p7.s12]",
+     "text": "ISs highlighted vaccine efficacy, effectiveness, safety, and WHO recommendations as critical drivers of adoption, while Kenyan ISs also stressed affordability during GAVI transition:"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s4, p7.s12, p8.s23, p10.s7, p10.s13). Passages show stakeholders emphasising local disease burden, efficacy, safety, feasibility and timely policy-relevant evidence; cost-effectiveness is supported mainly by the discussion and the note about dependence on external cost-effectiveness studies, and 'structured mechanisms' is only partly reflected in call"
+  },
+  {
+   "id": 7,
+   "claim": "Community representatives emphasised the need for transparent communication about vaccine characteristics, particularly safety, side effects, and administration, as essential for acceptance and trust.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s8]",
+     "text": "CPs, by contrast focused on practical vaccine characteristics and transparent information on safety, side effects, and administration schedules before accepting new vaccines."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s11]",
+     "text": "We need information on its advantages, side effects, mode and age for administration”."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 12 · discussion · sentence p12.s22]",
+     "text": "Our FGDs with CEI groups highlighted the need for clear, detailed vaccine information covering mechanisms, safety, side effects, schedules, and administration."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s8]",
+     "text": "CPs, by contrast focused on practical vaccine characteristics and transparent information on safety, side effects, and administration schedules before accepting new vaccines."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 8 · results · sentence p8.s10]",
+     "text": "“I won’t accept a new vaccine unless I know how it works."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s8, p8.s10). Multiple results passages report community representatives (CPs) asking for transparent information on safety, side effects and administration before accepting vaccines, matching the claim. The link to 'acceptance and trust' is only partly stated in the passages (trust is discussed mainly via p8.s9 and p12.s23), so the trust framing is a "
+  },
+  {
+   "id": 8,
+   "claim": "Using qualitative methods, we conducted 27 in-depth interviews (IDIs) with institutional stakeholders (ministries of health, researchers, and partners) and one focus group discussions (FGDs) in each country with community representa tives.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 4 · methods · Table 1 · sentence p4.s2]",
+     "text": "IDIs and FGDs conducted: 27 IDIs"
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 4 · methods · Table 1 · sentence p4.s3]",
+     "text": "Community Engagement and Involvement (CEI) group members in Ethiopia (n = 10), Kenya (n = 10), and Malawi (n = 7)."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 13 · discussion · sentence p13.s9]",
+     "text": "using FGDs and IDIs to generate in-depth insights from institutional stakeholders and community representatives across three countries."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 4 · methods · sentence p4.s2]",
+     "text": "Table 1 row — Participant group: Institutional stakeholders (ISs) | IDIs and FGDs conducted: 27 IDIs | Description: Ministry of Health officials (n = 8); researchers from national or international research institutions (n = 9); representatives of NGOs and partner organisations (n = 10)."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 3 · methods · sentence p3.s24]",
+     "text": "At national level, we purposively sampled 27 ISs across Ethiopia, Kenya, and Malawi supplemented by snowball sampling."
+    },
+    {
+     "where": "[05_Qualitative_Vaccine_Policy · paper.pdf · p. 4 · methods · sentence p4.s6]",
+     "text": "One FGD was conducted in each country: ten participants in Ethiopia (five females and five males), ten in Kenya (six females and four males), and seven in Malawi (four females and three males)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s2, p3.s24, p4.s6, p4.s3). Table 1 reports 27 IDIs with institutional stakeholders and one FGD per country (three total) with community participants, matching the claim's counts. The claim is consistent with the paper's stated design. The cited passages state the result."
+  }
+ ]
+}

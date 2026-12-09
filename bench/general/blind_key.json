@@ -1,0 +1,206 @@
+{
+ "01_Epidemiology_Lead_Cadmium_Hearing#1": {
+  "n": 6,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#2": {
+  "n": 8,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#3": {
+  "n": 4,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#4": {
+  "n": 1,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#5": {
+  "n": 15,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#6": {
+  "n": 14,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#7": {
+  "n": 13,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#8": {
+  "n": 11,
+  "status": "VERIFIED"
+ },
+ "01_Epidemiology_Lead_Cadmium_Hearing#9": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#1": {
+  "n": 4,
+  "status": "VERIFIED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#2": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#3": {
+  "n": 10,
+  "status": "VERIFIED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#4": {
+  "n": 3,
+  "status": "CONTRADICTED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#5": {
+  "n": 2,
+  "status": "CONTRADICTED"
+ },
+ "02_Clinical_ANCA_Renal_Survival#6": {
+  "n": 11,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#1": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#2": {
+  "n": 7,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#3": {
+  "n": 3,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#4": {
+  "n": 1,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#5": {
+  "n": 12,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#6": {
+  "n": 2,
+  "status": "VERIFIED"
+ },
+ "03_Review_Fungal_Arf_GTPases#7": {
+  "n": 4,
+  "status": "VERIFIED"
+ },
+ "04_Retracted_Melanoma_miRNA#1": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#1": {
+  "n": 8,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#2": {
+  "n": 10,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#3": {
+  "n": 13,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#4": {
+  "n": 4,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#5": {
+  "n": 5,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#6": {
+  "n": 3,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#7": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "05_Qualitative_Vaccine_Policy#8": {
+  "n": 2,
+  "status": "VERIFIED"
+ },
+ "06_Astro_ForMoSA_Software#1": {
+  "n": 1,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#1": {
+  "n": 7,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#2": {
+  "n": 11,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#3": {
+  "n": 5,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#4": {
+  "n": 6,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#5": {
+  "n": 1,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#6": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#7": {
+  "n": 12,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#8": {
+  "n": 10,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#9": {
+  "n": 13,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#10": {
+  "n": 2,
+  "status": "VERIFIED"
+ },
+ "07_ML_MultiUAV_RL#11": {
+  "n": 3,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#1": {
+  "n": 12,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#2": {
+  "n": 9,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#3": {
+  "n": 1,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#4": {
+  "n": 10,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#5": {
+  "n": 15,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#6": {
+  "n": 5,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#7": {
+  "n": 13,
+  "status": "VERIFIED"
+ },
+ "08_Clinical_Radiodermatitis#8": {
+  "n": 6,
+  "status": "VERIFIED"
+ }
+}

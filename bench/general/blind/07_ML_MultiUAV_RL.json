@@ -1,0 +1,332 @@
+{
+ "pid": "07_ML_MultiUAV_RL",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/general/text/07_ML_MultiUAV_RL.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "A single shared policy can operate across different UAV-team and sensor-population sizes and continue a mission after failed UAVs are removed from the system.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 6 · body · sentence p6.s43]",
+     "text": "thereafter, their observations, actions, and rewards are masked, and the surviving team continues the mission."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s34]",
+     "text": "the policy trained with variable team sizes maintains a high success rate across the evaluated probabilities."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · Figure 8 · sentence p11.s6]",
+     "text": "F-MADDPG achieves lower completion times for larger populations within the training range and retains this advantage beyond the largest training population."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s34]",
+     "text": "The models were periodically evaluated by pausing parameter updates and running 100 episodes with uniformly sampled agent counts, sensor counts, and sensor locations."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s40]",
+     "text": "Figure 3 shows the success rate and completion time, stratified by the initial number of agents. Both algorithms achieved high success rates. The largest difference occurred in single-agent episodes, for which F-MADDPG’s success rate was 6.5 percentage points lower than that of the baseline. By contrast, F-MADDPG reduced the mean completion time by 7.2 s across all team sizes."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s15]",
+     "text": "Tables 1 and 2 report the success rates and mean completion times, respectively, for policies trained and evaluated using three values of p, corresponding to no, infrequent, and frequent failures."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s34, p7.s40, p10.s15, p10.s18). The passages show that one policy handles varying UAV team sizes and keeps a high success rate after UAV failures. No passage evaluates varying sensor-population sizes, so that part of the claim is not established."
+  },
+  {
+   "id": 2,
+   "claim": "In the considered setting, exposure to varying team sizes can be sufficient for learning behavior that remains effective after mid-episode agent terminations, without requiring failures to be explicitly introduced during training.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s29]",
+     "text": "These results demonstrate that population variability during training is sufficient for F-MADDPG to learn policies that maintain performance after mid-episode agent failures."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s30]",
+     "text": "we compared two policies trained without failures (p = 0): one trained across different initial team sizes and another trained with a fixed team size of Na = 5."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "Thus, the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s18]",
+     "text": "For a given training condition, changing the evaluation failure probability had little effect on either metric."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "Thus, the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s34]",
+     "text": "The fixedpopulation policy’s success rate decreases sharply as failure probability increases, whereas the policy trained with variable team sizes maintains a high success rate across the evaluated probabilities."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s18, p10.s27, p10.s34). The results section explicitly states population variability alone is sufficient, backed by a comparison of failure-free policies trained with varying vs fixed team sizes and by the finding that more failure exposure did not consistently help. The claim's 'in the considered setting' qualifier matches the paper's scope. The cit"
+  },
+  {
+   "id": 3,
+   "claim": "F-MADDPG remains effective after permanent agent losses.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s29]",
+     "text": "These results demonstrate that population variability during training is sufficient for F-MADDPG to learn policies that maintain performance after mid-episode agent failures."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s15]",
+     "text": "Tables 1 and 2 report the success rates and mean completion times, respectively, for policies trained and evaluated using three values of p, corresponding to no, infrequent, and frequent failures."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s22]",
+     "text": "Table 1 row — Training p: 0 0.0005 0.002 | Evaluation p: 99.60 99.09 99.60 | 99.60 99.66 99.09 98.92 99.60 99.60"
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s18]",
+     "text": "For a given training condition, changing the evaluation failure probability had little effect on either metric."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s15, p10.s22, p10.s18). The results section states that F-MADDPG policies maintain performance after mid-episode permanent agent failures, which matches the claim of remaining effective. The first reviewer's concerns concern missing table numbers and the simulation scope, but the claim itself is qualitative and tied to the evaluated setting. The pape"
+  },
+  {
+   "id": 4,
+   "claim": "F-MADDPG gains no consistent benefit from exposure to agent failures during training.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "Thus, the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 2 · introduction · sentence p2.s22]",
+     "text": "Exposure to failures during training does not consistently improve performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s19]",
+     "text": "Differences among the training conditions were larger but nonmonotonic: training with p = 0.0005"
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s26]",
+     "text": "produced longer completion times, whereas training with p = 0.002 yielded results closer to those obtained without failures."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "Thus, the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s19, p10.s26, p10.s27). The results section explicitly states no evidence that greater failure exposure consistently improves performance, and the introduction says the same; the claim's 'no consistent benefit' wording matches. Slight caveat: the evidence shows higher failure rates sometimes hurt rather than simply no benefit, but 'no consistent bene"
+  },
+  {
+   "id": 5,
+   "claim": "F-MADDPG, a flexible variant of MADDPG, supports data harvesting with varying numbers of wireless sensors and UAVs.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 2 · introduction · sentence p2.s11]",
+     "text": "We now propose F-MADDPG, a flexible variant of Multi-Agent Deep Deterministic Policy Gradient (MADDPG) [16] for cooperative UAV data harvesting under variable team sizes and permanent agent losses."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 2 · introduction · sentence p2.s15]",
+     "text": "We evaluate F-MADDPG in a simulated dataharvesting task with varying numbers of UAVs and sensors and with stochastic, permanent UAV losses."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 2 · introduction · sentence p2.s14]",
+     "text": "Explicit validity masks exclude absent agents and unavailable sensors, allowing one policy to operate across the evaluated populations."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · methods · sentence p7.s17]",
+     "text": "These variations cover a wide range of UAV and sensor densities."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s34]",
+     "text": "The models were periodically evaluated by pausing parameter updates and running 100 episodes with uniformly sampled agent counts, sensor counts, and sensor locations."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s40]",
+     "text": "Figure 3 shows the success rate and completion time, stratified by the initial number of agents. Both algorithms achieved high success rates. The largest difference occurred in single-agent episodes, for which F-MADDPG’s success rate was 6.5 percentage points lower than that of the baseline. By contrast, F-MADDPG reduced the mean completion time by 7.2 s across all team sizes."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s34, p7.s40, p11.s5). The passages state that F-MADDPG is proposed for and evaluated on data harvesting with varying UAV and sensor counts, with masks allowing one policy to operate across populations; this matches the claim. The evidence is limited to a simulated setting, which the claim's wording does not overstate. The cited passages state the resu"
+  },
+  {
+   "id": 6,
+   "claim": "Inverse-cardinality team-size sampling yields higher aggregate success rates than uniform team-size sampling with either ordinary or bucketed replay, with the largest gains observed for smaller teams.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · Figure 6 · sentence p9.s7]",
+     "text": "Inversecardinality sampling achieved the highest or jointhighest success rate at every evaluated team size, increasing the success rate by an average of 3 percentage points over uniform sampling with ordinary"
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · sentence p9.s11]",
+     "text": "although the improvement was smaller than that obtained with inversecardinality sampling."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · sentence p9.s9]",
+     "text": "The largest difference between these two strategies occurred in the single-agent setting, for which inverse-cardinality sampling improved the success rate by 9.7 percentage points."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · sentence p9.s7]",
+     "text": "Figure 6 shows the success rates of models trained using the three strategies. Inversecardinality sampling achieved the highest or jointhighest success rate at every evaluated team size, increasing the success rate by an average of 3 percentage points over uniform sampling with ordinary"
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · sentence p9.s11]",
+     "text": "Bucketed replay sampling also improved aggregate success relative to uniform team-size sampling with ordinary replay, although the improvement was smaller than that obtained with inversecardinality sampling."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 9 · results · sentence p9.s9]",
+     "text": "replay. The largest difference between these two strategies occurred in the single-agent setting, for which inverse-cardinality sampling improved the success rate by 9.7 percentage points."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p9.s7, p9.s11, p9.s9). Inverse-cardinality beats uniform+ordinary on average (+3 pp) and bucketed replay's improvement is smaller, so it beats both. The largest gain is reported only for single-agent teams, so 'smaller teams' in general is only partly shown."
+  },
+  {
+   "id": 7,
+   "claim": "An ablation study supports this hypothesis, as the variablepopulation policy outperformed a fixed-population baseline in scenarios with increasing probability of agent losses.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s34]",
+     "text": "The fixedpopulation policy’s success rate decreases sharply as failure probability increases, whereas the policy trained with variable team sizes maintains a high success rate across the evaluated probabilities."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s30]",
+     "text": "To further assess the role of population variability, we compared two policies trained without failures (p = 0): one trained across different initial team sizes and another trained with a fixed team size of Na = 5."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s34]",
+     "text": "The fixedpopulation policy’s success rate decreases sharply as failure probability increases, whereas the policy trained with variable team sizes maintains a high success rate across the evaluated probabilities."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s30, p10.s34). The passages directly show that the variable-population policy keeps a high success rate as failure probability rises, while the fixed-population policy's success rate drops sharply. This matches the claim. The cited passages state the result."
+  },
+  {
+   "id": 8,
+   "claim": "Exposure to failures during training yielded no consistent performance gains.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 2 · introduction · sentence p2.s22]",
+     "text": "Exposure to failures during training does not consistently improve performance."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s19]",
+     "text": "Differences among the training conditions were larger but nonmonotonic: training with p = 0.0005"
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s26]",
+     "text": "produced longer completion times, whereas training with p = 0.002 yielded results closer to those obtained without failures."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 10 · results · sentence p10.s27]",
+     "text": "Thus, the results provide no evidence that greater exposure to failures during training consistently improves policy performance."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s19, p10.s26, p10.s27). Multiple passages state directly that greater exposure to failures during training does not consistently improve performance, matching the claim's wording; the claim is a restatement of these results within the studied setting. The cited passages state the result."
+  },
+  {
+   "id": 9,
+   "claim": "Both F-MADDPG and the MLP baseline generalize well to scenarios with agent populations larger than those observed during training, although the observation structure of the data-harvesting scenario facilitates this.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · Figure 8 · sentence p11.s6]",
+     "text": "F-MADDPG achieves lower completion times for larger populations within the training range and retains this advantage beyond the largest training population."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · sentence p11.s10]",
+     "text": "stability may explain the models’ ability to generalize to larger populations."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · sentence p11.s7]",
+     "text": "The observation structure described in equation 7 limits peer information to a fixed number of closest UAVs."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · sentence p11.s6]",
+     "text": "Figure 8 shows the average completion time of F-MADDPG and the MLP baseline for different initial team sizes. Mean completion times generally decreased for both policies as team size increased beyond eight UAVs. F-MADDPG achieves lower completion times for larger populations within the training range and retains this advantage beyond the largest training population."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · sentence p11.s7]",
+     "text": "The observation structure described in equation 7 limits peer information to a fixed number of closest UAVs."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · sentence p11.s8]",
+     "text": "Consequently, the observation structure remains consistent for larger populations. This"
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p11.s6, p11.s7, p11.s8). Figure 8 evaluates both policies beyond the training range and the paper says the models generalize. The fixed-size neighbor observation structure is stated as facilitating this, and the caveat about environment specificity matches the claim's own hedge. The cited passages state the result."
+  },
+  {
+   "id": 10,
+   "claim": "F-MADDPG learns across the evaluated population sizes.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · Figure 3 · sentence p7.s40]",
+     "text": "Both algorithms achieved high success rates."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · Figure 8 · sentence p11.s6]",
+     "text": "F-MADDPG achieves lower completion times for larger populations within the training range and retains this advantage beyond the largest training population."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s35]",
+     "text": "Both F-MADDPG and the baseline achieved near-100% success rates by the end of the 25 million training steps."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s40]",
+     "text": "Figure 3 shows the success rate and completion time, stratified by the initial number of agents. Both algorithms achieved high success rates. The largest difference occurred in single-agent episodes, for which F-MADDPG’s success rate was 6.5 percentage points lower than that of the baseline. By contrast, F-MADDPG reduced the mean completion time by 7.2 s across all team sizes."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s35, p7.s40). The passages show high success rates stratified by initial team size and good completion times across population sizes, including beyond the training range. This establishes that F-MADDPG learns across the evaluated sizes. The single-agent gap is a relative deficit against the baseline, not a failure to learn. The paper states this; the "
+  },
+  {
+   "id": 11,
+   "claim": "F-MADDPG completes missions faster than the MADDPG baseline on average.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · Figure 3 · sentence p7.s40]",
+     "text": "F-MADDPG reduced the mean completion time by 7.2 s across all team sizes."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 11 · results · Figure 8 · sentence p11.s6]",
+     "text": "F-MADDPG achieves lower completion times for larger populations within the training range and retains this advantage beyond the largest training population."
+    },
+    {
+     "where": "[07_ML_MultiUAV_RL · paper.pdf · p. 7 · results · sentence p7.s40]",
+     "text": "Figure 3 shows the success rate and completion time, stratified by the initial number of agents. Both algorithms achieved high success rates. The largest difference occurred in single-agent episodes, for which F-MADDPG’s success rate was 6.5 percentage points lower than that of the baseline. By contrast, F-MADDPG reduced the mean completion time by 7.2 s across all team sizes."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s40). Passage p7.s40 reports a 7.2 s average reduction in mean completion time for F-MADDPG across all team sizes, which matches the claim's 'faster on average'. Passage p11.s6 is consistent for larger populations. The paper states this; the tool found nothing independent to check it against."
+  }
+ ]
+}

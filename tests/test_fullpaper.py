@@ -43,3 +43,21 @@ def test_some_parts_shown_is_verified_in_part_and_names_the_missing_part():
     apply(ans, _doc(), [c], "x", "p.pdf", [1])
     status, _, detail = _status(c)
     assert c["fullpaper"] == "some" and status == "CANNOT BE ASSESSED" and "women held 58.0%" in detail
+
+
+def test_retracted_paper_is_rejected(tmp_path):
+    """A paper whose first page says RETRACTED is recommended for rejection and the dossier says why."""
+    import fitz
+
+    from paperaudit.dossier import review_paper
+
+    pdf = tmp_path / "p" / "paper.pdf"
+    pdf.parent.mkdir()
+    d = fitz.open()
+    pg = d.new_page()
+    pg.insert_text((72, 72), "RETRACTED: A study of something", fontsize=16)
+    pg.insert_text((72, 120), "Results. The treatment reduced the outcome by 20% (P = 0.01).", fontsize=10)
+    d.save(pdf)
+    out = review_paper(pdf.parent, llm=None)
+    assert out["retracted"] is True and out["recommendation"]["decision"] == "Reject"
+    assert any("retracted" in p["text"] for p in out["reporting_gaps"]["documented_problems"])
