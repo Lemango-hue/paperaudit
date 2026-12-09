@@ -121,7 +121,7 @@ Planted-error tests, errors inserted at random and scored automatically (details
 * 28 new random open-access papers from all fields (PLOS + arXiv), never seen before: 100 % caught.
 * 18 held-out papers, blind: 98 % (Haiku + Opus referee), 100 % (Opus alone, and a local 35B model), 93 % rules only.
 * Every citation re-opened in the source files before the dossier is written: all confirmed on the starter
-  collection (362 of 362 with rules, 405 of 405 with Claude, the expert assessment's quotes included).
+  collection (361 of 361 with rules, 405 of 405 with Claude, the expert assessment's quotes included).
 * **10 new papers from 10 fields, as real folders** (4 with the authors' R / Python / MATLAB / Stata code and data, 2 PDF-only
   citing Zenodo / Dryad, 2 far from biomedicine): 813 of 813 citations confirmed, and every CONTRADICTED checked by hand —
   all are real inconsistencies of the papers (e.g. "none had it under control" in the results vs "44.7 % had it under

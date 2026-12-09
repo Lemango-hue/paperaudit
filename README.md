@@ -36,18 +36,18 @@ competition into `kaggle_data/AI_Robotix_Hackathon_Papers`; it is not redistribu
 git clone https://github.com/Lemango-hue/paperaudit && cd paperaudit
 pip install -r requirements.txt
 python review.py kaggle_data/AI_Robotix_Hackathon_Papers --out out/ --llm none
-#   done in ~50 s -> out/ (5 dossiers, collection_summary.md, run_details.json); cost $0
+#   done in ~1.5 min -> out/ (5 dossiers, collection_summary.md, run_details.json); cost $0
 python out/03_Strittmatter_1993_APOE_Alzheimers/reproduction/reproduce_02.py
 #   Z implied by the two estimates: 5.07   ...   Z reported in the paper: 2.44
 python verify_citations.py out/ kaggle_data/AI_Robotix_Hackathon_Papers
-#   TOTAL: 362 of 362 citations confirmed
+#   TOTAL: 361 of 361 citations confirmed
 ```
 
 The first gives every claim of every paper a status with the evidence it rests on. The second is the error the
 review found in a 1993 abstract: 0.50 ± 0.06 vs 0.16 ± 0.03 cannot give Z = 2.44 — they give 5.07, and the ± values
 are exactly the binomial standard errors of 60 and 182 chromosomes, so the stated difference holds and the paper
 understates it. The third re-opens every quote and data cell of the dossiers in the source files, without the
-pipeline that wrote them; the one it cannot confirm is listed (a sentence glued across a column break).
+pipeline that wrote them, and lists any it cannot confirm.
 
 ## Run (one command)
 
@@ -238,7 +238,7 @@ misses is reported as the tool's miss, not as an error of the paper.
 PDF page it cites (Unicode- and spacing-insensitive; a quote on the neighbouring page gets its page number
 corrected), each table row cell by cell, each data cell read again from its file, each sum and count recomputed.
 The dossier ends with "N of M citations confirmed" and lists any that could not be. Nothing is silently dropped.
-On the starter collection every citation is confirmed: 362 of 362 with rules only, 405 of 405 with Claude (a table
+On the starter collection every citation is confirmed: 361 of 361 with rules only, 405 of 405 with Claude (a table
 row is checked cell by cell; a sentence whose column a figure's labels break is found piece by piece; a sentence that
 starts at the foot of a page and ends at the top of the next is found across the break). The pieces of a broken
 sentence must sit where a break puts them — the rest right after the beginning, or at the top of the next page when
