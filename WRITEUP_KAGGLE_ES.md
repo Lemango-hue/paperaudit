@@ -6,7 +6,7 @@ Cada hallazgo apunta a una frase del paper, una celda de sus datos o una línea 
 
 PROJECT LINKS:
 - GitHub: https://github.com/Lemango-hue/paperaudit
-- Video: (pega aquí el enlace del video)
+- Video: https://youtu.be/3iR3sZCEM14
 
 ──────────────── CUERPO (pegar desde aquí) ────────────────
 

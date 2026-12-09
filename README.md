@@ -2,6 +2,8 @@
 
 AI Robotix Hackathon 2026 · *Build an AI system that reviews scientific papers and traces every finding back to its evidence.*
 
+**Video (2:54):** https://youtu.be/3iR3sZCEM14 · **Kaggle writeup:** https://www.kaggle.com/competitions/ai-robotix-hackathon/writeups/paperaudit-a-paper-reviewer-that-shows-its-eviden
+
 `paperaudit` reads each paper of a collection together with its data, supplements and code, checks the main
 claims against that evidence, **recomputes numbers from the data**, and writes one review dossier per paper plus a
 collection summary. Every finding carries the exact place it comes from: paper, page, section, sentence id,
