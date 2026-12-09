@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>paperaudit</title>
+<style>
+/* Hallmark · component-scope app screen · genre: editorial (utilitarian) · theme: custom "dossier paper, ink, one marker"
+ * paper oklch(97.5% 0.008 85) · ink oklch(23% 0.012 80) · marker oklch(86% 0.15 92) · serif display + system sans body
+ * states: default · hover · focus · active · disabled · loading · error · success
+ */
+:root {
+  --color-paper: oklch(97.5% 0.008 85);
+  --color-paper-2: oklch(94.5% 0.011 85);
+  --color-paper-3: oklch(91% 0.014 85);
+  --color-ink: oklch(23% 0.012 80);
+  --color-ink-2: oklch(46% 0.012 80);
+  --color-ink-3: oklch(62% 0.01 80);
+  --color-rule: oklch(87% 0.012 85);
+  --color-marker: oklch(86% 0.15 92);
+  --color-marker-soft: oklch(94% 0.07 92);
+  --color-ok: oklch(50% 0.12 150);
+  --color-bad: oklch(52% 0.17 28);
+  --color-warn: oklch(55% 0.12 70);
+  --color-na: oklch(50% 0.035 250);
+  --color-on-ink: oklch(98% 0.005 85);
+  --color-focus: oklch(55% 0.16 255);
+  --font-display: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
+  --font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, "SF Mono", monospace;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.375rem; --text-xl: 2.25rem;
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --radius-sm: 6px; --radius-md: 10px;
+  --rule: 1px solid var(--color-rule);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms; --dur-med: 200ms;
+}
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0; background: var(--color-paper); color: var(--color-ink);
+  font: 400 var(--text-md)/1.5 var(--font-body); -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 780px; margin: 0 auto; padding: var(--space-lg) var(--space-lg) var(--space-2xl); }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: var(--rule); }
+.wordmark { font: 700 1.375rem/1 var(--font-display); letter-spacing: -0.01em; }
+.engine { font-size: var(--text-sm); color: var(--color-ink-2); display: flex; align-items: center; gap: var(--space-xs); white-space: nowrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--color-ink-3); flex: none; }
+.engine[data-on="1"] .dot { background: var(--color-ok); }
+h1 { font: 600 var(--text-xl)/1.15 var(--font-display); letter-spacing: -0.015em; margin: var(--space-xl) 0 var(--space-lg); overflow-wrap: anywhere; }
+h1 .mark { background: linear-gradient(transparent 62%, var(--color-marker) 62%); padding: 0 2px; }
+
+/* buttons */
+button, .btn { font: 600 var(--text-sm)/1 var(--font-body); border-radius: var(--radius-sm); cursor: pointer; white-space: nowrap;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); text-decoration: none;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.primary { background: var(--color-ink); color: var(--color-on-ink); border: 1px solid var(--color-ink); padding: 14px 22px; font-size: var(--text-md); }
+.primary:hover { background: oklch(32% 0.012 80); }
+.primary:active { transform: translateY(1px); }
+.primary:disabled { background: var(--color-paper-3); border-color: var(--color-paper-3); color: var(--color-ink-3); cursor: not-allowed; transform: none; }
+.ghost { background: transparent; color: var(--color-ink); border: 1px solid var(--color-rule); padding: 10px 14px; }
+.ghost:hover { background: var(--color-paper-2); border-color: var(--color-ink-3); }
+.ghost:active { transform: translateY(1px); }
+.link { background: none; border: 0; padding: 4px 2px; color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-marker); text-decoration-thickness: 3px; text-underline-offset: 4px; font-weight: 600; }
+.link:hover { text-decoration-color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* key */
+.key { display: flex; gap: var(--space-xs); margin-bottom: var(--space-md); }
+.key label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.key input { flex: 1; min-width: 0; font: 400 var(--text-sm)/1 var(--font-mono); padding: 11px 12px; border: 1px solid var(--color-rule); border-radius: var(--radius-sm); background: var(--color-paper); color: var(--color-ink); }
+.key input::placeholder { color: var(--color-ink-3); font-family: var(--font-body); }
+.key input:hover { border-color: var(--color-ink-3); }
+.key[data-set="1"] input { background: var(--color-paper-2); }
+
+/* drop zone */
+.drop { position: relative; border: 1.5px dashed var(--color-ink-3); border-radius: var(--radius-md); padding: var(--space-xl) var(--space-lg);
+  text-align: center; transition: background-color var(--dur-med) var(--ease-out), border-color var(--dur-med) var(--ease-out); }
+.drop.over { background: var(--color-marker-soft); border-color: var(--color-ink); border-style: solid; }
+.drop strong { display: block; font: 600 var(--text-lg)/1.2 var(--font-display); margin-bottom: var(--space-sm); }
+.drop .or { display: flex; justify-content: center; gap: var(--space-xs); flex-wrap: wrap; }
+.drop input[type=file] { display: none; }
+
+/* lists */
+ul.rows { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top: var(--rule); }
+.rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule); }
+.rows .name { font-weight: 600; overflow-wrap: anywhere; }
+.rows .sub { font-size: var(--text-xs); color: var(--color-ink-2); font-family: var(--font-mono); }
+.x { background: none; border: 0; color: var(--color-ink-3); font-size: 1.25rem; line-height: 1; padding: 6px 8px; border-radius: var(--radius-sm); }
+.x:hover { color: var(--color-bad); background: var(--color-paper-2); }
+.go { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-lg); flex-wrap: wrap; }
+.go .meta { color: var(--color-ink-2); font-size: var(--text-sm); }
+
+/* progress */
+.bar { height: 4px; background: var(--color-paper-3); border-radius: 2px; overflow: hidden; margin: var(--space-md) 0 var(--space-xs); }
+.bar i { display: block; height: 100%; width: 0; background: var(--color-ink); transition: width 400ms var(--ease-in-out); }
+.bar.wait i { width: 30%; animation: slide 1.4s var(--ease-in-out) infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(340%); } }
+.phase { display: flex; justify-content: space-between; gap: var(--space-md); color: var(--color-ink-2); font-size: var(--text-sm); }
+.stage { font-size: var(--text-sm); color: var(--color-ink-2); white-space: nowrap; }
+.stage[data-s="done"] { color: var(--color-ink); font-weight: 600; }
+.stage[data-s="draft"] { color: var(--color-ink); }
+.stage[data-s="working"]::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-radius: 50%; background: var(--color-ink-3); animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* results */
+.summary { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); color: var(--color-ink-2); font-size: var(--text-sm); }
+.summary b { color: var(--color-ink); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin: var(--space-lg) 0 var(--space-md); }
+.notice { margin: var(--space-md) 0 0; padding: var(--space-sm) var(--space-md); border-left: 3px solid var(--color-warn); background: var(--color-paper-2); font-size: var(--text-sm); }
+.papers { list-style: none; margin: var(--space-md) 0 0; padding: 0; border-top: 2px solid var(--color-ink); }
+.paper { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xs) var(--space-lg); padding: var(--space-lg) 0; border-bottom: var(--rule); }
+.paper h2 { grid-column: 1 / -1; margin: 0; font: 600 1.25rem/1.3 var(--font-display); overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.paper .id { grid-column: 1 / -1; font: 400 var(--text-xs)/1.3 var(--font-mono); color: var(--color-ink-3); overflow-wrap: anywhere; }
+.verdict { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); margin-top: var(--space-xs); }
+.decision { font-weight: 700; }
+.decision[data-d="Accept"] { color: var(--color-ok); }
+.decision[data-d="Major revision"] { color: var(--color-warn); }
+.decision[data-d="Reject"] { color: var(--color-bad); }
+.conf { color: var(--color-ink-2); font-size: var(--text-sm); }
+.counts { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); font-size: var(--text-sm); color: var(--color-ink-2); }
+.counts b { font: 700 var(--text-md)/1 var(--font-body); margin-right: 3px; }
+.c-ok b { color: var(--color-ok); } .c-bad b { color: var(--color-bad); } .c-na b { color: var(--color-na); }
+.finding { grid-column: 1; margin: var(--space-xs) 0 0; color: var(--color-ink-2); font-size: var(--text-sm);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.open { grid-column: 2; grid-row: 3 / span 2; align-self: center; }
+.cites { font-size: var(--text-xs); color: var(--color-ink-2); }
+pre.log { white-space: pre-wrap; font: 400 var(--text-xs)/1.5 var(--font-mono); background: var(--color-paper-2); padding: var(--space-md); border-radius: var(--radius-sm); overflow-x: auto; }
+[hidden] { display: none !important; }
+
+@media (max-width: 560px) {
+  .wrap { padding: var(--space-md) var(--space-md) var(--space-xl); }
+  h1 { font-size: 1.75rem; margin-top: var(--space-lg); }
+  .paper { grid-template-columns: minmax(0, 1fr); }
+  .open { grid-column: 1; grid-row: auto; justify-self: start; }
+  .key { flex-wrap: wrap; }
+  .key input { flex-basis: 100%; }
+  .go .primary { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="wordmark">paperaudit</span>
+    <span class="engine" id="engine" data-on="0"><span class="dot"></span><span id="engineText">Rules only · free</span></span>
+  </header>
+
+  <!-- 1 · pick papers -->
+  <section id="vPick">
+    <h1>Review papers. <span class="mark">See the evidence.</span></h1>
+    <form class="key" id="keyForm" data-set="0" autocomplete="off">
+      <label for="key">Anthropic API key</label>
+      <input id="key" type="password" placeholder="Anthropic API key (optional)" spellcheck="false">
+      <button class="ghost" id="keyBtn" type="submit">Use key</button>
+    </form>
+    <div class="drop" id="drop">
+      <strong>Drop paper folders or PDFs</strong>
+      <div class="or">
+        <button class="ghost" type="button" id="pickDir">Choose folder</button>
+        <button class="ghost" type="button" id="pickPdf">Choose PDFs</button>
+      </div>
+      <input type="file" id="inDir" webkitdirectory multiple>
+      <input type="file" id="inPdf" accept=".pdf,application/pdf" multiple>
+    </div>
+    <ul class="rows" id="queue" hidden></ul>
+    <div class="go">
+      <span class="meta" id="queueMeta"></span>
+      <button class="primary" id="start" disabled>Review</button>
+    </div>
+  </section>
+
+  <!-- 2 · running -->
+  <section id="vRun" hidden>
+    <h1 id="runTitle">Reviewing</h1>
+    <div class="phase"><span id="phase"></span><span id="clock">0:00</span></div>
+    <div class="bar wait" id="bar"><i></i></div>
+    <ul class="rows" id="runRows"></ul>
+    <div class="go"><span></span><button class="ghost" id="stop">Stop</button></div>
+  </section>
+
+  <!-- 3 · results -->
+  <section id="vDone" hidden>
+    <h1 id="doneTitle">Reviewed</h1>
+    <div class="summary" id="summary"></div>
+    <p class="notice" id="notice" hidden></p>
+    <div class="actions">
+      <a class="btn primary" id="openSummary" target="_blank" rel="noopener">Collection summary</a>
+      <a class="btn ghost" id="download">Download all (.zip)</a>
+      <button class="ghost" id="again">Review other papers</button>
+    </div>
+    <ul class="papers" id="papers"></ul>
+    <pre class="log" id="failLog" hidden></pre>
+  </section>
+</div>
+
+<script>
+"use strict";
+const TOKEN = "__TOKEN__";
+const $ = (id) => document.getElementById(id);
+const api = async (path, opts = {}) => {
+  const r = await fetch(path, { ...opts, headers: { "X-Token": TOKEN, ...(opts.headers || {}) } });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+};
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmtSize = (n) => n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(n / 1e6).toFixed(1)} MB`;
+const fmtTime = (s) => { s = Math.round(s || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const show = (v) => { for (const id of ["vPick", "vRun", "vDone"]) $(id).hidden = id !== v; };
+
+/* ---------- engine / key ---------- */
+let hasKey = false;
+function setEngine(on, fromEnv) {
+  hasKey = on;
+  $("engine").dataset.on = on ? "1" : "0";
+  $("engineText").textContent = on ? "Claude · about $0.30 per paper" : "Rules only · free";
+  $("keyForm").dataset.set = on ? "1" : "0";
+  $("key").value = "";
+  $("key").placeholder = on ? (fromEnv ? "Key found on this computer" : "Key in use") : "Anthropic API key (optional)";
+  $("keyBtn").textContent = on ? "Remove" : "Use key";
+}
+$("keyForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const key = hasKey ? "" : $("key").value.trim();
+  if (!hasKey && !key) { $("key").focus(); return; }
+  const r = await api("/api/key", { method: "POST", body: JSON.stringify({ key }) });
+  setEngine(r.has_key, false);
+  refreshQueue();
+});
+
+/* ---------- picking files ---------- */
+let files = [];  // {file, path}
+const skip = (p) => p.split("/").some((s) => s.startsWith(".") || s === "__MACOSX" || s === "Thumbs.db");
+function addFiles(list) {
+  const seen = new Set(files.map((f) => f.path));
+  for (const it of list) if (!skip(it.path) && !seen.has(it.path)) { files.push(it); seen.add(it.path); }
+  refreshQueue();
+}
+function groups() {
+  // show one row per paper: top-level entries, or one level deeper when everything sits in one wrapper folder
+  const top = new Map();
+  for (const f of files) { const k = f.path.split("/")[0]; (top.get(k) || top.set(k, []).get(k)).push(f); }
+  if (top.size === 1) {
+    const [only] = top.values();
+    const inner = new Map();
+    for (const f of only) { const p = f.path.split("/"); if (p.length > 2) (inner.get(p[1]) || inner.set(p[1], []).get(p[1])).push(f); }
+    const papers = [...inner.values()].filter((g) => g.some((f) => /\.pdf$/i.test(f.path)));
+    if (papers.length >= 2) {
+      const prefix = only[0].path.split("/")[0];
+      const m = new Map();
+      for (const f of only) { const p = f.path.split("/"); const k = p.length > 2 ? `${prefix}/${p[1]}` : f.path; (m.get(k) || m.set(k, []).get(k)).push(f); }
+      return m;
+    }
+  }
+  return top;
+}
+function paperGroups() {
+  // a row is a paper only if it holds a PDF; loose notes (README.md, sources.csv) still upload, as context
+  return new Map([...groups().entries()].filter(([, fs]) => fs.some((f) => /\.pdf$/i.test(f.path))));
+}
+function refreshQueue() {
+  const g = paperGroups();
+  const ul = $("queue");
+  ul.hidden = g.size === 0;
+  ul.innerHTML = [...g.entries()].map(([k, fs]) => {
+    const size = fs.reduce((a, f) => a + f.file.size, 0);
+    const pdfs = fs.filter((f) => /\.pdf$/i.test(f.path)).length;
+    const name = k.split("/").pop();
+    return `<li><div><div class="name">${esc(name)}</div><div class="sub">${fs.length} file${fs.length > 1 ? "s" : ""} · ${pdfs} PDF · ${fmtSize(size)}</div></div>
+      <button class="x" aria-label="Remove ${esc(name)}" data-k="${esc(k)}">×</button></li>`;
+  }).join("");
+  const n = g.size;
+  $("start").disabled = n === 0;
+  $("start").textContent = n ? `Review ${n} ${n === 1 ? "paper" : "papers"}${hasKey ? " with Claude" : ""}` : "Review";
+  $("queueMeta").textContent = n ? `${files.length} files · ${fmtSize(files.reduce((a, f) => a + f.file.size, 0))}` : "";
+}
+$("queue").addEventListener("click", (e) => {
+  const b = e.target.closest(".x"); if (!b) return;
+  const k = b.dataset.k;
+  files = files.filter((f) => f.path !== k && !f.path.startsWith(k + "/"));
+  refreshQueue();
+});
+$("pickDir").onclick = () => $("inDir").click();
+$("pickPdf").onclick = () => $("inPdf").click();
+$("inDir").onchange = (e) => { addFiles([...e.target.files].map((f) => ({ file: f, path: f.webkitRelativePath || f.name }))); e.target.value = ""; };
+$("inPdf").onchange = (e) => { addFiles([...e.target.files].map((f) => ({ file: f, path: f.name }))); e.target.value = ""; };
+
+async function walk(entry, prefix, out) {
+  if (entry.isFile) {
+    out.push(await new Promise((res, rej) => entry.file((f) => res({ file: f, path: prefix + entry.name }), rej)));
+  } else if (entry.isDirectory) {
+    const reader = entry.createReader();
+    let batch;
+    do {
+      batch = await new Promise((res, rej) => reader.readEntries(res, rej));
+      for (const e of batch) await walk(e, prefix + entry.name + "/", out);
+    } while (batch.length);
+  }
+}
+const drop = $("drop");
+["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((t) => drop.addEventListener(t, () => drop.classList.remove("over")));
+drop.addEventListener("drop", async (e) => {
+  e.preventDefault();
+  const out = [];
+  const entries = [...e.dataTransfer.items].map((i) => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+  if (entries.length) { for (const en of entries) await walk(en, "", out); }
+  else for (const f of e.dataTransfer.files) out.push({ file: f, path: f.name });
+  addFiles(out);
+});
+window.addEventListener("dragover", (e) => e.preventDefault());
+window.addEventListener("drop", (e) => e.preventDefault());
+
+/* ---------- run ---------- */
+let timer = null;
+$("start").addEventListener("click", async () => {
+  $("start").disabled = true;
+  try {
+    const { run } = await api("/api/new", { method: "POST" });
+    show("vRun");
+    $("runTitle").textContent = "Uploading";
+    $("runRows").innerHTML = "";
+    $("bar").classList.remove("wait");
+    let done = 0;
+    const queue = files.slice();
+    const worker = async () => {
+      while (queue.length) {
+        const f = queue.shift();
+        await api(`/api/upload?run=${run}&path=${encodeURIComponent(f.path)}`, { method: "POST", body: f.file });
+        done++;
+        $("phase").textContent = `${done} of ${files.length} files`;
+        $("bar").firstElementChild.style.width = `${(100 * done) / files.length}%`;
+      }
+    };
+    await Promise.all([worker(), worker(), worker(), worker()]);
+    await api("/api/start", { method: "POST" });
+    poll();
+  } catch (err) {
+    show("vPick");
+    $("queueMeta").textContent = `Could not start: ${err.message}`;
+    $("start").disabled = false;
+  }
+});
+$("stop").addEventListener("click", () => api("/api/stop", { method: "POST" }));
+$("again").addEventListener("click", () => { files = []; refreshQueue(); show("vPick"); });
+
+function stageText(p, engine) {
+  if (p.stage === "done") return ["done", p.decision];
+  if (p.stage === "draft") return ["working", engine === "claude" ? "Claude checking" : "Checking"];
+  return ["waiting", "Waiting"];
+}
+function renderRun(s) {
+  const n = s.papers.length;
+  const done = s.papers.filter((p) => p.stage === "done").length;
+  $("runTitle").textContent = `Reviewing ${n} ${n === 1 ? "paper" : "papers"}`;
+  $("phase").textContent = s.phase || "Starting";
+  $("clock").textContent = fmtTime(s.elapsed);
+  const started = s.papers.some((p) => p.stage !== "waiting");
+  $("bar").classList.toggle("wait", !started);
+  $("bar").firstElementChild.style.width = started ? `${Math.max(4, (100 * done) / Math.max(1, n))}%` : "";
+  $("runRows").innerHTML = s.papers.map((p) => {
+    const [k, t] = stageText(p, s.engine);
+    return `<li><div class="name">${esc(p.id)}</div><span class="stage" data-s="${k}">${esc(t)}</span></li>`;
+  }).join("");
+}
+function renderDone(s) {
+  show("vDone");
+  const r = s.results || { papers: [] };
+  const ok = r.papers.filter((p) => !p.missing);
+  $("doneTitle").textContent = s.state === "failed" ? "The review stopped with an error"
+    : s.state === "stopped" ? `Stopped · ${ok.length} of ${r.papers.length} reviewed` : `${ok.length} ${ok.length === 1 ? "paper" : "papers"} reviewed`;
+  const sm = r.summary;
+  const cit = sm && sm.citations ? (typeof sm.citations === "string" ? sm.citations : sm.citations) : null;
+  let checked = 0, confirmed = 0;
+  for (const p of ok) { checked += p.cited || 0; confirmed += p.confirmed || 0; }
+  $("summary").innerHTML = [
+    `<span><b>${fmtTime(sm ? sm.seconds : s.elapsed)}</b> total</span>`,
+    sm && sm.cost != null ? `<span><b>$${Number(sm.cost).toFixed(2)}</b> API cost</span>` : "",
+    checked ? `<span><b>${confirmed} of ${checked}</b> citations found again in the source files</span>` : "",
+  ].join("");
+  const note = sm && sm.note && s.engine === "claude" && /rules|fall|unavailable|failed|switched/i.test(sm.note) ? sm.note : "";
+  $("notice").hidden = !note;
+  $("notice").textContent = note ? `Claude could not be used: ${note}` : "";
+  $("openSummary").hidden = !(sm && sm.html);
+  if (sm && sm.html) $("openSummary").href = sm.html;
+  $("download").href = `/runs/${s.run}/download`;
+  $("download").hidden = ok.length === 0;
+  $("papers").innerHTML = r.papers.map((p) => {
+    if (p.missing) return `<li class="paper"><h2>${esc(p.id)}</h2><div class="id">not reviewed</div></li>`;
+    const c = p.counts || {};
+    const v = c.VERIFIED || 0, x = c.CONTRADICTED || 0, na = c["CANNOT BE ASSESSED"] || 0;
+    return `<li class="paper">
+      <h2>${esc(p.title)}</h2>
+      <div class="id">${esc(p.id)}</div>
+      <div>
+        <div class="verdict"><span class="decision" data-d="${esc(p.decision)}">${esc(p.decision)}</span>
+          <span class="conf">confidence ${esc(p.confidence)}</span>
+          <span class="cites">${p.confirmed} of ${p.cited} citations confirmed</span></div>
+        <div class="counts"><span class="c-ok"><b>${v}</b>verified</span><span class="c-bad"><b>${x}</b>contradicted</span><span class="c-na"><b>${na}</b>cannot be assessed</span></div>
+      </div>
+      <a class="btn ghost open" href="${esc(p.dossier)}" target="_blank" rel="noopener">Open dossier</a>
+      ${p.finding ? `<p class="finding">${esc(p.finding)}</p>` : ""}
+    </li>`;
+  }).join("");
+  $("failLog").hidden = s.state !== "failed";
+  $("failLog").textContent = s.state === "failed" ? (s.tail || []).join("\n") : "";
+}
+async function poll() {
+  clearTimeout(timer);
+  try {
+    const s = await api("/api/status");
+    if (s.state === "running") { show("vRun"); renderRun(s); timer = setTimeout(poll, 1000); return; }
+    if (["done", "stopped", "failed"].includes(s.state)) renderDone(s);
+  } catch { timer = setTimeout(poll, 2000); }
+}
+
+(async () => {
+  const st = await api("/api/state");
+  setEngine(st.has_key, st.key_from_env);
+  refreshQueue();
+  if (st.run) { st.run.state === "running" ? (show("vRun"), poll()) : renderDone(st.run); }
+})();
+</script>
+</body>
+</html>

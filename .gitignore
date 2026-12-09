@@ -17,3 +17,6 @@ video/
 .claude/
 # page images of the open-access (CC BY) papers, for the evidence viewer
 !examples/ten_new_papers_claude/*/evidence/*.jpg
+
+app_runs/
+.venv/
