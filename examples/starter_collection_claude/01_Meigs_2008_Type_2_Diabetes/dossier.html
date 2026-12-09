@@ -25,7 +25,7 @@ details>summary h2::after{content:" ▸";color:#9c8f76}details[open]>summary h2:
 #ev .top{display:flex;justify-content:space-between;gap:12px;font:13px 'Segoe UI',Arial,sans-serif;color:#5b5750}
 #ev .x{font:700 22px 'Segoe UI',Arial,sans-serif;cursor:pointer;border:0;background:none}
 #ev .pg{position:relative;margin-top:8px}#ev .pg img{width:100%;display:block;border:1px solid #d9d2c0}
-#ev .mk{position:absolute;background:rgba(255,214,0,.38);outline:2px solid #e0a800;border-radius:2px}
+#ev .mks{position:absolute;inset:0;opacity:.42;mix-blend-mode:multiply;pointer-events:none}#ev .mk{position:absolute;background:#ffd400}
 table.ev{font:13px Consolas,monospace}table.ev .hl{background:#ffe066;font-weight:700}table.ev .hlrow td{background:#fff6cc}
 </style></head><body><main><h1>Review dossier — 01_Meigs_2008_Type_2_Diabetes</h1>
 <p><b>Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes</b></p>
@@ -351,7 +351,7 @@ const EV = JSON.parse(document.getElementById('evdata').textContent);
 const box = document.getElementById('ev');
 function show(n){const e=EV[n];if(!e)return;
  let h='<div class=box><div class=top><span>'+esc(e.where)+'</span><button class=x aria-label=Close>×</button></div>';
- if(e.kind==='page'){h+='<div class=pg><img src="'+e.img+'" alt="">'+e.rects.map(r=>'<div class=mk style="left:'+(r[0]*100)+'%;top:'+(r[1]*100)+'%;width:'+((r[2]-r[0])*100)+'%;height:'+((r[3]-r[1])*100)+'%"></div>').join('')+'</div>';}
+ if(e.kind==='page'){h+='<div class=pg><img src="'+e.img+'" alt=""><div class=mks>'+e.rects.map(r=>'<div class=mk style="left:'+(r[0]*100)+'%;top:'+(r[1]*100)+'%;width:'+((r[2]-r[0])*100)+'%;height:'+((r[3]-r[1])*100)+'%"></div>').join('')+'</div></div>';}
  else{h+=e.html;}
  box.innerHTML=h+'</div>';box.style.display='block';
  const m=box.querySelector('.mk,.hl');if(m)setTimeout(()=>m.scrollIntoView({block:'center'}),60);}
