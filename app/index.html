@@ -279,7 +279,7 @@ function refreshQueue() {
   const n = g.size;
   $("start").disabled = n === 0;
   $("start").textContent = n ? `Review ${n} ${n === 1 ? "paper" : "papers"}${hasKey ? " with Claude" : ""}` : "Review";
-  $("queueMeta").textContent = n ? `${files.length} files · ${fmtSize(files.reduce((a, f) => a + f.file.size, 0))}` : "";
+  $("queueMeta").textContent = n ? `${files.length} ${files.length === 1 ? "file" : "files"} ·${fmtSize(files.reduce((a, f) => a + f.file.size, 0))}` : "";
 }
 $("queue").addEventListener("click", (e) => {
   const b = e.target.closest(".x"); if (!b) return;
