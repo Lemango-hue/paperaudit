@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import io
 import json
+from concurrent.futures import ThreadPoolExecutor
 import mimetypes
 import os
 import re
@@ -29,7 +30,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent
-RUNS = ROOT / "app_runs"
+RUNS = Path(os.environ.get("PAPERAUDIT_RUNS") or ROOT / "app_runs")
 UI = ROOT / "app" / "index.html"
 TOKEN = secrets.token_urlsafe(24)  # every API call must carry it: other web pages cannot drive this server
 STATE: dict = {"key": os.environ.get("ANTHROPIC_API_KEY", ""), "key_from_env": bool(os.environ.get("ANTHROPIC_API_KEY"))}
@@ -42,6 +43,95 @@ def _safe_rel(p: str) -> Path | None:
     if not parts or any(x == ".." or ":" in x for x in parts):
         return None
     return Path(*parts)
+
+
+INTERNAL = [(re.compile(r"\s*[—-]?\s*\(?(?:see )?reproduction/\S+?\.py\)?"), ""),
+            (re.compile(r"\s*\((?:claim|claims) [\d, and]+: CONTRADICTED\)\.?"), "."),
+            (re.compile(r"\s*\[[^\]]*·[^\]]*\]"), ""), (re.compile(r"\bsentence p\d+\.s\d+\b"), "")]
+HOLDS = re.compile(r"difference holds|understates its significance|does not overturn|conclusion (?:still )?holds|"
+                   r"result (?:still )?holds|finding (?:still )?holds", re.I)
+DATA_EXT = {".csv", ".tsv", ".xlsx", ".xls", ".json", ".txt", ".rda", ".rds", ".h5", ".dta", ".sav", ".mat"}
+CODE_EXT = {".r", ".py", ".m", ".do", ".ipynb", ".sh", ".jl", ".sas"}
+
+
+OCR_WORDS = [("aUlele", "allele"), ("alele", "allele"), ("Azheimer", "Alzheimer"), ("highiy", "highly"),
+             ("assocition", "association"), ("diwase", "disease"), ("ofApoE", "of ApoE"), ("andj", "and")]
+
+
+def clean(s: str) -> str:
+    """Text for readers: no internal file paths, citation tags or sentence ids."""
+    s = str(s or "")
+    for rx, rep in INTERNAL:
+        s = rx.sub(rep, s)
+    s = s.replace("andj'A4", "and βA4")
+    s = re.sub(r",B(?=[A-Z0-9-])", "β", s)  # ',BA4' / ',B-amyloid': a scanned Greek beta
+    s = re.sub(r"(?<![\w])(?:fl|f|3|\.3|j'|\()A4\b", "βA4", s)  # other ways a scan reads βA4
+    s = re.sub(r"(\d) t (\d)", r"\1 ± \2", s)  # a scanned ±
+    for bad, good in OCR_WORDS:
+        s = re.sub(rf"\b{bad}\b", good, s)
+    s = re.sub(r"\s+([.,;:])", r"\1", re.sub(r"\s{2,}", " ", s)).replace("..", ".").replace(";.", ".")
+    return s.strip()
+
+
+def reader_view(d: dict) -> dict:
+    """What a reader needs first: the problems found (and whether they change the conclusion), how much could be
+    checked, the paper's main claims and the expert's main points. Built only from the dossier; nothing is added."""
+    claims = d.get("claims") or []
+    docs = (d.get("reporting_gaps") or {}).get("documented_problems") or []
+    problems, used = [], set()
+    for c in claims:
+        if c.get("status") != "CONTRADICTED":
+            continue
+        txt = next((x["text"] for x in docs if re.search(rf"\bclaims? [\d, and]*\b{c.get('n')}\b", x.get("text", ""))),
+                   c.get("status_detail") or c.get("rationale", ""))
+        used.add(txt)
+        problems.append({"n": c.get("n"), "text": clean(txt), "impact": "holds" if HOLDS.search(txt) else "unclear",
+                         "cite": (c.get("stated_at") or [""])[0]})
+    for x in docs:
+        if x.get("text") not in used:
+            problems.append({"n": None, "text": clean(x.get("text", "")),
+                             "impact": "holds" if HOLDS.search(x.get("text", "")) else "unclear", "cite": x.get("cite", "")})
+    for p in problems:  # an overstated word or a mistyped table cell is not a wrong result
+        if p["text"].startswith("Wording:") or re.search(r"% of the column's", p["text"]):
+            p["impact"] = "holds"
+        if p["text"].startswith("A published correction"):  # the authors' own fix: say it short
+            p["impact"] = "holds"
+            p["text"] = re.split(r"(?<=[.:])\s", p["text"], 1)[0].rstrip(":") + "."
+    counts = d.get("status_counts") or {}
+    total = sum(counts.values()) or len(claims) or 1
+    checked = counts.get("VERIFIED", 0) + counts.get("CONTRADICTED", 0)
+    decision = (d.get("recommendation") or {}).get("decision", "")
+    if decision == "Reject":
+        verdict = "reject"
+    elif any(p["impact"] == "unclear" for p in problems):
+        verdict = "doubt"  # a result may be wrong
+    elif decision == "Major revision":
+        verdict = "design"  # the numbers hold; how the study was done is the problem
+    elif problems:
+        verdict = "minor"
+    else:
+        verdict = "ok"
+    main = [c for c in claims if any("· abstract ·" in s for s in c.get("stated_at") or [])]
+    main_na = [c.get("n") for c in main if c.get("status") == "CANNOT BE ASSESSED"]
+    if verdict in ("ok", "minor") and checked < total / 2:
+        verdict = "little"
+    main = [c.get("n") for c in main]
+    ex = d.get("expert") or {}
+    nums = [set(re.findall(r"\d+\.\d+", x["text"])) for x in problems]
+    points = [{"text": clean(m.get("text", "")), "cite": m.get("cite", "")} for m in (ex.get("major") or [])
+              if not any(len(n & set(re.findall(r"\d+\.\d+", m.get("text", "")))) >= 2 for n in nums)][:3]
+    concl = ex.get("conclusion") or {}
+    conclusion = {"text": clean(concl.get("text", "")), "cite": concl.get("cite", "")} if concl.get("text") else None
+    if any(p["impact"] == "unclear" for p in problems):
+        numbers = "doubt"
+    elif problems:
+        numbers = "minor"
+    else:
+        numbers = "ok" if checked >= total / 2 else "little"
+    ai = "anthropic" in str(d.get("judged_by", ""))
+    design = ("bad" if decision == "Reject" else "doubts" if decision == "Major revision" else "ok") if ai else "none"
+    return {"verdict": verdict, "numbers": numbers, "design": design, "main_na": main_na, "problems": problems, "checked": checked, "total": total, "main": main,
+            "points": points, "conclusion": conclusion}
 
 
 class Run:
@@ -93,7 +183,8 @@ class Run:
         except Exception:
             return []
 
-    def start(self, key: str) -> None:
+    def start(self, key: str, lang: str = "en") -> None:
+        self.lang = lang
         self.tidy()
         self.order = self.discover()
         self.papers = {p: {"id": p, "stage": "waiting"} for p in self.order}
@@ -120,6 +211,14 @@ class Run:
                 final = self.engine == "rules" or m["by"].strip() != "rules"
                 self.papers[m["pid"]].update(stage="done" if final else "draft", decision=m["dec"].strip())
         code = self.proc.wait()
+        if code == 0 and self.state != "stopped" and STATE["key"]:  # plain words ready before anyone opens a report
+            for pid in self.order:
+                rep = self.report(pid)
+                if not rep.get("error"):
+                    rep["run"] = self.id
+                    first = getattr(self, "lang", "en")
+                    threading.Thread(target=lambda r=rep, a=first: (_safe_plain(r, a), _safe_plain(r, "es" if a == "en" else "en")),
+                                     daemon=True).start()
         self.ended = time.time()
         if self.state != "stopped":
             self.state = "done" if code == 0 else "failed"
@@ -140,7 +239,8 @@ class Run:
         return "Checking each claim"
 
     def results(self) -> dict:
-        res = {"papers": [], "summary": None}
+        res = {"papers": [], "summary": None, "run": self.id, "engine": self.engine,
+               "when": f"{self.id[:4]}-{self.id[4:6]}-{self.id[6:8]} {self.id[9:11]}:{self.id[11:13]}"}
         for pid in self.order:
             f = self.out / pid / "dossier.json"
             if not f.exists():
@@ -151,10 +251,10 @@ class Run:
             cc = d.get("citation_check") or {}
             finds = [k.get("text", "") if isinstance(k, dict) else str(k) for k in d.get("key_findings") or []]
             res["papers"].append({
-                "id": pid, "title": d.get("title") or pid, "decision": rec.get("decision", ""),
+                "id": pid, "title": clean(d.get("title") or pid), "decision": rec.get("decision", ""),
                 "confidence": rec.get("confidence", ""), "reason": rec.get("reason", ""),
                 "counts": d.get("status_counts") or {}, "cited": cc.get("checked", 0), "confirmed": cc.get("confirmed", 0),
-                "finding": finds[0] if finds else "", "judged_by": d.get("judged_by", ""),
+                "finding": finds[0] if finds else "", "judged_by": d.get("judged_by", ""), "reader": reader_view(d),
                 "dossier": f"/runs/{self.id}/out/{pid}/dossier.html"})
         rd = self.out / "run_details.json"
         if rd.exists():
@@ -200,19 +300,41 @@ class Run:
             return c.get("rationale", "")
 
         def where(c: dict) -> str:
-            cites = list(c.get("stated_at") or [])
-            if c.get("status") == "VERIFIED":
-                cites = [e["cite"] for e in c.get("evidence") or [] if e.get("role") == "supports"] + cites
-            return next((x for x in cites if x in ev), cites[0] if cites else "")
+            return next((x for x in c.get("stated_at") or [] if x in ev), "")
 
-        claims = [{"n": c.get("n"), "text": c.get("claim", ""), "status": c.get("status", ""), "why": why(c),
-                   "cite": where(c)} for c in d.get("claims") or []]
+        def support(c: dict) -> str:  # the rules alone match words, not meaning: no "what backs it" without AI
+            if c.get("status") != "VERIFIED" or "anthropic" not in str(d.get("judged_by", "")):
+                return ""
+            own = set(c.get("stated_at") or [])
+            return next((e["cite"] for e in c.get("evidence") or [] if e.get("role") == "supports" and e.get("cite") in ev
+                         and e["cite"] not in own), "")
+
+        claims = [{"n": c.get("n"), "text": clean(c.get("claim", "")), "status": c.get("status", ""), "why": clean(why(c)),
+                   "caveat": clean((c.get("issues") or [""])[0]) if c.get("status") == "VERIFIED" else "",
+                   "cite": where(c), "support": support(c)} for c in d.get("claims") or []]
+        used = sum(1 for c in d.get("claims") or [] if re.search(r"\.(csv|tsv|xlsx?|json|txt|rda|rds|dta|sav)\b",
+                                                                 json.dumps([c.get("evidence"), c.get("data")]), re.I))
         rec, cc = d.get("recommendation") or {}, d.get("citation_check") or {}
-        return {"id": pid, "title": d.get("title") or pid, "summary": d.get("summary", ""),
+        rv = reader_view(d)
+        for e in ev.values():  # the quote as it reads on the page, not as the scan read it
+            if isinstance(e, dict) and e.get("text"):
+                e["text"] = clean(e["text"])
+        for x in rv["problems"] + rv["points"] + ([rv["conclusion"]] if rv["conclusion"] else []):
+            x["cite"] = x["cite"] if x["cite"] in ev else ""
+        return {"id": pid, "title": clean(d.get("title") or pid), "summary": clean(d.get("summary", "")),
                 "decision": rec.get("decision", ""), "confidence": rec.get("confidence", ""),
                 "counts": d.get("status_counts") or {}, "cited": cc.get("checked", 0), "confirmed": cc.get("confirmed", 0),
-                "claims": claims, "problems": problems, "questions": d.get("questions_for_authors") or [],
+                "claims": claims, "reader": rv, "inputs": {**self.inputs(pid), "data_used": used}, "run": self.id,
+                "questions": [clean(q if isinstance(q, str) else q.get("text", "")) for q in d.get("questions_for_authors") or []],
                 "evidence": ev, "dossier": url + "dossier.html", "judged_by": d.get("judged_by", "")}
+
+    def inputs(self, pid: str) -> dict:
+        """What the review had to work with: the paper, data files, code (so two checks of one paper can differ)."""
+        folder = next((p for p in self.collection.rglob("*") if p.is_dir() and p.name == pid), None)
+        files = [f for f in folder.rglob("*") if f.is_file()] if folder else []
+        ext = [f.suffix.lower() for f in files]
+        return {"pdf": sum(e == ".pdf" for e in ext), "data": sum(e in DATA_EXT for e in ext),
+                "code": sum(e in CODE_EXT for e in ext)}
 
     def status(self) -> dict:
         end = self.ended or time.time()
@@ -227,19 +349,64 @@ class Run:
 
 
 RUN: Run | None = None
+LOADED: dict = {}
 PLAIN_CACHE: dict = {}
+
+
+def get_run(run_id: str) -> "Run | None":
+    if RUN and RUN.id == run_id:
+        return RUN
+    if run_id not in LOADED and re.fullmatch(r"[\w-]+", run_id or "") and (RUNS / run_id).is_dir():
+        LOADED[run_id] = Run.load(RUNS / run_id)
+    return LOADED.get(run_id)
+
+
+def history() -> list:
+    out = []
+    for d in sorted((p for p in RUNS.iterdir() if p.is_dir()), reverse=True):
+        r = get_run(d.name) if not (RUN and RUN.id == d.name and RUN.state == "running") else None
+        if r and r.state == "done":
+            out.append(r.results())
+    return out[:20]
 PLAIN_LOCK = threading.Lock()
 PLAIN_RULES = (
+    "Field rules: 'title_fixed' is the paper's title in its ORIGINAL language: only repair obvious scanning errors "
+    "(for example ',B' for the Greek beta), never translate or reword it. Each claim 'why' must be one or two plain "
+    "sentences with NO formula; if the original why has a calculation, put that calculation alone in a new field "
+    "'math' (copy it, do not change it). Each 'points' item: ONE sentence of at most 25 words, no jargon. 'caveat' and every 'points', 'problems' and 'questions' item: plain and "
+    "short, with no formula; in 'questions' replace 'Claim 6' by '#6'. Each claim 'text': what the paper claims, "
+    "in at most 25 plain words, keeping every number it gives (statistics included). 'one_line': ONE sentence of at most 25 words "
+    "saying what the study found, for anyone. In 'problems' and in a contradicted claim's 'why', first say in everyday "
+    "words what the mistake means for the reader (for example: a key figure does not match a simple recalculation from the "
+    "paper's own numbers; if the recalculation is right, the result is even stronger), then the numbers. Only for a "
+    "recalculated test statistic, add that the authors may have used another method. In 'problems' and in 'one_line' "
+    "never use statistical symbols (Z, P, SE, CI): say what the numbers mean in words; the numbers stay in 'math'. "
+    "Never mention reviewers, 'the expert' or 'the first reviewer'. Never write sentence codes like 'p3.s1'. Never say the paper has no figure: say the figures were not examined. General rules: write "
     "for a reader with no science background. Short sentences, no jargon (explain a term in a few words if it must "
     "stay), at most two sentences per field. Start each 'why' with what it means in everyday words (for example: the "
-    "paper's own numbers give 5.07, not the 2.44 it reports); a formula, if kept, goes after that sentence. Leave out "
-    "bracketed source references, and never write phrases like 'in plain words' or 'simply put'. Keep every number, name and unit exactly as written. Do not add facts, opinions or "
+    "paper's own numbers give 5.07, not the 2.44 it reports). Leave out "
+    "bracketed source references, and never write phrases like 'in plain words', 'simply put', 'this means' or 'what it means' (in any language). Keep every number, name and unit exactly as written. Do not add facts, opinions or "
     "advice that are not in the original, and do not soften or strengthen any finding. Keep the same JSON shape, the "
     "same keys and the same 'n' values. Reply with the JSON only.")
 
 
-def _rewrite(client, part: dict, language: str) -> dict:
-    prompt = f"Rewrite every text value in this JSON in plain {language} {PLAIN_RULES}\n\n" + json.dumps(part, ensure_ascii=False)
+def _rewrite_safe(client, part: dict, language: str, translate: bool = False) -> dict:
+    try:
+        return _rewrite(client, part, language, translate)
+    except Exception:
+        return {}
+
+
+def _rewrite(client, part: dict, language: str, translate: bool = False) -> dict:
+    if translate:
+        prompt = (f"Translate every text value in this JSON into plain, natural {language} for a reader with no science "
+                  "background. Say exactly the same thing: add nothing, drop nothing, keep every number, name and unit. "
+                  "Keep the same JSON shape, keys and 'n' values; do not translate 'math'. "
+                  "Reply with the JSON only.\n\n" + json.dumps(part, ensure_ascii=False))
+    else:
+        prompt = (f"Rewrite every text value in this JSON in plain {language}; every field except 'title_fixed' MUST be "
+                  f"written in {language}, even if the original is in another language. {PLAIN_RULES}\n\n"
+                  + json.dumps(part, ensure_ascii=False))
     for attempt in range(2):
         try:
             msg = client.messages.create(model="claude-haiku-5-5", max_tokens=6000,
@@ -252,6 +419,13 @@ def _rewrite(client, part: dict, language: str) -> dict:
     return {}
 
 
+def _safe_plain(rep: dict, lang: str) -> None:
+    try:
+        plain(rep, lang)
+    except Exception:
+        pass
+
+
 def plain(rep: dict, lang: str) -> dict:
     """The report's words rewritten for someone with no science background, by Claude Haiku, in a few small requests
     sent at once. Numbers are kept as they are and nothing is added; the technical dossier keeps the original wording.
@@ -262,6 +436,14 @@ def plain(rep: dict, lang: str) -> dict:
         mine = slot["owner"] is None
         if mine:
             slot["owner"] = threading.get_ident()
+    disk = RUNS / str(rep.get("run")) / f"plain_{rep['id']}_{lang}.json"
+    if mine and disk.exists():  # kept from an earlier session
+        try:
+            slot["value"] = json.loads(disk.read_text(encoding="utf-8"))
+            slot["done"].set()
+            return slot["value"]
+        except Exception:
+            pass
     if not mine:
         slot["done"].wait(240)
         if slot["error"]:
@@ -269,19 +451,50 @@ def plain(rep: dict, lang: str) -> dict:
         return slot["value"]
     try:
         import anthropic  # noqa: PLC0415
-        from concurrent.futures import ThreadPoolExecutor  # noqa: PLC0415
 
         client = anthropic.Anthropic(api_key=STATE["key"])
-        language = "Spanish" if lang == "es" else "English"
-        claims = [{"n": c["n"], "text": c["text"], "why": c["why"]} for c in rep["claims"]]
-        parts = [{"title": rep["title"], "summary": rep["summary"],
-                  "problems": [p.get("text", "") for p in rep["problems"]],
-                  "questions": [q if isinstance(q, str) else q.get("text", "") for q in rep["questions"]]}]
-        parts += [{"claims": claims[k:k + 4]} for k in range(0, len(claims), 4)]
-        with ThreadPoolExecutor(max_workers=6) as ex:
-            done = list(ex.map(lambda part: _rewrite(client, part, language), parts))
-        out = {**done[0], "claims": [c for d in done[1:] for c in d.get("claims", [])]}
+        if lang == "es":  # translated from the English plain text, so both languages say the same
+            base = plain(rep, "en")
+            parts = [{k: base[k] for k in ("one_line", "summary", "conclusion") if k in base},
+                     {k: base[k] for k in ("points", "problems") if k in base}, {"questions": base.get("questions", [])}]
+            cl = base.get("claims", [])
+            parts += [{"claims": cl[k:k + 4]} for k in range(0, len(cl), 4)]
+            with ThreadPoolExecutor(max_workers=10) as ex:
+                done = list(ex.map(lambda part: _rewrite_safe(client, part, "Spanish", translate=True), parts))
+            out = dict(base)
+            for d_ in done[:3]:
+                out.update(d_)
+            tr = {c.get("n"): c for d_ in done[3:] for c in d_.get("claims", [])}
+            out["claims"] = [{**c, **tr.get(c.get("n"), {})} for c in cl]
+            slot["value"] = out
+            if all(done):
+                try:
+                    disk.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+                except OSError:
+                    pass
+            return out
+        language = "English"
+        rv = rep["reader"]
+        claims = [{"n": c["n"], "text": c["text"], "why": c["why"], "caveat": c.get("caveat", "")} for c in rep["claims"]]
+        head = {"title_fixed": rep["title"], "summary": rep["summary"], "one_line": rep["summary"],
+                "conclusion": (rv["conclusion"] or {}).get("text", ""),
+                "points": [x["text"] for x in rv["points"]], "problems": [x["text"] for x in rv["problems"]],
+                "questions": rep["questions"]}
+        heads = [{k: head[k] for k in ("title_fixed", "one_line", "summary", "conclusion")}, {k: head[k] for k in ("points", "problems")},
+                 {"questions": head["questions"]}]
+        parts = heads + [{"claims": claims[k:k + 3]} for k in range(0, len(claims), 3)]
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            done = list(ex.map(lambda part: _rewrite_safe(client, part, language), parts))
+        out = {}
+        for d in done[:3]:
+            out.update(d)
+        out["claims"] = [c for d in done[3:] for c in d.get("claims", [])]
         slot["value"] = out
+        if all(done):
+            try:
+                disk.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+            except OSError:
+                pass
         return out
     except Exception as e:
         slot["error"] = type(e).__name__
@@ -339,19 +552,25 @@ class Handler(BaseHTTPRequestHandler):
             if not self._authed():
                 return
             q = parse_qs(u.query)
-            if not RUN or q.get("run", [""])[0] != RUN.id:
+            r = get_run(q.get("run", [""])[0])
+            if not r:
                 return self._json({"error": "not found"}, 404)
-            return self._json(RUN.report(q.get("paper", [""])[0]))
+            return self._json(r.report(q.get("paper", [""])[0]))
+        if u.path == "/api/history":
+            if not self._authed():
+                return
+            return self._json({"runs": history()})
         if u.path == "/api/plain":
             if not self._authed():
                 return
             q = parse_qs(u.query)
-            if not RUN or q.get("run", [""])[0] != RUN.id or not STATE["key"]:
+            r = get_run(q.get("run", [""])[0])
+            if not r or not STATE["key"]:
                 return self._json({"error": "unavailable"}, 404)
-            rep = RUN.report(q.get("paper", [""])[0])
+            rep = r.report(q.get("paper", [""])[0])
             if rep.get("error"):
                 return self._json(rep, 404)
-            rep["run"] = RUN.id
+            rep["run"] = r.id
             try:
                 return self._json(plain(rep, "es" if q.get("lang", ["en"])[0] == "es" else "en"))
             except Exception as e:  # the plain words are a convenience: the report stands without them
@@ -389,6 +608,20 @@ class Handler(BaseHTTPRequestHandler):
             STATE["key"] = json.loads(self._body() or b"{}").get("key", "").strip()
             STATE["key_from_env"] = False
             return self._json({"has_key": bool(STATE["key"])})
+        if u.path == "/api/quote":
+            text = json.loads(self._body() or b"{}").get("text", "")[:2000]
+            if not STATE["key"] or not text:
+                return self._json({"text": text})
+            try:
+                import anthropic  # noqa: PLC0415
+                msg = anthropic.Anthropic(api_key=STATE["key"]).messages.create(
+                    model="claude-haiku-5-5", max_tokens=800, messages=[{"role": "user", "content":
+                        "This sentence was read from a scanned scientific paper and has scanning errors. Fix ONLY the "
+                        "scanning errors (wrong letters, '±' read as 't', Greek letters, broken words). Do not change, "
+                        "translate or reword anything else. Reply with the corrected sentence only.\n\n" + text}])
+                return self._json({"text": "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()})
+            except Exception:
+                return self._json({"text": text})
         if u.path == "/api/new":
             with RUN_LOCK:
                 if RUN and RUN.state == "running":
@@ -413,7 +646,8 @@ class Handler(BaseHTTPRequestHandler):
             with RUN_LOCK:
                 if not RUN or RUN.state != "uploading":
                     return self._json({"error": "nothing to review"}, 400)
-                RUN.start(STATE["key"])
+                body = json.loads(self._body() or b"{}")
+                RUN.start(STATE["key"] if body.get("ai", True) else "", "es" if body.get("lang") == "es" else "en")
             return self._json(RUN.status())
         if u.path == "/api/stop":
             if RUN:
@@ -440,7 +674,9 @@ def main() -> None:
         RUN = Run.load(d)
         if RUN:
             break
-    port = free_port()
+    port = int(os.environ.get("PAPERAUDIT_PORT") or 0) or free_port()
+    ThreadingHTTPServer.request_queue_size = 128
+    ThreadingHTTPServer.daemon_threads = True
     srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     url = f"http://127.0.0.1:{port}/"
     print(f"paperaudit is open at {url}  (close this window to quit)", flush=True)

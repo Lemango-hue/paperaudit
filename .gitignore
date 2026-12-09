@@ -20,3 +20,4 @@ video/
 
 app_runs/
 .venv/
+ui_tests/

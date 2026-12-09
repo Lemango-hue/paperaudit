@@ -33,7 +33,7 @@ details>summary h2::after{content:" ▸";color:#9c8f76}details[open]>summary h2:
 #ev .x{font:700 22px 'Segoe UI',Arial,sans-serif;cursor:pointer;border:0;background:none}
 #ev .pg{position:relative;margin-top:8px}#ev .pg img{width:100%;display:block;border:1px solid #d9d2c0}
 #ev .mks{position:absolute;inset:0;opacity:.42;mix-blend-mode:multiply;pointer-events:none}#ev .mk{position:absolute;background:#ffd400}
-table.ev{font:13px Consolas,monospace}table.ev .hl{background:#ffe066;font-weight:700}table.ev .hlrow td{background:#fff6cc}
+@media (max-width:700px){table{display:block;overflow-x:auto}body{padding:12px!important}pre,img{max-width:100%}}h1,h2,h3,p,li,code{overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}table.ev{font:13px Consolas,monospace}table.ev .hl{background:#ffe066;font-weight:700}table.ev .hlrow td{background:#fff6cc}
 """
 
 JS = """
@@ -157,7 +157,7 @@ def md_to_html(md: str, title: str = "", evidence: list | None = None, fold: tup
 
         data = json.dumps(evidence, ensure_ascii=False).replace("</", "<\\/")
         tail = f"<div id=ev></div><script id=evdata type=application/json>{data}</script><script>{JS}</script>"
-    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{html.escape(title)}</title>"
+    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>{html.escape(title)}</title>"
             f"<style>{CSS}</style></head><body><main>" + "\n".join(out) + "</main>" + tail + "</body></html>")
 
 
