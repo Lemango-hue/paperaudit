@@ -1,0 +1,680 @@
+{
+  "paper_id": "02_Cohen_2018_CancerSEEK",
+  "title": "Detection and localization of surgically resectable cancers with a multi-analyte blood test",
+  "key_findings": [
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach,…",
+      "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s26]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "rules",
+  "summary": "Earlier detection is key to reducing cancer deaths. Here, we describe a blood test that can detect eight common cancer types through assessment of the levels of circulating proteins and mutations in cell-free DNA. We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast. CancerSEEK tests were positive in a median of 70% of the eight cancer types. The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals. The specificity of CancerSEEK was greater than 99%: only 7 of 812 healthy controls scored positive. In addition, CancerSEEK localized the cancer to a small number of anatomic sites in a median of 83% of the patients.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "Earlier detection is key to reducing cancer deaths.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s22]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The eight cancer types studied here account for 360,000 (60%) of the estimated cancer deaths in the United States in 2017, and their earlier detection could conceivably reduce deaths from these diseases.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 4 · body · sentence p4.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "The eight cancer types were chosen because they are common in western populations and because no blood-based tests for their earlier detection are in common clinical use.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "Many proteins potentially useful for early detection and diagnosis of cancer have been described in the literature (25–27).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "The only widely used blood test for earlier cancer detection is based on measurement of prostate-specific antigen, and the proper use of this test is still being debated (10).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · introduction · sentence p1.s45]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 2,
+      "claim": "We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s24]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "We then used CancerSEEK to study 1005 patients who had been diagnosed with stage I to III cancers of the ovary, liver, stomach, pancreas,",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s25]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 3,
+      "claim": "CancerSEEK tests were positive in a median of 70% of the eight cancer types.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s25]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+          "role": "supports"
+        },
+        {
+          "quote": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "We then used this algorithm (supplementary materials) to study the 626 cancer patients with positive CancerSEEK tests.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "To examine whether the CancerSEEK test can help identify a cancer’s tissue of origin, we used supervised machine learning to predict the underlying cancer type in patients with positive CancerSEEK tests.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s25]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 4,
+      "claim": "The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s26]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Related passages found, but they do not cover every part of the claim. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Numbers not found in the cited evidence: 69"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [
+        "69"
+      ],
+      "figure_checks": []
+    },
+    {
+      "n": 5,
+      "claim": "The specificity of CancerSEEK was greater than 99%: only 7 of 812 healthy controls scored positive.",
+      "type": "comparison",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s27]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+          "role": "supports"
+        },
+        {
+          "quote": "The healthy control cohort consisted of 812 individuals of median age 55 (range 17 to 88) with no known history of cancer, high-grade dysplasia, autoimmune disease, or chronic kidney disease.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s8]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 6,
+      "claim": "In addition, CancerSEEK localized the cancer to a small number of anatomic sites in a median of 83% of the patients.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s28]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Without any clinical information about the patients, we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients (P < 10−77 one-sided binomial test) (Fig. 3 and table S8).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s30]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 7,
+      "claim": "The most common stage at presentation was American Joint Commission on Cancer (AJCC) stage II, accounting for 49% of patients, with the remaining patients harboring stage I (20%) or stage III (31%) disease.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s6]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The most common stage at presentation was American Joint Commission on Cancer (AJCC) stage II, accounting for 49% of patients, with the remaining patients harboring stage I (20%) or stage III (31%) disease.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s6]",
+          "role": "reports"
+        },
+        {
+          "quote": "The sensitivity for the earliest-stage cancers (stage I) was highest for liver cancer (100%) and lowest for esophageal cancer (20%).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "stage tumors do not release detectable amounts of ctDNA, even when extremely sensitive techniques are used to identify them (11, 20).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 8,
+      "claim": "We searched this literature to find proteins that had previously been shown to detect at least one of the eight cancer types described above with sensitivities >10% and specificities >99%.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s11]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "We searched this literature to find proteins that had previously been shown to detect at least one of the eight cancer types described above with sensitivities >10% and specificities >99%.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s11]",
+          "role": "reports"
+        },
+        {
+          "quote": "The mean sensitivities and specificities were determined by 10 iterations of 10-fold crossvalidations.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "To overcome these challenges, we searched for the minimum number of short amplicons that would allow us to detect at least one driver gene mutation in each of the eight tumor types evaluated.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 9,
+      "claim": "We identified 41 potential protein biomarkers (table S3) and evaluated them in preliminary studies on plasma samples from normal individuals as well as from cancer patients.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s12]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "We identified 41 potential protein biomarkers (table S3) and evaluated them in preliminary studies on plasma samples from normal individuals as well as from cancer patients.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s12]",
+          "role": "reports"
+        },
+        {
+          "quote": "We found that 39 of these proteins could be reproducibly evaluated through a single immunoassay platform, and we then used this platform to assay all plasma samples (table S3).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s13]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 10,
+      "claim": "We found that 39 of these proteins could be reproducibly evaluated through a single immunoassay platform, and we then used this platform to assay all plasma samples (table S3).",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this and the data reproduce its numbers.",
+      "evidence": [
+        {
+          "quote": "We found that 39 of these proteins could be reproducibly evaluated through a single immunoassay platform, and we then used this platform to assay all plasma samples (table S3).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s13]",
+          "role": "reports"
+        },
+        {
+          "quote": "Eight of the 39 proteins proved to be particularly useful for discriminating cancer patients from healthy controls (table S3).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "We identified 41 potential protein biomarkers (table S3) and evaluated them in preliminary studies on plasma samples from normal individuals as well as from cancer patients.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s12]",
+          "role": "supports"
+        }
+      ],
+      "data": [
+        {
+          "number": "39",
+          "cite": "[02_Cohen_2018_CancerSEEK · data/supplementary_tables_S1_to_S11.xlsx [Table S3]: 39 rows with Evaluated in this study = 'Yes']",
+          "how": "count"
+        }
+      ],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "data cell",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 11,
+      "claim": "Eight of the 39 proteins proved to be particularly useful for discriminating cancer patients from healthy controls (table S3).",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s14]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Eight of the 39 proteins proved to be particularly useful for discriminating cancer patients from healthy controls (table S3).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s14]",
+          "role": "reports"
+        },
+        {
+          "quote": "We found that 39 of these proteins could be reproducibly evaluated through a single immunoassay platform, and we then used this platform to assay all plasma samples (table S3).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "We identified 41 potential protein biomarkers (table S3) and evaluated them in preliminary studies on plasma samples from normal individuals as well as from cancer patients.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s12]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 12,
+      "claim": "fourth, for implementation in a screening setting, the test must be cost effective and amenable to high throughput, factors that limit the amount of sequencing that can be performed.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s15]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "fourth, for implementation in a screening setting, the test must be cost effective and amenable to high throughput, factors that limit the amount of sequencing that can be performed.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s15]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 13,
+      "claim": "Using publicly available sequencing data, we found that there was a fractional power law relationship between the number of amplicons required and the sensitivity of detection, with a plateau at ~60 amplicons (Fig. 1).",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Using publicly available sequencing data, we found that there was a fractional power law relationship between the number of amplicons required and the sensitivity of detection, with a plateau at ~60 amplicons (Fig. 1).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s17]",
+          "role": "reports"
+        },
+        {
+          "quote": "Fig. 1. Development of a PCR-based assay to identify tumor-specific mutations in plasma samples. Colored curves indicate the proportion of cancers of the eight types evaluated in this study that can be detected with an increasing number of short (<40 bp) amplicons. The sensitivity of detection increases with the number of amplicons but plateaus at ~60 amplicons. Colored dots indicate the fraction of cancers detected by using the 61-amplicon panel used in 805 cancers evaluated in our study, which averaged 82%. Publicly available sequencing data were obtained from the COSMIC repository.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s33]",
+          "role": "supports"
+        },
+        {
+          "quote": "On the basis of this analysis of the DNA from primary tumors, the predicted maximum detection capability of circulating tumor DNA (ctDNA) in our study varied by tumor type, ranging from 60% for liver cancers to 100% for ovarian cancers (Fig. 1).",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s24]",
+          "role": "supports"
+        },
+        {
+          "quote": "The eight cancer types studied here account for 360,000 (60%) of the estimated cancer deaths in the United States in 2017, and their earlier detection could conceivably reduce deaths from these diseases.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 4 · body · sentence p4.s19]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 14,
+      "claim": "Once this plateau was reached, raising the number of amplicons would not detect substantially more cancers but would increase the probability of false-positive results.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s18]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Once this plateau was reached, raising the number of amplicons would not detect substantially more cancers but would increase the probability of false-positive results.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s18]",
+          "role": "reports"
+        },
+        {
+          "quote": "Fig. 1. Development of a PCR-based assay to identify tumor-specific mutations in plasma samples. Colored curves indicate the proportion of cancers of the eight types evaluated in this study that can be detected with an increasing number of short (<40 bp) amplicons. The sensitivity of detection increases with the number of amplicons but plateaus at ~60 amplicons. Colored dots indicate the fraction of cancers detected by using the 61-amplicon panel used in 805 cancers evaluated in our study, which averaged 82%. Publicly available sequencing data were obtained from the COSMIC repository.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s33]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 15,
+      "claim": "This decreasing marginal utility defined the optimal number of amplicons.",
+      "type": "result",
+      "stated_at": [
+        "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s19]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "This decreasing marginal utility defined the optimal number of amplicons.",
+          "cite": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s19]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 7,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 8
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [
+      {
+        "claim": 10,
+        "number": "39",
+        "cite": "[02_Cohen_2018_CancerSEEK · data/supplementary_tables_S1_to_S11.xlsx [Table S3]: 39 rows with Evaluated in this study = 'Yes']",
+        "how": "count"
+      }
+    ],
+    "conflicts": [],
+    "recomputations": [],
+    "statistics": [],
+    "could_not_run": [],
+    "code": [],
+    "files_read": [
+      "data/supplementary_tables_S1_to_S11.xlsx"
+    ],
+    "file_sources": {
+      "data/supplementary_tables_S1_to_S11.xlsx": "Author workbook"
+    },
+    "tables_read": [
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S1]",
+        "rows": 62,
+        "columns": 7
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S2]",
+        "rows": 1025,
+        "columns": 6
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S3]",
+        "rows": 41,
+        "columns": 4
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S4]",
+        "rows": 1820,
+        "columns": 13
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S5]",
+        "rows": 1818,
+        "columns": 12
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S6]",
+        "rows": 1820,
+        "columns": 45
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S7]",
+        "rows": 154,
+        "columns": 11
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S8]",
+        "rows": 626,
+        "columns": 12
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S9]",
+        "rows": 9,
+        "columns": 3
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S10]",
+        "rows": 7,
+        "columns": 9
+      },
+      {
+        "table": "data/supplementary_tables_S1_to_S11.xlsx [Table S11]",
+        "rows": 32,
+        "columns": 4
+      }
+    ],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Not in the supplied folder (its README): The supplementary methods and figures PDF is linked here (PubMed Central supplement). The download returned a verification page during assembly.",
+        "cite": "[02_Cohen_2018_CancerSEEK · README.md, line 8]",
+        "kind": "availability"
+      }
+    ],
+    "methods_concerns": [
+      {
+        "kind": "age imbalance",
+        "text": "The case group is older than the control group (age 64 vs 55) and the paper does not say the groups were age-matched or the comparison adjusted for age; age may confound the difference.",
+        "severity": "minor",
+        "cites": [
+          "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s3]",
+          "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s8]"
+        ]
+      }
+    ]
+  },
+  "questions_for_authors": [
+    "Can the analysis code be shared, and the data the supplied files do not hold, so the main results can be reproduced end to end?",
+    "Were the case and control groups compared with adjustment for age (age 64 vs 55)?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "medium",
+    "reason": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach,… 7 of 15 main claims VERIFIED, 0 CONTRADICTED, 8 CANNOT BE ASSESSED (1 of them verified in part); 0 documented problem(s)."
+  },
+  "stats": {
+    "seconds": 3.1,
+    "sentences": 202,
+    "pages": 6,
+    "verdicts": {
+      "Supported": 14,
+      "Partially supported": 1,
+      "Not supported": 0,
+      "Cannot be assessed": 0
+    },
+    "statuses": {
+      "VERIFIED": 7,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 8
+    },
+    "scanned_pages": 0
+  },
+  "citation_check": {
+    "checked": 53,
+    "confirmed": 53,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "rules"
+}

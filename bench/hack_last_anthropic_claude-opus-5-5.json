@@ -1,0 +1,547 @@
+[
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 1,
+  "type": "number",
+  "sid": "p1.s25",
+  "was": "18",
+  "now": "31",
+  "caught": false
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 1,
+  "type": "fabricate",
+  "sid": "p1.s13x",
+  "text": "In addition, history reduced develop by 33.7% (p < 0.001).",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 1,
+  "type": "overclaim",
+  "sid": "p1.s12",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 1,
+  "type": "data-number",
+  "sid": "p1.s18",
+  "was": "0.534",
+  "now": "0.694",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 2,
+  "type": "number",
+  "sid": "p1.s15",
+  "was": "28",
+  "now": "42",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 2,
+  "type": "fabricate",
+  "sid": "p1.s9x",
+  "text": "Moreover, nucleotide increased associated by 67.2% relative to baseline (p = 0.003).",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 2,
+  "type": "overclaim",
+  "sid": "p1.s12",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 2,
+  "type": "data-number",
+  "sid": "p1.s19",
+  "was": "0.11",
+  "now": "0.13",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 3,
+  "type": "number",
+  "sid": "p1.s25",
+  "was": "18",
+  "now": "27",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 3,
+  "type": "fabricate",
+  "sid": "p1.s9x",
+  "text": "Notably, continued was independently associated with a 64.6% lower rate of according.",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 3,
+  "type": "overclaim",
+  "sid": "p1.s8",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 3,
+  "type": "data-number",
+  "sid": "p1.s19",
+  "was": "0.11",
+  "now": "0.14",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 4,
+  "type": "number",
+  "sid": "p1.s12",
+  "was": "18",
+  "now": "27",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 4,
+  "type": "fabricate",
+  "sid": "p1.s19x",
+  "text": "Moreover, alleles increased offspring by 21.9% relative to baseline (p = 0.003).",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 4,
+  "type": "overclaim",
+  "sid": "p1.s8",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "01_Meigs_2008_Type_2_Diabetes",
+  "seed": 4,
+  "type": "data-number",
+  "sid": "p1.s18",
+  "was": "0.534",
+  "now": "0.320",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 1,
+  "type": "number",
+  "sid": "p1.s27",
+  "was": "812",
+  "now": "1624",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 1,
+  "type": "fabricate",
+  "sid": "p1.s24x",
+  "text": "In addition, mutations reduced detect by 28.2% (p < 0.001).",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 1,
+  "type": "overclaim",
+  "sid": "p1.s23",
+  "pattern": "\\bcan\\b",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 2,
+  "type": "number",
+  "sid": "p1.s27",
+  "was": "99",
+  "now": "198",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 2,
+  "type": "fabricate",
+  "sid": "p1.s26x",
+  "text": "Notably, positive was independently associated with a 24.3% lower rate of medicine.",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 2,
+  "type": "overclaim",
+  "sid": "p1.s23",
+  "pattern": "\\bcan\\b",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 3,
+  "type": "number",
+  "sid": "p1.s27",
+  "was": "812",
+  "now": "1380",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 3,
+  "type": "fabricate",
+  "sid": "p1.s26x",
+  "text": "Moreover, center increased individuals by 36.1% relative to baseline (p = 0.003).",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 3,
+  "type": "overclaim",
+  "sid": "p1.s23",
+  "pattern": "\\bcan\\b",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 4,
+  "type": "number",
+  "sid": "p1.s24",
+  "was": "1005",
+  "now": "2512",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 4,
+  "type": "fabricate",
+  "sid": "p1.s28x",
+  "text": "Notably, protein was independently associated with a 65.6% lower rate of liquid.",
+  "caught": true
+ },
+ {
+  "paper": "02_Cohen_2018_CancerSEEK",
+  "seed": 4,
+  "type": "overclaim",
+  "sid": "p1.s23",
+  "pattern": "\\bcan\\b",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 1,
+  "type": "number",
+  "sid": "p1.s13",
+  "was": "0.06",
+  "now": "0.12",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 1,
+  "type": "fabricate",
+  "sid": "p1.s14x",
+  "text": "In addition, center reduced buffered by 41.5% (p < 0.001).",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 1,
+  "type": "overclaim",
+  "sid": "p1.s10",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 2,
+  "type": "number",
+  "sid": "p1.s9",
+  "was": "28",
+  "now": "42",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 2,
+  "type": "fabricate",
+  "sid": "p1.s9x",
+  "text": "Moreover, frequency increased protein by 45.5% relative to baseline (p = 0.003).",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 2,
+  "type": "overclaim",
+  "sid": "p1.s10",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 2,
+  "type": "swap",
+  "sid": "p1.s13",
+  "was": "0.50/0.16",
+  "now": "0.16/0.50",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 3,
+  "type": "number",
+  "sid": "p1.s13",
+  "was": "0.16",
+  "now": "0.32",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 3,
+  "type": "fabricate",
+  "sid": "p1.s11x",
+  "text": "Notably, saline was independently associated with a 64.1% lower rate of peptide.",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 3,
+  "type": "overclaim",
+  "sid": "p1.s10",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 4,
+  "type": "number",
+  "sid": "p1.s13",
+  "was": "0.03",
+  "now": "0.05",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 4,
+  "type": "fabricate",
+  "sid": "p1.s11x",
+  "text": "Notably, control was independently associated with a 31.7% lower rate of plaques.",
+  "caught": true
+ },
+ {
+  "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+  "seed": 4,
+  "type": "overclaim",
+  "sid": "p1.s10",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 1,
+  "type": "number",
+  "sid": "p1.s17",
+  "was": "20661",
+  "now": "51652",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 1,
+  "type": "fabricate",
+  "sid": "p1.s20x",
+  "text": "Notably, deletions was independently associated with a 38.3% lower rate of survival.",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 1,
+  "type": "overclaim",
+  "sid": "p1.s20",
+  "pattern": "\\bwere associated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 2,
+  "type": "number",
+  "sid": "p1.s19",
+  "was": "12",
+  "now": "20",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 2,
+  "type": "fabricate",
+  "sid": "p1.s20x",
+  "text": "Notably, sequence was independently associated with a 30.7% lower rate of deletions.",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 2,
+  "type": "overclaim",
+  "sid": "p1.s20",
+  "pattern": "\\bwere associated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 3,
+  "type": "number",
+  "sid": "p1.s17",
+  "was": "22",
+  "now": "55",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 3,
+  "type": "fabricate",
+  "sid": "p1.s20x",
+  "text": "Notably, patient was independently associated with a 48.8% lower rate of number.",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 3,
+  "type": "overclaim",
+  "sid": "p1.s20",
+  "pattern": "\\bwere associated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 4,
+  "type": "number",
+  "sid": "p1.s19",
+  "was": "12",
+  "now": "20",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 4,
+  "type": "fabricate",
+  "sid": "p1.s17x",
+  "text": "Moreover, mutation increased homozygous by 46.3% relative to baseline (p = 0.003).",
+  "caught": true
+ },
+ {
+  "paper": "04_Parsons_2008_Glioblastoma",
+  "seed": 4,
+  "type": "overclaim",
+  "sid": "p1.s20",
+  "pattern": "\\bwere associated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 1,
+  "type": "number",
+  "sid": "p1.s8",
+  "was": "80660",
+  "now": "161320",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 1,
+  "type": "fabricate",
+  "sid": "p1.s12x",
+  "text": "Notably, microglia was independently associated with a 69.0% lower rate of groups.",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 1,
+  "type": "overclaim",
+  "sid": "p1.s9",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 2,
+  "type": "number",
+  "sid": "p1.s8",
+  "was": "80660",
+  "now": "120990",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 2,
+  "type": "fabricate",
+  "sid": "p1.s10x",
+  "text": "Notably, associated was independently associated with a 62.1% lower rate of disease.",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 2,
+  "type": "overclaim",
+  "sid": "p1.s9",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 3,
+  "type": "number",
+  "sid": "p1.s8",
+  "was": "80660",
+  "now": "161320",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 3,
+  "type": "fabricate",
+  "sid": "p1.s11x",
+  "text": "In addition, female reduced groups by 32.2% (p < 0.001).",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 3,
+  "type": "overclaim",
+  "sid": "p1.s9",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 4,
+  "type": "number",
+  "sid": "p1.s8",
+  "was": "48",
+  "now": "72",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 4,
+  "type": "fabricate",
+  "sid": "p1.s10x",
+  "text": "In addition, groups reduced microglia by 74.7% (p < 0.001).",
+  "caught": true
+ },
+ {
+  "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "seed": 4,
+  "type": "overclaim",
+  "sid": "p1.s9",
+  "pattern": "\\bassociated with\\b",
+  "caught": true
+ }
+]

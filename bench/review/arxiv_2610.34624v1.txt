@@ -1,0 +1,726 @@
+[p1.s1] (front matter, heading, p1) Synthetic staggered fields switch Néel vectors
+[p1.s2] (front matter, heading, p1) probed by magnetic resonance
+[p1.s3] (front matter, text, p1) Yifang Hao1,2,*, Zhiyi Che1,2, Jack Brierley1,2, Aakanksha Sud3,4, Satoshi Iihama3,5,6, Rishi Siddani7,8, Chenghao Yang1,2, Charlie W. F. Freeman1,2,7, Troy Dion9,10, Daniel Prestwood1,2, Zekun Xue1,2, Tianyi Wei1,2, Murat Cubukcu1,7, Craig Barton7, Shunsuke Fukami4,5,9, Shigemi Mizukami5,9, and Hidekazu Kurebayashi1,2,5,9,10,*
+[p1.s4] (front matter, heading, p1) arXiv:2610.34624v1 [cond-mat.mes-hall] 25 Oct 2026
+[p1.s5] (front matter, text, p1) 1London Centre for Nanotechnology, University College London, 17-19 Gordon Street, London, WC1H 0AH, UK 2Department of Electronic and Electrical Engineering, University College London, 17-19 Gordon Street, London, WC1H 0AH, UK 3Frontier Research Institute for Interdisciplinary Sciences, Tohoku University, 6-3 Aoba, Sendai 980-8578, Japan 4Research Institute of Electrical Communication, Tohoku University, 2-1-1 Katahira, Sendai 980-8577, Japan 5WPI Advanced Institute for Materials Research, Tohoku University, 2-1-1 Katahira, Sendai 980-8577, Japan 6Department of Materials Physics, Nagoya University, Nagoya 464-8603, Japan 7National Physical Laboratory, Teddington, TW11 0LW, UK 8Blackett Laboratory, Imperial College London, Prince Consort Road, London, SW7 2AZ, UK 9Center for Science and Innovation in Spintronics, Tohoku University, 2-1-1, Katahira, Sendai, 980-8577 Japan 10Institute for Materials Research, Tohoku University, 2-1-1, Katahira, Sendai, 980-8577 Japan *Corresponding author e-mail: uceeyh1@ucl.ac.uk; h.kurebayashi@ucl.ac.uk
+[p1.s6] (abstract, heading, p1) ABSTRACT
+[p1.s7] (abstract, text, p1) Electrical detection of antiferromagnetic order is a critical challenge for antiferromagnetic spintronics owing to their vanishing macroscopic magnetisation.
+[p1.s8] (abstract, text, p1) While magnetic resonance has demonstrated sub-terahertz antiferromagnetic spin pumping and nonlinear magnon dynamics, its application to electrically contacted on-chip devices has room for further exploration.
+[p1.s9] (abstract, text, p1) Here we show that magnetic resonance enables direct electrical detection of Néel vector states.
+[p1.s10] (abstract, text, p1) A 180◦reversal in synthetic antiferromagnets is realised by current-driven effective fields with opposite polarisation acting on each magnetic sublayer, which we term synthetic staggered fields.
+[p1.s11] (abstract, text, p1) The switching induces a 𝜋phase shift of precessional motion in time, producing hysteretic rectified voltages in our phase-sensitive detection scheme.
+[p1.s12] (abstract, text, p1) Angular-dependent resonance analysis offers further insight into the Néel vector directions, pointing to a model beyond the macrospin formalism.
+[p1.s13] (abstract, text, p1) We address this by defect-incorporated micromagnetic simulations that reveal fragmented domain states after current excitation.
+[p1.s14] (abstract, text, p1) An extracted current density of 7.4 × 109 A/m2 is, to our knowledge, the lowest reported value for the room-temperature Néel vector switching and we show that it scales with the in-plane uniaxial anisotropy both experimentally and numerically.
+[p1.s15] (abstract, text, p1) Synthetic staggered fields and the resonancebased methodology provide a research platform for nanoscale characterisation of electrically driven antiferromagnetic textures, guiding the development of high-frequency on-chip spintronic architectures.
+[p1.s16] (body, heading, p1) Main
+[p1.s17] (body, text, p1) The electrical detection of magnetic parameters is a fundamental cornerstone of modern spintronics, as it enables the transduction of spin-dependent information into measurable electrical signals that underpin a wide range of spin-based computing technologies1–3.
+[p1.s18] (body, text, p1) The detection efficiency typically scales with the spatially averaged magnetisation, making it inherently more challenging to sense magnetic states in antiferromagnets than in ferromagnets.
+[p1.s19] (body, text, p1) Over the past decade, however, remarkable progress has been made in the electrical detection of Néel vectors in antiferromagnets (defined as 𝑛= (𝑚1 −𝑚2)/2, where 𝑚1 and 𝑚2 are the sublattice magnetisations), addressing a central challenge in the realisation of practical spintronic devices based on antiferromagnetic materials4,5.
+[p1.s20] (body, text, p1) Anisotropic magnetoresistance (AMR) that is characterised by an even function of the magnetisation exists in antiferromagnets6 at both electron tunnelling7 and bulk transport regimes8,9.
+[p1.s21] (body, text, p1) The planar Hall effect (PHE) which shares the same origin with AMR is another means for detecting current-induced Néel vector switching in CuMnAs10 and Mn2Au11
+[p1.s22] (body, text, p1) where the spin-orbit interaction allows effective fields that are oppositely polarised (staggered) to act on sub-lattice moments individually.
+[p1.s23] (body, text, p1) Low-frequency second-harmonic components based on the AMR/PHE mechanisms have been implemented for measuring Néel vectors in collinear antiferromagnets12.
+[p1.s24] (body, text, p1) Néel vectors of insulating antiferromagnets can be probed by spin-Hall
+[p2.s1] (body, caption, p2) Figure 1. Synthetic staggered fields and their use for Néel vector switching measured by magnetic resonance. a, Schematics of atomistic and synthetic staggered fields. Current-induced fields (green arrows) point oppositely for each sub-lattice and sub-layer moments for the atomistic and synthetic cases respectively. b, Schematic of multilayer stacks together with measurement circuitry. c, (Top) Static magnetoresistance measurements as a function of magnetic field 𝐵applied along
+[p2.s2] (body, text, p2) 𝜙= 60 deg. (Bottom) magnetoresistance for 𝜙= 60 deg and 𝐵= 55 mT after we excited the device with varied dc current (𝐼dc), displaying its 𝐼dc independence. d, Two-dimensional colour plot for rectified voltages 𝑉with varying both microwave frequency
+[p2.s3] (body, text, p2) 𝑓and 𝐵for 𝜙= 60 deg. Dotted curves are calculated resonance peak positions for acoustic (dash) and optical (dash-dot) modes. e, Individual 𝑉measurements at 4 GHz after exciting the device with different 𝐼dc (purple from deep to light for -15 mA, 6 mA and 7 mA, yellow for 15 mA, respectively). f, The amplitude of anti-symmetric lineshape extracted by fitting Eq. (1) to each 𝑉 trace for sweeping 𝐼dc. g, Schematics of magnetisation dynamics of two coupled moments, 𝑚1 (represented in blue) and 𝑚2 (green), precessing in-phase for two time-independent Néel vector ⟨𝑛⟩.
+[p2.s4] (body, text, p2) The Kittel vectors (𝑚= (𝑚1 + 𝑚2)/2) for two cases are shown by the yellow and purple arrows. h, Time-dependent changes of an ac current and resistances for two ⟨𝑛⟩cases. i, Resultant time-varying rectification voltages (𝑉(𝑡)) with 𝑉dc as its time-averaged component.
+[p2.s5] (body, text, p2) Note that the rectified voltages are zero for the high-symmetry axes, i.e. 0, 90, 180 and 270 degrees.
+[p2.s6] (body, text, p2) magnetoresistance (SMR) in an adjacent heavy metal layer13–15.
+[p2.s7] (body, text, p2) At the ultrafast timescale, optical pump-probe techniques have been routinely employed to study the time-domain magneto-optical characteristics of Néel vector dynamics16–18.
+[p2.s8] (body, text, p2) Magnetic resonance is another widely used method for characterising magnetic properties19,20. In this technique, the
+[p3.s1] (body, text, p3) angular dependence of the resonance field reflects the magnetic anisotropy, while the linewidth provides insight into magnetic relaxation processes.
+[p3.s2] (body, text, p3) In conventional ferromagnetic resonance (FMR), the amplitude of resonance peaks, proportional to the imaginary part of the magnetic susceptibility, has received less attention since vectorial information of magnetic dynamics is normally lost in amplitude.
+[p3.s3] (body, text, p3) In electrically-driven phase-sensitive spin-torque FMR (ST-FMR)21,22, however, resonance peak amplitudes yield valuable information about the excitation mechanisms, including the type of torques (field-like and damping-like), its magnitude and orientation23–25, offering opportunities for understanding the microscopic origins.
+[p3.s4] (body, text, p3) Recent applications of magnetic resonance techniques to antiferromagnets have produced exciting results, such as sub-terahertz spin pumping from insulating antiferromagnets26, the observation of nonlinear magnon dynamics driven by terahertz Néel spin-orbit torques27, and control of spin current polarisation via spin-wave interference28.
+[p3.s5] (body, text, p3) These advances in electrically reading and controlling antiferromagnetic states are promising for high-frequency applications, but further development of magnetic resonance techniques capable of direct and sensitive detection of antiferromagnetic order is critical.
+[p3.s6] (body, text, p3) Addressing this would unlock new opportunities for integrating antiferromagnets into functional spintronic devices.
+[p3.s7] (body, text, p3) In this work, we demonstrate the electrical detection of the Néel vector by magnetic resonance.
+[p3.s8] (body, text, p3) In lithographically patterned micro-bars from synthetic antiferromagnets with Ta/NiFe/Ru/NiFe/Ta layer stacks, electric currents generate effective fields that exert magnetic torques on each NiFe layer in opposite directions, which we call synthetic staggered fields.
+[p3.s9] (body, text, p3) These fields acquire the staggered nature from the symmetric layer sequence, yet act analogously to atomistic staggered fields reported in CuMnAs10 and Mn2Au11 due to the spin-orbit interaction in specific crystalline symmetries (Fig. 1a).
+[p3.s10] (body, text, p3) While the Néel vector in our devices cannot be easily probed by longitudinal magnetoresistance measurements, its time-varying components under magnetic resonance are highly sensitive to it, detectable via rectification techniques.
+[p3.s11] (body, text, p3) From the angular dependence of the rectified voltages, we determine not only 180◦Néel vector switching but also the Néel vector direction.
+[p3.s12] (body, text, p3) Our micromagnetic analysis identifies the presence of defect-induced magnetic states appearing after current-induced Néel vector switching in our samples.
+[p3.s13] (body, text, p3) The efficiency of Néel vector switching is quantified in terms of the required current density; we obtain 7.4 × 109 A/m2
+[p3.s14] (body, text, p3) with assumption of 1 nm top oxidation layer, which is highly efficient compared with other reported values.
+[p3.s15] (body, text, p3) We also demonstrate that the current density scales positively with the size of the in-plane magnetic anisotropy strength that is varied by device geometry.
+[p3.s16] (body, text, p3) The phase-sensitive scheme is applicable to a wide variety of antiferromagnets4,5 that exhibit magnetoresistance (MR) either intrinsically in conductive materials or via spin-Hall magnetoresistance for insulating antiferromagnets.
+[p3.s17] (body, heading, p3) Néel vector switching measured by magnetic resonance
+[p3.s18] (body, text, p3) We grew Ta/NiFe/Ru/NiFe/Ta multi-layers and lithographically patterned the films into micro-bar devices with which various transport measurements have been performed (Fig. 1b).
+[p3.s19] (body, text, p3) We first show longitudinal MR measurements with sweeping the external magnetic field (𝐵) in Fig. 1c - the change in longitudinal resistance (𝑅xx) can be explained by a model incorporating different types of MR mechanisms as explained in Supplementary Note 1. 𝑅xx at a fixed field strength of 55 mT after exciting the device with different dc currents (𝐼dc) exhibits constant resistance as shown in Fig. 1c, seemingly indicating that 𝐼dc is unable to perturb the magnetic states measured via dc MR measurements.
+[p3.s20] (body, text, p3) On the same device, we switched the current excitation from dc to microwave, and electrically measured magnetic resonance by the ST-FMR scheme21–23.
+[p3.s21] (body, text, p3) A time(𝑡)-varying microwave current 𝐼mw sin (2𝜋𝑓𝑡) at frequency 𝑓in the devices exerts spin torques on the coupled magnetic moments in NiFe layers, leading to magnetisation precession that is largely enhanced at resonance.
+[p3.s22] (body, text, p3) This results in 𝑡-dependent resistance oscillation due to MR and causes the current rectification to produce 𝑡-averaged and 𝑡-dependent components (𝑉dc and 𝑉ac), from which we measure the former in this study.
+[p3.s23] (body, text, p3) Two main (acoustic and optical) modes are recognised in a two-dimensional colour plot of 𝑉dc as a function of 𝐵and 𝑓in Fig. 1d, consistent with previous work using similar stacks29–31.
+[p3.s24] (body, text, p3) We then applied 𝐼dc to the device without 𝐵and removed it before starting each FMR scan, and discovered that the amplitude of 𝑉dc is 𝐼dc-dependent, as we show some examples in Fig. 1e.
+[p3.s25] (body, text, p3) For quantitative analysis, individual curves are analysed by the following Lorentzian functions to decompose their symmetric (𝑉sym) and anti-symmetric (𝑉asy) components:
+[p3.s26] (body, fragment, p3) Δ𝐵2
+[p3.s27] (body, fragment, p3) Δ𝐵(𝐵−𝐵res) (𝐵−𝐵res)2 + Δ𝐵2 . (1)
+[p3.s28] (body, fragment, p3) 𝑉dc = 𝑉sym
+[p3.s29] (body, fragment, p3) (𝐵−𝐵res)2 + Δ𝐵2 + 𝑉asy
+[p3.s30] (body, text, p3) Here, 𝐵res and Δ𝐵are resonance field and half width at half maximum linewidth of resonance respectively.
+[p3.s31] (body, text, p3) We used this equation for extracting the parameters (see Supplementary Figure 2 for fit examples), and the plot of 𝑉asy in Fig. 1f displays hysteresis, suggesting that 𝐼dc changes magnetic states in a non-volatile manner, which cannot be captured in static measurements (Fig. 1c) for the same excitation protocol.
+[p3.s32] (body, text, p3) This is intriguing since although both measurements are performed via the identical two-probe contacts, they yield distinct responses, allowing for different magnetic parameters to be accessed.
+[p3.s33] (body, text, p3) We now explain the appearance of hysteresis using a phenomenological macrospin model with the Landau-Lifshitz-Gilbert (LLG) equation for exchange-coupled moments30.
+[p3.s34] (body, text, p3) Solving it (see Supplementary Note 2 for more details) leads to the calculated
+[p4.s1] (body, text, p4) amplitude of time-dependent resistance oscillation for the acoustic mode 𝑅ac
+[p4.s2] (body, fragment, p4) asy(⟨𝑛⟩,𝜙) = Δ𝑅MR𝐵FL
+[p4.s3] (body, fragment, p4) ⟨𝑛⟩(1 −2⟨𝑛⟩2) √︁
+[p4.s4] (body, text, p4) asy given by:
+[p4.s5] (body, fragment, p4) 1 −⟨𝑛⟩2 sin2𝜙sin𝜙. (2)
+[p4.s6] (body, heading, p4) 𝑅ac
+[p4.s7] (body, fragment, p4) 8Δ𝐵ac
+[p4.s8] (body, text, p4) where Δ𝑅MR, 𝐵FL, Δ𝐵ac and 𝜙are the magnitude of MR change, the strength of the current-induced field-like effective fields, the FMR linewidth of the acoustic mode in terms of magnetic field and the angle between the applied magnetic field and the current flow direction (see Fig. 1a), respectively; ⟨𝑛⟩is the time-averaged Néel vector component along the direction perpendicular to 𝐵within the film plane - see Fig. 1g. 𝑅ac
+[p4.s9] (body, fragment, p4) asy(−⟨𝑛⟩,𝜙), as schematically represented in Fig. 1h. 𝑅ac
+[p4.s10] (body, text, p4) asy is odd under the reversal of ⟨𝑛⟩, i.e. 𝑅ac
+[p4.s11] (body, fragment, p4) asy(⟨𝑛⟩,𝜙) = −𝑅ac
+[p4.s12] (body, text, p4) asy sin (2𝜋𝑓𝑡) is multiplied by the ⟨𝑛⟩-independent 𝐼mw sin (2𝜋𝑓𝑡) to appear in our 𝑉dc measurements (Fig. 1i) with the characteristic sign change due to the ⟨𝑛⟩reversal.
+[p4.s13] (body, text, p4) This mechanism is consistent with our observation in Fig. 1e-f, and the reproducibility of this sign reversal is further shown in the symmetric voltage component (Supplementary Figure 3), the optical resonance mode (Supplementary Figure 4) and using different devices (Supplementary Figure 5) as well as scanning nitrogen-vacancy magnetometry (Supplementary Note 9).
+[p4.s14] (body, caption, p4) Figure 2. Néel vector direction measured by magnetic resonance. a-c, Experimentally measured 𝑉asy as a function of 𝜙for 𝐼dc = 0 mA (a), 𝐼dc = 15 mA (b) and 𝐼dc = −15 mA (c). d-f, Angular dependence of normalised 𝑉asy calculated for a constant ⟨𝑛⟩(d), ⟨𝑛⟩sign reversal applied for 𝜙= 90◦- 270◦(e), and ⟨𝑛⟩sign reversal for 𝜙= 0◦- 90◦and 270◦- 360◦(f). g-i, Schematics of angular dependence of Néel vector states for the three cases: 0 mA (g), -15 mA (h) and 15 mA (i).
+[p5.s1] (body, heading, p5) Sensing Néel vector directions and switching mechanisms
+[p5.s2] (body, text, p5) The present method can electrically determine the Néel vector orientation from the magnetic resonance.
+[p5.s3] (body, text, p5) As proof of concept the angular dependence of 𝑉asy was measured for three different 𝐼dc (0, 15 and -15 mA) as shown in Fig. 2a-c.
+[p5.s4] (body, text, p5) For 𝐼dc = 0 mA, 𝑉asy follows sin2𝜙sin𝜙, consistent with our model’s prediction for a constant ⟨𝑛⟩in Eq. 2, plotted in Fig. 2d.
+[p5.s5] (body, text, p5) Upon 𝐼dc application, both angular dependences in Figs. 2b-c show characteristic changes that are explained as follows.
+[p5.s6] (body, text, p5) Based on sin2𝜙sin𝜙, we realise that the angular dependence for 𝐼dc = 15 mA can be reproduced by a sign-flip of the field angle window between 90◦and 270◦(Fig. 2e).
+[p5.s7] (body, text, p5) This corresponds to the sign reversal of ⟨𝑛⟩by the positive current excitation for that region.
+[p5.s8] (body, text, p5) Likewise, the sign flip has been observed for 0◦- 90◦and 270◦- 360◦for 𝐼dc = -15 mA, indicating the reversal of Néel vector for these windows (Fig. 2f).
+[p5.s9] (body, text, p5) Since 𝑉asy in ST-FMR measurements represents the spatially-averaged magnetic state in our device, we first apply the macrospin picture to explain the angular dependence using schematics in Figs. 2g-i. For the zero current case, ⟨𝑛⟩is maintained constant with respect to 𝐵during the measurements (Fig. 2g) to produce the sin2𝜙sin𝜙dependence.
+[p5.s10] (body, text, p5) Now, using the experimental
+[p5.s11] (body, caption, p5) Figure 3. Multi-domain magnetic textures in exchange-coupled layer systems. a-c, Simulated magnetisation components maintained during current excitation for two different current polarities (a), after excitation (b), and after application of the external magnetic field (c). d, Calculated Néel components proportional to rectified voltages in our experiments, as a function of current density. e, Experimentally measured 𝑉asy as a function of magnetic field to represent the erasure of the meta-stable state memory. f, Calculated Néel components proportional to rectified voltages for the same condition as Fig.3e. g-h, Néel vector direction calculated for different simulation parameters i.e. the number of defects 𝑁D (g) and DMI parameter 𝐷(h).
+[p6.s1] (body, text, p6) results, we reverse ⟨𝑛⟩for 𝜙between 90◦and 270◦to map the angular dependence of ⟨𝑛⟩for 𝐼dc = 15 mA as shown in Fig. 2h.
+[p6.s2] (body, text, p6) As detailed in Supplementary Note 3, this angular dependence in the canted state can be realised when we assume that the application of 𝐼dc = 15 mA creates the two macrospin moments polarised along the 𝑦axis as represented by the green arrows imagine that each canted state in the four quadrants can be generated when applying 𝐵on the initial state.
+[p6.s3] (body, text, p6) For the negative current case, ⟨𝑛⟩is reversed from the positive current counterpart for the whole angle region, leading to the reversal of the two macrospin moments in the initial state as we show by blue arrows in Fig. 2i.
+[p6.s4] (body, text, p6) Both initial states produced by 𝐼dc are consistent with the picture of synthetic staggered magnetic fields that orient along the 𝑦axis but polarised oppositely for each magnetic layer.
+[p6.s5] (body, text, p6) When the strength of the synthetic staggered fields is sufficient (i.e. large 𝐼dc) to overcome the energy barrier defined by the in-plane magnetic shape anisotropy, both moments can be polarised along the 𝑦axis while 𝐼dc is on.
+[p6.s6] (body, text, p6) However, this is inconsistent with the simple macrospin approximation, since the 𝑦axis is magnetically hard within the plane due to its shape anisotropy, meaning that as soon as we turn off 𝐼dc as we do in our experiments before starting FMR scans, the energetically high states cannot be sustained and relaxed to the low-energy states with the 𝑥polarisation.
+[p6.s7] (body, text, p6) This indicates that more complex processes are required to explain our experimental observation.
+[p6.s8] (body, text, p6) We therefore consider a more realistic scenario of multi-domain states, incorporating the presence of magnetic defects that are randomly distributed across the entire sample area (see details in Supplementary Figure 6).
+[p6.s9] (body, text, p6) Structural defects have been shown to act as domain-wall pinning sites that govern the micromagnetic states in antiferromagnets36,49,50.
+[p6.s10] (body, text, p6) Here we examine the role of artificial defects for interlayer exchange-coupled magnetic layers.
+[p6.s11] (body, text, p6) The mechanisms of current-induced Néel vector switching in our devices proceed via two stages: (1) Néel vector rotation driven by 𝐼dc, and (2) subsequent formation of fragmented micro-domain states after current is switched off.
+[p6.s12] (body, text, p6) In our micromagnetic simulations, we can reproduce the 𝑦-polarised states as shown in Fig. 3a.
+[p6.s13] (body, text, p6) We found that the removal of 𝐼dc leads to fragmented multi-domain states (Fig. 3b) that emerge due to the combined effects of structural defects and interfacial
+[p6.s14] (body, caption, p6) Figure 4. Current-driven Néel vector switching efficiency. a, Experimentally extracted critical current density for the Néel vector switching as a function of uniaxial anisotropy field. 9 Ta-based devices (blue to purple) and 2 Cu-based devices (orange) were measured. Solid lines each represent calculated Oersted fields (𝐵Oe) with thickness reduction due to possible oxidation of the 1 nm top (Cu or Ta) layer, for Ta-based (blue) and Cu-based devices (orange), respectively. The green line corresponds to the average switching efficiency of the Ta-based devices (2.68 × 10−14 T·m2/A). Detailed data for all devices can be found in Supplementary Note 4-6. b, Simulated critical current as a function of anisotropy field. c, Comparison of critical current densities for different material systems (field free10,32–44 and field assisted45–48, respectively). In a and c, 𝐽c is calculated assuming 1 nm oxidation of the top layer.
+[p7.s1] (body, text, p7) Dzyaloshinskii–Moriya interaction (DMI).
+[p7.s2] (body, text, p7) Remarkably, a canted state generated by applying a subsequent magnetic field follows the pattern of the original multi-domain states as observed in Fig. 3c, suggesting the non-volatile memory property of the current-induced magnetic textures.
+[p7.s3] (body, text, p7) It is this property that results in the hysteresis observed experimentally (i.e. Fig. 1f), which is reproduced by the simulations shown in Fig. 3d that plots the ⟨𝑛⟩-dependent term in Eq. (2), i.e. 𝑁= ⟨𝑛⟩(1 −2⟨𝑛⟩2)/
+[p7.s4] (body, fragment, p7) √︁
+[p7.s5] (body, text, p7) 1 −⟨𝑛⟩2. Furthermore, our micromagnetic simulations can reproduce the angular dependence of 𝑉asy in Fig. 2, as shown in Supplementary Figure 7.
+[p7.s6] (body, text, p7) The multi-domain states are robust and sustained until we apply the magnetic field required for the fully-polarised state in which the sub-moment exchange takes place at zero energy costs.
+[p7.s7] (body, text, p7) This picture is supported both experimentally (Fig. 3e) and numerically (Fig. 3f) by observing the rectified voltages that collapse into one value for magnetic fields greater than 240 mT which corresponds to the magnitude of the interlayer exchange coupling strength.
+[p7.s8] (body, text, p7) The mechanism is deterministic, providing a fully controllable method to either retain or erase the current-induced Néel vector states.
+[p7.s9] (body, text, p7) A series of systematic simulations varying key parameters identified the mechanisms generating fragmentation into multi-domain states.
+[p7.s10] (body, text, p7) We simulated domain configurations following strong ±𝐼dc excitation as a function of defect density and calculated the angle between the spatially-averaged Néel vector orientation and the longitudinal bar axis (𝜙N), which is plotted in Fig. 3g.
+[p7.s11] (body, text, p7) As expected, higher defect density correlates with larger |𝜙N|, with sign reversal of 𝜙N by the current polarity.
+[p7.s12] (body, text, p7) We attribute this trend to defects acting as pinning sites that impede the formation of fully relaxed states locally.
+[p7.s13] (body, text, p7) Figure 3h reveals that interfacial DMI strength is the other important parameter to form the fragmented multi-domain states with the polarisation along the y direction.
+[p7.s14] (body, heading, p7) Switching efficiency
+[p7.s15] (body, text, p7) The Néel vector switching efficiency is characterised by the critical current density 𝐽c that is defined by 𝐼dc at which the Néel vector reversal is completed, divided by the conductive cross-section of the device.
+[p7.s16] (body, text, p7) Since the top capping layer is partially oxidised, we calculate 𝐽c assuming that its top 1 nm is oxidised (Supplementary Notes 4 and 6).
+[p7.s17] (body, text, p7) Since the Néel vector rotation and subsequent switching occur when the current-driven staggered effective fields overcome the anisotropy energy barrier, we expect a positive correlation between 𝐽c and the magnitude of the in-plane anisotropy strength.
+[p7.s18] (body, text, p7) To examine this experimentally, we patterned micro-bar devices with various lateral aspect ratios to control the uniaxial anisotropy field (𝜇0𝐻k) that can be experimentally quantified by the in-plane angular dependence of 𝐵res (see more details in Supplementary Note 5).
+[p7.s19] (body, text, p7) An experimentally extracted 𝐽c-𝜇0𝐻k plot from nine Ta-based devices (Fig. 4a) shows that Néel vector switching requires larger 𝐽c for more anisotropic devices, in agreement with the proposed Néel vector switching mechanism.
+[p7.s20] (body, text, p7) Micromagnetic simulations further present a positive 𝐽c-𝜇0𝐻k correlation, with 𝐽c increasing with defect density due to the role of pinning.
+[p7.s21] (body, text, p7) This positive scaling persists in simulations extended to much larger anisotropy fields, up to 20 mT, supporting the applicability of this switching mechanism to devices with stronger magnetic anisotropy (Supplementary Figure 8).
+[p7.s22] (body, text, p7) To the best of our knowledge, the 𝐽c of 7.4 × 109 A/m2 observed in our study (Supplementary Figure 9) is the smallest value reported for full reversal of the Néel vector at room temperature, with the only demonstration of a lower 𝐽c in Fe1/3NbS2 below 42 K32, as summarised in Fig. 4c.
+[p7.s23] (body, text, p7) We confirmed that this switching current density is independent of the applied pulse width from 1 s to 100 𝜇s and that Joule heating does not significantly alter the device’s magnetic anisotropy (Supplementary Note 7).
+[p7.s24] (body, text, p7) It deterministically produces 180◦Néel vector switching as evident from the sign reversal of FMR peaks in 𝑉dc, which maintains its state over several days without any sign of relaxation (see Supplementary Figure 10).
+[p7.s25] (body, text, p7) Therefore we consider it to be non-volatile against thermal fluctuation, which can only be destroyed by applied magnetic fields that overcome the interlayer exchange coupling as shown in Fig. 3e.
+[p7.s26] (body, text, p7) Such states can be accessible via electric currents that produce field-like staggered magnetic fields, analogous to the spin-orbit driven fields in crystalline antiferromagnets10,11, but here realised in synthetic antiferromagnets through stack-sequence engineering by design.
+[p7.s27] (body, text, p7) The importance of the field-like nature of the staggered magnetic fields is further supported by successful switching experiments in multilayer stacks of Cu/NiFe/Ru/NiFe/Cu where anti-damping torques are largely suppressed due to the weak spin-Hall effect in Cu (Supplementary Figure 11).
+[p7.s28] (conclusion, heading, p7) Conclusion
+[p7.s29] (conclusion, text, p7) We present a versatile methodology for electrical detection of Néel vector switching based on magnetic resonance techniques.
+[p7.s30] (conclusion, text, p7) The current-induced staggered effective fields acting differently on each magnetic layer induce the 180◦reversal of Néel vectors, which results in a hysteresis in the rectified voltages due to a 𝜋phase change in the time-dependent precessional motion.
+[p7.s31] (conclusion, text, p7) The angular dependence of the FMR peak amplitude calls for a model beyond the macrospin limit to explain the magnetisation polarised along the direction perpendicular to the magnetic easy axis.
+[p7.s32] (conclusion, text, p7) Our micromagnetic simulations with artificial defects as well as appropriate DMI parameters successfully address this.
+[p7.s33] (conclusion, text, p7) The Néel vector switching mechanism is the competition between the in-plane uniaxial anisotropy and the current-induced staggered fields, supported by experimental evidence that the critical current density for switching scales positively with the in-plane shape anisotropy field.
+[p7.s34] (conclusion, text, p7) The approach enables nanoscale characterisation of antiferromagnetic order under electrically driven conditions, offering a new platform for exploring
+[p8.s1] (conclusion, text, p8) defect-mediated spin textures and their role in magnonic transport.
+[p8.s2] (conclusion, text, p8) Beyond fundamental insight, the demonstrated efficiency and scalability suggest strong prospects for integrating antiferromagnetic logic and memory functionalities into high-frequency on-chip spintronic architectures.
+[p8.s3] (methods, heading, p8) Methods
+[p8.s4] (methods, text, p8) Sample growth The SAF films used in this study were grown on thermally oxidised Si substrates using magnetron co-sputtering techniques at a base pressure of 3 × 10−7 Pa.
+[p8.s5] (methods, text, p8) The SAF samples with stacking patterns of Ta(5)/NiFe(5)/Ru(0.2-0.4)/NiFe(5)/Ta(5) (in nm) and an extra Au contact layer on top were patterned into rectangular bars with varied length/width using the standard photolithography and Ar ion milling technique.
+[p8.s6] (methods, text, p8) Detailed profile of all samples can be found in Supplementary Note 4-6.
+[p8.s7] (methods, text, p8) The top Ta layer is expected to be partially oxidised after growth.
+[p8.s8] (methods, text, p8) However, we confirm that this oxidation does not significantly affect the magnetic properties of the NiFe layer underneath, since we observe synthetic antiferromagnetic behaviour, indicating that the two NiFe layers have similar magnetic properties.
+[p8.s9] (methods, text, p8) This is further confirmed by vibrating sample magnetometry (VSM), which shows a fully compensated magnetic moment at zero field (Supplementary Figure 1)
+[p8.s10] (methods, text, p8) Measurement technique For ST-FMR measurements, the sample was placed on a coplanar waveguide, on which each side of a micro-bar device was wire-bonded to the waveguide signal line or ground line of the waveguide.
+[p8.s11] (methods, text, p8) The microwave current and dc current were applied to the signal line through a bias-tee.
+[p8.s12] (methods, text, p8) A lock-in technique was used to improve the signal-to-noise ratio: the microwave current and the lock-in amplifier were pulse modulated at a reference frequency (13 Hz).
+[p8.s13] (methods, text, p8) The difference in dc voltage across the sample was measured.
+[p8.s14] (methods, text, p8) Micromagnetic simulations Micromagnetic simulations were performed using the Mumax3 software package, with the material parameters set as follows: saturation magnetisation, 6.2 × 105 A/m; exchange constant, 1.0 × 10−11 J/m; damping factor, 0.1; interfacial DMI, 1.9 × 10 −3
+[p8.s15] (methods, fragment, p8) J/m2 . The cell size was 5 × 5 × 5 nm3.
+[p8.s16] (methods, fragment, p8) The grid size was 800 × 400 × 5.
+[p8.s17] (methods, text, p8) Simulation results can be found in Supplementary Figures 6 and 7.
+[p8.s18] (references, heading, p8) References
+[p10.s1] (acknowledgments, heading, p10) Data availability
+[p10.s2] (acknowledgments, text, p10) The data presented in the main text and the Supplementary Information are available from the corresponding authors upon reasonable request.
+[p10.s3] (acknowledgments, heading, p10) Acknowledgements
+[p10.s4] (acknowledgments, text, p10) The authors thank Takeshi Seki and Del Atkinson for providing their comments to the manuscript.
+[p10.s5] (acknowledgments, text, p10) H.K. thanks the Leverhulme Trust for financial support via their research fellowship (RF-2024-317), and the Engineering and Physical Sciences Research Council (EPSRC) for support via grant EP/X015661/1.
+[p10.s6] (acknowledgments, text, p10) D.P. is supported by the EPSRC and SFI Centre for Doctoral Training in Advanced Characterisation of Materials Grant Ref: EP/S023259/1.
+[p10.s7] (acknowledgments, text, p10) A. S. thanks JSPS Postdoctoral fellowship for research in Japan (P21777).
+[p10.s8] (acknowledgments, text, p10) S. M. thanks to CSRN in CSIS at Tohoku University and JSPS KAKENHI (Nos. 21H04648, 21H05000, 22F21777 and 22KF0030) and X-NICS of MEXT (No. JPJ011438).
+[p10.s9] (acknowledgments, text, p10) S. F. thanks to JSPS KAKENHI (Nos. 24H00039 and 24H02235) and X-NICS of MEXT (No. JPJ011438).
+[p10.s10] (acknowledgments, text, p10) C. B. and R. S. thank for financial support from the UK government Department for Business, Innovation, Science and Trade through: National Measurement System (NMS) funding (semiconductor metrology); and the UK national Quantum Technologies program (quantum enabled nanoscale magnetic field metrology).
+[p11.s1] (acknowledgments, heading, p11) Author Contributions
+[p11.s2] (acknowledgments, text, p11) H.K. conceived the research project; A.S. and S.I. grew the multilayer thin-films and patterned them into micro-bar devices; A.S. initially discovered the Néel vector switching phenomena in ST-FMR, and Y.H., Z.C. and J.B. continued further magnetoresistance and ST-FMR measurements, and performed data analysis with support by H.K., C.Y., Z.X., C.W.F.F., D.P., T.W. and M.C.; Micromagnetic simulations were carried out by Y.H. with help by T.D.; C.B. and R.S. performed NV measurements; H.K., S.F. and S.M. supervised this project; H.K., Y.H. and Z.C. prepared the manuscript draft, and all authors contributed to its revision.
+[p12.s1] (acknowledgments, text, p12) Supplementary Information: Synthetic staggered fields switch Néel vectors probed by magnetic resonance
+[p12.s2] (acknowledgments, heading, p12) CONTENTS
+[p12.s3] (appendix, heading, p12) Supplementary Note 1: Magnetoresistance in Ta/NiFe/Ru/NiFe/Ta multi-layers
+[p12.s4] (appendix, heading, p12) Supplementary Note 2: Phenomenological model for voltage rectifications
+[p12.s5] (appendix, text, p12) Supplementary Note 3: Macrospin simulations for Néel vectors as a function of dc currents Supplementary Note 4: Quantification of current distribution and current-induced torques and effective fields Supplementary Note 5: Data for quantifying the in-plane magnetic anisotropy for different devices Supplementary Note 6: Switching efficiency and driving force Supplementary Note 7: Pulse width and assessment of Joule-heating effects Supplementary Note 8: Scaling of Joule heating and thermal stability with reduced dimensions Supplementary Note 9: Scanning nitrogen-vacancy magnetometry Supplementary Figure 1: VSM data for synthetic antiferromagnets Supplementary Figure 2: Fitting of ST-FMR spectra Supplementary Figure 3: The current-induced Néel vector reversal probed by symmetric component for acoustic mode Supplementary Figure 4: The current-induced Néel vector reversal probed by optical mode Supplementary Figure 5: The current-induced Néel vector reversal measured in other devices Supplementary Figure 6: Micromagnetic simulation of defect-controlled domain structures Supplementary Figure 7: Micromagnetic simulation of angular dependence Supplementary Figure 8: Scaling of critical switching current density with higher shape anisotropy field Supplementary Figure 9: Switching efficiency in device No.2 Supplementary Figure 10: Non-volatility of current-induced magnetic states Supplementary Figure 11: Control experiments with Cu/NiFe/Ru/NiFe/Cu multi-layers
+[p13.s1] (appendix, heading, p13) Supplementary Note 1: Magnetoresistance in Ta/NiFe/Ru/NiFe/Ta multi-layers
+[p13.s2] (appendix, caption, p13) Figure S1. a, Angular dependence of magnetoresistance for the 𝑥-𝑦(𝛼), 𝑦-𝑧(𝛽), 𝑥-𝑧(𝛾) plane rotation with 260 mT external field. b, Static magnetoresistance measurement and calculation as a function of magnetic field 𝐵applied along 𝜙= 60 deg.
+[p13.s3] (appendix, text, p13) The anisotropic magnetoresistance (AMR) and spin Hall magnetoresistance (SMR) contributions can be extracted by the angular dependence of fixed-magnetic-field magnetoresistance (MR) in the 𝑥-𝑧and 𝑦-𝑧planes (Fig. S1a), respectively, and the following phenomenological expression: 𝑅total = 𝑅0 + Δ𝑅AMR · ((𝑚1 · ˆ𝑒𝑥)2 + (𝑚2 · ˆ𝑒𝑥)2)/2 + Δ𝑅SMR · ((𝑚1 · ˆ𝑒𝑦)2 + (𝑚2 ·
+[p13.s4] (appendix, text, p13) (1 −𝑚𝑖· 𝑚𝑗)/2𝑑𝐴. Here, 𝑅0, Δ𝑅AMR, Δ𝑅SMR and Δ𝑅GMR are the resistance independent from the MR mechanisms and resistance changes for AMR, SMR and giant-magnetoresistance, respectively; ˆ𝑒𝑖is the unit vector expression for each axis 𝑖; 𝑚𝑖and 𝑚𝑗are the normalised moments of each pair of spins in area 𝐴between the first and second ferromagnetic layers attained from the Mumax3 multidomain simulation as mentioned in the main-text.
+[p13.s5] (appendix, text, p13) The 𝑥-𝑦-𝑧coordinates are defined in Fig. S2.
+[p13.s6] (appendix, text, p13) The oscillation amplitude of each out-of-plane angular dependence leads to Δ𝑅AMR = 0.001 · 𝑅0 = 0.054 Ohm and Δ𝑅SMR = −0.005 · 𝑅0 = −0.27 Ohm. Δ𝑅GMR = −0.08 Ohm is the giant magnetoresistance (GMR) component which we found from fitting.
+[p13.s7] (appendix, text, p13) Note that these are effective parameters of the individual mechanisms.
+[p13.s8] (appendix, text, p13) Figure S1b displays in-plane field-sweep MR measurements (𝜙= 60 deg), together with a curve calculated by the MR model, indicating fair agreement between the two.
+[p13.s9] (appendix, fragment, p13) ˆ𝑒𝑦)2)/2 + Δ𝑅GMR ·
+[p13.s10] (appendix, fragment, p13) ∫
+[p14.s1] (appendix, heading, p14) Supplementary Note 2: Phenomenological model for voltage rectifications
+[p14.s2] (appendix, caption, p14) Figure S2. Coordination system used in our derivation. In this geometry, we have two Cartesian coordinate systems defined by the current flow (𝑥) direction and the external magnetic field (𝑥′) direction. The angle between the two is defined by 𝜙and the Néel vector is defined by ⟨𝑛⟩.
+[p14.s3] (appendix, text, p14) The rectification voltages arising from magnetisation dynamics in synthetic antiferromagnets are derived below.
+[p14.s4] (appendix, text, p14) For the two sublattice magnetisations 𝑚1 = 𝑚0
+[p14.s5] (appendix, fragment, p14) 1 + 𝛿𝑚1(𝑡) and 𝑚2 = 𝑚0 2 + 𝛿𝑚2(𝑡), we define the Kittel and Néel vectors 𝑚= ⟨𝑚⟩+ 𝛿𝑚(𝑡) = (𝑚1 + 𝑚2)/2, respectively, 𝑛= ⟨𝑛⟩+ 𝛿𝑛(𝑡) = (𝑚1 −𝑚2)/2.
+[p14.s6] (appendix, text, p14) The Landau-Lifshitz-Gilbert(LLG) equations using these coupled moments are:
+[p14.s7] (appendix, fragment, p14) 𝑑𝑚
+[p14.s8] (appendix, fragment, p14) h
+[p14.s9] (appendix, fragment, p14) 
+[p14.s10] (appendix, fragment, p14) 
+[p14.s11] (appendix, fragment, p14) 𝑑𝑡= −ΩL𝑚× 𝑢+ ΩB
+[p14.s12] (appendix, fragment, p14) 𝑚×
+[p14.s13] (appendix, fragment, p14) 𝑚· ˆ𝑒𝑧
+[p14.s14] (appendix, fragment, p14) ˆ𝑒𝑧+ 𝑛×
+[p14.s15] (appendix, fragment, p14) 𝑑𝑛
+[p14.s16] (appendix, fragment, p14) h
+[p14.s17] (appendix, fragment, p14) 
+[p14.s18] (appendix, fragment, p14) 
+[p14.s19] (appendix, fragment, p14) 
+[p14.s20] (appendix, fragment, p14) 𝑑𝑡= −ΩL𝑛× 𝑢+ ΩB
+[p14.s21] (appendix, fragment, p14) 𝑛×
+[p14.s22] (appendix, fragment, p14) 𝑚· ˆ𝑒𝑧
+[p14.s23] (appendix, fragment, p14) ˆ𝑒𝑧+ 𝑚×
+[p14.s24] (appendix, fragment, p14) 𝑛· ˆ𝑒𝑧
+[p14.s25] (appendix, fragment, p14) 𝑚× 𝑑𝑚
+[p14.s26] (appendix, fragment, p14) 𝑑𝑡+ 𝑛× 𝑑𝑛
+[p14.s27] (appendix, fragment, p14) 
+[p14.s28] (appendix, fragment, p14) 
+[p14.s29] (appendix, fragment, p14) 
+[p14.s30] (appendix, fragment, p14) 
+[p14.s31] (appendix, fragment, p14) i
+[p14.s32] (appendix, fragment, p14) 𝑛· ˆ𝑒𝑧
+[p14.s33] (appendix, fragment, p14) ˆ𝑒𝑧
+[p14.s34] (appendix, fragment, p14) + 𝛼
+[p14.s35] (appendix, fragment, p14) , (S1)
+[p14.s36] (appendix, fragment, p14) 𝑑𝑡
+[p14.s37] (appendix, fragment, p14) 𝑛× 𝑑𝑚
+[p14.s38] (appendix, fragment, p14) 𝑑𝑡+ 𝑚× 𝑑𝑛
+[p14.s39] (appendix, fragment, p14) 
+[p14.s40] (appendix, fragment, p14) 
+[p14.s41] (appendix, fragment, p14) 
+[p14.s42] (appendix, fragment, p14) i
+[p14.s43] (appendix, fragment, p14) 
+[p14.s44] (appendix, fragment, p14) 
+[p14.s45] (appendix, fragment, p14) ˆ𝑒𝑧
+[p14.s46] (appendix, fragment, p14) 𝑛× 𝑚
+[p14.s47] (appendix, fragment, p14) + 𝛼
+[p14.s48] (appendix, fragment, p14) + 2Ωex
+[p14.s49] (appendix, fragment, p14) . (S2)
+[p14.s50] (appendix, fragment, p14) 𝑑𝑡
+[p14.s51] (appendix, text, p14) Here, 𝛾denotes the gyromagnetic ratio, ΩL = 𝛾𝐵is the Larmor precession frequency associated with the externally applied magnetic field (𝐵), ΩB = 𝛾𝐵s is the demagnetising frequency associated with the demagnetisation field (𝐵s), Ωex = 𝛾𝐵ex is the exchange frequency corresponding to the interlayer exchange field (𝐵ex), and 𝑢is the unit vector along the direction of 𝐵which in this case is applied along 𝑢= ˆ𝑒𝑥′.
+[p14.s52] (appendix, text, p14) Two configurations of a positive or negative Néel vector are considered: 𝑚0
+[p14.s53] (appendix, fragment, p14) 1 = ( √︁
+[p14.s54] (appendix, fragment, p14) 1 −⟨𝑛⟩2, ⟨𝑛⟩, 0), 𝑚0 2 = ( √︁
+[p14.s55] (appendix, text, p14) 1 −⟨𝑛⟩2, −⟨𝑛⟩, 0) with linearised 𝑚and 𝑛as 𝑚= (
+[p14.s56] (appendix, fragment, p14) 1 −⟨𝑛⟩2 + 𝛿𝑚𝑥′ (𝑡), 𝛿𝑚𝑦′ (𝑡), 𝛿𝑚𝑧′ (𝑡)) and 𝑛= (𝛿𝑛𝑥′ (𝑡), ⟨𝑛⟩+ 𝛿𝑛𝑦′ (𝑡), 𝛿𝑛𝑧′ (𝑡)).
+[p14.s57] (appendix, text, p14) Solving Eqs. (S1) and (S2) for the first order term, we find the matrix form of two equations by using the Fourier transformation:
+[p14.s58] (appendix, fragment, p14) √︁
+[p14.s59] (appendix, fragment, p14) 1 −⟨𝑛⟩2 + ΩL −𝑖𝛼Ω
+[p14.s60] (appendix, fragment, p14) √︁
+[p14.s61] (appendix, fragment, p14) 𝑖Ω (𝑖𝛼Ω + ΩB)
+[p14.s62] (appendix, fragment, p14) 𝛿𝑚𝑦′ (𝑡) 𝛿𝑚𝑧′ (𝑡)
+[p14.s63] (appendix, fragment, p14) = 𝜏𝑚, (S3)
+[p14.s64] (appendix, fragment, p14) 1 −⟨𝑛⟩2 −ΩL 𝑖Ω 𝑖𝛼Ω⟨𝑛⟩ −(𝑖𝛼Ω + 2Ωex + ΩB)⟨𝑛⟩ 𝑖Ω
+[p14.s65] (appendix, fragment, p14) © «
+[p14.s66] (appendix, fragment, p14) √︁
+[p14.s67] (appendix, fragment, p14) ª®® ¬
+[p14.s68] (appendix, fragment, p14) © «
+[p14.s69] (appendix, fragment, p14) ª® ¬
+[p14.s70] (appendix, fragment, p14) 𝛿𝑛𝑥′ (𝑡)
+[p14.s71] (appendix, fragment, p14) 𝑖Ω −(𝑖𝛼Ω + ΩB)⟨𝑛⟩ 𝑖Ω (𝑖𝛼Ω −2Ωex + ΩB)
+[p14.s72] (appendix, fragment, p14) 1 −⟨𝑛⟩2 + ΩL (𝑖𝛼Ω + 2Ωex)⟨𝑛⟩ (−𝑖𝛼Ω + 2Ωex)
+[p14.s73] (appendix, fragment, p14) © «
+[p14.s74] (appendix, fragment, p14) √︁
+[p14.s75] (appendix, fragment, p14) ª®® ¬
+[p14.s76] (appendix, fragment, p14) 1 −⟨𝑛⟩2 −ΩL 𝑖Ω
+[p14.s77] (appendix, fragment, p14) √︁
+[p14.s78] (appendix, fragment, p14) (S4)
+[p14.s79] (appendix, fragment, p14) 𝛿𝑚𝑥′ (𝑡)
+[p14.s80] (appendix, fragment, p14) 𝛿𝑛𝑦′ (𝑡) 𝛿𝑛𝑧′ (𝑡)
+[p14.s81] (appendix, fragment, p14) = 𝜏𝑛.
+[p14.s82] (appendix, fragment, p14) © «
+[p14.s83] (appendix, fragment, p14) ª® ¬
+[p14.s84] (appendix, text, p14) The right hand side of the equations are magnetic torques on each coupled moment.
+[p14.s85] (appendix, text, p14) The complex resonance frequencies for acoustic mode can be obtained by using the determinant of the 3 × 3 matrix on the left hand side, the relation
+[p14.s86] (appendix, fragment, p14) 1 −⟨𝑛⟩2 = ΩL/2Ωex
+[p14.s87] (appendix, fragment, p14) √︁
+[p15.s1] (appendix, fragment, p15) is used to simplify the expression,
+[p15.s2] (appendix, fragment, p15) √︄
+[p15.s3] (appendix, fragment, p15) 
+[p15.s4] (appendix, fragment, p15) 
+[p15.s5] (appendix, fragment, p15) 1 + ΩB 2Ωex
+[p15.s6] (appendix, fragment, p15) ˜Ωac =
+[p15.s7] (appendix, fragment, p15) Ω2
+[p15.s8] (appendix, heading, p15) L
+[p15.s9] (appendix, fragment, p15) !
+[p15.s10] (appendix, fragment, p15) Ω2
+[p15.s11] (appendix, fragment, p15) + 𝑖𝛼
+[p15.s12] (appendix, fragment, p15) L 2Ωex + ΩB + 2Ωex
+[p15.s13] (appendix, fragment, p15) , (S5)
+[p15.s14] (appendix, text, p15) In this model, an electrical current 𝐼0 flows along the 𝑥direction, 𝐵is applied along 𝑥′ from which we define 𝜙with respect to the 𝑥direction.
+[p15.s15] (appendix, text, p15) In this coordinate, a field-like effective field 𝐵FL is generated along the 𝑦direction, exerting field-like torques (𝜏FL,1(2)) on 𝑚1 and 𝑚2 as
+[p15.s16] (appendix, fragment, p15) 𝜏FL,1(2) = 𝛾𝐵FL,1(2)𝑚1(2) × ˆ𝑒𝑦
+[p15.s17] (appendix, fragment, p15) √︁
+[p15.s18] (appendix, fragment, p15) = 𝛾𝐵FL,1(2) (
+[p15.s19] (appendix, fragment, p15) 1 −⟨𝑛⟩2 cos𝜙−⟨𝑛⟩sin𝜙) ˆ𝑒𝑧′. (S6)
+[p15.s20] (appendix, text, p15) For symmetric stacking, 𝐵FL,1 = −𝐵FL,2.
+[p15.s21] (appendix, text, p15) Therefore, the field-like torques acting on 𝑚and 𝑛in Eqs. (S3) – (S4) are
+[p15.s22] (appendix, fragment, p15) 𝜏𝑚= 𝛾©
+[p15.s23] (appendix, fragment, p15) «
+[p15.s24] (appendix, heading, p15) 𝐵FL
+[p15.s25] (appendix, fragment, p15) 𝜏𝑛= 𝛾©
+[p15.s26] (appendix, fragment, p15) √︁
+[p15.s27] (appendix, fragment, p15) «
+[p15.s28] (appendix, fragment, p15) −𝐵FL ⟨𝑛⟩sin𝜙
+[p15.s29] (appendix, fragment, p15) , (S7)
+[p15.s30] (appendix, fragment, p15) ª® ¬
+[p15.s31] (appendix, fragment, p15) . (S8)
+[p15.s32] (appendix, fragment, p15) ª® ¬
+[p15.s33] (appendix, fragment, p15) 1 −⟨𝑛⟩2 cos𝜙
+[p15.s34] (appendix, text, p15) In addition to these torques, damping-like torques are generated by the spin Hall effect (SHE).
+[p15.s35] (appendix, text, p15) For current direction 𝑥, the spin polarization is 𝜎= ˆ𝑒𝑦and giving torques 𝜏DL,i = 𝛾𝐵DL,i
+[p15.s36] (appendix, text, p15) , (𝑖= 1,2). For symmetric stacks 𝐵DL,1 = −𝐵DL,2.
+[p15.s37] (appendix, text, p15) Therefore, the damping-like torques acting on 𝑚and 𝑛are
+[p15.s38] (appendix, fragment, p15) 
+[p15.s39] (appendix, fragment, p15) −𝐵DL ⟨𝑛⟩
+[p15.s40] (appendix, fragment, p15) 𝜏DL
+[p15.s41] (appendix, fragment, p15) 𝑚= 𝛾©
+[p15.s42] (appendix, fragment, p15) «
+[p15.s43] (appendix, fragment, p15) 𝑚𝑖× ( ˆ𝑒𝑦× 𝑚𝑖)
+[p15.s44] (appendix, fragment, p15) 
+[p15.s45] (appendix, fragment, p15) 1 −⟨𝑛⟩2 sin𝜙 𝐵DL ⟨𝑛⟩2 sin𝜙
+[p15.s46] (appendix, fragment, p15) √︁
+[p15.s47] (appendix, fragment, p15) , (S9)
+[p15.s48] (appendix, fragment, p15) ª® ¬
+[p15.s49] (appendix, fragment, p15) 1 −⟨𝑛⟩2 cos𝜙 𝐵DL (1 −⟨𝑛⟩2) cos𝜙
+[p15.s50] (appendix, fragment, p15) 𝐵DL ⟨𝑛⟩
+[p15.s51] (appendix, fragment, p15) 𝜏DL
+[p15.s52] (appendix, fragment, p15) 𝑛 = 𝛾©
+[p15.s53] (appendix, fragment, p15) «
+[p15.s54] (appendix, fragment, p15) √︁
+[p15.s55] (appendix, fragment, p15) . (S10)
+[p15.s56] (appendix, fragment, p15) ª® ¬
+[p15.s57] (appendix, text, p15) Using Eqs. (S3), (S4), (S7), (S8), (S9), and (S10), the dynamic components of acoustic mode 𝛿𝑚𝑦′ and 𝛿𝑛𝑥′ become
+[p15.s58] (appendix, fragment, p15) 1 −⟨𝑛⟩2 sin𝜙+ 𝑖Ω(ΩL + ΩB √︁
+[p15.s59] (appendix, fragment, p15) √︁
+[p15.s60] (appendix, fragment, p15) 𝛾
+[p15.s61] (appendix, fragment, p15) Ω2𝐵DL ⟨𝑛⟩
+[p15.s62] (appendix, fragment, p15) 
+[p15.s63] (appendix, fragment, p15) 𝛿𝑚𝑦′ =
+[p15.s64] (appendix, fragment, p15) 1 −⟨𝑛⟩2)(𝐵FL⟨𝑛⟩sin𝜙) 
+[p15.s65] (appendix, fragment, p15) −𝑖Ω(−Ωac + 𝑖𝛿ac −Ω)(Ωac + 𝑖𝛿ac −Ω) , (S11)
+[p15.s66] (appendix, fragment, p15) −Ω2𝐵DL⟨𝑛⟩2 sin𝜙−𝑖Ω𝐵FL(ΩB + 2Ωex)⟨𝑛⟩2 sin𝜙
+[p15.s67] (appendix, fragment, p15) 𝛾
+[p15.s68] (appendix, fragment, p15) 
+[p15.s69] (appendix, fragment, p15) 𝛿𝑛𝑥′ =
+[p15.s70] (appendix, fragment, p15) 
+[p15.s71] (appendix, fragment, p15) −𝑖Ω(−Ωac + 𝑖𝛿ac −Ω)(Ωac + 𝑖𝛿ac −Ω) , (S12)
+[p15.s72] (appendix, text, p15) Here ˜Ωac = ±Ωac + 𝑖𝛿ac. By calculating the residue at two poles (−Ωac + 𝑖𝛿ac) and (Ωac + 𝑖𝛿ac) using the residue theorem, Res( 𝑓,𝑐) = lim𝑧→𝑐(𝑧−𝑐) 𝑓(𝑧), we obtain simplified forms:
+[p15.s73] (appendix, fragment, p15) 𝛿𝑚𝑦′ (Ω) = 𝛾 Ωac + 𝑖𝛿ac −Ω (𝑎𝑚′𝑦+ 𝑖𝑏𝑚′𝑦) + 𝛾 −Ωac + 𝑖𝛿ac −Ω (−𝑎𝑚𝑦′ + 𝑖𝑏𝑚𝑦′), (S13)
+[p15.s74] (appendix, fragment, p15) 𝛿𝑛𝑥′ (Ω) = 𝛾 Ωac + 𝑖𝛿ac −Ω (𝑎𝑛′𝑥+ 𝑖𝑏𝑛′𝑥) + 𝛾 −Ωac + 𝑖𝛿ac −Ω (−𝑎𝑛𝑥′ + 𝑖𝑏𝑛𝑥′), (S14)
+[p15.s75] (appendix, text, p15) with the following coefficients:
+[p15.s76] (appendix, fragment, p15) 2 𝐵FL Ωac
+[p15.s77] (appendix, fragment, p15) 𝑎𝑚′𝑦= 1
+[p15.s78] (appendix, fragment, p15) ⟨𝑛⟩sin𝜙, (S15)
+[p15.s79] (appendix, heading, p15) ΩL
+[p15.s80] (appendix, fragment, p15) 1 −⟨𝑛⟩2 sin𝜙, (S16)
+[p15.s81] (appendix, fragment, p15) 2 𝐵DL⟨𝑛⟩ √︁
+[p15.s82] (appendix, fragment, p15) 𝑏𝑚′𝑦= −1
+[p15.s83] (appendix, fragment, p15) (ΩB + 2Ωex)
+[p15.s84] (appendix, fragment, p15) 2Ωac ⟨𝑛⟩2 sin𝜙, (S17)
+[p15.s85] (appendix, fragment, p15) 𝑎𝑛′𝑥= −𝐵FL
+[p15.s86] (appendix, fragment, p15) 2 𝐵DL ΩL(ΩB + 2Ωex)
+[p15.s87] (appendix, fragment, p15) 𝑏𝑛′𝑥= 1
+[p15.s88] (appendix, fragment, p15) Ω2ac
+[p15.s89] (appendix, fragment, p15) 1 −⟨𝑛⟩2 sin𝜙, (S18)
+[p15.s90] (appendix, fragment, p15) ⟨𝑛⟩2√︁
+[p16.s1] (appendix, text, p16) For acoustic mode, GMR has no time-dependent component as 𝑚1 and 𝑚2 precess in-phase.
+[p16.s2] (appendix, text, p16) The time-varying resistances due to AMR and SMR are calculated as
+[p16.s3] (appendix, fragment, p16) (𝑚1 · ˆ𝑒𝑥)2 + (𝑚2 · ˆ𝑒𝑥)2i
+[p16.s4] (appendix, fragment, p16) 4Δ𝑅AMR h
+[p16.s5] (appendix, fragment, p16) Δ𝑅AMR(𝑡) = 1
+[p16.s6] (appendix, fragment, p16) cos2 𝜙(𝑚2
+[p16.s7] (appendix, fragment, p16) 𝑥′) + sin2 𝜙(𝑚2
+[p16.s8] (appendix, fragment, p16) 2Δ𝑅AMR h
+[p16.s9] (appendix, fragment, p16) 𝑥′ + 𝑛2
+[p16.s10] (appendix, fragment, p16) 𝑦′ + 𝑛2
+[p16.s11] (appendix, fragment, p16) = 1
+[p16.s12] (appendix, fragment, p16) i
+[p16.s13] (appendix, fragment, p16) 𝑦′) −2sin𝜙cos𝜙(𝑚𝑥′𝑚𝑦′ + 𝑛𝑥′𝑛𝑦′)
+[p16.s14] (appendix, fragment, p16) 1 −⟨𝑛⟩2𝛿𝑚𝑥′ (𝑡) + sin2 𝜙⟨𝑛⟩𝛿𝑛𝑦′ (𝑡) −sin𝜙cos𝜙 √︁
+[p16.s15] (appendix, fragment, p16) cos2 𝜙
+[p16.s16] (appendix, fragment, p16) h
+[p16.s17] (appendix, fragment, p16) √︁
+[p16.s18] (appendix, fragment, p16) = Δ𝑅AMR
+[p16.s19] (appendix, fragment, p16) (𝑚1 · ˆ𝑒𝑦)2 + (𝑚2 · ˆ𝑒𝑦)2i
+[p16.s20] (appendix, fragment, p16) 4Δ𝑅SMR h
+[p16.s21] (appendix, fragment, p16) Δ𝑅SMR(𝑡) = 1
+[p16.s22] (appendix, fragment, p16) sin2 𝜙(𝑚2
+[p16.s23] (appendix, fragment, p16) 𝑥′) + cos2 𝜙(𝑚2
+[p16.s24] (appendix, fragment, p16) 2Δ𝑅SMR h
+[p16.s25] (appendix, fragment, p16) 𝑥′ + 𝑛2
+[p16.s26] (appendix, fragment, p16) 𝑦′ + 𝑛2
+[p16.s27] (appendix, fragment, p16) = 1
+[p16.s28] (appendix, fragment, p16) 1 −⟨𝑛⟩2 𝛿𝑚𝑦′ (𝑡) + ⟨𝑛⟩𝛿𝑛𝑥′ (𝑡) i
+[p16.s29] (appendix, fragment, p16) (S19)
+[p16.s30] (appendix, fragment, p16) i
+[p16.s31] (appendix, fragment, p16) 𝑦′) −2sin𝜙cos𝜙(𝑚𝑥′𝑚𝑦′ + 𝑛𝑥′𝑛𝑦′)
+[p16.s32] (appendix, fragment, p16) 1 −⟨𝑛⟩2 𝛿𝑚𝑥′ (𝑡) + cos2 𝜙⟨𝑛⟩𝛿𝑛𝑦′ (𝑡) + sin𝜙cos𝜙 √︁
+[p16.s33] (appendix, fragment, p16) sin2 𝜙
+[p16.s34] (appendix, fragment, p16) h
+[p16.s35] (appendix, fragment, p16) √︁
+[p16.s36] (appendix, fragment, p16) = Δ𝑅SMR
+[p16.s37] (appendix, fragment, p16) 1 −⟨𝑛⟩2 𝛿𝑚𝑦′ (𝑡) + ⟨𝑛⟩𝛿𝑛𝑥′ (𝑡) i
+[p16.s38] (appendix, fragment, p16) (S20)
+[p16.s39] (appendix, text, p16) These allow to find the analytical expressions of rectification voltages for the acoustic mode (𝑉ac
+[p16.s40] (appendix, fragment, p16) asy and 𝑉ac
+[p16.s41] (appendix, text, p16) sym) by using Ohm’s law and taking dc components which are:
+[p16.s42] (appendix, fragment, p16) asy = −𝛾
+[p16.s43] (appendix, fragment, p16) 𝑑 𝑑𝐼(𝑎𝑚′𝑦
+[p16.s44] (appendix, heading, p16) 𝑉ac
+[p16.s45] (appendix, fragment, p16) 2𝛿ac (Δ𝑅AMR −Δ𝑅SMR) 𝐼2
+[p16.s46] (appendix, fragment, p16) 8Δ𝐵ac (Δ𝑅AMR −Δ𝑅SMR) ⟨𝑛⟩ √︁
+[p16.s47] (appendix, fragment, p16) = −𝐼0𝐵FL
+[p16.s48] (appendix, fragment, p16) 1 −⟨𝑛⟩2 sin𝜙cos𝜙+ 𝑎𝑛′𝑥⟨𝑛⟩sin𝜙cos𝜙) (S21)
+[p16.s49] (appendix, fragment, p16) √︁
+[p16.s50] (appendix, fragment, p16) 1 −⟨𝑛⟩2 (1 −2⟨𝑛⟩2) sin2𝜙sin𝜙, (S22)
+[p16.s51] (appendix, fragment, p16) 𝑑 𝑑𝐼(𝑏𝑚′𝑦
+[p16.s52] (appendix, fragment, p16) sym = −𝛾
+[p16.s53] (appendix, fragment, p16) 2𝛿ac (Δ𝑅AMR −Δ𝑅SMR) 𝐼2
+[p16.s54] (appendix, heading, p16) 𝑉ac
+[p16.s55] (appendix, fragment, p16) = 𝐼0𝐵DL 8Δ𝐵ac √︁
+[p16.s56] (appendix, fragment, p16) 1 −⟨𝑛⟩2 sin𝜙cos𝜙+ 𝑏𝑛′𝑥⟨𝑛⟩sin𝜙cos𝜙) (S23)
+[p16.s57] (appendix, fragment, p16) √︁
+[p16.s58] (appendix, fragment, p16) 1 + 𝐵S/2𝐵ex (Δ𝑅AMR −Δ𝑅SMR) ⟨𝑛⟩(1 −2⟨𝑛⟩2) sin2𝜙sin𝜙, (S24)
+[p17.s1] (appendix, text, p17) Supplementary Note 3: Macrospin simulations for Néel vectors as a function of dc currents
+[p17.s2] (appendix, caption, p17) Figure S3. Macrospin simulation of Néel vector depending on 𝜙for (a) initial state (no 𝐼dc) and current induced state for +𝐼dc (b) or −𝐼dc (c). The macrospin simulation is carried out in Mumax3.
+[p17.s3] (appendix, text, p17) Here we show our macrospin calculations for ⟨𝑛⟩when we apply 𝐵for various directions within the film plane.
+[p17.s4] (appendix, text, p17) In particular, we are interested in finding ⟨𝑛⟩when we initialise the two moments 𝑚1 and 𝑚2 by 𝐼dc = 0, -15 mA and 15 mA.
+[p17.s5] (appendix, text, p17) For the last two cases, the current amplitudes are large enough such that the two moments are forced to be polarised along the 𝑦direction and the current polarity reverses each moment by 180◦, i.e. the reversal of ⟨𝑛⟩.
+[p17.s6] (appendix, text, p17) We simulated the final state of 𝑚1 and 𝑚2 by applying 𝐵= 50 mT for each angle and the equilibrium canted state was simulated for every 5◦for each 𝐼dc case.
+[p17.s7] (appendix, text, p17) As we can see, the ⟨𝑛⟩reversal as a function of 𝜙is observed when we initialised with finite 𝐼dc.
+[p17.s8] (appendix, text, p17) These macrospin simulations results support the underlying picture that we illustrate in Figs. 2g-i.
+[p18.s1] (appendix, heading, p18) Supplementary Note 4: Quantification of current distribution and current-induced torques
+[p18.s2] (appendix, heading, p18) and effective fields
+[p18.s3] (appendix, text, p18) In this section, we calculate the current distribution and estimate the current-induced effective fields in the Ta-based and Cu-based devices.
+[p18.s4] (appendix, text, p18) For a multilayer stack consisting of parallel conducting layers, the current distribution is determined by the conductance of each layer according to:
+[p18.s5] (appendix, fragment, p18) 𝐼1 : 𝐼2 : 𝐼3 : ··· = 𝐺1 : 𝐺2 : 𝐺3 : ··· = 𝜎1𝐴1 : 𝜎2𝐴2 : 𝜎3𝐴3 : ··· (S25)
+[p18.s6] (appendix, text, p18) where 𝐼𝑖, 𝐺𝑖, 𝜎𝑖, and 𝐴𝑖denote the current, conductance, conductivity, and cross-sectional area of the 𝑖th layer within the stack, respectively.
+[p18.s7] (appendix, text, p18) In this case, as all layers share the same width, Eq. (S25) simplifies to
+[p18.s8] (appendix, fragment, p18) 𝐼1 : 𝐼2 : 𝐼3 : ··· = 𝜎1𝑑1 : 𝜎2𝑑2 : 𝜎3𝑑3 : ··· (S26)
+[p18.s9] (appendix, text, p18) where 𝑑𝑖is the thickness of layer 𝑖.
+[p18.s10] (appendix, text, p18) The conductivities of 𝛽-Ta, Ru, permalloy (Py) and Cu are taken as 1.0 × 106 S/m, 1.4 × 107
+[p18.s11] (appendix, fragment, p18) S/m, 2.8 × 106 S/m and 2 × 107 S/m, respectively.
+[p18.s12] (appendix, text, p18) For the stack Ta[Cu](5nm)/ NiFe(5nm)/ Ru(0.4nm)/ NiFe(5nm)/ Ta[Cu](5nm), the calculated current distribution is
+[p18.s13] (appendix, fragment, p18) 𝐼Ta : 𝐼Py : 𝐼Ru : 𝐼Py : 𝐼Ta = 0.12 : 0.32 : 0.12 : 0.32 : 0.12 (S27)
+[p18.s14] (appendix, fragment, p18) 𝐼Cu : 𝐼Py : 𝐼Ru : 𝐼Py : 𝐼Cu = 0.43 : 0.06 : 0.02 : 0.06 : 0.43 (S28)
+[p18.s15] (appendix, text, p18) with the corresponding current density distribution as:
+[p18.s16] (appendix, fragment, p18) 𝐽Ta : 𝐽Py : 𝐽Ru : 𝐽Py : 𝐽Ta = 0.05 : 0.13 : 0.64 : 0.13 : 0.05 (S29)
+[p18.s17] (appendix, fragment, p18) 𝐽Cu : 𝐽Py : 𝐽Ru : 𝐽Py : 𝐽Cu = 0.33 : 0.05 : 0.24 : 0.05 : 0.33 (S30)
+[p18.s18] (appendix, text, p18) Thus, the current flowing through a single Ta layer (𝐼Ta) or Cu layer (𝐼Cu) corresponds to approximately 12% and 43% of the total current (𝐼tot), respectively.
+[p18.s19] (appendix, text, p18) The current densities in the single Ta layer (𝐽Ta) or Cu layer (𝐽Cu) are therefore 𝐽Ta = 0.46 𝐽tot and 𝐽Cu = 1.71 𝐽tot, where 𝐽tot is the nominal current density calculated using the total thickness of the multilayer stack.
+[p18.s20] (appendix, text, p18) Here we also take into account the possibility of Ta oxidation within the top Ta layer.
+[p18.s21] (appendix, text, p18) At room temperature, oxidation of Ta is self-limiting due to the formation of a dense passivating oxide layer.
+[p18.s22] (appendix, text, p18) Consequently, only a very thin surface oxide on the order of a nanometer is expected on the 5 nm Ta capping layer1.
+[p18.s23] (appendix, text, p18) Here, we consider 1 or 2 nm of Ta has been fully oxidised into insulating TaO𝑥, and the stack of the device is TaO𝑥(1nm)/ Ta(4nm)/ NiFe(5nm)/ Ru(0.4nm)/ NiFe(5nm)/ Ta(5nm) and TaO𝑥(2nm)/ Ta(3nm)/ NiFe(5nm)/ Ru(0.4nm)/ NiFe(5nm)/ Ta(5nm), respectively.
+[p18.s24] (appendix, text, p18) The current distribution within the system changes to:
+[p18.s25] (appendix, fragment, p18) 𝐼TaO𝑥: 𝐼Ta(4nm) : 𝐼Py : 𝐼Ru : 𝐼Py : 𝐼Ta(5nm) = 0.00 : 0.09 : 0.33 : 0.13 : 0.33 : 0.12 (S31)
+[p18.s26] (appendix, fragment, p18) 𝐼TaO𝑥: 𝐼Ta(3nm) : 𝐼Py : 𝐼Ru : 𝐼Py : 𝐼Ta(5nm) = 0.00 : 0.07 : 0.34 : 0.13 : 0.34 : 0.12 (S32)
+[p18.s27] (appendix, text, p18) with the corresponding current density distribution as:
+[p18.s28] (appendix, fragment, p18) 𝐽Ta(4nm) : 𝐽Py : 𝐽Ru : 𝐽Py : 𝐽Ta(5nm) = 0.05 : 0.13 : 0.64 : 0.13 : 0.05 (S33)
+[p18.s29] (appendix, fragment, p18) 𝐽Ta(3nm) : 𝐽Py : 𝐽Ru : 𝐽Py : 𝐽Ta(5nm) = 0.05 : 0.13 : 0.64 : 0.13 : 0.05 (S34)
+[p18.s30] (appendix, text, p18) Due to this oxidisation, the conductive thickness of the stack decreases from 20 nm to 19 (18) nm, increasing the corresponding total current density (𝐽tot) for a given current by 5.3% (11.1%).
+[p18.s31] (appendix, text, p18) Meanwhile, since both Ta layers have the same conductivity, they carry the same current density no matter of the oxidisation depth.
+[p18.s32] (appendix, text, p18) The current density distribution within the stack shows negligible difference between each oxidisation thickness, thus its effect on the spin-Hall-effect-related quantities below is negligible.
+[p18.s33] (appendix, text, p18) Throughout this work, we consider a more realistic 1 nm oxidisation of the top capping layer, 𝐽tot and the critical switching current density 𝐽c are therefore calculated using the 19 nm conductive thickness, in which case 𝐽Ta(4nm) = 𝐽Ta(5nm) = 0.45 𝐽tot.
+[p18.s34] (appendix, text, p18) Next we consider the source of current-induced fields that may act on magnetic layers.
+[p18.s35] (appendix, text, p18) Within this discussion, we estimate the strength of current-induced fields due to the spin-Hall effect as well as Oersted field, using a finite sheet model. For
+[p19.s1] (appendix, text, p19) Ta-based devices, the spin Hall angle (𝜃SH) is quantified from Eq. (S24) using the amplitude of symmetric component (𝑉sym) and linewidth (Δ𝐵ac) as extracted from the ST-FMR spectra measured at 𝜙= 60◦shown in Fig. (S12):
+[p19.s2] (appendix, fragment, p19) = 2𝑒𝑀𝑠𝑑FMΔ𝐵ac √︁
+[p19.s3] (appendix, fragment, p19) 1 + 𝐵S/2𝐵ex𝑉sym ¯ℎ𝐽Ta𝐼0(Δ𝑅AMR −Δ𝑅SMR)⟨𝑛⟩(1 −2⟨𝑛⟩2) sin2𝜙sin𝜙= 0.25 (S35)
+[p19.s4] (appendix, fragment, p19) 𝜃SH = 2𝑒𝑀𝑠𝑑FM𝐵SHE
+[p19.s5] (appendix, fragment, p19) ¯ℎ𝐽Ta
+[p19.s6] (appendix, fragment, p19) where 𝑉sym = 5.0 × 10−5 V, Δ𝐵ac = 4 mT, ¯ℎ= 1.05 × 10−34J · s, 𝑒= 1.6 × 10−19, 𝑀𝑠= 6.20 × 105A/m, 𝐼0 = 28 mA, 𝐽Ta = 2.21 × 1010A/m2, (Δ𝑅AMR −Δ𝑅SMR) = 0.32 Ω and ⟨𝑛⟩= 0.96 at a 𝐵res = 55 mT. Thus the damping-like effective field arising from the spin-Hall effect (𝐵SHE) is given by:
+[p19.s7] (appendix, fragment, p19) 𝐵SHE = ¯ℎ𝜃SH 2𝑒𝑑Ta𝑀𝑠 𝐽Ta = 2.64 × 10−14𝐽Ta = 1.19 × 10−14𝐽tot (T) (S36)
+[p19.s8] (appendix, text, p19) The 𝐵SHE for Cu-based devices is not considered due to a negligible 𝜃SH in Cu.
+[p19.s9] (appendix, text, p19) The effective field of field-like torques (𝐵FL) within Ta-based devices is quantified from Eq. (S22) using the amplitude of antisymmetric component (𝑉asy) of ST-FMR spectra measured at 𝜙= 60◦shown in Fig. (S12):
+[p19.s10] (appendix, fragment, p19) 8𝑉ac asyΔ𝐵ac 𝐼0(Δ𝑅AMR −Δ𝑅SMR)
+[p19.s11] (appendix, fragment, p19) √︁
+[p19.s12] (appendix, fragment, p19) 1 −⟨𝑛⟩2
+[p19.s13] (appendix, fragment, p19) ⟨𝑛⟩(1 −2⟨𝑛⟩2) sin2𝜙sin𝜙= 1.81 × 10−3 (T), (S37)
+[p19.s14] (appendix, fragment, p19) 𝐵FL =
+[p19.s15] (appendix, fragment, p19) where 𝑉asy = 3.2 × 10−4 V, Δ𝐵ac = 4 mT, ⟨𝑛⟩= 0.96 and 𝐼0 = 28 mA which corresponds to 𝐽tot = 4.91 × 1010A/m2.
+[p19.s16] (appendix, text, p19) The 𝐵FL efficiency within this device is therefore given by: 𝐵FL/𝐽tot = 3.68 × 10−14 T · m2/A. The current-induced Oersted fields (𝐵Oe) within both devices are estimated using the finite sheet model2.
+[p19.s17] (appendix, text, p19) Since our devices are much wider than the stack thickness, the Oersted field generated by the current 𝐼𝑖in each conductive layer has a magnitude of 𝜇0𝐼𝑖/2𝑊, which is independent of distance and points in opposite directions above and below that layer.
+[p19.s18] (appendix, text, p19) The fields acting on the top and bottom NiFe layers are therefore:
+[p19.s19] (appendix, fragment, p19) 𝐵Oe,1 = 𝜇0
+[p19.s20] (appendix, fragment, p19)  ,
+[p19.s21] (appendix, fragment, p19) 2𝑊  𝐼Ru + 𝐼Py,2 + 𝐼cap,2 −𝐼cap,1
+[p19.s22] (appendix, fragment, p19) 𝐵Oe,2 = 𝜇0
+[p19.s23] (appendix, fragment, p19)  , (S38)
+[p19.s24] (appendix, fragment, p19) 2𝑊  𝐼cap,2 −𝐼cap,1 −𝐼Py,1 −𝐼Ru
+[p19.s25] (appendix, text, p19) where 𝐼cap,1 (𝐼Py,1) and 𝐼cap,2 (𝐼Py,2) are the currents in the top and bottom capping (NiFe) layers, respectively, and 𝑊is the device width.
+[p19.s26] (appendix, text, p19) The Néel vector is rotated by the staggered component of these fields, which we define as
+[p19.s27] (appendix, fragment, p19) 𝐵Oe = 𝐵Oe,1 −𝐵Oe,2
+[p19.s28] (appendix, fragment, p19) = 𝜍𝜇0𝐼tot
+[p19.s29] (appendix, fragment, p19) 𝐽tot, 𝜍= 𝐼Py,1 + 𝐼Py,2 + 2𝐼Ru
+[p19.s30] (appendix, fragment, p19) 2𝑊 = 𝜍𝜇0𝑑tot
+[p19.s31] (appendix, fragment, p19) 2𝐼tot , (S39)
+[p19.s32] (appendix, text, p19) where 𝜇0 = 4𝜋× 10−7 T · m/A and 𝑑tot is the conductive stack thickness (19 nm).
+[p19.s33] (appendix, text, p19) The difference between the currents in the two outermost conductive layers (Cu or Ta), which arises from oxidation of the top one, produces the same field on both NiFe layers and cancels in Eq. (S39).
+[p19.s34] (appendix, text, p19) Such a common field has a negligible effect on the Néel vector rotation, as it is much smaller than the interlayer exchange field (2𝐵ex = 240 mT in our case).
+[p19.s35] (appendix, text, p19) Oxidation therefore affects 𝜍only through the redistribution of the current among the layers.
+[p19.s36] (appendix, text, p19) For Ta-based devices with 1 nm oxidation, Eq. (S31) gives 𝜍Ta = 0.46.
+[p19.s37] (appendix, text, p19) For Cu devices where the top 1 nm is fully oxidised into insulating CuO𝑥, the stack of device can be considered as CuO𝑥(1nm)/ Cu(4nm)/ NiFe(5nm)/ Ru(0.4nm)/ NiFe(5nm)/ Cu(5nm), the current distribution within the system changes to:
+[p19.s38] (appendix, fragment, p19) 𝐼CuO𝑥: 𝐼Cu(4nm) : 𝐼Py : 𝐼Ru : 𝐼Py : 𝐼Cu(5nm) = 0.00 : 0.37 : 0.07 : 0.02 : 0.07 : 0.47 (S40)
+[p19.s39] (appendix, text, p19) This gives 𝜍Cu = 0.092. 𝜍changes only from 0.45 to 0.46 for Ta and from 0.084 to 0.092 for Cu.
+[p19.s40] (appendix, text, p19) Therefore, 𝐵Oe calculated from the finite sheet model are:
+[p19.s41] (appendix, fragment, p19) 𝐵Oe(Ta)/𝐽tot = 5.49 × 10−15 T · m2/A (S41)
+[p19.s42] (appendix, fragment, p19) 𝐵Oe(Cu)/𝐽tot = 1.10 × 10−15 T · m2/A (S42)
+[p20.s1] (appendix, text, p20) Supplementary Note 5: Data for quantifying the in-plane magnetic anisotropy for different devices
+[p20.s2] (appendix, caption, p20) Figure S4. Angular dependence of resonant field (𝐵res) probed by ST-FMR for devices No. 1-9. All devices exhibit a characteristic two-fold symmetry with maxima at 𝜙= 90◦and 270◦and minima at 𝜙= 0◦and 180◦, demonstrating that their magnetic energy is dominated by a uniaxial in-plane anisotropy aligned with the long axis of the SAF devices. The critical switching current of each devices are labelled, where the serial number of devices is consistent with Fig. 4 from the main text and supplementary figures.
+[p20.s3] (appendix, text, p20) To quantify the in-plane magnetic anisotropy of our SAF devices, we measured the angular dependence of resonance field (𝐵res) at a fixed microwave frequency.
+[p20.s4] (appendix, text, p20) For an in-plane SAF with uniaxial (shape) anisotropy along bar direction, the coupled LLG equation can be written as:
+[p20.s5] (appendix, fragment, p20) 𝑑𝑚
+[p20.s6] (appendix, fragment, p20) h
+[p20.s7] (appendix, fragment, p20) 
+[p20.s8] (appendix, fragment, p20) 
+[p20.s9] (appendix, fragment, p20) 
+[p20.s10] (appendix, fragment, p20) 𝑑𝑡= −ΩL𝑚× 𝑢+ ΩB
+[p20.s11] (appendix, fragment, p20) 𝑚×
+[p20.s12] (appendix, fragment, p20) 𝑚· ˆ𝑒𝑧
+[p20.s13] (appendix, fragment, p20) ˆ𝑒𝑧+ 𝑛×
+[p20.s14] (appendix, fragment, p20) 𝑛· ˆ𝑒𝑧
+[p20.s15] (appendix, fragment, p20) 𝑑𝑛
+[p20.s16] (appendix, fragment, p20) h
+[p20.s17] (appendix, fragment, p20) 
+[p20.s18] (appendix, fragment, p20) 
+[p20.s19] (appendix, fragment, p20) 
+[p20.s20] (appendix, fragment, p20) 
+[p20.s21] (appendix, fragment, p20) i
+[p20.s22] (appendix, fragment, p20) 𝑑𝑡= −ΩL𝑛× 𝑢+ ΩB
+[p20.s23] (appendix, fragment, p20) 𝑛×
+[p20.s24] (appendix, fragment, p20) 𝑚· ˆ𝑒𝑧
+[p20.s25] (appendix, fragment, p20) ˆ𝑒𝑧+ 𝑚×
+[p20.s26] (appendix, fragment, p20) 𝑛· ˆ𝑒𝑧
+[p20.s27] (appendix, fragment, p20) ˆ𝑒𝑧
+[p20.s28] (appendix, fragment, p20) + Ωk
+[p20.s29] (appendix, fragment, p20) 
+[p20.s30] (appendix, fragment, p20) i
+[p20.s31] (appendix, fragment, p20) h
+[p20.s32] (appendix, fragment, p20) 
+[p20.s33] (appendix, fragment, p20) 
+[p20.s34] (appendix, fragment, p20) 
+[p20.s35] (appendix, fragment, p20) 
+[p20.s36] (appendix, fragment, p20) i
+[p20.s37] (appendix, fragment, p20) ˆ𝑒𝑧
+[p20.s38] (appendix, fragment, p20) 𝑚×
+[p20.s39] (appendix, fragment, p20) 𝑚· · ˆ𝑒𝑘
+[p20.s40] (appendix, fragment, p20) ˆ𝑒𝑘+ 𝑛×
+[p20.s41] (appendix, fragment, p20) 𝑛· ˆ𝑒𝑘
+[p20.s42] (appendix, fragment, p20) ˆ𝑒𝑘
+[p20.s43] (appendix, fragment, p20) , (S43)
+[p20.s44] (appendix, fragment, p20) + Ωk
+[p20.s45] (appendix, fragment, p20) h
+[p20.s46] (appendix, fragment, p20) 
+[p20.s47] (appendix, fragment, p20) 
+[p20.s48] (appendix, fragment, p20) 
+[p20.s49] (appendix, fragment, p20) 
+[p20.s50] (appendix, fragment, p20) i
+[p20.s51] (appendix, fragment, p20) 
+[p20.s52] (appendix, fragment, p20) 
+[p20.s53] (appendix, fragment, p20) 𝑛×
+[p20.s54] (appendix, fragment, p20) 𝑚· ˆ𝑒𝑘
+[p20.s55] (appendix, fragment, p20) ˆ𝑒𝑘+ 𝑚×
+[p20.s56] (appendix, fragment, p20) 𝑛· ˆ𝑒𝑘
+[p20.s57] (appendix, fragment, p20) ˆ𝑒𝑘
+[p20.s58] (appendix, fragment, p20) 𝑛× 𝑚
+[p20.s59] (appendix, fragment, p20) . (S44)
+[p20.s60] (appendix, fragment, p20) + 2Ωex
+[p20.s61] (appendix, text, p20) Here, ΩL = 𝛾𝐵, ΩB = 𝛾𝐵s, Ωex = 𝛾𝐵ex. Ωk = 𝛾𝜇0𝐻k is the anisotropy frequency corresponding to the anisotropy field (𝜇0𝐻k). 𝑢is the unit vector along the direction of 𝐵which is applied along 𝑢= ˆ𝑒𝑥′. ˆ𝑒𝑘is the direction of anisotropy field which is along 𝑥and is defined by ˆ𝑒𝑘= cos𝜙ˆ𝑒𝑥′ −sin𝜙ˆ𝑒𝑦′.
+[p20.s62] (appendix, text, p20) Under small Ωk approximation (Ωk << ΩB) and drop the second order terms, the resonance condition for acoustic mode derived from the coupled LLG equation is:
+[p20.s63] (appendix, fragment, p20) 𝜔ac
+[p20.s64] (appendix, fragment, p20) 1 + 𝐵s 2𝐵ex
+[p20.s65] (appendix, fragment, p20) 2
+[p20.s66] (appendix, fragment, p20) 
+[p20.s67] (appendix, fragment, p20) 
+[p20.s68] (appendix, fragment, p20) = 𝐵2
+[p20.s69] (appendix, fragment, p20) 1 −𝐵2 res 2𝐵2ex
+[p20.s70] (appendix, fragment, p20) 
+[p20.s71] (appendix, fragment, p20) 2𝐵ex + 𝐵s  
+[p20.s72] (appendix, fragment, p20) 
+[p20.s73] (appendix, fragment, p20) + 𝜇0𝐻k cos(2𝜙)
+[p20.s74] (appendix, fragment, p20) res
+[p20.s75] (appendix, fragment, p20) 𝛾
+[p20.s76] (appendix, fragment, p20) . (S45)
+[p20.s77] (appendix, text, p20) where 𝐵res is the resonance field, 𝜇0𝐻k is the in-plane uniaxial (shape) anisotropy field, 𝐵s = 𝜇0𝑀s is the saturation magnetisation, and 𝐵ex = 𝜇0𝐻ex is the interlayer exchange coupling field. 𝜇0𝐻k is therefore extracted from fitting of each angular dependence plotted in Fig. S4 using Eq. (S45).
+[p20.s78] (appendix, text, p20) The extracted 𝜇0𝐻k for different devices are listed below in Table 1.
+[p21.s1] (appendix, heading, p21) Supplementary Note 6: Switching efficiency and driving force
+[p21.s2] (appendix, caption, p21) Table 1. Table of all devices presented in this paper. Device No.1-9 are Ta-based devices and No.10, 11 are the Cu-based devices. The switching efficiency is defined by the magnitude of field generated per current (𝜇0𝐻k/𝐼dc) or per current density (𝜇0𝐻k/𝐽c). Data related to area and 𝐽𝑐are calculated based on the assumption that the thickness of the whole stack is reduced by 1 nm due to potential oxidisation of the top capping layer, which are plotted in Fig. 4(a,c) in the main text. Numbers in bracket are calculated assuming the capping layer is not oxidised. The serial number of devices is consistent with the main text and all other supplementary information.
+[p22.s1] (appendix, caption, p22) Figure S5. a Critical switching current (𝐼c) and b current density (𝐽c) as a function of shape anisotropy field (𝜇0𝐻k) for devices No.1-11. The switching efficiency predicted by Eqs. (S41) and (S42) are compared with experimental results in b. 𝐽c in b is calculated assuming 1 nm oxidation of the top capping layer.
+[p22.s2] (appendix, text, p22) To investigate the origin of current-induced switching in our SAF devices, nine Ta-based and two Cu-based devices are tested.
+[p22.s3] (appendix, text, p22) The detailed device parameters are summarised in Table 1.
+[p22.s4] (appendix, text, p22) The dependence of critical switching current (𝐼c) and current density (𝐽c) on the shape anisotropy field (𝜇0𝐻k) is presented in Fig. S5.
+[p22.s5] (appendix, text, p22) In contrast to a direct scaling with 𝐼c, the Ta-based devices exhibit a clear correlation between 𝐽c and 𝜇0𝐻k.
+[p22.s6] (appendix, text, p22) However, as the Oersted field 𝐵Oe generated in the devices follows the finite sheet model (Eq. (S39)), such scaling between 𝐽c and 𝜇0𝐻k is expected for switching driven by either 𝐵Oe or the field-like torque effective field 𝐵FL.
+[p22.s7] (appendix, text, p22) The switching efficiency expected from a 𝐵Oe driven mechanism is calculated using Eqs. (S41) and (S42), and is compared with the experimental results in Fig. S5b.
+[p22.s8] (appendix, text, p22) For Ta-based devices, the switching efficiency predicted by Eq. (S41) is 5.49 × 10−15 T · m2/A, which is approximately five times less efficient than the experimentally extracted average efficiency (2.68 × 10−14 T · m2/A).
+[p22.s9] (appendix, text, p22) This substantial discrepancy suggests that the switching in Ta-based devices cannot be predominantly attributed to the Oersted field, but is instead more consistent with a mechanism driven by 𝐵FL.
+[p22.s10] (appendix, text, p22) By contrast, the Cu-based devices (device No.10 and 11) exhibit a switching efficiency approximately one order of magnitude smaller than that of the Ta-based devices (2.28 × 10−15 and 3.04 × 10−15 T · m2/A), which is within a factor of 2–3 of the 𝐵Oe driven prediction from Eq. (S42) (1.10 × 10−15 T · m2/A).
+[p22.s11] (appendix, text, p22) These results therefore indicate that current-induced switching in the Ta-based devices is primarily governed by 𝐵FL, whereas the switching in the Cu-based device is predominantly driven by 𝐵Oe.
+[p23.s1] (appendix, heading, p23) Supplementary Note 7: Pulse width and assessment of Joule-heating effects
+[p23.s2] (appendix, caption, p23) Figure S6. Pulse width and heating effect measured on device No. 9 (a-d) and No. 7 (e-g): a, Partial switching path driven by 𝐼dc with different pulse width probed by 𝑉asy for acoustic mode. Inset: critical switching current measured for different pulse width. b, e Resistance dependence on temperature (𝑇) raise and Joule heating due to applied dc current (𝐼dc). c, f Angular dependence of resonant field (𝐵res) measured with different bias (𝐼dc) at 4 GHz (c) and 2 GHz (f), respectively. d, g Shape anisotropy field (𝜇0𝐻k) under different bias 𝐼dc extracted from fitting of c and f, respectively.
+[p23.s3] (appendix, text, p23) In this section, we evaluate the potential influence of Joule heating on the current-induced switching within SAF devices.
+[p23.s4] (appendix, text, p23) As shown in Fig. S6 a, the critical switching current exhibits no dependence on the pulse width of the applied dc current varying from 1 s to 100 μs.
+[p23.s5] (appendix, text, p23) The absence of a systematic change in the switching threshold indicates that the switching process occurs on a timescale shorter than the applied pulse durations and suggests that thermally assisted switching mechanisms make a negligible contribution to the observed behaviour.
+[p23.s6] (appendix, text, p23) The magnitude of current-induced Joule heating was quantified by comparing the resistance increase caused by the applied current with that resulting from an increase in ambient temperature.
+[p23.s7] (appendix, text, p23) From the fitting of 𝑅−𝐼dc dependence shown in Fig. S6 b,e, the device resistance increases by approximately 3.3% at an applied current of 100 mA.
+[p23.s8] (appendix, text, p23) By comparison with the temperature-dependent resistance calibration, this resistance change corresponds to an equivalent temperature at 320 K. Although Joule heating can elevate the device temperature during operation, the resulting temperature remains well below the Curie temperature of permalloy (∼850 K), ensuring that the ferromagnetic order is preserved.
+[p23.s9] (appendix, text, p23) To further assess the influence of Joule heating on the magnetic properties, we quantified the shape anisotropy by fitting the angular dependence of the resonance field measured under different DC bias currents.
+[p23.s10] (appendix, text, p23) As shown in Fig. S6 c,d and f,g, no significant variation in the extracted shape anisotropy is observed as the bias current increases from 0 to 100 mA.
+[p23.s11] (appendix, text, p23) This result demonstrates that the magnetic anisotropy remains essentially unchanged under the current employed during the switching measurements.
+[p23.s12] (appendix, text, p23) In summary, these results indicate that the temperature rise induced by Joule heating remains within a regime where the magnetic properties of the SAF devices are stable.
+[p23.s13] (appendix, text, p23) Consequently, the switching efficiency reported in this work is not significantly affected by Joule-heating effects, and the conclusions drawn from the switching measurements remain valid.
+[p24.s1] (appendix, text, p24) Supplementary Note 8: Scaling of Joule heating and thermal stability with reduced dimensions
+[p24.s2] (appendix, caption, p24) Figure S7. COMSOL simulation for heating effect within miniaturized devices: a Schematic of the simulated device geometry where the length/width ratio is fixed at L/W=2 so that all devices have the same resistance. b Table of materials parameters used for COMSOL simulation. c Simulated temperature rise caused by Joule heating for device lengths 𝐿from 20 to 2 𝜇m. Each device is simulated at room temperature (298 K) under either a constant current (𝐼dc=100 mA, black dots) or a constant current density (𝐽dc = 5 × 1011A/m2, red dots). d Spatial distribution of temperature under a constant current density (𝐽dc = 5 × 1011A/m2).
+[p25.s1] (appendix, caption, p25) Figure S8. a, b Simulation of current-induced switching for smaller device dimensions: L = 600 nm, W= 300 nm for 𝜇0𝐻k= 1 mT (a) and L = 400 nm, W= 40 nm for 𝜇0𝐻k= 10 mT (b). The black dots in the devices are defects. c, d Simulated spatial mapping of magnetic moments for two layers controlled by 𝐼dc.
+[p25.s2] (appendix, text, p25) Here we examine how switching current, current density, and thermal load scale with reduced device dimensions.
+[p25.s3] (appendix, text, p25) COMSOL simulations were performed to investigate the thermal distribution within our devices, as summarised in Fig. S7.
+[p25.s4] (appendix, text, p25) We miniaturised the device while keeping the length-to-width aspect ratio (𝐿/𝑊) fixed at 2, so that the device resistance is size-independent and the in-plane shape anisotropy that must be overcome for Néel-vector switching is likewise constant.
+[p25.s5] (appendix, text, p25) The calculated device geometry is shown in Fig. S7a where a mesa of a Ta/NiFe/Ru/NiFe/Ta multilayer is contacted by Au electrodes.
+[p25.s6] (appendix, text, p25) Using the standard material parameters as listed in Fig. S7b, we simulated the device temperature 𝑇as a function of 𝐿, taking T = 298 K at zero current (Fig. S7c).
+[p25.s7] (appendix, text, p25) Fig. S7d shows the resulting spatial temperature distribution obtained under a constant current density (𝐽dc = 5 × 1011A/m2).
+[p25.s8] (appendix, text, p25) For the fixed-current simulation (black), 𝑇increases steeply as the device size is reduced.
+[p25.s9] (appendix, text, p25) The resistance and the current are both constant, so the dissipated power is the same for every device size.
+[p25.s10] (appendix, text, p25) However, this power is deposited in an increasingly small volume as 𝐿shrinks, which raises 𝑇.
+[p25.s11] (appendix, text, p25) For the fixed-current-density model, no such increase is observed, because the total current in a smaller device is less and the dissipated power therefore scales with the device size.
+[p25.s12] (appendix, text, p25) As shown earlier, we have clear evidence that the Néel vector switching in our devices is governed by the current density, rather than by the current, meaning that the switching mechanism does not suffer from significant heat accumulation upon downsizing.
+[p25.s13] (appendix, text, p25) We extend this discussion further by considering the thermal stability of Néel vector states in synthetic antiferromagnetic systems.
+[p25.s14] (appendix, text, p25) The two Néel vector states are separated by an energy barrier given by the shape anisotropy energy 𝐾u𝑉where 𝐾u is the shape anisotropy and 𝑉is the magnetic volume.
+[p25.s15] (appendix, text, p25) Taking the standard thermal stability criterion: 𝐾u𝑉/𝑘B𝑇> 60, the minimum volume required for thermal stability is 𝑉> 60𝑘B𝑇/𝐾u.
+[p25.s16] (appendix, text, p25) Using the anisotropy energy density obtained from our experiments (𝐾u = 3 × 102 J/m3) and 𝑇= 300 K, the minimum V that satisfies this condition is 8.28 × 10−22 m3.
+[p25.s17] (appendix, text, p25) This is met, for example, by a device with 𝐿= 576 nm, 𝑊= 288 nm, for 𝑡NiFe = 5 nm.
+[p25.s18] (appendix, text, p25) We therefore performed Néel vector switching simulations on such small devices as shown in Fig. S8.
+[p25.s19] (appendix, text, p25) For a device with 𝐿= 600 nm and 𝑊= 300 nm, successful switching is observed for both polarities of 𝐼dc (Fig. S8a,c).
+[p25.s20] (appendix, text, p25) Current-induced Néel vector switching is also obtained in a smaller device with 𝐿= 400 nm and 𝑊= 40 nm, which has a large anisotropy (𝜇0𝐻k= 10 mT).
+[p25.s21] (appendix, text, p25) Micromagnetic simulations were performed to show that the proposed switching and detection method can be applied for large anisotropy cases up to 𝜇0𝐻k= 20 mT, as shown in Supplementary Figure 8.
+[p25.s22] (appendix, text, p25) These results provide promising evidence that the current-induced switching mechanism remains effective in miniaturised devices.
+[p26.s1] (appendix, heading, p26) Supplementary Note 9: Scanning nitrogen-vacancy magnetometry
+[p26.s2] (appendix, text, p26) Scanning nitrogen-vacancy (NV) magnetometry has been performed using a commercial Qzabre Quantum Scanning Microscope system to measure the spatially resolved local magnetic fields from the SAF sample No.8.
+[p26.s3] (appendix, text, p26) A diamond nanopillar containing a single NV centre implanted tens of nm above the base is attached to a quartz tuning fork atomic force microscopy (AFM) tip.
+[p26.s4] (appendix, text, p26) Electrical readout of the tuning fork piezoelectric response provides an in-situ surface topography readout.
+[p26.s5] (appendix, text, p26) The NV- axis lies along one of the four crystallographic axes belonging to the ⟨111⟩family and this defines the measurement axis of the tip in use.
+[p26.s6] (appendix, text, p26) The NV- forms a spin-1 (triplet) defect state which allows for a spin dependent photoluminescence (PL) readout for detection of the magnetic field along the measurement axis.
+[p26.s7] (appendix, text, p26) This was achieved using a 532 nm laser to optically initialise the 𝑚s = 0 state, whilst monitoring spin dependent PL under microwave excitation slightly offset from the zero-field splitting of the NV’s magnetic dipole transition (2.87 GHz), optically detected magnetic resonance (ODMR).
+[p26.s8] (appendix, text, p26) A small bias field 𝐵Bias (∼2.5 mT along the NV measurement axis) is applied using a vector electromagnet to split the 𝑚s = ±1 resonances while minimally perturbing the magnetic state of the device.
+[p26.s9] (appendix, text, p26) Continuous-wave ODMR (CW-ODMR) maps, Fig. S9, were collected by sweeping the MW frequency through the NV’s magnetic dipole transition resonant frequency ( 𝑓±) at each pixel. 𝑓± is modulated in the presence of external magnetic fields (𝐵Sample + 𝐵Bias) due to the Zeeman potential ( ˆ𝐻𝑧= ℎ𝛾𝑆· 𝐵).
+[p26.s10] (appendix, text, p26) This allows a direct conversion of the shifts in spectral response to the magnetic field projection along the NV spin axis via:
+[p26.s11] (appendix, fragment, p26) 𝑓± = 𝐷± 𝛾𝐵∥ (S46)
+[p26.s12] (appendix, text, p26) where, 𝐷is the zero-field splitting 2.87 GHz, 𝛾is the gyromagnetic ratio ∼28 GHz· T−1 and 𝐵NV is the total projected field along the NV’s spins axis, defined as:
+[p26.s13] (appendix, fragment, p26) 𝐵NV(𝑥, 𝑦) = ˆ𝑛NV · 𝐵(𝑥, 𝑦,𝑧NV) (S47)
+[p26.s14] (appendix, text, p26) The NV measures the projection of the magnetic field along the NV axis.
+[p26.s15] (appendix, text, p26) The full vector stray field components are then reconstructed from this scalar projection by imposing the Maxwellian constraint ∇· 𝐵= 0, together with the magnetostatic field’s spatial dependence above the sample - typically performed in the Fourier domain.
+[p26.s16] (appendix, text, p26) The stray field components parallel to the surface normal (or the z-direction) and the in-plane (x,y) directions are interdependent.
+[p26.s17] (appendix, text, p26) The z-component of the stray field 𝐵𝑧can be determined using Fourier decomposition of the field map along the measurement axis 𝐵NV:
+[p26.s18] (appendix, fragment, p26) ˜𝐵𝑧(𝑘,𝑧) =
+[p26.s19] (appendix, fragment, p26) cos𝜃−𝑖sin𝜃
+[p26.s20] (appendix, fragment, p26) √︃
+[p26.s21] (appendix, fragment, p26) Here, |𝑘| =
+[p26.s22] (appendix, fragment, p26) ˜𝐵NV(𝑘,𝑧)
+[p26.s23] (appendix, fragment, p26)  (S48)
+[p26.s24] (appendix, fragment, p26)  + sin𝜙  𝑘𝑦
+[p26.s25] (appendix, fragment, p26) cos𝜙  𝑘𝑥
+[p26.s26] (appendix, fragment, p26) 
+[p26.s27] (appendix, fragment, p26) 𝑘
+[p26.s28] (appendix, fragment, p26) 𝑘
+[p26.s29] (appendix, text, p26) 𝑘2𝑥+ 𝑘2𝑦and represents the in plane spatial frequency vector in partial Fourier space (𝑘𝑥, 𝑘𝑦,𝑧), 𝑧is the NV fly
+[p26.s30] (appendix, text, p26) height from the sample of interest and ˜𝐵represents the Fourier transform of the field, 𝜃and 𝜙are the polar and azimuthal angles of the NV measurement axis.
+[p26.s31] (appendix, text, p26) With the 𝐵𝑧identified it’s sufficient to define the existing field x,y components via :
+[p26.s32] (appendix, fragment, p26) ˜𝐵(𝑥,𝑦) (𝑘,𝑧) = 𝑖𝑘(𝑥,𝑦) 𝑘˜𝐵𝑧(𝑘,𝑧) (S49)
+[p26.s33] (appendix, text, p26) The values of 𝜃and 𝜙for the probe used in this study were 55◦and 0◦respectively.
+[p26.s34] (appendix, text, p26) To calculate the vector stray field at a given NV lift height, the 𝐵𝑧component is first obtained using the expression:
+[p26.s35] (appendix, fragment, p26) 𝐵𝑧(𝑘,𝑧) = 𝑒−𝑘𝑧(1 −𝑒−𝑘𝑡)
+[p26.s36] (appendix, fragment, p26) −∇
+[p26.s37] (appendix, fragment, p26) 
+[p26.s38] (appendix, fragment, p26) 
+[p26.s39] (appendix, fragment, p26) 𝑀(𝑘) (S50)
+[p26.s40] (appendix, fragment, p26) 𝑘
+[p26.s41] (appendix, text, p26) With Eq. (S49) above used for recovering the 𝐵𝑥and 𝐵𝑦components.
+[p26.s42] (appendix, text, p26) Since the direction of the device is not aligned with the scanning direction in-plane, we rotate the basis vectors of the stray field into the device frame.
+[p26.s43] (appendix, text, p26) We used the atomic force microscopy that corresponds to the SNVM data and measure the angle 𝛼between the scan frame and the device edge.
+[p26.s44] (appendix, text, p26) This is then used to transform the in-plane stray field components by a 2D rotation:
+[p26.s45] (appendix, fragment, p26) 𝐵∥
+[p26.s46] (appendix, fragment, p26) cos𝛼 −sin𝛼 sin𝛼 cos𝛼
+[p26.s47] (appendix, fragment, p26) 
+[p26.s48] (appendix, fragment, p26) =
+[p26.s49] (appendix, fragment, p26) 𝐵⊥
+[p26.s50] (appendix, fragment, p26)  𝐵𝑥
+[p26.s51] (appendix, fragment, p26) 
+[p26.s52] (appendix, fragment, p26) (S51)
+[p26.s53] (appendix, heading, p26) 𝐵𝑦
+[p26.s54] (appendix, text, p26) We applied 𝐼dc = ±16 mA to the device and measured the stray field projection along the 𝑁𝑉−axis at a specific fly height, which is converted to the Cartesian vector stray-field components at the same location via Fourier space vector decomposition,
+[p27.s1] (appendix, text, p27) with knowledge of the NV unit vector.
+[p27.s2] (appendix, text, p27) The scanning of the same location was made possible by using one mechanical defect as a reference point to align imaging for both measurements.
+[p27.s3] (appendix, text, p27) Figure S9 summarises individual stray field components (𝐵⊥, 𝐵∥and 𝐵𝑧) after the current applications.
+[p27.s4] (appendix, text, p27) Complex multi-domain structures are confirmed for both current polarities, and a visible difference between the two states is clearly observed, consistent with our picture of the multi-domain nature that plays a key role in current-induced Néel vector switching.
+[p27.s5] (appendix, text, p27) To further investigate the effect of 𝐼dc on the magnetic states, we focus on the field component at the device edges that provide a robust experimental observable that can distinguish between the two magnetisation states.
+[p27.s6] (appendix, text, p27) Next we select the edge region (indicated by the squares in Fig. S10) and average the perpendicular line profiles along the longitudinal direction to the device and plot the field components as a function of the perpendicular distance.
+[p27.s7] (appendix, text, p27) Figure S10 summarises this analysis on 𝐵⊥, 𝐵∥and 𝐵𝑧for 𝐼dc = ±16 mA, where grey backgrounds represent the device topography to locate the edge - the sample roughness makes it less abrupt.
+[p27.s8] (appendix, text, p27) We also present each field component calculated by our microspin simulation results in Fig. S10.
+[p27.s9] (appendix, text, p27) For these plots, the stray field from each ferromagnetic layer has been calculated at the estimated NV lift height position (25 nm) and summed to obtain the total stray field observed by the NV sensor.
+[p27.s10] (appendix, text, p27) Simulation results clearly show a sign reversal between 𝐼dc = ±16 mA, together with complex field oscillations.
+[p27.s11] (appendix, text, p27) The corresponding experimental results have similar oscillatory behaviours which drastically change with the application of 𝐼dc.
+[p27.s12] (appendix, text, p27) The change is complex and not a simple sign reversal for each field component, and we speculate that this is due to additional phenomena not captured by our simulations, such as complex domain configurations that would complicate simple interpretation of magnetisation reversal.
+[p27.s13] (appendix, text, p27) A more systematic study, both experimentally and computationally, will be therefore necessary to address this open question.
+[p27.s14] (appendix, caption, p27) Figure S9. A 2D spatial map of vector stray field components in the device edge region after an 𝐼dc = +16 mA and 𝐼dc = −16 mA current pulse (top and bottom row respectively). Here, 𝐵∥and 𝐵⊥are defined to be parallel to and in-plane perpendicular to the device edge respectively. The two scans are performed in the same location and any thermal drift between the scan times is corrected using cross-correlation between the two atomic force microscopy images.
+[p28.s1] (appendix, caption, p28) Figure S10. Line profiles perpendicularly intersecting the device top edge of the stray field components in the device frame, averaged over a wide section of the edge (indicated on the inset of each columns). The stray field profiles of the relaxed magnetisation states following both the positive current and negative current cases are shown, with colour indicated by the legend at the top of the figure. The shaded background provides a normalised guide of the averaged topography of the device edge corresponding to the line profile. The two columns show the experimental data compared with simulation. There is a general qualitative agreement in the ordering of maxima and minima between the experimental and simulation line profiles.
+[p29.s1] (appendix, heading, p29) Other Supplementary Figures
+[p29.s2] (appendix, heading, p29) Supplementary Figure 1: VSM data for synthetic antiferromagnets
+[p29.s3] (appendix, caption, p29) Figure S11. a VSM characterisation of synthetic antiferromagnet thin film with a stack of Ta(5nm)/ NiFe(5nm)/ Ru(0.3nm)/ NiFe(5nm)/ Ta(5nm). Inset: negligible remanence at zero field.
+[p29.s4] (appendix, heading, p29) Supplementary Figure 2: Fitting of ST-FMR spectra
+[p29.s5] (appendix, caption, p29) Figure S12. Fitting of ST-FMR spectra using the Lorentzian function. Rectified voltages 𝑉(blue dotted line) measured in the ST-FMR scheme for device No. 8 at 𝐼dc = −15 mA (a) and 𝐼dc = +15 mA (b), with the fitted 𝑉sym (black solid line) and 𝑉asy (red solid line), respectively. The ST-FMR spectra are measured at 4 GHz with 𝐵along 𝜙= 60 deg. The parameters extracted from fitting of each spectrum are: a, 𝑉sym = 4.8 × 10−5 V, 𝑉asy = 3.2 × 10−4 V, 𝐵res = 55.8 mT, Δ𝐵ac = 4.02 × 10−3; b, 𝑉sym = −5.1 × 10−5 V, 𝑉asy = −4.1 × 10−4 V, 𝐵res = 55.7 mT, Δ𝐵ac = 3.97 × 10−3.
+[p30.s1] (appendix, text, p30) Supplementary Figure 3: The current-induced Néel vector reversal probed by symmetric component for acoustic mode
+[p30.s2] (appendix, caption, p30) Figure S13. Current-induced switching probed by symmetric component (𝑉sym) for acoustic mode in ST-FMR: Angular dependent 𝑉sym as a function of 𝜙for 𝐼dc = 0 mA (a), 𝐼dc = 15 mA (b) and 𝐼dc = −15 mA (c), respectively; (d) 𝐼dc driven hysteresis loop measured at 𝜙= 60◦. All results are measured on device No.8.
+[p30.s3] (appendix, text, p30) Supplementary Figure 4: The current-induced Néel vector reversal probed by optical mode
+[p30.s4] (appendix, caption, p30) Figure S14. Current-induced switching probed by optical mode in ST-FMR: a Individual 𝑉measurements at 4 GHz after exciting the device with different 𝐼dc (purple from deep to light for -15 mA, 7 mA and 8.5 mA, yellow for 15 mA, respectively). 𝐼dc driven hysteresis loop measured at 𝜙= 60◦: 𝑉asy (b) and 𝑉sym (c) for optical mode. All results are measured on device No.8.
+[p31.s1] (appendix, text, p31) Supplementary Figure 5: The current-induced Néel vector reversal measured in other devices
+[p31.s2] (appendix, caption, p31) Figure S15. Spin-torque ferromagnetic resonance (ST-FMR) measurement for other devices: device No. 3 (a-d) and No. 5 (e-h). Angular dependence of 𝑉asy measured without 𝐼dc (a, e), with negative 𝐼dc (b, f) and positive 𝐼dc (c, g), respectively. Hysteresis loops in 𝑉asy in response to 𝐼dc are also presented for both device (d, h). The width (conductive cross-sectional area) of both devices is 100 × 10−6 m (1.9 × 10−12 m2). The critical switching current density 𝐽c of each device are 5.53 × 1010 A/m2 and 3.42 × 1010 A/m2, respectively, calculated assuming 1 nm oxidation of the top Ta layer. The serial number of devices is consistent with Table 1.
+[p32.s1] (appendix, text, p32) Supplementary Figure 6: Micromagnetic simulation of defect-controlled domain structures
+[p32.s2] (appendix, caption, p32) Figure S16. a-d Micromagnetic simulation of domain structure for systems with different defect densities: 50 × 1012 /m2 (a), 100 × 1012 /m2 (b), 150 × 1012 /m2 (c) and 200 × 1012 /m2 (d). The defect density is controlled by the number of circular vacancies that are randomly generated across the simulated region. Domain structures and magnetisation with the existence of current density (𝐽dc) or field (𝐵) along certain in-plane angle (𝜙) are presented for both magnetic layers.
+[p32.s3] (appendix, heading, p32) Supplementary Figure 7: Micromagnetic simulation of angular dependence
+[p32.s4] (appendix, caption, p32) Figure S17. Micromagnetic simulation of 𝑁as a function of 𝜙for 𝐽dc = 0 (a), 𝐽dc = -2.0×1012 A/m2 (b) and 𝐽dc = +2.0×1012 A/m2 (c). After the switch-off process of the corresponding current, magnetisation of two ferromagnetic layers (𝑚1
+[p32.s5] (appendix, text, p32) and 𝑚2) is recorded from micromagnetic simulation where 𝐵= 60 mT. 𝑉asy is proportional to 𝑁as indicated in Eq. (S22) from Supplementary Note 2.
+[p33.s1] (appendix, text, p33) Supplementary Figure 8: Scaling of critical switching current density with higher shape anisotropy field
+[p33.s2] (appendix, caption, p33) Figure S18. Néel vector switching in devices with large shape anisotropy: a Simulation of critical switching current density (𝐽c) scaling with shape anisotropy field (𝜇0𝐻k) from 0.3 mT to 20 mT for different defect density. b Simulation of Néel components (𝑁) as a function of current density for 𝜇0𝐻k = 20 mT. c-e Simulated magnetisation components maintained during current excitation for two different current polarities (c), after excitation (d), and after application of the external magnetic field along 𝜙= 60◦(e).
+[p33.s3] (appendix, heading, p33) Supplementary Figure 9: Switching efficiency in device No.2
+[p33.s4] (appendix, caption, p33) Figure S19. Current-induced switching probed by ST-FMR in device No.2. a Individual 𝑉measurements at 3 GHz after exciting the device with different 𝐼dc (purple for -20 mA and yellow for 20 mA, respectively). b 𝐼dc driven hysteresis loop measured at 𝜙= 60◦: 𝑉asy as a function of 𝐼dc for acoustic mode. The critical switching current density is 7.4 × 109 A/m2, calculated assuming 1 nm oxidation of the top Ta layer, see Table 1.
+[p34.s1] (appendix, heading, p34) Supplementary Figure 10: Non-volatility of current-induced magnetic states
+[p34.s2] (appendix, caption, p34) Figure S20. Time dependence of current-induced states probed by ST-FMR. A single current pulse (±15 mA) is applied at 𝑡= 0, after which ST-FMR measurements are performed every 3 hours for a total duration of 72 hours. The persistence of the measured signal demonstrates that the current-induced state in our SAF device is non-volatile and exhibits stable readout over the full measurement period.
+[p34.s3] (appendix, heading, p34) Supplementary Figure 11: Control experiments with Cu/NiFe/Ru/NiFe/Cu multi-layers
+[p34.s4] (appendix, caption, p34) Figure S21. Control sample of Cu/NiFe/Ru/NiFe/Cu measured by ST-FMR. a ST-FMR spectra of control sample measured for different frequency. The antisymmetric component dominates the rectified voltage as Cu provides field-like torque more significantly than damping-like torque. b, c Hysteresis loop of 𝑉asy as a function of 𝐼dc measured at 𝜙= 45◦. d-f The angular dependency of 𝑉asy measured for different 𝐼dc: 0 mA (d), -100 mA (e), 100 mA (f). All results are measured on device No. 11. The device profile and correlating switching efficiency can be found in Table 1.
+[p34.s5] (references, heading, p34) References

@@ -1,0 +1,867 @@
+[
+ {
+  "paper": "plos_10.1371_journal.pone.0151148",
+  "claim_id": "C22",
+  "claim": "Homozygous stxbp1bs3001/s3001 mutant larvae are not significantly different in length from their control siblings (n = 10 mutants, n = 30 siblings, p = 0.0592, two-tailed t-test).",
+  "stated_at": [
+   "p9.s16"
+  ],
+  "verdict": "contradicted",
+  "evidence": [
+   {
+    "id": "p9.s16",
+    "quote": "Homozygous stxbp1bs3001/s3001 mutant larvae (n = 10) are not significantly different in length from their control siblings (n = 30, p = 0.0592, two-tailed t-test; Fig 4B).",
+    "role": "reports"
+   },
+   {
+    "id": "p11.s1",
+    "quote": "(B) Homozygous stxbp1bs3001/s3001 mutant larvae (n = 8) are not significantly different in length from their siblings (n = 13) (p = 0.2297, two-tailed t-test).",
+    "role": "contradicts"
+   }
+  ],
+  "issues": [
+   "Sample sizes and p-value in the claim (n = 10 mutants, n = 30 siblings, p = 0.0592) do not match the stxbp1bs3001/s3001 length data (n = 8 mutants, n = 13 siblings, p = 0.2297); those figures actually correspond to the stxbp1as3000/s3000 allele."
+  ],
+  "n": 1
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C28",
+  "claim": "Our experiments study 4B and 8B teachers distilling into 1.2B-4B students, and whether the curation rules transfer across much larger teacher-student capacity gaps remains an open question.",
+  "stated_at": [
+   "p10.s34"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p35.s8",
+    "quote": "The Limitations paragraph of Section 8 covers the scale we study (4B and 8B teachers, 1.2–4B students),",
+    "role": "supports"
+   }
+  ],
+  "issues": [],
+  "n": 2
+ },
+ {
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C11",
+  "claim": "The demonstrated efficiency and scalability suggest strong prospects for integrating antiferromagnetic logic and memory functionalities into high-frequency on-chip spintronic architectures.",
+  "stated_at": [
+   "p8.s2"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p7.s2",
+    "quote": "suggesting the non-volatile memory property of the current-induced magnetic textures.",
+    "role": "supports"
+   },
+   {
+    "id": "p34.s2",
+    "quote": "The persistence of the measured signal demonstrates that the current-induced state in our SAF device is non-volatile and exhibits stable readout over the full measurement period.",
+    "role": "supports"
+   },
+   {
+    "id": "p3.s5",
+    "quote": "These advances in electrically reading and controlling antiferromagnetic states are promising for high-frequency applications, but further development of magnetic resonance techniques capable of direct and sensitive detection of antiferromagnetic order is critical.",
+    "role": "context"
+   },
+   {
+    "id": "p22.s8",
+    "quote": "the switching efficiency predicted by Eq. (S41) is 5.49 × 10−15 T · m2/A, which is approximately five times less efficient than the experimentally extracted average efficiency (2.68 × 10−14 T · m2/A).",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "'efficiency' overstated: only switching-efficiency numbers (predicted vs. extracted) are given, not a general efficiency claim",
+   "'scalability' unsupported: no data on scaling in any passage",
+   "'logic functionalities' unsupported: only memory (non-volatile readout) is demonstrated, no logic functionality shown"
+  ],
+  "n": 3
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C7",
+  "claim": "Only LSO and SP facilitated connections to physical activity, as HPO mainly focused on delivering smoking cessation support and services.",
+  "stated_at": [
+   "p1.s15"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p10.s23",
+    "quote": "They explained that they mainly received referrals related to their primary role as smoking cessation officers.",
+    "role": "supports"
+   },
+   {
+    "id": "p16.s17",
+    "quote": "This is in addition to their work providing one-to-one smoking cessation services.",
+    "role": "supports"
+   },
+   {
+    "id": "p10.s16",
+    "quote": "This could be in combination with practical support, like attending the first session of the group (LSO and SP) or being available as needed throughout the process of connection (SP only).",
+    "role": "supports"
+   },
+   {
+    "id": "p13.s7",
+    "quote": "Both LSO and SP spoke about service users continuing to engage in community-based physical activity services after the connection was made,",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "The word 'only' implies exclusivity across all intermediary types, but passages do not state that no other intermediary facilitated physical activity connections; HPO's non-facilitation is inferred from its smoking cessation focus rather than explicitly stated."
+  ],
+  "n": 4
+ },
+ {
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C9",
+  "claim": "The critical current density for switching scales positively with the in-plane shape anisotropy field.",
+  "stated_at": [
+   "p7.s33"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p6.s14",
+    "quote": "Experimentally extracted critical current density for the Néel vector switching as a function of uniaxial anisotropy field.",
+    "role": "supports"
+   },
+   {
+    "id": "p3.s15",
+    "quote": "We also demonstrate that the current density scales positively with the size of the in-plane magnetic anisotropy strength that is varied by device geometry.",
+    "role": "supports"
+   },
+   {
+    "id": "p7.s21",
+    "quote": "This positive scaling persists in simulations extended to much larger anisotropy fields, up to 20 mT,",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "1 quote(s) proposed by the model were not found verbatim and were discarded."
+  ],
+  "n": 5
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C26",
+  "claim": "VL patients were more likely to be severely malnourished when co-infected with intestinal parasites according to Mengesha et al.",
+  "stated_at": [
+   "p10.s4"
+  ],
+  "verdict": "cited_external",
+  "evidence": [],
+  "issues": [
+   "This is the claim's own sentence restating the cited finding; it is not independent evidence from the current study's data. The passages establish only that the paper asserts Mengesha et al. found this association, not that the association was independently verified here.",
+   "1 quote(s) proposed by the model were not found verbatim and were discarded.",
+   "Downgraded from 'supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 6
+ },
+ {
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C19",
+  "claim": "All trials in the Stieger2021 dataset were framed as a four-class task because the two-class conditions are contained within the four-class ones.",
+  "stated_at": [
+   "p6.s15"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p6.s15",
+    "quote": "Since the two-class conditions are contained within the four-class ones, all trials were framed as a four-class task.",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 7
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C2",
+  "claim": "Clinical and haematological data, inflammation, cytokine profiles and BMI are similar in VL patients co-infected with intestinal parasites and VL patients without intestinal parasites.",
+  "stated_at": [
+   "p2.s4",
+   "p6.s29"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p6.s27",
+    "quote": "the Th1 (Table 5), Th2 (Table 6) and IL-10 (Table 7) cytokine profiles were similar in the plasma of both groups of VL patients.",
+    "role": "supports"
+   },
+   {
+    "id": "p11.s6",
+    "quote": "All the haematological data measured in the two groups were also similar and characteristic of VL patients [19].",
+    "role": "supports"
+   },
+   {
+    "id": "p12.s16",
+    "quote": "the cytokine profiles of VL patients co-infected with IP are similar to that of VL patients.",
+    "role": "supports"
+   },
+   {
+    "id": "p11.s1",
+    "quote": "Statistical significance was established using a Mann-Whitney test, ns = not significant (p<0.05).",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No explicit BMI value or direct statistical comparison between groups for BMI is quoted; BMI appears only as a variable in the logistic regression (p12.s30). Clinical data similarity is referenced via Table 1 without quoted values."
+  ],
+  "n": 8
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0317573",
+  "claim_id": "C15",
+  "claim": "The study addresses an important issue by focusing on a rarely studied subset of patient groups.",
+  "stated_at": [
+   "p16.s2"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p14.s18",
+    "quote": "Future research should replicate our findings with multiple HC groups to clarify this issue.",
+    "role": "context"
+   },
+   {
+    "id": "p7.s14",
+    "quote": "a priori planned contrasts using independent sample t-tests were performed to explore volume differences among the PTSD-D, PTSD+D, and MDD groups relative to AdjD.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "'Rarely studied subset' — no passage states these patient groups are understudied; absence of such a claim means rarity is unestablished.",
+   "'Important issue' — value judgment not backed by any passage; only the conclusion sentence asserts contribution, which is self-referential."
+  ],
+  "n": 9
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C30",
+  "claim": "The numbers of patients with high parasite burden are too low to make a significant conclusion about the absence of parasite grade 5+ or 6+ in co-infected patients.",
+  "stated_at": [
+   "p11.s5"
+  ],
+  "verdict": "unsupported",
+  "evidence": [],
+  "issues": [
+   "The passage is the discussion's own statement of its data; it is self-reporting rather than an independent statistical test, so 'supported' rests on the authors' explicit wording rather than a separate reported analysis.",
+   "1 quote(s) proposed by the model were not found verbatim and were discarded.",
+   "Downgraded from 'supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 10
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C8",
+  "claim": "The two-stage recipe outperforms GRAPE-SFT in six of eight maths settings and six of eight coding cells without requiring any new teacher generation or student forward passes over the rollouts.",
+  "stated_at": [
+   "p8.s50"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p8.s50",
+    "quote": "It also outperforms GRAPE-SFT in six of eight maths settings and six of eight coding cells (Table 5), without requiring any new teacher generation (Table 2) or student forward passes over the rollouts.",
+    "role": "reports"
+   },
+   {
+    "id": "p18.s19",
+    "quote": "Dsynthetic needs a new generation pass from the final teacher; every other column reuses the teacher’s saved rollouts.",
+    "role": "context"
+   },
+   {
+    "id": "p6.s25",
+    "quote": "this method does not require any new generations from the teacher or any student-specific forward passes for data selection and creation.",
+    "role": "supports"
+   }
+  ],
+  "issues": [],
+  "n": 11
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0151148",
+  "claim_id": "C20",
+  "claim": "stxbp1as3000/s3000 mutants exhibit abnormal craniofacial development, with the anterior part of the head foreshortened.",
+  "stated_at": [
+   "p9.s14"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p9.s14",
+    "quote": "Furthermore, stxbp1as3000/s3000 mutants exhibit abnormal craniofacial development, with the anterior part of the head foreshortened (Fig 3C and 3D).",
+    "role": "reports"
+   },
+   {
+    "id": "p10.s1",
+    "quote": "(C-D) At 5 dpf, the dorsal surface of homozygous stxbp1as3000/s3000 mutant larvae that were removed from their chorions at 2 dpf (D) show dispersed melanin and foreshortened craniofacial structure compared to siblings (C).",
+    "role": "supports"
+   }
+  ],
+  "issues": [],
+  "n": 12
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C11",
+  "claim": "Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP] are two types of intermediaries in Ireland that facilitate connections to community-based physical activity by providing different levels of support.",
+  "stated_at": [
+   "p19.s14"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p16.s5",
+    "quote": "This study described the steps of these processes of three types of intermediaries: Health Promotion and Improvement Officers [HPO], Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP].",
+    "role": "supports"
+   },
+   {
+    "id": "p3.s18",
+    "quote": "three types of intermediaries were identified in Ireland—Health Promotion and Improvement Officers [HPO], Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP].",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "The specific claim of 'different levels of support' is implied but not explicitly quantified or detailed in the provided passages."
+  ],
+  "n": 13
+ },
+ {
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C14",
+  "claim": "For the spring-mass-damper problem where everything but the nonlinearity is known exactly by the filter, perfect calibration is expected at ϵ = 0 and slowly worsening performance as |ϵ| increases.",
+  "stated_at": [
+   "p10.s2",
+   "p10.s3"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p10.s2",
+    "quote": "problem, where everything but the nonlinearity is known exactly by the filter, we expect",
+    "role": "reports"
+   },
+   {
+    "id": "p10.s3",
+    "quote": "to see perfect calibration at ϵ = 0 and slowly worsening performance as |ϵ| increases. An",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 14
+ },
+ {
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C8",
+  "claim": "The Néel vector switching mechanism is the competition between the in-plane uniaxial anisotropy and the current-induced staggered fields.",
+  "stated_at": [
+   "p7.s33"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p7.s17",
+    "quote": "Since the Néel vector rotation and subsequent switching occur when the current-driven staggered effective fields overcome the anisotropy energy barrier, we expect a positive correlation between 𝐽c and the magnitude of the in-plane anisotropy strength.",
+    "role": "supports"
+   },
+   {
+    "id": "p6.s14",
+    "quote": "Experimentally extracted critical current density for the Néel vector switching as a function of uniaxial anisotropy field.",
+    "role": "supports"
+   },
+   {
+    "id": "p33.s2",
+    "quote": "Simulation of critical switching current density (𝐽c) scaling with shape anisotropy field (𝜇0𝐻k) from 0.3 mT to 20 mT for different defect density.",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "The claim's causal language ('is the competition') is somewhat stronger than the correlational evidence (positive scaling of 𝐽c with anisotropy field), though p7.s17 does frame it mechanistically as staggered fields overcoming the anisotropy barrier, which supports the competition framing."
+  ],
+  "n": 15
+ },
+ {
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C4",
+  "claim": "Angular-dependent resonance analysis offers insight into the Néel vector directions, pointing to a model beyond the macrospin formalism.",
+  "stated_at": [
+   "p1.s12",
+   "p7.s31"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p3.s11",
+    "quote": "From the angular dependence of the rectified voltages, we determine not only 180◦Néel vector switching but also the Néel vector direction.",
+    "role": "supports"
+   },
+   {
+    "id": "p17.s2",
+    "quote": "Figure S3. Macrospin simulation of Néel vector depending on 𝜙for",
+    "role": "context"
+   },
+   {
+    "id": "p15.s14",
+    "quote": "In this model, an electrical current 𝐼0 flows along the 𝑥direction, 𝐵is applied along 𝑥′ from which we define 𝜙with respect to the 𝑥direction.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "The 'model beyond the macrospin formalism' conclusion is stated only in the abstract and conclusion (self-referential), not backed by any results/discussion passage. The passages show macrospin simulations were used but do not establish that they are insufficient or superseded."
+  ],
+  "n": 16
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C28",
+  "claim": "We did not find any significant differences in the median age, duration of illness, size of the spleen or liver and parasite grade in the spleen between VL patients with and without intestinal parasite co-infection.",
+  "stated_at": [
+   "p11.s4"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p11.s5",
+    "quote": "Of note, in contrast to VL patients, none of the VL patients co-infected with IP had a maximum parasite grade of 5+ or 6+; however, the numbers of patients with high parasite burden are too low to make a significant conclusion.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No group-level comparison statistics (medians, p-values) provided for any of the five variables; only single-patient rows shown.",
+   "Parasite grade data shown are individual values, not medians or group comparisons.",
+   "Claim overstates what the passages establish — the no-significance conclusion is asserted, not demonstrated by the cited evidence.",
+   "Downgraded from 'partially_supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 17
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C21",
+  "claim": "The neutrophil and white blood cell counts of both cohorts of VL patients were below the normal range.",
+  "stated_at": [
+   "p9.s21"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p4.s20",
+    "quote": "No significant differences (p>0.05) were observed in neutrophil, white blood cell (WBC) and platelet (Plt) counts, haemoglobin (Hgb) and haematocrit (Hct) between VL patients and VL patients co-infected with IP.",
+    "role": "context"
+   },
+   {
+    "id": "p4.s19",
+    "quote": "VL patients presented with severe pancytopenia, and anaemia, as compared to healthy non-endemic controls (S1 Table).",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "Claim asserts counts were 'below the normal range' but passages only report low counts vs healthy controls and no inter-cohort difference; no measured neutrophil/WBC values or explicit statement of being below the normal reference interval are provided."
+  ],
+  "n": 18
+ },
+ {
+  "paper": "arxiv_2509.04633v3",
+  "claim_id": "C20",
+  "claim": "Directly measuring the physical implementation of the world model via synaptic plasticity provides a ground truth for learning that is unavailable in purely in silico systems.",
+  "stated_at": [
+   "p18.s24"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p4.s7",
+    "quote": "This mechanism provides the essential error signals required to drive synaptic plasticity, the biological substrate for updating the agent’s internal world model.",
+    "role": "supports"
+   },
+   {
+    "id": "p5.s1",
+    "quote": "At the functional network level, we can probe synaptic efficacy by measuring field excitatory postsynaptic potentials (fEPSPs) before and after training epochs.",
+    "role": "supports"
+   },
+   {
+    "id": "p19.s10",
+    "quote": "The organoid itself remains a profound black box; while we can measure network-level plasticity, deciphering the specific computational algorithms it implements to learn and represent its world model is a formidable open problem.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "'Ground truth' is stronger than what is shown (only network-level plasticity is measurable, not the world model's algorithms).",
+   "The claim of unavailability 'in purely in silico systems' is unsupported—no comparison or contrast with in silico systems appears in the passages.",
+   "Causal framing ('provides a ground truth for learning') goes beyond the correlational/measurement evidence provided."
+  ],
+  "n": 19
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C22",
+  "claim": "For low-support students, the SFT warm start lifts Gemma-2-2B from 4.3% to 17.1% on MATH500 under T1 and improves LFM2.5-1.2B under both teachers.",
+  "stated_at": [
+   "p10.s21"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p10.s21",
+    "quote": "For the low-support students, the warm start is useful: it lifts Gemma-2-2B from 4.3% to 17.1% on MATH500 under T1 and improves LFM2.5-1.2B under both teachers (Tables 6 and 8).",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 20
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C14",
+  "claim": "Considering the high levels of physical inactivity in Ireland and the challenges associated with connecting physically inactive people to community-based physical activity, intermediaries may be an under-utilized resource to increase physical activity.",
+  "stated_at": [
+   "p19.s16"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p8.s2",
+    "quote": "A minority of intermediaries across the three types reported that individuals were referred by a referring agent specifically to improve fitness, physical activity levels or to connect to a community-based physical activity service.",
+    "role": "supports"
+   },
+   {
+    "id": "p16.s4",
+    "quote": "This study aimed to gain insight into the processes, practices, and procedures of intermediaries in Ireland, in connecting people to community-based physical activity.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No passage provides evidence for the stated 'high levels of physical inactivity in Ireland'; this key premise is absent from the passages.",
+   "The claim's causal/strategic inference (intermediaries 'may be an under-utilized resource') is a reasonable interpretation of the 'minority' referral finding but goes beyond what the passages directly establish."
+  ],
+  "n": 21
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C29",
+  "claim": "In domains with non-verifiable rewards, partitioning prompts into positive and negative traces is less well defined than in mathematical reasoning and Python coding with binary verifier rewards.",
+  "stated_at": [
+   "p10.s35"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p6.s27",
+    "quote": "We study rollout reuse in two domains with verifiable rewards, mathematical reasoning and Python coding.",
+    "role": "context"
+   },
+   {
+    "id": "p37.s17",
+    "quote": "Python coding uses deterministic execution tests.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "The core assertion rests on the paper's own discussion sentence rather than independent empirical results; the passages confirm the scope (verifiable-reward domains) but do not provide separate quantitative backing for why non-verifiable rewards are 'less well defined'.",
+   "Downgraded from 'supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 22
+ },
+ {
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C10",
+  "claim": "The approach enables nanoscale characterisation of antiferromagnetic order under electrically driven conditions.",
+  "stated_at": [
+   "p7.s34",
+   "p8.s1"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p5.s2",
+    "quote": "The present method can electrically determine the Néel vector orientation from the magnetic resonance.",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "'nanoscale' characterisation not explicitly established in passages",
+   "'under electrically driven conditions' for the AFM characterisation not confirmed by provided text"
+  ],
+  "n": 23
+ },
+ {
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C29",
+  "claim": "The approach allows estimation of the number of samples required to achieve a desired level of uncertainty.",
+  "stated_at": [
+   "p14.s11"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p10.s16",
+    "quote": "of ϵ and n the number of calibration samples.",
+    "role": "context"
+   },
+   {
+    "id": "p10.s7",
+    "quote": "The reliability curves were calculated based on varying numbers of roughly independent",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No passage states the method estimates required sample size for a target uncertainty; only mentions varying n and uncertainty ϵ."
+  ],
+  "n": 24
+ },
+ {
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C15",
+  "claim": "The BCI Competition IV 2a dataset was recorded in two sessions on different days with 288 trials per session.",
+  "stated_at": [
+   "p6.s11"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p6.s11",
+    "quote": "It was recorded in two sessions on different days with 288 trials per session.",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 25
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0262225",
+  "claim_id": "C26",
+  "claim": "These discordant findings could reflect differences in herd immunity due to varied vaccine administration schedules or population prevalence of HIV infection or other immunocompromising conditions.",
+  "stated_at": [
+   "p5.s37"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p7.s20",
+    "quote": "further gains will depend on strategies to strengthen herd immunity and address the rise of clinically significant non-vaccine serotypes",
+    "role": "context"
+   },
+   {
+    "id": "p5.s36",
+    "quote": "our results contrast with prior studies conducted in England and Belgium, where the prevalence of carriage of vaccine serotypes declined to <6% within five years of PCV-13 introduction",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No quantitative or qualitative data on herd immunity, vaccine schedules, or HIV prevalence provided; the claim is a hypothesis without supporting evidence in the passages."
+  ],
+  "n": 26
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C28",
+  "claim": "Referring agents varied widely both within and between the three intermediary types.",
+  "stated_at": [
+   "p7.s11"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p7.s11",
+    "quote": "Referring agents varied widely both within and between the three intermediary types.",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 27
+ },
+ {
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C22",
+  "claim": "EuHy (45.7±5.6%) and MEuHy (56.5±2.3%) perform drastically worse than MRieHy on the ECoG128 dataset, highlighting the ineffectiveness of Euclidean cosine similarity and Euclidean alignment for SPD covariance matrices.",
+  "stated_at": [
+   "p6.s30"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p6.s30",
+    "quote": "EuHy (45.7±5.6%) and MEuHy (56.5±2.3%) perform drastically worse, highlighting the ineffectiveness of Euclidean cosine similarity and Euclidean alignment for SPD covariance matrices.",
+    "role": "reports"
+   }
+  ],
+  "issues": [],
+  "n": 28
+ },
+ {
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C22",
+  "claim": "The undetectable or very low percentages of eosinophils are likely due to the severe pancytopenia characteristic of VL patients.",
+  "stated_at": [
+   "p9.s22"
+  ],
+  "verdict": "unsupported",
+  "evidence": [
+   {
+    "id": "p4.s21",
+    "quote": "The percentages of eosinophils in whole blood was low (<3) or undetectable in both groups, therefore no statistical differences could be evaluated.",
+    "role": "context"
+   },
+   {
+    "id": "p4.s19",
+    "quote": "VL patients presented with severe pancytopenia, and anaemia, as compared to healthy non-endemic controls (S1 Table).",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "No statistical association or direct comparison between eosinophil levels and pancytopenia severity is provided; the causal link is asserted, not demonstrated by the passages.",
+   "Downgraded from 'partially_supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 29
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C30",
+  "claim": "The study reports evaluation variance over 8 repeats but runs a single training seed per configuration.",
+  "stated_at": [
+   "p10.s36"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p36.s8",
+    "quote": "each setting uses a single training run, so the intervals reflect evaluation noise only.",
+    "role": "supports"
+   },
+   {
+    "id": "p35.s8",
+    "quote": "the use of a single training run per setting;",
+    "role": "supports"
+   }
+  ],
+  "issues": [],
+  "n": 30
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0262225",
+  "claim_id": "C24",
+  "claim": "The findings are consistent with prior studies in children conducted after PCV-13 introduction in South Africa, where vaccine serotypes comprised 22% of colonizing pneumococcal isolates, and Malawi, where vaccine serotypes were isolated from 23% of children.",
+  "stated_at": [
+   "p5.s35"
+  ],
+  "verdict": "cited_external",
+  "evidence": [],
+  "issues": [
+   "The claim rests on its own discussion sentence; no independent passage supplies the 22% (South Africa) or 23% (Malawi) figures, which come from external references [12, 13] not shown here.",
+   "1 quote(s) proposed by the model were not found verbatim and were discarded.",
+   "Downgraded from 'partially_supported': no quote from the body of the paper could be verified."
+  ],
+  "n": 31
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C13",
+  "claim": "Referrals from healthcare and other professionals to LSO and SP to specifically improve physical activity are low.",
+  "stated_at": [
+   "p19.s15"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p16.s20",
+    "quote": "Both SP and LSO reported receiving low numbers of referrals specifically to increase or improve physical activity.",
+    "role": "supports"
+   },
+   {
+    "id": "p8.s2",
+    "quote": "A minority of intermediaries across the three types reported that individuals were referred by a referring agent specifically to improve fitness, physical activity levels or to connect to a community-based physical activity service.",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "The claim attributes the low referrals to 'healthcare and other professionals,' but the passages state the low numbers without specifically attributing them to healthcare professionals; p7.s12 identifies healthcare as a major referral source, which is slightly in tension with the framing but not contradictory."
+  ],
+  "n": 32
+ },
+ {
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C23",
+  "claim": "The SFT warm start can recover the students for which standalone DPO fails.",
+  "stated_at": [
+   "p10.s22"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p10.s22",
+    "quote": "This supports the second part of H1: an SFT warm start can recover the students for which standalone DPO fails.",
+    "role": "reports"
+   },
+   {
+    "id": "p10.s24",
+    "quote": "We see that neither stage works for all students on its own: standalone DPO fails on the low-support students, while the SFT warm start alone underperforms the full recipe for most students.",
+    "role": "supports"
+   },
+   {
+    "id": "p10.s19",
+    "quote": "An SFT warm start helps the low-support students.",
+    "role": "supports"
+   }
+  ],
+  "issues": [
+   "Causal language ('recover') is asserted from observational subgroup performance; no counterfactual isolating the warm start's effect on exactly the students DPO fails.",
+   "The claim's own sentence (p10.s22) is the only place stating recovery; it reports the data but does not independently establish causality."
+  ],
+  "n": 33
+ },
+ {
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C28",
+  "claim": "The approach is simple and more informative than reporting empirical coverage fractions.",
+  "stated_at": [
+   "p14.s10"
+  ],
+  "verdict": "partially_supported",
+  "evidence": [
+   {
+    "id": "p2.s14",
+    "quote": "This approach is simple and widely",
+    "role": "supports"
+   },
+   {
+    "id": "p2.s16",
+    "quote": "First, the reported empirical coverages",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "The 'more informative than reporting empirical coverage fractions' comparison is not backed by any passage; only 'simple' is directly supported. The comparative advantage appears to be the claim's own wording in the discussion, not established data."
+  ],
+  "n": 34
+ },
+ {
+  "paper": "plos_10.1371_journal.pone.0317573",
+  "claim_id": "C27",
+  "claim": "The study may have been underpowered, although the sample size is comparable to previous studies.",
+  "stated_at": [
+   "p12.s5"
+  ],
+  "verdict": "supported",
+  "evidence": [
+   {
+    "id": "p9.s40",
+    "quote": "results suggested the ability to detect differences at an effect size of f \u0015 0.28",
+    "role": "supports"
+   },
+   {
+    "id": "p14.s22",
+    "quote": "Although findings in the literature are mixed—with some studies indicating small effect sizes (0.02 to 0.15) and others showing no significant associations (PTSD: [15]; MDD: [20,21])—the lack of such data in our sample restricts a more nuanced interpretation of our results, warranting further investigation in future research.",
+    "role": "context"
+   }
+  ],
+  "issues": [
+   "The 'comparable to previous studies' clause is supported only by the claim's own sentence; the cited references [14,15,20,21] are not reproduced as passages, so exact sample-size comparison is not independently verifiable from the provided evidence."
+  ],
+  "n": 35
+ }
+]

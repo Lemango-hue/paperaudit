@@ -1,0 +1,337 @@
+[p1.s1] (front matter, heading, p1) Multi-Feature Riemannian Hypergraph for Online
+[p1.s2] (front matter, heading, p1) Test-Time Adaptation of Motor Imagery
+[p1.s3] (front matter, heading, p1) Brain-Computer Interface
+[p1.s4] (front matter, fragment, p1) Siqi Li1,2 Zhi Li3 Tong Liu3 Shuai Zhang3 Yanfei Jia4
+[p1.s5] (front matter, fragment, p1) Zhiqiang Yi4 Jue Xie3 Ni Ji5,2∗
+[p1.s6] (front matter, text, p1) 1Peking University 2Chinese Institute for Brain Research, Beijing 3NeuCyber Neurotech 4Beijing Medical University 5Chinese Academy of Medical Sciences & Peking Union Medical College
+[p1.s7] (front matter, heading, p1) arXiv:2608.16134v1 [cs.LG] 17 Aug 2026
+[p1.s8] (abstract, heading, p1) Abstract
+[p1.s9] (abstract, text, p1) In clinical motor imagery brain-computer interface (MI-BCI) decoding, cross-day transferability and online operation remain two critical challenges.
+[p1.s10] (abstract, text, p1) Hypergraphs can improve transferability by capturing higher-order sample relationships, yet existing hypergraph-based methods for online emotion recognition neglect the cross-day benefits of Riemannian geometry widely adopted in EEG transfer learning.
+[p1.s11] (abstract, text, p1) To bridge this gap, we propose the Multi-feature Riemannian Hypergraph (MRieHy), a framework tailored for online test-time adaptation in MI-BCI decoding that leverages Riemannian geometry to strengthen cross-day transferability.
+[p1.s12] (abstract, text, p1) MRieHy first computes Riemannian means of covariance matrices from cross-day training data to align multi-day distributions.
+[p1.s13] (abstract, text, p1) It then constructs a hypergraph over covariance matrices using Riemannian distance, complemented by a second hypergraph over deep features built with cosine similarity.
+[p1.s14] (abstract, text, p1) The two hypergraphs are fused via adaptively learned combination weights, jointly optimized with the label projection matrices.
+[p1.s15] (abstract, text, p1) During online testing, MRieHy maintains a first-in-first-out buffer of recent samples, performs Riemannian alignment on the buffered data, and decodes with the learned hypergraph.
+[p1.s16] (abstract, text, p1) Extensive experiments on a private fourclass ECoG dataset and two public four-class EEG datasets validate that MRieHy achieves notable performance gains over state-of-the-art baselines.
+[p1.s17] (introduction, heading, p1) Introduction
+[p1.s18] (introduction, text, p1) Motor imagery brain-computer interfaces (MI-BCIs) represent a transformative neurotechnology that enables direct communication between the human brain and external devices through the decoding of imagined movement patterns without physical execution [17].
+[p1.s19] (introduction, text, p1) For individuals with spinal cord injuries, amyotrophic lateral sclerosis, or stroke-induced paralysis, MI-BCIs offer a vital channel for environmental interaction, communication, and neurorehabilitation [7, 3, 15].
+[p1.s20] (introduction, text, p1) Despite remarkable progress, the practical deployment of MI-BCIs faces a critical challenge: the inherent non-stationarity of neural signals across time.
+[p1.s21] (introduction, text, p1) Brain signals fluctuate due to factors like varying attention and fatigue levels [23], typically necessitating a supervised calibration session
+[p1.s22] (introduction, fragment, p1) ∗Corresponding author: niji@cibr.ac.cn
+[p1.s23] (introduction, fragment, p1) Preprint.
+[p2.s1] (introduction, text, p2) before each use. This recurring requirement creates significant barriers for both patients with limited cognitive resources and the general public, who expect plug-and-play usability [34].
+[p2.s2] (introduction, text, p2) This challenge is compounded by real-time online operation, where signals stream continuously and demand immediate feedback.
+[p2.s3] (introduction, text, p2) Prior work shows that even with calibration, many users still experience substantial performance degradation during online control, caused by the domain shift from offline calibration to real-time conditions [26].
+[p2.s4] (introduction, text, p2) Consequently, methods enabling effective domain adaptation from unlabeled streaming test-time data are essential for practical deployment.
+[p2.s5] (introduction, text, p2) Hypergraphs extend traditional graphs by modeling higher-order relationships among multiple entities simultaneously, going beyond simple pairwise connections [37].
+[p2.s6] (introduction, text, p2) By capturing such overall higher-order sample relationships, hypergraphs can improve generalization relative to simple feature extraction methods [33].
+[p2.s7] (introduction, text, p2) Recent studies demonstrate their effectiveness in online transfer learning for emotion recognition using multimodal physiological signals such as EEG [33, 18, 19].
+[p2.s8] (introduction, text, p2) However, these methods do not exploit the cross-day transfer benefits of Riemannian geometry, a common technique in EEG transfer learning.
+[p2.s9] (introduction, text, p2) They also assume labeled data are available for online adaptation, which is rarely true in MI-BCI applications.
+[p2.s10] (introduction, text, p2) Moreover, the drivers of cross-day variability may differ from those in emotion recognition, and MI-BCI systems demand responses on a much shorter timescale.
+[p2.s11] (introduction, text, p2) We propose a novel framework, Multi-feature Riemannian Hypergraph (MRieHy), for online testtime adaptation in MI-BCI decoding.
+[p2.s12] (introduction, text, p2) MRieHy constructs hypergraphs from deep neural features and covariance matrices of EEG/ECoG signals, then fuses them for the final prediction.
+[p2.s13] (introduction, text, p2) Inspired by Riemannian geometry for transfer learning, it adopts a Riemannian metric-based similarity for hypergraph construction and applies Riemannian alignment to align multi-day training data with streaming test data, directly mitigating cross-day distribution shifts.
+[p2.s14] (introduction, text, p2) Our contributions include: • We propose a Riemannian metric-based similarity for hypergraph construction, overcoming the limitations of conventional cosine-similarity-based hypergraph frameworks. • MRieHy’s multi-feature architecture combines the complementary strengths of covariance representations, which excel with limited training data, and deep features, which become advantageous with larger datasets. • To the best of our knowledge, this is the first work to validate online test-time adaptation on human MI-BCI ECoG data.
+[p2.s15] (introduction, text, p2) We demonstrate that MRieHy outperforms state-of-the-art baselines on ECoG and EEG benchmarks, as confirmed by detailed ablation analyses.
+[p2.s16] (related work, heading, p2) Related Work
+[p2.s17] (related work, heading, p2) Riemannian Geometry for BCI
+[p2.s18] (related work, text, p2) As the covariance matrices of spatiotemporal EEG signals are symmetric positive definite (SPD), they lie on the SPD manifold.
+[p2.s19] (related work, text, p2) On this manifold, Riemannian metrics appropriately define distances and mean functions, endowing BCIs with key advantages: equivalence between sensor and source spaces, robustness of the geometric mean to artifacts, and strong cross-day and cross-subject generalization capabilities [5].
+[p2.s20] (related work, text, p2) Taking advantages of the Riemannian geometry, Barachant et al. [1] implement the minimum distance to mean (MDM) classification algorithm with Riemannian distance and Riemannian mean, as well as the linear discriminant analysis in Riemannian tangent space.
+[p2.s21] (related work, text, p2) Zanini et al. [34] improve the MDM algorithm by considering the dispersion of each class in addition to the mean of each class, and apply their algorithm to cross-day and cross-subject BCI classification.
+[p2.s22] (related work, text, p2) Riemannian geometry is further combined with graph to preserve the Riemannian locality of data structure for BCI transfer learning [32], and is joint with Long Short-Term Memory network for inter-day three-dimensional hand trajectories decoding from ECoG signals [8].
+[p2.s23] (related work, text, p2) Relative to convolutional neural networks, Riemannian decoding methods perform comparably in within-day, cross-day, and cross-subject settings [6].
+[p2.s24] (related work, heading, p2) Online Test-Time Adaptation
+[p2.s25] (related work, text, p2) Domain gaps frequently exist between training and testing data.
+[p2.s26] (related work, text, p2) At the same time, in real-world scenarios, obtaining calibration data from the same domain as the testing data is often difficult, and testing data typically arrives in an online stream.
+[p2.s27] (related work, text, p2) To overcome this challenge, online testtime adaptation methods have been proposed.
+[p2.s28] (related work, text, p2) These methods utilize only unlabeled testing data for adaptation during online inference [14].
+[p2.s29] (related work, text, p2) This characteristic makes online test-time adaptation
+[p3.s1] (related work, text, p3) particularly suitable for Brain-Computer Interfaces (BCIs), as a primary challenge in real-world BCI deployment is overcoming day-to-day instability without calibration [34].
+[p3.s2] (related work, text, p3) Specifically, Riemannian alignment or Euclidean alignment of the covariance matrices of the EEG signals is used to increase the data similarity across days and subjects.
+[p3.s3] (related work, text, p3) In batch normalization in deep learning, the statistics are estimated and updated using the test-time data, instead of inheriting from training statistics directly [2, 30, 16, 29].
+[p3.s4] (related work, text, p3) To update the model during testing, entropy minimization is used to increase the confidence of the model’s prediction.
+[p3.s5] (related work, text, p3) Meanwhile, marginal distribution regularization or source model guidance can be applied to prevent the model from assigning all test samples to a single class and from becoming overly confident in incorrect predictions, which could be the results of entropy minimization [30, 13, 20].
+[p3.s6] (related work, heading, p3) Hypergraph Learning
+[p3.s7] (related work, text, p3) As a generalization of graph, hypergraph can represent complex relationship between objects other than pairwise relationship [37].
+[p3.s8] (related work, text, p3) Excelling at multi-modal learning, hypergraph-based algorithms are applied to three-dimensional object classification with multiple view data [35], as well as emotional recognition with both personality and physiological signals [36].
+[p3.s9] (related work, text, p3) Yalan et al. [33] adapt hypergraph-based algorithms for online cross-subject transfer learning in
+[p3.s10] (related work, text, p3) emotion recognition using electrocardiogram (ECG) signals by adding hyperedges that connect incoming samples from unknown subjects to a hypergraph constructed from data of known subjects.
+[p3.s11] (related work, text, p3) Furthermore, the multimodal learning capability of hypergraph-based methods has been exploited to fuse EEG, ECG, and galvanic skin response signals for online cross-subject emotion recognition [18, 19].
+[p3.s12] (related work, text, p3) However, these methods require labeled data to update the hypergraph when performing online transfer learning for previously unseen subjects.
+[p3.s13] (related work, text, p3) The labeled test-time data may not be available in real-world BCI applications.
+[p3.s14] (related work, text, p3) Furthermore, their hypergraphs are constructed using k-nearest neighbors with cosine similarity, and thus do not leverage the advantages of Riemannian geometry in cross-day and cross-subject settings.
+[p3.s15] (related work, caption, p3) Figure 1: Schematic illustration of the Multi-feature Riemannian Hypergraph (MRieHy) framework.
+[p3.s16] (methods, heading, p3) Method
+[p3.s17] (methods, text, p3) The Multi-feature Riemannian Hypergraph (MRieHy) framework, illustrated in Figure 1, enables robust online test-time adaptation for MI-BCI decoding.
+[p3.s18] (methods, text, p3) During offline training, it aligns multi-day data using Riemannian means and extracts both covariance matrices and deep features to construct two hypergraphs—utilizing Riemannian distance-based similarity for covariance matrices and cosine similarity for deep features.
+[p3.s19] (methods, text, p3) It then learns projection matrices and adaptive combination weights to fuse these graphs.
+[p3.s20] (methods, text, p3) For online classification, incoming unlabeled samples are buffered and aligned to the training distribution before features are extracted and projected using the pre-learned matrices and weights to predict labels.
+[p3.s21] (methods, heading, p3) Preliminary
+[p3.s22] (methods, text, p3) In the N-class MI-BCI classification task, there is training data from K labeled source days {Dk
+[p3.s23] (methods, fragment, p3) S}K
+[p3.s24] (methods, text, p3) k=1 of a certain subject.
+[p3.s25] (methods, text, p3) In the k-th source day, the i-th sample Xk
+[p3.s26] (methods, text, p3) i ∈RC×W is obtained via channelwise centering after sliding-window processing of a trial Lk
+[p3.s27] (methods, text, p3) j ∈RC×T , where C is the channel number, T is the time samples of the trial, W is window length, and W ≤T. It corresponds to
+[p4.s1] (methods, fragment, p4) label yk
+[p4.s2] (methods, text, p4) i ∈{1, 2, · · · , N}. Data from all source days is aligned and used to train hypergraph-based classifier fS.
+[p4.s3] (methods, text, p4) When testing, a sequence of unlabeled samples {XT
+[p4.s4] (methods, text, p4) 1 , XT 2 , · · · } from target day DT arrive in an online manner, and are dynamically stored in a first-in-first-out (FIFO) buffer with size b. Online test-time adaptation is then utilized to leverage the labeled knowledge implied in fS to infer the labels of these samples in DT under distribution shift [14].
+[p4.s5] (methods, heading, p4) Riemannian Alignment
+[p4.s6] (methods, text, p4) Favored for its simplicity and effectiveness, covariance alignment functions as a standard transfer learning approach in BCI decoding [9, 34, 10].
+[p4.s7] (methods, text, p4) The method assumes that differences between days can be eliminated by a whitening process with the mean of covariance matrices [25, 21, 34]. Specifically, the mean R
+[p4.s8] (methods, text, p4) k of the covariance of the samples in day k in the sense of Euclidean (equation (1) left) or Riemannian geometry (equation (1) right) is first calculated:
+[p4.s9] (methods, fragment, p4) l X
+[p4.s10] (methods, fragment, p4) k = 1
+[p4.s11] (methods, fragment, p4) W −1
+[p4.s12] (methods, fragment, p4) i · Xk⊤
+[p4.s13] (methods, heading, p4) Xk
+[p4.s14] (methods, heading, p4) R
+[p4.s15] (methods, fragment, p4) i , R
+[p4.s16] (methods, fragment, p4) l
+[p4.s17] (methods, fragment, p4) i=1
+[p4.s18] (methods, fragment, p4) l X
+[p4.s19] (methods, fragment, p4) g(R, W −1Xk
+[p4.s20] (methods, fragment, p4) k = arg min
+[p4.s21] (methods, fragment, p4) i · Xk⊤
+[p4.s22] (methods, fragment, p4) d2
+[p4.s23] (methods, fragment, p4) i ) (1)
+[p4.s24] (methods, heading, p4) R
+[p4.s25] (methods, fragment, p4) i=1
+[p4.s26] (methods, text, p4) where l is the sample number in day k, and dg represents Riemannian distance.
+[p4.s27] (methods, text, p4) Then, each trial is aligned by:
+[p4.s28] (methods, fragment, p4) eXk
+[p4.s29] (methods, fragment, p4) i = (R
+[p4.s30] (methods, fragment, p4) k)−1
+[p4.s31] (methods, fragment, p4) 2 · Xk i (2)
+[p4.s32] (methods, text, p4) i ∈RC×W is used for the following decoding processes.
+[p4.s33] (methods, heading, p4) The aligned sample eXk
+[p4.s34] (methods, heading, p4) Riemannian Hypergraph Construction
+[p4.s35] (methods, heading, p4) For simplicity, the aligned sample eXk
+[p4.s36] (methods, text, p4) i is written as X here. Using X, multiple features are extracted for hypergraph learning.
+[p4.s37] (methods, text, p4) The covariance matrix Fco
+[p4.s38] (methods, fragment, p4) W X
+[p4.s39] (methods, fragment, p4) i = W −1
+[p4.s40] (methods, heading, p4) Fco
+[p4.s41] (methods, fragment, p4) t=1
+[p4.s42] (methods, fragment, p4) i ∈RC×C is computed as
+[p4.s43] (methods, fragment, p4) (X·,t −X)(X·,t −X)⊤ (3)
+[p4.s44] (methods, text, p4) t=1 X·,t ∈RC denotes the temporal mean of the channel signals. Fco
+[p4.s45] (methods, heading, p4) PW
+[p4.s46] (methods, fragment, p4) where X = W
+[p4.s47] (methods, text, p4) i can be seen as a point on the Riemannian manifold of symmetric positive definite (SPD) matrices [34]. We use f co
+[p4.s48] (methods, text, p4) i ∈RC·C to represent the vectorized covariance matrix Fco
+[p4.s49] (methods, text, p4) i . Meanwhile, the aligned samples and the corresponding labels are used to train BaseNet, a lightweight yet powerful model for EEG decoding [30, 29]. The deep feature f deep
+[p4.s50] (methods, text, p4) i ∈Rd before the final linear layer of BaseNet is extracted as another feature, where d represents the dimension of it.
+[p4.s51] (methods, text, p4) Each of these two features serves as the basis for a hypergraph.
+[p4.s52] (methods, text, p4) To construct the hypergraph, we employ two distinct classes of methods to measure the similarity s(vi, vj) between hypergraph vertices vi and vj corresponding to samples Xi and Xj.
+[p4.s53] (methods, text, p4) One class is based on the relationship between sample features directly.
+[p4.s54] (methods, text, p4) Belonging to this class is the cosine similarity (Cos), which can be applied to both covariance matrix f co
+[p4.s55] (methods, fragment, p4) i and deep feature f deep
+[p4.s56] (methods, fragment, p4) i :
+[p4.s57] (methods, fragment, p4) s(vi, vj) = ⟨fi, fj⟩
+[p4.s58] (methods, fragment, p4) |fi| · |fj| (4)
+[p4.s59] (methods, text, p4) Two Riemannian versions to measure the relationship between sample features directly can be applied to the covariance matrix Fco
+[p4.s60] (methods, fragment, p4) i . When Fco
+[p4.s61] (methods, text, p4) i is projected to the tangent space at the Riemannian center of all covariance matrices, the tangent space cosine similarity (TanCos) is computed with
+[p4.s62] (methods, fragment, p4) s(vi, vj) = ⟨tan(Fco
+[p4.s63] (methods, fragment, p4) i ), tan(Fco
+[p4.s64] (methods, fragment, p4) j )⟩ |tan(Fco
+[p4.s65] (methods, fragment, p4) j )| (5)
+[p4.s66] (methods, fragment, p4) i )| · |tan(Fco
+[p4.s67] (methods, text, p4) Another version is to use the Gaussian kernel similarity based on Riemannian distance dg without projecting to tangent space (GauRie):
+[p4.s68] (methods, fragment, p4) !
+[p4.s69] (methods, fragment, p4) −d2
+[p4.s70] (methods, fragment, p4) g(Fco
+[p4.s71] (methods, fragment, p4) i , Fco
+[p4.s72] (methods, fragment, p4) j ) 2σ2
+[p4.s73] (methods, fragment, p4) s(vi, vj) = exp
+[p4.s74] (methods, fragment, p4) M X
+[p4.s75] (methods, fragment, p4) M X
+[p4.s76] (methods, fragment, p4) , σ = M 2
+[p4.s77] (methods, fragment, p4) dg(Fco
+[p4.s78] (methods, fragment, p4) i , Fco
+[p4.s79] (methods, fragment, p4) j ) (6)
+[p4.s80] (methods, fragment, p4) i=1
+[p4.s81] (methods, fragment, p4) j=1
+[p4.s82] (methods, text, p4) where M is the number of vertex pairs, and σ equals to the mean distance.
+[p5.s1] (methods, text, p5) The second class is inspired from the MDM algorithm.
+[p5.s2] (methods, text, p5) We calculate the Euclidean means R
+[p5.s3] (methods, text, p5) Rie N of the covariance matrices with labels 1, · · · , N, using equations with identical form as (1).
+[p5.s4] (methods, text, p5) Then, for each covariance matrix Fco i , we compute the Euclidean distances to all Euclidean means (EuDM), the Riemannian distances to all Riemannian means (RieDM), or the Euclidean distances to all Riemannian means after projected to the tangent space at the mean of all covariance matrices (TanDM), forming N-dimension distance vector dEu
+[p5.s5] (methods, fragment, p5) Eu 1 , · · · , R Eu N or the Riemannian means R
+[p5.s6] (methods, fragment, p5) Rie , · · · , R
+[p5.s7] (methods, text, p5) i ∈RN. Finally, the similarity s(vi, vj) between vertices vi and vj is calculated using the cosine similarity of each type of the distance to means di and dj.
+[p5.s8] (methods, fragment, p5) i ∈RN, dRie
+[p5.s9] (methods, fragment, p5) i ∈RN, or dtan
+[p5.s10] (methods, text, p5) Using the pairwise similarities from deep features and covariance matrix, we model the relationships among hypergraph vertices with two hypergraphs, Gdeep = (Vdeep, Edeep, Wdeep), and Gco = (Vco, Eco, Wco), where V represents the vertex set, E represents the hyperedge set, and W represents
+[p5.s11] (methods, text, p5) the diagonal matrix of hyperedge weight.
+[p5.s12] (methods, text, p5) We call Gco Riemannian hypergraph when it is built with similarities calculated with equation (5) or equation (6), or calculated from dRie
+[p5.s13] (methods, fragment, p5) i or dtan
+[p5.s14] (methods, text, p5) i , since they are Riemannian-based.
+[p5.s15] (methods, text, p5) In each hypergraph, we create a hyperedge for each vertex to connect it to its k nearest neighbors based on the similarities.
+[p5.s16] (methods, text, p5) This hyperedge captures the relationship among the samples it connects.
+[p5.s17] (methods, text, p5) Given the constructed hypergraph G, the incidence matrix H is obtained by computing each entry as:
+[p5.s18] (methods, fragment, p5) H(v, e) =
+[p5.s19] (methods, fragment, p5) 1, v ∈e 0, v /∈e (7)
+[p5.s20] (methods, text, p5) In this framework, for any vertex v ∈V and hyperedge e ∈E, their degrees are defined respectively by
+[p5.s21] (methods, heading, p5) X
+[p5.s22] (methods, fragment, p5) d(v) =
+[p5.s23] (methods, heading, p5) X
+[p5.s24] (methods, fragment, p5) W(e)H(v, e), δ(e) =
+[p5.s25] (methods, fragment, p5) e∈E
+[p5.s26] (methods, fragment, p5) H(v, e) (8)
+[p5.s27] (methods, fragment, p5) v∈V
+[p5.s28] (methods, text, p5) Using these quantities, we construct two diagonal matrices, Dv and De, containing the vertex degrees and hyperedge degrees, respectively.
+[p5.s29] (methods, text, p5) The hyperedge weights are initialized uniformly as 1/ne, where ne denotes the total number of hyperedges.
+[p5.s30] (methods, heading, p5) Multi-feature Hypergraph Learning
+[p5.s31] (methods, text, p5) Let Z = [f1, f2, · · · , fn] be the concatenation of all sample features, where n is the total sample number for training.
+[p5.s32] (methods, text, p5) Following [35], the goal of hypergraph learning is to learn a regularized matrix M to project the feature matrix Z to the label space to discriminate different categories.
+[p5.s33] (methods, text, p5) To learn the projection matrix M for a single hypergraph, a cost function Ψ is introduced, aggregating the hypergraph Laplacian regularizer Ω(M), the empirical loss Remp(M), and a regularization term on M given by Φ(M):
+[p5.s34] (methods, fragment, p5) Ψ = {Ω(M) + λRemp(M) + µΦ(M)} (9)
+[p5.s35] (methods, text, p5) In the context of multi-feature hypergraphs, the cost function Ψ for learning the projection matrices Mh from all hypergraphs comprises two components: the aggregated learning costs across individual hypergraphs and a regularization term Γ applied to the combination weights ω:
+[p5.s36] (methods, fragment, p5) m X
+[p5.s37] (methods, fragment, p5) ωh {Ω(Mh) + λRemp(Mh) + µΦ(Mh)} + ηΓ(ω) (10)
+[p5.s38] (methods, fragment, p5) Ψ =
+[p5.s39] (methods, fragment, p5) h=1
+[p5.s40] (methods, text, p5) where m denotes the number of hypergraphs (equaling 2 in this research), and h indexes the specific hypergraph.
+[p5.s41] (methods, text, p5) The projection matrices Mh for all hypergraphs are learned by optimizing this cost function.
+[p5.s42] (methods, text, p5) The detailed process is described in the appendix.
+[p5.s43] (methods, heading, p5) Online Test-Time Adaptation
+[p5.s44] (methods, text, p5) We deploy our multi-feature Riemannian hypergraph in an online setting where test samples arrive one by one and are stored in a FIFO buffer of size b. For each new sample, we align the buffer contents using Riemannian or Euclidean alignment (starting from the very first sample) for domain adaptation, and extract its covariance matrix f co
+[p5.s45] (methods, fragment, p5) t and deep feature f deep
+[p5.s46] (methods, fragment, p5) t . The final prediction is then obtained via
+[p5.s47] (methods, fragment, p5) ˆyt = ωdeep(f deep
+[p5.s48] (methods, fragment, p5) t )⊤Mco ∈RN, (11) ˆyt = arg max
+[p5.s49] (methods, fragment, p5) t )⊤Mdeep + ωco(f co
+[p5.s50] (methods, fragment, p5) c ˆyt(c) (12)
+[p5.s51] (methods, text, p5) M1, · · · , Mm in section 3.4 is specified as Mdeep and Mco here, as well as ω1, · · · , ωm.
+[p6.s1] (results, heading, p6) Experiments
+[p6.s2] (results, heading, p6) Dataset
+[p6.s3] (results, text, p6) We apply our method to three MI-BCI datasets with two modalities: a private ECoG dataset ECoG128, and two public EEG datasets BCI Competition IV 2a [4] and Stieger2021 [24].
+[p6.s4] (results, text, p6) The ECoG128 dataset was acquired using a flexible electrode array of 128 channels, which was implanted epidurally over the primary motor and somatosensory cortices in the left hemisphere of a participant with tetraplegia due to spinal cord injury, covering an area of 43×43mm2.
+[p6.s5] (results, text, p6) The participant performed MI-BCI tasks with 4 classes.
+[p6.s6] (results, text, p6) Data were collected across eight days.
+[p6.s7] (results, text, p6) The number of trials per day ranged from 200 to 520, yielding a total of 2,840 trials.
+[p6.s8] (results, text, p6) The neural signals (600 Hz sampling rate) are bandpass-filtered between 4 Hz and 100 Hz and subsequently resampled to 256 Hz, followed by a sliding window process with 1s window length and 1s stride.
+[p6.s9] (results, text, p6) The samples after window sliding are then channel-wise centered, and are shuffled randomly.
+[p6.s10] (results, text, p6) BCI Competition IV 2a dataset [4] consists of EEG data recorded at 250 Hz using 22 electrodes from 9 subjects performing 4-class motor imagery task.
+[p6.s11] (results, text, p6) It was recorded in two sessions on different days with 288 trials per session.
+[p6.s12] (results, text, p6) The signals are low-pass filtered with a cutoff frequency of 40 Hz, and are channel-wise centered.
+[p6.s13] (results, text, p6) The Stieger2021 dataset [24] comprises 1000 Hz EEG recordings covering two- and four-class motor imagery tasks.
+[p6.s14] (results, text, p6) We randomly selected 7 subjects from the dataset, each with 11 sessions recorded on separate days and 450 trials per session.
+[p6.s15] (results, text, p6) Since the two-class conditions are contained within the four-class ones, all trials were framed as a four-class task.
+[p6.s16] (results, text, p6) We selected signals from 24 channels centered over the motor cortex, low-pass filtered them at 200 Hz, resampled to 250 Hz, segmented them with a 1 s sliding window and 1 s stride, and finally applied channel-wise centering and random shuffling.
+[p6.s17] (results, heading, p6) Experiment Setting
+[p6.s18] (results, text, p6) For the ECoG128 dataset, models were trained on Days 3–5 recordings with an 80/20 random train/validation split.
+[p6.s19] (results, text, p6) Online evaluation with cumulative accuracy was conducted independently on held-out Days 6–8 data.
+[p6.s20] (results, text, p6) To study the effect of training duration (Section 4.6), separate models were trained on subsets spanning 1 to 5 days: Day 5, Days 4–5, Days 3–5, Days 2–5, and Days 1–5.
+[p6.s21] (results, text, p6) For the BCI Competition IV 2a dataset, subject-specific models were trained on 80% of Day 1, validated on the remaining 20%, and tested online on all Day 2 recordings for cross-day generalization.
+[p6.s22] (results, text, p6) The Stieger2021 dataset followed the same pipeline as ECoG128: Days 1–8 were used for training (80/20 split), and Days 9–11 were held out for online evaluation with cumulative accuracy.
+[p6.s23] (results, text, p6) Likewise, training length was varied from 1 day (Day 8) up to 8 days (Days 1–8).
+[p6.s24] (results, text, p6) We compare MRieHy with BaseNet [29, 30], Riemannian minimum distance to mean (RieMDM) [11], and an ensemble BaseNet+RieMDM, where RieMDM class probabilities are derived via softmax of the negative Riemannian distances from the test covariance to each class mean.
+[p6.s25] (results, text, p6) Additionally, we evaluate against test-time adaptation methods including BN-adapt [22], Tent [27], PL [12], CoTTA [28], and T-TIME [13].
+[p6.s26] (results, text, p6) Euclidean cosine-similarity hypergraph with Euclidean alignment (EuHy)g and its multi-feature counterpart (MEuHy) are also included as hypergraph-based baselines.
+[p6.s27] (results, heading, p6) Main Experimental Results
+[p6.s28] (results, caption, p6) Table 1 compares MRieHy against 10 baselines for online test-time adaptation on the ECoG128, Stieger2021, and BCI Competition IV 2a datasets.
+[p6.s29] (results, text, p6) On the ECoG128 dataset, MRieHy achieves the highest average accuracy of 64.1±0.9% on test Days 6–8, surpassing the second-best method, BaseNet+RieMDM (62.7±0.8%), by 1.4% and outperforming other test-time adaptation methods by 1.9%–6.1%.
+[p6.s30] (results, text, p6) EuHy (45.7±5.6%) and MEuHy (56.5±2.3%) perform drastically worse, highlighting the ineffectiveness of Euclidean cosine similarity and Euclidean alignment for SPD covariance matrices.
+[p6.s31] (results, text, p6) On the Stieger2021 dataset, MRieHy again achieves the highest average accuracy (54.1±0.4%), though it leads CoTTA (53.2±0.5%) by only 0.9%.
+[p6.s32] (results, text, p6) Its advantages become clear upon closer inspection: it ranks first on four of the seven subjects—more than any other method—while remaining competitive on the rest.
+[p6.s33] (results, text, p6) This consistent, subject-level robustness demonstrates MRieHy’s effectiveness as a test-time adaptation method.
+[p7.s1] (methods, heading, p7) Method
+[p7.s2] (methods, fragment, p7) ECoG128 Stieger2021 (EEG) D6 D7 D8 Avg Subj1 Subj12 Subj26 Subj28 Subj30 Subj46 Subj50 Avg
+[p7.s3] (methods, fragment, p7) BaseNet 63.8±0.8 58.5±1.2 65.5±1.7 62.6±0.9 62.1±1.5 35.8±0.3 56.8±1.0 41.1±3.3 59.1±1.7 63.4±1.8 49.1±0.9 52.5±0.1 RieMDM 62.0±0.4 56.4±1.1 64.4±0.4 60.9±0.6 48.4±0.3 36.8±0.5 52.1±0.5 37.8±0.1 42.0±0.3 50.4±0.3 39.1±0.1 43.8±0.2 BaseNet+RieMDM 63.8±0.9 58.7±1.1 65.7±1.5 62.7±0.8 62.2±1.4 36.1±0.2 57.0±1.0 41.4±3.4 58.9±1.7 63.5±1.8 49.2±0.8 52.6±0.1 BN-adapt 62.5±0.1 56.9±1.2 64.3±1.1 61.2±0.3 54.3±0.3 34.9±1.1 55.9±0.4 42.1±1.4 52.8±2.1 56.6±1.0 45.5±1.2 48.9±0.7 Tent 59.0±0.3 54.0±1.1 61.0±1.4 58.0±0.8 49.4±0.8 32.1±0.9 50.6±0.8 39.5±1.6 48.7±0.8 52.6±0.7 41.1±1.5 44.9±0.6 PL 63.0±0.7 57.9±1.0 64.0±1.4 61.6±0.5 55.2±0.3 35.5±1.2 56.8±0.4 42.7±1.4 53.6±1.8 57.1±0.9 45.8±1.1 49.5±0.7 CoTTA 63.0±1.1 58.1±1.5 65.2±1.0 62.1±0.5 61.9±1.1 35.6±1.0 57.8±3.7 43.3±3.8 58.5±2.5 64.5±1.6 50.6±1.0 53.2±0.5 T-TIME 63.8±0.7 58.3±0.5 64.5±1.1 62.2±0.3 55.6±0.4 35.7±1.1 57.0±0.2 43.9±1.6 53.6±2.0 57.5±0.9 46.3±1.3 49.9±0.7 EuHy 49.2±5.6 44.6±5.7 43.4±5.6 45.7±5.6 26.6±1.1 23.7±0.4 36.7±1.2 16.9±0.0 25.7±1.9 27.8±1.7 29.9±0.4 26.8±0.7 MEuHy 60.6±2.3 54.1±1.7 54.9±3.2 56.5±2.3 59.9±1.5 34.4±0.5 58.9±1.2 40.4±1.4 54.4±2.1 60.5±2.0 48.4±1.1 51.0±0.1 MRieHy 65.7±0.5 59.5±0.9 67.2±1.8 64.1±0.9 61.9±0.3 37.5±0.7 60.0±0.8 45.9±0.8 58.2±1.3 65.3±1.7 49.6±0.3 54.1±0.4
+[p7.s4] (methods, heading, p7) Method
+[p7.s5] (methods, fragment, p7) BCI Competition IV 2a (EEG) Subj1 Subj2 Subj3 Subj4 Subj5 Subj6 Subj7 Subj8 Subj9 Avg
+[p7.s6] (methods, fragment, p7) BaseNet 74.0±4.9 58.0±2.7 82.9±3.3 52.3±9.3 71.4±1.7 50.7±2.5 84.4±3.7 70.8±1.8 69.1±4.8 68.2±1.4 RieMDM 63.4±1.3 48.4±1.1 68.6±1.6 54.9±0.9 40.7±0.7 43.6±1.2 62.3±1.1 75.3±0.9 70.4±3.2 58.6±0.2 BaseNet+RieMDM 74.4±4.1 58.3±3.0 83.1±3.7 52.3±9.1 71.6±1.6 51.6±2.5 84.8±3.5 70.7±1.1 70.8±4.2 68.6±1.3 BN-adapt 69.7±2.8 57.3±0.9 76.9±7.9 46.5±8.1 70.3±3.6 51.7±3.3 79.7±11.4 64.8±3.0 64.8±1.6 64.6±2.8 Tent 63.2±1.9 51.7±2.4 71.6±5.1 45.1±6.9 65.3±1.6 50.0±0.3 74.9±8.8 59.5±0.7 60.0±2.1 60.1±0.9 PL 69.1±3.3 57.8±1.4 76.9±6.7 46.5±10.3 70.4±3.5 51.0±3.3 79.7±10.6 64.8±2.5 64.4±3.1 64.5±2.4 CoTTA 70.4±3.7 58.0±0.6 76.5±7.3 45.8±9.0 69.9±4.2 52.2±3.0 79.6±10.4 64.0±3.2 65.3±2.6 64.6±3.1 T-TIME 69.3±3.7 57.8±1.8 76.7±6.9 45.4±8.6 70.8±3.3 51.3±3.0 79.4±10.8 64.9±1.4 65.3±1.8 64.5±2.3 EuHy 25.5±0.2 25.0±0.0 28.5±5.4 25.0±0.3 24.7±0.6 25.5±0.8 25.0±0.0 25.0±0.0 29.3±7.4 25.9±0.7 MEuHy 35.5±3.3 29.9±3.1 45.8±7.6 47.6±5.7 70.1±3.1 39.6±1.0 35.8±0.3 34.8±7.3 52.5±7.7 43.5±1.6 MRieHy 74.4±2.6 60.3±2.9 83.0±2.8 57.6±3.5 71.4±2.0 54.6±4.5 85.8±2.7 77.3±2.4 76.6±3.8 71.2±0.9
+[p7.s7] (methods, caption, p7) Table 1: Comparison between MRieHy and the baseline methods on three datasets
+[p7.s8] (methods, text, p7) On the BCI Competition IV 2a dataset, MRieHy continues to lead with an average accuracy of 71.2±0.9% over 9 subjects, surpassing BaseNet (68.2±1.4%), BaseNet+RieMDM (68.6±1.3%), and RieMDM (58.6±0.2%) by 2.6%–12.6%, and outperforming the other test-time adaptation methods by 6.6%–11.1%.
+[p7.s9] (methods, text, p7) EuHy (25.9±0.7%) and MEuHy (43.5±1.6%) again severely underperform.
+[p7.s10] (methods, text, p7) MRieHy’s consistent outperformance confirms its core advantages: Riemannian metric-based similarity and alignment better capture SPD manifold properties, and multi-feature fusion (deep + covariance) via hypergraphs leverages complementary information more effectively than the simple ensemble of BaseNet and RieMDM.
+[p7.s11] (methods, heading, p7) Ablation Study
+[p7.s12] (methods, text, p7) We conducted an ablation study on all datasets to analyze the individual components of the MRieHy framework.
+[p7.s13] (methods, text, p7) Table 2 details the results for different alignment methods, feature combinations, and similarity strategies.
+[p7.s14] (methods, text, p7) Riemannian Similarity Outperforms Euclidean Methods.
+[p7.s15] (methods, text, p7) Our results demonstrate a clear advantage of Riemannian geometry-based similarity measures over Euclidean methods.
+[p7.s16] (methods, text, p7) On all three datasets, Riemannian methods (TanCos, GauRie, RieDM, TanDM) consistently outperform Euclidean approaches (Cos, EuDM).
+[p7.s17] (methods, text, p7) While performance differences among Riemannian methods remain relatively small (within 3%), suggesting that properly leveraging the SPD manifold geometry matters more than the specific Riemannian similarity implementation.
+[p7.s18] (methods, text, p7) Riemannian Alignment Better Preserves Covariance Geometry.
+[p7.s19] (methods, text, p7) Comparing the 6th and 7th rows of Table 2 reveals the importance of Riemannian alignment.
+[p7.s20] (methods, text, p7) When replacing Riemannian alignment with Euclidean alignment, performance drops by 1.1%–9.4% on three datasets.
+[p7.s21] (methods, text, p7) This decrease confirms that Riemannian alignment better preserves the geometric structure of covariance matrices across different days, effectively mitigating distribution shifts in online test-time adaptation.
+[p7.s22] (methods, text, p7) Multi-feature Fusion Delivers Critical Gains.
+[p7.s23] (methods, text, p7) Across all three datasets, the full MRieHy model consistently outperforms versions that rely on only one feature type.
+[p7.s24] (methods, text, p7) Replacing multi-feature fusion with covariance features alone or deep features alone causes accuracy drops ranging from 4.2% to 15.8%.
+[p7.s25] (methods, text, p7) This consistent finding demonstrates that both feature types contribute complementary
+[p8.s1] (methods, fragment, p8) Align Co Sim Deep ECoG128 BCI Comp Stieger2021
+[p8.s2] (methods, fragment, p8) Rie ✓ Cos ✓ 59.9±2.2 45.1±1.2 52.0±0.3 Rie ✓ TanCos ✓ 64.1±1.0 71.2±0.9 54.1±0.3 Rie ✓ GauRie ✓ 63.3±0.9 68.8±1.5 52.5±0.4 Rie ✓ EuDM ✓ 59.6±2.1 44.8±1.1 52.0±0.2 Rie ✓ RieDM ✓ 63.3±0.9 68.8±1.5 52.5±0.3 Rie ✓ TanDM ✓ 64.1±0.9 71.2±0.9 54.1±0.4 Eu ✓ TanDM ✓ 63.0±0.4 70.1±1.2 44.7±0.1 Rie ✓ TanDM × 59.9±0.1 55.8±1.0 46.6±0.1 Rie × - ✓ 59.8±0.9 66.3±1.0 51.1±0.1 Table 2: Ablation study of different alignment methods, features (Co&Deep), and similarity computation (Sim) for covariance matrix
+[p8.s3] (methods, text, p8) information essential for robust decoding, and their fusion yields substantially better cross-day generalization than either feature alone.
+[p8.s4] (methods, heading, p8) Number of Days Included in a Hyperedge
+[p8.s5] (methods, text, p8) We count the distinct days per hyperedge in the covariance-based hypergraph component.
+[p8.s6] (methods, text, p8) On both ECoG128 and Stieger2021, hypergraphs built with TanDM contain more distinct days per hyperedge than those using cosine similarity, while the number of samples per hyperedge stays constant (Figure 2, Figure D.1).
+[p8.s7] (methods, text, p8) This suggests that Riemannian distance-based similarity better aligns samples across days, likely explaining MRieHy’s superior performance.
+[p8.s8] (methods, text, p8) Figure 3 shows the neighbor vertices and incident hyperedges for the same sample, taken from Subject 1 of the Stieger2021 dataset, in the covariance-based hypergraph component built with cosine similarity and with TanDM.
+[p8.s9] (methods, text, p8) In the cosine-similarity case 19 of 31 neighbor vertices belong to Day 4—the same day as the target vertex.
+[p8.s10] (methods, text, p8) The TanDM case contains only 6 of 17 neighbor vertices from Day 4; the remaining vertices are same-class (Right Hand) samples from various days.
+[p8.s11] (methods, text, p8) This intuitively supports that Riemannian distance-based similarity helps hyperedges aggregate same-class vertices across different days.
+[p8.s12] (methods, fragment, p8) (a) Dataset: ECoG128 Sim: Cos
+[p8.s13] (methods, fragment, p8) (b) Dataset: ECoG128 Sim: TanDM
+[p8.s14] (methods, fragment, p8) (c) Dataset: Stieger2021 Subj:1 Sim: Cos
+[p8.s15] (methods, fragment, p8) (d) Dataset: Stieger2021 Subj:1 Sim: TanDM
+[p8.s16] (methods, caption, p8) Figure 2: Percentage of distinct days per hyperedge in the covariance-based hypergraph component
+[p8.s17] (methods, caption, p8) Figure 3: Neighbor vertices and incident hyperedges for a sample from Stieger2021 dataset Subject 1 in the covariance-based hypergraph component built with cosine similarity (left) and with TanDM (right). Numbers indicate the day each vertex is from.
+[p9.s1] (methods, heading, p9) Impact of the Number of Training Days
+[p9.s2] (methods, text, p9) We study how training days affect test accuracy for MRieHy and its two components, as shown in Figure 4.
+[p9.s3] (methods, text, p9) On ECoG128, MRieHy’s accuracy rises markedly from one to three training days and then plateaus from four to five days; on Stieger2021, it improves steadily as more training days are added.
+[p9.s4] (methods, text, p9) The two feature components exhibit distinct learning patterns.
+[p9.s5] (methods, text, p9) The deep feature-based component performs poorly with limited data but improves considerably when more data become available, whereas the covariance-based component, which relies on Riemannian tangent space distance to mean similarity, remains relatively stable across training days.
+[p9.s6] (methods, text, p9) This aligns with known characteristics of BaseNet’s data dependence and the stability of Riemannian MDM [31].
+[p9.s7] (methods, text, p9) These results confirm that our tangent space similarity inherits Riemannian geometry’s stability, and that MRieHy’s multifeature architecture effectively combines both feature types’ complementary strengths: covariance representations are especially valuable with limited training data, while deep features become advantageous with larger datasets.
+[p9.s8] (methods, fragment, p9) (a) ECoG128 dataset
+[p9.s9] (methods, fragment, p9) (b) Average of 7 subjects from Stieger2021 dataset
+[p9.s10] (methods, caption, p9) Figure 4: Impact of training day count on MRieHy and component hypergraph performance.
+[p9.s11] (methods, heading, p9) Parameter Sensitivity
+[p9.s12] (methods, text, p9) We further evaluate MRieHy’s sensitivity to three key hyperparameters: the number of neighbors k for hyperedge generation, the regularization weight η for multi-hypergraph fusion, and the online buffer size.
+[p9.s13] (methods, text, p9) Experiments were conducted on the BCI Competition IV 2a dataset (Figure 5 upper row) with default values k = 2, η = 10000, buffer size = 32, and on the Stieger2021 dataset (Figure 5 bottom row)with defaults k = 5, η = 500,000, buffer size = 32.
+[p9.s14] (methods, text, p9) In each analysis, one hyperparameter is varied while the others remain fixed.
+[p9.s15] (methods, text, p9) As shown in Figure 5 left column, MRieHy’s accuracy stays relatively stable across different values of k on both datasets.
+[p9.s16] (methods, text, p9) For η, accuracy increases slightly as η grows on the BCI Competition dataset (Figure 5 upper middle) but remains stable on Stieger2021 (Figure 5 bottom middle).
+[p9.s17] (methods, text, p9) Finally, Figure 5 right column indicates that larger buffer sizes yield a small accuracy gain on the BCI Competition dataset, whereas on Stieger2021 accuracy increases marginally and then plateaus as the buffer grows.
+[p9.s18] (methods, text, p9) These results suggest that optimal hyperparameter combinations vary across datasets, yet overall performance remains robust to changes in these hyperparameters.
+[p9.s19] (methods, caption, p9) Figure 5: Effect of k, η, and buffer size on MRieHy’s average test accuracy across 9 subjects on BCI Competition IV 2a (upper row) and 7 subjects on Stieger2021 (bottom row).
+[p10.s1] (conclusion, heading, p10) Conclusion
+[p10.s2] (conclusion, text, p10) In conclusion, this paper presented the Multi-feature Riemannian Hypergraph (MRieHy), a novel framework for online test-time adaptation of MI-BCIs.
+[p10.s3] (conclusion, text, p10) By combining a Riemannian-distance-based hypergraph over covariance matrices with a cosine-similarity-based hypergraph over deep features, MRieHy effectively mitigates cross-day performance degradation without labeled test-day data.
+[p10.s4] (conclusion, text, p10) A limitation lies in the buffer sampling, which lacks stability analysis and outlier rejection mechanisms.
+[p10.s5] (conclusion, text, p10) Future work will explore more robust buffer management with anomaly detection for long-term plug-and-play BCI use.
+[p10.s6] (references, heading, p10) References
+[p12.s1] (references, heading, p12) A
+[p12.s2] (references, heading, p12) Multi-feature Hypergraph Learning Details
+[p12.s3] (references, heading, p12) 2 HW(De)−1H⊤(Dv)−1
+[p12.s4] (references, heading, p12) B
+[p12.s5] (references, heading, p12) Computational Cost
+[p13.s1] (references, heading, p13) C
+[p13.s2] (acknowledgments, heading, p13) Ethics Statement
+[p13.s3] (acknowledgments, text, p13) Experiments that contribute to this work were approved by IRB.
+[p13.s4] (acknowledgments, text, p13) All subjects consent to participate.
+[p13.s5] (acknowledgments, text, p13) All electrode locations are exclusively dictated by clinical considerations.
+[p13.s6] (acknowledgments, heading, p13) D
+[p13.s7] (acknowledgments, heading, p13) Percentage of Distinct Days per Hyperedge for More Subjects
+[p13.s8] (acknowledgments, fragment, p13) (a) Dataset: Stieger2021 Subj:12 Sim: Cos
+[p13.s9] (acknowledgments, fragment, p13) (b) Dataset: Stieger2021 Subj:12 Sim: TanDM
+[p13.s10] (acknowledgments, fragment, p13) (e) Dataset: Stieger2021 Subj:28 Sim: Cos
+[p13.s11] (acknowledgments, fragment, p13) (f) Dataset: Stieger2021 Subj:28 Sim: TanDM
+[p13.s12] (acknowledgments, fragment, p13) (i) Dataset: Stieger2021 Subj:46 Sim: Cos
+[p13.s13] (acknowledgments, fragment, p13) (j) Dataset: Stieger2021 Subj:46 Sim: TanDM
+[p13.s14] (acknowledgments, fragment, p13) (c) Dataset: Stieger2021 Subj:26 Sim: Cos
+[p13.s15] (acknowledgments, fragment, p13) (d) Dataset: Stieger2021 Subj:26 Sim: TanDM
+[p13.s16] (acknowledgments, fragment, p13) (g) Dataset: Stieger2021 Subj:30 Sim: Cos
+[p13.s17] (acknowledgments, fragment, p13) (h) Dataset: Stieger2021 Subj:30 Sim: TanDM
+[p13.s18] (acknowledgments, fragment, p13) (k) Dataset: Stieger2021 Subj:50 Sim: Cos
+[p13.s19] (acknowledgments, fragment, p13) (l) Dataset: Stieger2021 Subj:50 Sim: TanDM
+[p13.s20] (acknowledgments, text, p13) Figure D.1: Percentage of distinct days per hyperedge in the covariance-based hypergraph component

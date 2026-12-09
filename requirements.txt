@@ -1,0 +1,7 @@
+pymupdf>=1.24,<3
+requests>=2.31,<3
+numpy>=1.26,<3
+openpyxl>=3.1,<4      # .xlsx data tables
+xlrd>=2.0,<3          # .xls data tables
+anthropic>=2.0,<3     # --llm anthropic (Claude API); optional: without it the run uses rules
+pytest>=8             # tests

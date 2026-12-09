@@ -1,0 +1,89 @@
+{
+  "started_at": "2026-12-08T03:52:23-04:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "cpu_count": 12,
+  "backend": "rules",
+  "backend_note": "rules only (--llm none)",
+  "model_switched_off": "",
+  "papers": 5,
+  "total_seconds": 67.5,
+  "per_paper": [
+    {
+      "paper": "01_Meigs_2008_Type_2_Diabetes",
+      "seconds": 6.1,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "rules"
+    },
+    {
+      "paper": "02_Cohen_2018_CancerSEEK",
+      "seconds": 4.2,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 7,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 8
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "rules"
+    },
+    {
+      "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+      "seconds": 6.0,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 2,
+        "CANNOT BE ASSESSED": 5
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "rules"
+    },
+    {
+      "paper": "04_Parsons_2008_Glioblastoma",
+      "seconds": 3.9,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "rules"
+    },
+    {
+      "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+      "seconds": 46.9,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "rules"
+    }
+  ],
+  "llm_usage": {},
+  "citations": {
+    "checked": 362,
+    "confirmed": 362
+  },
+  "estimated_cost_usd": 0.0,
+  "pass_seconds": {
+    "rules": 67.3
+  },
+  "claim_status": {
+    "VERIFIED": 36,
+    "CONTRADICTED": 2,
+    "CANNOT BE ASSESSED": 37
+  },
+  "papers_without_readable_file": []
+}

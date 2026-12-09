@@ -1,0 +1,225 @@
+{
+  "started_at": "2026-12-08T22:40:49-04:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "cpu_count": 12,
+  "backend": "anthropic:claude-haiku-5-5",
+  "backend_note": "anthropic:claude-haiku-5-5 (referee anthropic:claude-opus-5-5)",
+  "model_switched_off": "",
+  "papers": 10,
+  "total_seconds": 701.5,
+  "per_paper": [
+    {
+      "paper": "01_Fournier_2019_Unpaid_Work_Science_Professions",
+      "seconds": 112.4,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 9
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "02_Solvang_2024_Flagged_Observations_Norwegian_Sea",
+      "seconds": 83.4,
+      "claims": 11,
+      "claim_status": {
+        "VERIFIED": 1,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "03_Kotze_2021_Rabies_Elimination_Model",
+      "seconds": 115.7,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "04_Nunes_2020_Heterogeneity_Normative_Models",
+      "seconds": 86.7,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+      "seconds": 83.1,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 2,
+        "CANNOT BE ASSESSED": 9
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "06_Kukulowicz_2024_Enterococcus_Fish_Poland",
+      "seconds": 78.6,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 1,
+        "CANNOT BE ASSESSED": 8
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "07_Schwartz_2022_Gender_Mentoring_Life_Sciences",
+      "seconds": 96.1,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+      "seconds": 92.3,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "09_Bhat_2024_Flapping_Wings_Water_Surface",
+      "seconds": 101.8,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 11
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "10_Riitters_2023_Landscape_Pattern_Mapping",
+      "seconds": 70.1,
+      "claims": 14,
+      "claim_status": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    }
+  ],
+  "llm_usage": {
+    "calls": 225,
+    "input_tokens": 684274,
+    "output_tokens": 136791
+  },
+  "usage_by_step": {
+    "other": {
+      "calls": 1,
+      "input_tokens": 21,
+      "output_tokens": 4
+    },
+    "claims": {
+      "calls": 20,
+      "input_tokens": 86964,
+      "output_tokens": 20616
+    },
+    "verdicts": {
+      "calls": 145,
+      "input_tokens": 430979,
+      "output_tokens": 85287
+    },
+    "questions": {
+      "calls": 10,
+      "input_tokens": 25730,
+      "output_tokens": 5362
+    },
+    "summary": {
+      "calls": 10,
+      "input_tokens": 6317,
+      "output_tokens": 2619
+    },
+    "recompute": {
+      "calls": 39,
+      "input_tokens": 134263,
+      "output_tokens": 22903
+    }
+  },
+  "referee_usage": {
+    "model": "anthropic:claude-opus-5-5",
+    "calls": 28,
+    "input_tokens": 245927,
+    "output_tokens": 36182,
+    "by_step": {
+      "figures": {
+        "calls": 12,
+        "input_tokens": 27043,
+        "output_tokens": 2215
+      },
+      "expert": {
+        "calls": 10,
+        "input_tokens": 202184,
+        "output_tokens": 31791
+      },
+      "verdicts": {
+        "calls": 6,
+        "input_tokens": 16700,
+        "output_tokens": 2176
+      }
+    }
+  },
+  "second_opinion_usage": {
+    "model": "anthropic:claude-sonnet-5-5",
+    "calls": 87,
+    "input_tokens": 537675,
+    "output_tokens": 41714
+  },
+  "expert_fallback_usage": {
+    "model": "anthropic:claude-sonnet-5-5",
+    "calls": 1,
+    "input_tokens": 13885,
+    "output_tokens": 2090
+  },
+  "citations": {
+    "checked": 815,
+    "confirmed": 815
+  },
+  "estimated_cost_usd": 3.3853,
+  "status": "complete",
+  "kept_rule_dossier": [],
+  "pass_seconds": {
+    "fetch": 57.1,
+    "run_code": 240.9,
+    "rules": 63.1,
+    "model": 340.1
+  },
+  "claim_status": {
+    "VERIFIED": 48,
+    "CONTRADICTED": 3,
+    "CANNOT BE ASSESSED": 94
+  },
+  "papers_without_readable_file": []
+}

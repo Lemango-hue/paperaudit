@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "dryad",
+  "key": "nzs7h44rc",
+  "url": "https://datadryad.org/dataset/doi:10.5061/dryad.nzs7h44rc",
+  "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size \u00b7 paper.pdf \u00b7 p. 1 \u00b7 introduction \u00b7 sentence p1.s24]",
+  "files": [],
+  "skipped": [
+   "AllGenesGRCh37.txt (download failed: HTTPError)",
+   "AllPhenotypeSNPs.txt (download failed: HTTPError)",
+   "AllSexDiffSNPs.txt (download failed: HTTPError)",
+   "FemaleBodyFatPercentSexDiffSNPs.txt (download failed: HTTPError)",
+   "GOSexDifferenceGRCh37.txt (download failed: HTTPError)",
+   "LDBlocks.txt (download failed: HTTPError)",
+   "PhenotypeSNPsPleiotropy.txt (download failed: HTTPError)",
+   "PrunedPhenotypeSNPs.txt (download failed: HTTPError)",
+   "PrunedSexDiffSNPs.txt (download failed: HTTPError)",
+   "ReadMe.txt (download failed: HTTPError)",
+   "SexDiffGOGenes.txt (download failed: HTTPError)",
+   "SexDiffSNPsPleiotropy.txt (download failed: HTTPError)"
+  ],
+  "error": ""
+ },
+ {
+  "kind": "github",
+  "key": "audreyarner/dimorphism-evolution",
+  "url": "https://github.com/audreyarner/dimorphism-evolution",
+  "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size \u00b7 paper.pdf \u00b7 p. 15 \u00b7 methods \u00b7 sentence p15.s9]",
+  "files": [
+   "fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R",
+   "fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R",
+   "fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R",
+   "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh",
+   "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R",
+   "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh",
+   "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+   "fetched/github_dimorphism-evolution/Phenotypes/Height/Script1HeightDownload.Initial.Cleaning.sh",
+   "fetched/github_dimorphism-evolution/Phenotypes/Height/Script2HeighttSDStoPdiff.R",
+   "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script1HCDownload.Initial.Cleaning.sh",
+   "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script2HCtSDStoPdiff.R",
+   "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script1WaistCircDownload.Initial.Cleaning.sh",
+   "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script2WaistCirctSDStoPdiff.R",
+   "fetched/github_dimorphism-evolution/README.md"
+  ],
+  "skipped": [],
+  "error": ""
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "kind": "synapse",
+  "key": "syn18485175",
+  "url": "https://www.synapse.org/#!Synapse:syn18485175",
+  "cite": "[05_Mathys_2019_Alzheimers_Single_Cell \u00b7 paper.pdf \u00b7 p. 9 \u00b7 acknowledgments \u00b7 sentence p9.s42]",
+  "files": [],
+  "skipped": [],
+  "error": "Synapse: needs a Synapse account and a signed data-use agreement"
+ },
+ {
+  "kind": "synapse",
+  "key": "syn3157322",
+  "url": "https://www.synapse.org/#!Synapse:syn3157322",
+  "cite": "[05_Mathys_2019_Alzheimers_Single_Cell \u00b7 paper.pdf \u00b7 p. 9 \u00b7 acknowledgments \u00b7 sentence p9.s43]",
+  "files": [],
+  "skipped": [],
+  "error": "Synapse: needs a Synapse account and a signed data-use agreement"
+ },
+ {
+  "kind": "request",
+  "key": "code",
+  "url": "",
+  "cite": "[05_Mathys_2019_Alzheimers_Single_Cell \u00b7 paper.pdf \u00b7 p. 9 \u00b7 acknowledgments \u00b7 sentence p9.s49]",
+  "files": [],
+  "skipped": [],
+  "error": "available only on request from the authors: nothing public to fetch"
+ }
+]

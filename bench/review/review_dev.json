@@ -1,0 +1,352 @@
+[
+ {
+  "n": 1,
+  "paper": "plos_10.1371_journal.pone.0151148",
+  "claim_id": "C22",
+  "system_verdict": "contradicted",
+  "correct_verdict": "contradicted",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "p9.s16 gives n=10/30, p=0.0592 for s3001 but the Fig 4B legend (p11.s1) gives n=8/13, p=0.2297; the text numbers are copied from the s3000 allele (p9.s12, p10.s1), so the stats are contradicted (the 'not different' finding itself holds)."
+ },
+ {
+  "n": 2,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C28",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Methods state the teachers Qwen3-4B (p7.s2) and Qwen3-8B (p7.s5) and students 1.2B-4B (p7.s17); the open question is a limitation statement. The quoted p35.s8 is only the checklist restating the Limitations paragraph, a weak choice of evidence."
+ },
+ {
+  "n": 3,
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C11",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Low Jc (p7.s22) and non-volatility (p7.s24-25, p34.s2) are shown, but nothing in the body demonstrates scalability or logic functionality."
+ },
+ {
+  "n": 4,
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C7",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "p10.s22 says explicitly that 'HPO did not actively connect service users onwards to physical activity' and p10.s23 gives the smoking-cessation reason, so 'only' (among the three types studied) holds; partially_supported is acceptable as a judgment call, but the issue's premise that this is not stated is wrong."
+ },
+ {
+  "n": 5,
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C9",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "p7.s19 (nine devices, Fig 4a) shows larger Jc for more anisotropic devices and p7.s20-21 simulations confirm it; p3.s15 is an intro restatement but the other quotes are body."
+ },
+ {
+  "n": 6,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C26",
+  "system_verdict": "cited_external",
+  "correct_verdict": "cited_external",
+  "verdict_ok": true,
+  "evidence_ok": null,
+  "note": "p10.s4 only reports Mengesha et al. [25], whose result disagrees with this study; the claim rests entirely on the citation."
+ },
+ {
+  "n": 7,
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C19",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The dataset description in p6.s15 (with p6.s13-14) is the paper's own methodological statement; it is a design choice that is reported, not inferred."
+ },
+ {
+  "n": 8,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C2",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Clinical data and BMI (p4.s14, all p>0.05), haematology (p4.s20, Table 3), inflammation (Table 4, p10.s7-12) and cytokines (p6.s27) are all similar; the issue claiming that no BMI comparison exists is wrong (p4.s14: 17.4 vs 17.2, p>0.05)."
+ },
+ {
+  "n": 9,
+  "paper": "plos_10.1371_journal.pone.0317573",
+  "claim_id": "C15",
+  "system_verdict": "unsupported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": false,
+  "evidence_ok": false,
+  "note": "The rarity is backed by the intro (p4.s9 'Only a few studies examined amygdala nuclei', p5.s5 'no studies examining amygdala nuclei in AdjD') while 'important' is a value judgment; the quoted p14.s18 and p7.s14 are irrelevant, and the actual sentence is p16.s1, not p16.s2."
+ },
+ {
+  "n": 10,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C30",
+  "system_verdict": "unsupported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": false,
+  "evidence_ok": null,
+  "note": "Table 1 (p5.s2-p6.s14) shows only about 7 of 60 patients with spleen grade 5-6, which bears out 'numbers are low', though no test backs 'too low to conclude'; the mechanical downgrade to unsupported ignores this table."
+ },
+ {
+  "n": 11,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C8",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "I checked Table 5 on PDF p18: Ours beats GRAPE in 6/8 maths cells (losing only Gemma T1/T2) and 6/8 coding cells (losing SmolLM3 and LFM on MBPP+); p6.s25 and the p18.s19 caption back the no-new-generation part."
+ },
+ {
+  "n": 12,
+  "paper": "plos_10.1371_journal.pone.0151148",
+  "claim_id": "C20",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "p9.s14 (results) and the Fig 3C-D legend p10.s1 both report foreshortened craniofacial structure in s3000 mutants."
+ },
+ {
+  "n": 13,
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C11",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The body shows LSO and SP connecting to physical activity with different support (p10.s16 practical support, SP only throughout; p10.s19 LSO contact ends at attendance); the quotes p16.s5 and p3.s18 only establish the three types and miss these key passages."
+ },
+ {
+  "n": 14,
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C14",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The expectation is stated in results p10.s2-3 and borne out by p10.s20-24 (no false detections at eps=0, detection rising with eps); the quotes are line fragments of the claim itself."
+ },
+ {
+  "n": 15,
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C8",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "p7.s17 states the mechanism, p7.s19 says the Jc-Hk data are 'in agreement with the proposed Neel vector switching mechanism', and p7.s26-27 support the staggered-field role; partially_supported would also be defensible given the correlational evidence."
+ },
+ {
+  "n": 16,
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C4",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "supported",
+  "verdict_ok": false,
+  "evidence_ok": true,
+  "note": "The body itself says the angular dependence 'is inconsistent with the simple macrospin approximation' (p6.s6, with p5.s9, p6.s2) and resolves it with defect micromagnetics (p6.s13); the issue claiming this is only in the abstract or conclusion is wrong."
+ },
+ {
+  "n": 17,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C28",
+  "system_verdict": "unsupported",
+  "correct_verdict": "supported",
+  "verdict_ok": false,
+  "evidence_ok": true,
+  "note": "Results p4.s14 give group values with p>0.05 for age, duration of illness, parasite grade, spleen and liver size (Table 1, Fig 1); the system missed this sentence and downgraded mechanically."
+ },
+ {
+  "n": 18,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C21",
+  "system_verdict": "unsupported",
+  "correct_verdict": "supported",
+  "verdict_ok": false,
+  "evidence_ok": true,
+  "note": "Table 3 (p9.s2-3) gives neutrophils 0.7/1.1 and WBC 2.1/2.1 (x10^3/ul) against the stated normal ranges of 2-7.5 and 4.5-10.5 (p9.s9, p10.s1), so both cohorts are below normal; the system missed the table."
+ },
+ {
+  "n": 19,
+  "paper": "arxiv_2509.04633v3",
+  "claim_id": "C20",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "unsupported",
+  "verdict_ok": false,
+  "evidence_ok": false,
+  "note": "This is a proposal paper with no experiments (p3.s9 'All proposed experiments'); p4.s7 and p5.s1 describe planned measurements, nothing compares against in silico systems, and p19.s10 concedes the world model remains a black box."
+ },
+ {
+  "n": 20,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C22",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Table 6 (p20.s24 vs p20.s25) gives Gemma T1 MATH500 0.043 for standalone DPO vs 0.171 for the recipe, and LFM improves under T1 (0.491->0.510, Table 7) and T2 (Table 5)."
+ },
+ {
+  "n": 21,
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C14",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The low PA-specific referrals (p8.s2, p16.s20) support the 'under-utilized' inference, but the premise of high inactivity in Ireland comes only from the intro and its citations."
+ },
+ {
+  "n": 22,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C29",
+  "system_verdict": "unsupported",
+  "correct_verdict": "unsupported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "This is a limitations or scope remark (p10.s35); the body only shows the binary-verifier setting (p6.s27), so unsupported is acceptable even though the claim is near-definitional; the 'no body quote verified' downgrade ignored the valid context quotes."
+ },
+ {
+  "n": 23,
+  "paper": "arxiv_2610.34624v1",
+  "claim_id": "C10",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The Neel vector orientation is determined electrically (p5.s2-3), but the measurement is spatially averaged over micro-bar devices (p5.s9) and 'nanoscale' rests only on simulations."
+ },
+ {
+  "n": 24,
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C29",
+  "system_verdict": "unsupported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": false,
+  "evidence_ok": true,
+  "note": "No sample-size procedure is presented, but the detection probability vs n study (p10.s14-24, Fig 3.3) and the n=20/200/2000 reliability bands (p10.s9-12) partly back it; this is a borderline case between unsupported and partially_supported."
+ },
+ {
+  "n": 25,
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C15",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The dataset description in p6.s11 is the paper's own reported fact."
+ },
+ {
+  "n": 26,
+  "paper": "plos_10.1371_journal.pone.0262225",
+  "claim_id": "C26",
+  "system_verdict": "unsupported",
+  "correct_verdict": "unsupported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "This is a speculative explanation (p5.s37) for differences with external studies [14,15]; the paper has no data on herd immunity, schedules or HIV prevalence differences, and p3.s24 even finds no serotype difference by HIV status."
+ },
+ {
+  "n": 27,
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C28",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "This is a results statement (p7.s11) illustrated by p7.s12-14 and p8.s1 (referral sources differ by type: healthcare for HPO/SP, self-referral for LSO)."
+ },
+ {
+  "n": 28,
+  "paper": "arxiv_2608.16134v1",
+  "claim_id": "C22",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Table 1 (p7.s3 region) gives EuHy 45.7+/-5.6, MEuHy 56.5+/-2.3 and MRieHy 64.1+/-0.9 on ECoG128; the 'ineffectiveness' wording is interpretive but follows from the comparison."
+ },
+ {
+  "n": 29,
+  "paper": "plos_10.1371_journal.pntd.0005727",
+  "claim_id": "C22",
+  "system_verdict": "unsupported",
+  "correct_verdict": "unsupported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The low eosinophils (p4.s21) and pancytopenia (p4.s19) are both shown, but the causal link is untested speculation; partially_supported would also be defensible, and the downgrade note is inaccurate since the quotes are verbatim body text."
+ },
+ {
+  "n": 30,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C30",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "avg@8 evaluation is in p18.s6 and the single training run in p36.s8 and p35.s8 (checklist and appendix restating Section 8)."
+ },
+ {
+  "n": 31,
+  "paper": "plos_10.1371_journal.pone.0262225",
+  "claim_id": "C24",
+  "system_verdict": "cited_external",
+  "correct_verdict": "cited_external",
+  "verdict_ok": true,
+  "evidence_ok": null,
+  "note": "The own figure (25%, p5.s34) is in the body, but the comparison values of 22% and 23% come only from refs [12,13] (p5.s35)."
+ },
+ {
+  "n": 32,
+  "paper": "plos_10.1371_journal.pone.0318687",
+  "claim_id": "C13",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Results p8.s2 (a minority reported PA-specific referrals) and p8.s3, plus p16.s20; p7.s12 shows healthcare is a major source, so 'from healthcare and other professionals' is fair."
+ },
+ {
+  "n": 33,
+  "paper": "arxiv_2611.26803v1",
+  "claim_id": "C23",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "Tables 5-7 show standalone DPO failing for Gemma (4.3%) and the warm-start recipe lifting it to 17.1%, with LFM also improved (p10.s21, p10.s24); this is a controlled ablation, so supported is reasonable, though partially_supported is an acceptable judgment call."
+ },
+ {
+  "n": 34,
+  "paper": "arxiv_2610.04790v1",
+  "claim_id": "C28",
+  "system_verdict": "partially_supported",
+  "correct_verdict": "partially_supported",
+  "verdict_ok": true,
+  "evidence_ok": false,
+  "note": "The verdict is fine since the body never shows simplicity, and Bayes factors with uncertainty bands only partly show 'more informative'. But the 'supports' quote p2.s14 ('This approach is simple and widely used') describes the traditional empirical-coverage method, not the proposed one, so it is misattributed."
+ },
+ {
+  "n": 35,
+  "paper": "plos_10.1371_journal.pone.0317573",
+  "claim_id": "C27",
+  "system_verdict": "supported",
+  "correct_verdict": "supported",
+  "verdict_ok": true,
+  "evidence_ok": true,
+  "note": "The power analysis (p9.s39-40: detectable f>=0.28) plus the expected small effects (p12.s4) support possible underpowering; 'comparable to previous studies' rests on citations, so partially_supported would be equally acceptable."
+ }
+]

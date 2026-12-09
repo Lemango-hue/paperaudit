@@ -1,0 +1,1028 @@
+{
+  "paper_id": "01_Fournier_2019_Unpaid_Work_Science_Professions",
+  "title": "Unpaid work and access to science professions",
+  "key_findings": [
+    {
+      "text": "Headline claim 1 is stated, but the tool found no independent passage or data cell that checks it: We compared the success of UK science graduates who took paid or unpaid work six-months after graduation in…",
+      "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s8]"
+    },
+    {
+      "text": "Headline claim 6 is stated, but the tool found no independent passage or data cell that checks it: Socioeconomic inequality in the likelihood of entering STEM by taking an unpaid position is a well-founded…",
+      "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s11]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper examines whether unpaid work is an effective entry route into science careers, comparing UK science graduates who took paid or unpaid work six months after graduation. Outcomes measured 3.5 years later were high salary and working in a STEM field. Unpaid work was initially associated with lower earnings and lower STEM persistence than paid work, but graduates who used personal connections to get unpaid positions persisted in STEM at rates similar to paid workers. A STEM position six months after graduation was linked to higher STEM persistence than a non-STEM position for both groups, though the gap was smaller for unpaid workers. The authors state that socioeconomic inequality in access to STEM through unpaid positions is a well-founded concern for workforce diversity.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "We compared the success of UK science graduates who took paid or unpaid work six-months after graduation in obtaining a high salary or working in a STEM (Science, Technology Engineering and Mathematics) field 3.5 years later.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim describes the comparison performed: paid versus unpaid work at six months, with salary and STEM employment at 3.5 years. The passages report exactly this analysis. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work,",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table B: Multivariate regression of labour market outcomes 3.5 years after graduation on demographic and job characteristics 6 months after graduation.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s1]",
+          "role": "supports (supplement)"
+        },
+        {
+          "quote": "Table row — Dependent variables→ | Outcome 3.5 years after graduation: Real ln salary1 | In STEM workforce",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s3]",
+          "role": "supports (supplement)"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "'High salary' is analysed as continuous earnings rather than a high-salary threshold, a minor wording difference."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim describes a comparison of paid versus unpaid work six months after graduation in terms of later high salary and STEM employment, but it does not state any specific number. Without a reported value, there is no target quantity for RESULT to reproduce. The tables contain regression coefficie"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds; The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors. The supplied data do not hold what it needs: The claim describes a comparison of paid versus unpaid work six months after graduation in terms of later high salary and STEM employment, but it does not state any specific number. Without a reported value, there is no target quantity for RESULT to reproduce…. The authors' code could not reproduce it here: S1_Fig_figure_1_script.R stopped: it reads figure_1_data.csv, which the folder does not contain."
+    },
+    {
+      "n": 2,
+      "claim": "Initially taking unpaid work was associated with lower earnings and lower persistence in STEM compared with paid work.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Passages show unpaid work associated with lower salary (22.5% lower, p<0.001) and a negative association with STEM persistence overall, though the STEM persistence difference was not significant in one linear model (p=0.106), a nuance the claim omits; the personal-connection result is the abstract's second part and is not part of the claim. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position (p < 0.001,",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Taking unpaid work, regardless of how it was obtained, had a negative association with salary. Taking unpaid work only has a negative association with persistence in STEM when not found through personal connections.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 8 · methods · Figure 2 · sentence p8.s1]",
+          "role": "supports"
+        },
+        {
+          "quote": "unpaid workers who found their position through personal connections are in fact almost equally likely to be working in STEM three years later as paid workers who found their position through other means (difference is 0.2 percentage points, p = 0.970).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work, but this difference was not statistically significant (p = 0.106,",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Persistence-in-STEM association is not statistically significant in the linear regression reported at p10.s14 (p = 0.106), so the claim's 'lower persistence' is only supported by the other specification.",
+        "Associations are observational; the claim's wording is acceptable but should not imply causation."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 3,
+      "claim": "Graduates who used personal connections to obtain unpaid positions were as likely to persist in STEM as paid workers.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passage directly reports a near-zero, non-significant difference (0.2 pp, p = 0.970) in three-year STEM persistence between unpaid workers who used personal connections and paid workers who found work by other means, which matches the claim. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "unpaid workers who found their position through personal connections are in fact almost equally likely to be working in STEM three years later as paid workers who found their position through other means (difference is 0.2 percentage points, p = 0.970).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "This difference is not statistically significant (p = 0.205),",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s6]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The comparison group is specifically paid workers who found their position by other means, not all paid workers; the claim's wording is broader.",
+        "The estimate is a conditional regression association from observational data, not a causal effect.",
+        "Absence of a significant difference (p = 0.970) is not proof of equivalence; no equivalence test or confidence interval is reported in the passage."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "related verified claims",
+      "status_detail": "no passage matching this claim was found by the tool; supported by claims 4, 14 (VERIFIED), which share its key terms",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly.",
+      "supported_by": [
+        4,
+        14
+      ]
+    },
+    {
+      "n": 4,
+      "claim": "Obtaining a position in STEM six months after graduation was associated with higher rates of persistence in STEM compared with a position outside STEM for both paid and unpaid workers.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passage p12.s17 reports a positive STEM-persistence association within both paid (51.6 pp) and unpaid (27.6 pp) workers, with the unpaid difference being smaller, matching the claim's direction and its 'considerably smaller for unpaid' qualifier. The claim is correlational but the paper's wording is associational, so it is adequately supported. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "This positive association between being initially and subsequently in a STEM position holds separately for both paid and unpaid workers (51.6 percentage points, p < 0.001; and 27.6%, p = 0.001 respectively;",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s17]",
+          "role": "supports"
+        },
+        {
+          "quote": "those whose six-month position was STEM-related were 51 percentage points more likely to be working in a science job three years later,",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s16]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Association is observational; the claim's wording 'associated with' is appropriate but should not be read causally.",
+        "Unpaid-group estimate (27.6 pp) is reported as a percentage-point figure in one place and as '%' in another; minor reporting inconsistency."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 5,
+      "claim": "The persistence advantage of a STEM position six months after graduation is considerably smaller for unpaid workers than for paid workers.",
+      "type": "comparison",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "The passages give only a pooled STEM persistence advantage and no separate estimates for paid and unpaid workers. The Fig 2 caption concerns salaries and the personal-connections route, not this comparison, and the Table 3 passage shows headers without numbers. No passage matching this claim was found by the tool in the paper or its data.",
+      "evidence": [
+        {
+          "quote": "Pooling those in paid and unpaid work six months after graduation, those whose six-month position was STEM-related were 51 percentage points more likely",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s16]",
+          "role": "context"
+        },
+        {
+          "quote": "for paid workers initially taking a STEM role has a persistent association with salaries.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 8 · methods · Figure 2 · sentence p8.s1]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No group-specific persistence advantage (paid vs unpaid) is reported in the passages",
+        "'Considerably smaller' is not quantified",
+        "Pooled 51 pp estimate is not split by work type"
+      ],
+      "raw_verdict": "unsupported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "related verified claims",
+      "status_detail": "no passage matching this claim was found by the tool; supported by claims 2, 4, 14 (VERIFIED), which share its key terms",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it.",
+      "supported_by": [
+        2,
+        4,
+        14
+      ]
+    },
+    {
+      "n": 6,
+      "claim": "Socioeconomic inequality in the likelihood of entering STEM by taking an unpaid position is a well-founded concern for scientific workforce diversity.",
+      "type": "interpretation",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s11]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The discussion says the concern is only 'potentially well-founded', and the paper rules out causal inference. The claim states it flatly as 'well-founded'. The passages show that unpaid STEM work is associated with persistence in STEM, but they do not directly report SES differences in taking unpaid work. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "the concerns about access to unpaid work based on socioeconomic status are potentially well-founded:",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 13 · discussion · sentence p13.s21]",
+          "role": "supports"
+        },
+        {
+          "quote": "work–makes drawing causal inference on the impact of unpaid work on future career outcomes not possible with these data.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 13 · discussion · sentence p13.s10]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "Six-month position found through personal connections: 0.093\u0003\u0003",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 7 · methods · Table 3 · sentence p7.s9]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The paper hedges ('potentially well-founded'); the claim drops the hedge.",
+        "The paper says causal inference is not possible with these data, so the claim is interpretive and goes beyond what is established."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Not shown: The paper hedges ('potentially well-founded'); the claim drops the hedge. It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 7,
+      "claim": "Women and graduates known to be high SES or with a good degree were significantly more likely to be in unpaid work than men, low SES, or lower-degree graduates.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s3]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim restates the paper's own results sentence, which reports the data. The proportions in p10.s5 and the significant difference in p10.s7 back the direction and the significance. The claim also keeps the paper's 'known' qualifier. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Women and those known to be high SES or have a good degree, were significantly more likely to be taking unpaid work than men, or those known to be low SES or to have a lower degree respectively (two-sample tests of differences in proportions shown in Table F in S1 File).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s3]",
+          "role": "reports"
+        },
+        {
+          "quote": "A greater proportion of unpaid than paid workers were female (58.0% vs. 48.8%), known to be high SES (37.8% vs. 31.8%), and known to have secured a good degree (66.1% versus 60.6%).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s5]",
+          "role": "supports"
+        },
+        {
+          "quote": "High SES women with Good Degrees were especially over-represented in unpaid work (25.7% in unpaid vs 19.5% in paid work, diff = 6.22%, SE = 0.60%, p < 0.0001).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · Figure 1 · sentence p10.s7]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's caveats are minor. The claim already carries 'known to be', and it makes no population-level generalisation.",
+        "The Table F tests are not among the passages. The text and Fig 1 still report significance."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 8,
+      "claim": "Graduates who were in unpaid work six months after graduation and in paid work 3.5 years later had 22.5% lower gross salary than graduates who initially took paid work.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The 22.5% figure, the direction, the Tobit model and the p < 0.001 significance all appear verbatim in p10.s13, and p10.s12 independently reports a significantly lower income for the same comparison. The only discrepancy is the follow-up interval. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "After controlling for degree class, sex, SES, ethnicity, and cohort of graduation in a Tobit regression, graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position (p < 0.001, Table B in S1 File).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "reports"
+        },
+        {
+          "quote": "had a significantly lower annual income at the later point, compared to those who initially took paid work,",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table B: Multivariate regression of labour market outcomes 3.5 years after graduation on demographic and job characteristics 6 months after graduation.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s1]",
+          "role": "supports (supplement)"
+        },
+        {
+          "quote": "Table row — Dependent variables→ | Outcome 3.5 years after graduation: Real ln salary1 | In STEM workforce",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s3]",
+          "role": "supports (supplement)"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The paper gives the follow-up interval as 'three years later' in the key sentence but '3.5 years' elsewhere (e.g., the claim's own wording and the study design), so the time point is labelled inconsistently.",
+        "The 22.5% figure is from a Tobit model with a percentage interpretation of a coefficient; the passage does not show the underlying coefficient, and the claim's causal-sounding framing ('had 22.5% lower') is associational."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "differs",
+        "value": 22.6,
+        "reported": "22.5%",
+        "table": "data/Figure3/fig3_log_salary_initpers_20190307.csv",
+        "quantity": "Percent lower gross salary for unpaid-work-at-6-months graduates vs. initial paid-work graduates, derived from the log-salary coefficient (-0.226) as a percentage (approximation; the table reports a l",
+        "code": "row = [r for r in TABLES[\"data/Figure3/fig3_log_salary_initpers_20190307.csv\"][\"rows\"] if str(r[0]).startswith(\"Unpaid work\")][0]\nRESULT = -num(row[1]) * 100",
+        "detail": "recomputed 22.6, the paper reports 22.5%"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds; The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors. None of the 4 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them. The authors' code could not reproduce it here: S1_Fig_figure_1_script.R stopped: it reads figure_1_data.csv, which the folder does not contain."
+    },
+    {
+      "n": 9,
+      "claim": "Former unpaid workers were 5.1 percentage points less likely to be employed in a STEM occupation 3.5 years later than graduates initially in paid work, but this difference was not statistically significant (p = 0.106).",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim restates the paper's reported result (5.1 pp, p = 0.106, not significant) and the same sentence appears in the results text; other passages give different comparisons (e.g., 1.5 pp overall, p<0.001; p=0.205 for a subgroup) that concern different quantities and do not contradict it. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "After controlling for degree class, sex, SES, and cohort of graduation in a linear regression, science degree holders who were doing unpaid work six months after graduation and were in paid work 3.5 years after gradation were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work, but this difference was not statistically significant (p = 0.106, Table B in S1 File).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+          "role": "reports"
+        },
+        {
+          "quote": "but they were not significantly less likely to be working in STEM.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table row — Dependent variables→ | Outcome 3.5 years after graduation: Real ln salary1 | In STEM workforce",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s3]",
+          "role": "supports (supplement)"
+        },
+        {
+          "quote": "Table row — Overall | Outcome 3.5 years after graduation: By use of personal connect’s | By initial STEM occupation | Overall By use of personal connect’s | By initial STEM occupation",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "supports (supplement)"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim's 3.5-year outcome is for a subset conditioned on being in paid work at 3.5 years, a selection-related sample not noted in the claim (minor)"
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The closest table (fig3_STEM_initstem) gives the unpaid-work row as 1.41 against a baseline of 0 for paid non-STEM work, and 51.4 for paid STEM work. Neither difference is -5.1. The p = 0.106 is not in any table. The remaining rows of the table were not shown, so the 5.1 figure cannot be confirmed o"
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 10,
+      "claim": "Unpaid workers were 9.3 percentage points more likely to have found their six-month position through personal connections than paid workers.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 11 · results · sentence p11.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text reports the 9.3 pp difference with controls and p < 0.001, and the Table 3 coefficient for Unpaid Work on personal connections is 0.093, matching the claim. The only gap is that the table's standard-error row is not clearly tied to this cell in the extracted passages. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Controlling for degree class, sex, SES, ethnicity, and the cohort of graduation, unpaid workers were 9.3 percentage points more likely to have found their position at six months through personal connections than paid workers (p < 0.001; Table 3).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 11 · results · sentence p11.s8]",
+          "role": "reports"
+        },
+        {
+          "quote": "Six-month position found through personal connections: 0.093\u0003\u0003",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 7 · methods · Table 3 · sentence p7.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim is a regression coefficient from a linear probability model and is described correctly as a conditional difference; the passages do not show the standard error or confidence interval for this specific coefficient, so the p < 0.001 rests on the text."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "differs",
+        "value": 5.478000000000001,
+        "reported": "9.3",
+        "table": "data/Figure3/fig3_STEM_intpers_20190307.csv",
+        "quantity": "Difference in Vol coefficient (percentage points) between unpaid and paid workers obtained through personal connections (unpaid minus paid, 'obtained by pers' rows)",
+        "code": "rows = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"rows\"]\nunpaid_obt = [r for r in rows if str(r[0]).startswith(\"Unpaid\") and \"obtained\" in str(r[0]) and \"not\" not in str(r[0])]\npaid_obt = [r for r in rows if str(r[0]).startswith(\"Paid work\") and \"obtained\" in str(r[0]) and \"not\" not in str(r[0])]\nRESULT = num(unpaid_obt[0][1]) - num(paid_obt[0][1])",
+        "detail": "recomputed 5.478, the paper reports 9.3"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds; The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors. None of the 4 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them. The authors' code could not reproduce it here: S1_Fig_figure_1_script.R stopped: it reads figure_1_data.csv, which the folder does not contain."
+    },
+    {
+      "n": 11,
+      "claim": "Unpaid workers who found their six-month position through personal connections have very similar earnings three years later to unpaid workers who found it by other means.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s2]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The only passage that states the earnings comparison between unpaid workers by job-finding route is p12.s2, which is marked as reporting the data, so it counts as evidence. The surrounding passages (p12.s3, p12.s14) report other earnings comparisons and do not contradict it. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Unpaid workers who found their 6-month position through personal connections have very similar earnings three years later to unpaid workers who found their 6-month position by other means.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s2]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No effect size, confidence interval, or p-value is given for the unpaid-to-unpaid earnings comparison in the passages, so 'very similar' rests on the authors' characterization alone.",
+        "The earnings figures in p12.s3 and p12.s14 are comparisons against different reference groups and do not directly test this specific contrast."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 12,
+      "claim": "Former unpaid workers who found their position through personal connections were 9.1 percentage points more likely to work in STEM three years later than unpaid peers who found positions in other ways, though this difference was not statistically significant (p = 0.205).",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passage reporting the 9.1 percentage point difference is directly followed by a statement that this difference is not statistically significant at p = 0.205, which matches the claim's direction, magnitude, and p-value. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Those former unpaid workers who found their position through personal connections were 9.1 percentage points more likely to be working in STEM occupations three years later, compared with their unpaid peers who found their position in other ways.",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s5]",
+          "role": "reports"
+        },
+        {
+          "quote": "This difference is not statistically significant (p = 0.205),",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s6]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "failed",
+        "detail": "recomputed 0.232 for 9.1: too far apart to be the same quantity",
+        "table": "data/Figure3/fig3_STEM_intpers_20190307.csv",
+        "quantity": "Vol coefficient (percentage points, STEM at month 6) for unpaid work obtained through personal connections, from the STEM-by-personal-connection table",
+        "code": "rows = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"rows\"]\nhdr = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"header\"]\ncands = [r for r in rows if 'unpaid' in str(r[0]).lower() and 'obtained by' in str(r[0]).lower() and 'not' not in str(r[0]).lower()]\nRESULT = num(cands[0][1]) if cands and num(cands[0][1]) is not None else None"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds; The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors. None of the 4 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them. The authors' code could not reproduce it here: S1_Fig_figure_1_script.R stopped: it reads figure_1_data.csv, which the folder does not contain."
+    },
+    {
+      "n": 13,
+      "claim": "Unpaid workers who found their position through personal connections are almost equally likely to be working in STEM three years later as paid workers who found their position through other means (difference 0.2 percentage points, p = 0.970).",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim's wording matches passage p12.s7, which reports the 0.2 percentage point difference and p = 0.970 for this exact comparison. Passage p12.s6 gives a different p-value (0.205) for a related but distinct comparison, so it does not contradict the claim. The paper states this and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+      "evidence": [
+        {
+          "quote": "This means that despite the significant negative association overall between unpaid work and persistence in STEM, unpaid workers who found their position through personal connections are in fact almost equally likely to be working in STEM three years later as paid workers who found their position through other means (difference is 0.2 percentage points, p = 0.970).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]",
+          "role": "reports"
+        },
+        {
+          "quote": "This difference is not statistically significant (p = 0.205),",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s6]",
+          "role": "context"
+        }
+      ],
+      "data": [
+        {
+          "number": "0.2",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_intpers_20190307.csv, row 5 (Unpaid work obtained by Personal Connection), column 'Vol']",
+          "how": "cell",
+          "transcription": true
+        }
+      ],
+      "issues": [
+        "The p = 0.205 in p12.s6 refers to a different contrast, so it is not a conflicting value for this quantity."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "paper's own transcription",
+      "status_detail": "verified in part: the data back 0.2; 0.970 is stated only in the claim's own sentence",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Not shown: The p = 0.205 in p12.s6 refers to a different contrast, so it is not a conflicting value for this quantity. What it rests on is not among the supplied files: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds; The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors. The authors' code could not reproduce it here: S1_Fig_figure_1_script.R stopped: it reads figure_1_data.csv, which the folder does not contain."
+    },
+    {
+      "n": 14,
+      "claim": "Unpaid workers were 1.5 percentage points less likely to be working in STEM six months after graduation than paid workers, controlling for degree class, sex, SES and cohort.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text and the Table 3 extract both give a coefficient of -0.015 on unpaid work for the six-month STEM outcome, with controls matching the claim. The only quibble is that the reported standard error of 0.005 implies a p-value near 0.003 rather than below 0.001, unless the SE is rounded. The paper states this and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+      "evidence": [
+        {
+          "quote": "Controlling for degree class, sex, SES, and cohort of graduation, unpaid workers were 1.5 percentage points less likely to be working in STEM than paid workers (p<0.001; Table 3).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s10]",
+          "role": "reports"
+        },
+        {
+          "quote": "Dependent variable: !: Unpaid Work | Six-month position found through personal connections: 0.093\u0003\u0003 | Six-month position was in a STEM field: -0.015\u0003\u0003",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 7 · methods · Table 3 · sentence p7.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "Six-month position found through personal connections: (0.005) | Six-month position was in a STEM field: (0.005)",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 7 · methods · Table 3 · sentence p7.s10]",
+          "role": "context"
+        }
+      ],
+      "data": [
+        {
+          "number": "1.5",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_initstem_20190307.csv, row 6 (Good Degree (relative to 2:2 or lower)), column 'Vol']",
+          "how": "cell",
+          "transcription": true
+        }
+      ],
+      "issues": [
+        "Reported SE of 0.005 with coefficient -0.015 gives z≈3 (p≈0.003), which is not clearly consistent with p<0.001 unless the SE is rounded from a smaller value.",
+        "The claim's phrase 'six months after graduation' is implied by Table 3 (six-month position) rather than stated in the sentence itself, but this is a reasonable reading."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "paper's own transcription",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 15,
+      "claim": "Those whose six-month position was STEM-related were 51 percentage points more likely to be working in a science job three years later than those whose initial position was outside STEM.",
+      "type": "result",
+      "stated_at": [
+        "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s16]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim restates the paper's pooled result (p12.s16) verbatim, and the subgroup figures (51.6 pp for paid workers) are consistent with it. The claim's wording is causally neutral ('more likely'), matching the associational result. The paper states this and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+      "evidence": [
+        {
+          "quote": "Pooling those in paid and unpaid work six months after graduation, those whose six-month position was STEM-related were 51 percentage points more likely to be working in a science job three years later, compared with those whose initial position was outside STEM (p < 0.001; Table B in S1 File).",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s16]",
+          "role": "reports"
+        },
+        {
+          "quote": "This positive association between being initially and subsequently in a STEM position holds separately for both paid and unpaid workers (51.6 percentage points, p < 0.001; and 27.6%, p = 0.001 respectively;",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s17]",
+          "role": "context"
+        }
+      ],
+      "data": [
+        {
+          "number": "51",
+          "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_initstem_20190307.csv, row 4 (Paid work, in STEM), column 'Vol']",
+          "how": "cell",
+          "transcription": true
+        }
+      ],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "paper's own transcription",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 6,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 9
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [
+      {
+        "claim": 13,
+        "number": "0.2",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_intpers_20190307.csv, row 5 (Unpaid work obtained by Personal Connection), column 'Vol']",
+        "how": "cell",
+        "transcription": true
+      },
+      {
+        "claim": 14,
+        "number": "1.5",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_initstem_20190307.csv, row 6 (Good Degree (relative to 2:2 or lower)), column 'Vol']",
+        "how": "cell",
+        "transcription": true
+      },
+      {
+        "claim": 15,
+        "number": "51",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · data/Figure3/fig3_STEM_initstem_20190307.csv, row 4 (Paid work, in STEM), column 'Vol']",
+        "how": "cell",
+        "transcription": true
+      }
+    ],
+    "conflicts": [],
+    "recomputations": [
+      {
+        "claim": 1,
+        "status": "not computable",
+        "detail": "The claim describes a comparison of paid versus unpaid work six months after graduation in terms of later high salary and STEM employment, but it does not state any specific number. Without a reported value, there is no target quantity for RESULT to reproduce. The tables contain regression coefficie"
+      },
+      {
+        "claim": 8,
+        "status": "differs",
+        "value": 22.6,
+        "reported": "22.5%",
+        "table": "data/Figure3/fig3_log_salary_initpers_20190307.csv",
+        "quantity": "Percent lower gross salary for unpaid-work-at-6-months graduates vs. initial paid-work graduates, derived from the log-salary coefficient (-0.226) as a percentage (approximation; the table reports a l",
+        "code": "row = [r for r in TABLES[\"data/Figure3/fig3_log_salary_initpers_20190307.csv\"][\"rows\"] if str(r[0]).startswith(\"Unpaid work\")][0]\nRESULT = -num(row[1]) * 100",
+        "detail": "recomputed 22.6, the paper reports 22.5%"
+      },
+      {
+        "claim": 9,
+        "status": "not computable",
+        "detail": "The closest table (fig3_STEM_initstem) gives the unpaid-work row as 1.41 against a baseline of 0 for paid non-STEM work, and 51.4 for paid STEM work. Neither difference is -5.1. The p = 0.106 is not in any table. The remaining rows of the table were not shown, so the 5.1 figure cannot be confirmed o"
+      },
+      {
+        "claim": 10,
+        "status": "differs",
+        "value": 5.478000000000001,
+        "reported": "9.3",
+        "table": "data/Figure3/fig3_STEM_intpers_20190307.csv",
+        "quantity": "Difference in Vol coefficient (percentage points) between unpaid and paid workers obtained through personal connections (unpaid minus paid, 'obtained by pers' rows)",
+        "code": "rows = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"rows\"]\nunpaid_obt = [r for r in rows if str(r[0]).startswith(\"Unpaid\") and \"obtained\" in str(r[0]) and \"not\" not in str(r[0])]\npaid_obt = [r for r in rows if str(r[0]).startswith(\"Paid work\") and \"obtained\" in str(r[0]) and \"not\" not in str(r[0])]\nRESULT = num(unpaid_obt[0][1]) - num(paid_obt[0][1])",
+        "detail": "recomputed 5.478, the paper reports 9.3"
+      },
+      {
+        "claim": 12,
+        "status": "failed",
+        "detail": "recomputed 0.232 for 9.1: too far apart to be the same quantity",
+        "table": "data/Figure3/fig3_STEM_intpers_20190307.csv",
+        "quantity": "Vol coefficient (percentage points, STEM at month 6) for unpaid work obtained through personal connections, from the STEM-by-personal-connection table",
+        "code": "rows = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"rows\"]\nhdr = TABLES[\"data/Figure3/fig3_STEM_intpers_20190307.csv\"][\"header\"]\ncands = [r for r in rows if 'unpaid' in str(r[0]).lower() and 'obtained by' in str(r[0]).lower() and 'not' not in str(r[0]).lower()]\nRESULT = num(cands[0][1]) if cands and num(cands[0][1]) is not None else None"
+      }
+    ],
+    "statistics": [],
+    "could_not_run": [
+      {
+        "file": "code/S1_Fig_figure_1_script.R",
+        "why": "stopped: it reads figure_1_data.csv, which the folder does not contain"
+      },
+      {
+        "file": "code/S2_Fig_figure_2_script.R",
+        "why": "stopped with an error: 9.   \\-vroom:::check_path(path) / 10.     \\-cli::cli_abort(msg, call = call) / 11.       \\-rlang::abort(...) / Execution halted"
+      },
+      {
+        "file": "code/S3_Fig_figure_3_script.R",
+        "why": "stopped with an error: 6.   \\-ggplot2:::validate_path(path, filename, create.dir) / 7.     \\-cli::cli_abort(...) / 8.       \\-rlang::abort(...) / Execution halted"
+      },
+      {
+        "file": "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do",
+        "why": "not run"
+      }
+    ],
+    "fetched": [],
+    "code": [
+      {
+        "file": "code/S1_Fig_figure_1_script.R",
+        "lines": 47,
+        "status": "failed",
+        "detail": "stopped: it reads figure_1_data.csv, which the folder does not contain"
+      },
+      {
+        "file": "code/S2_Fig_figure_2_script.R",
+        "lines": 119,
+        "status": "failed",
+        "detail": "stopped with an error: 9.   \\-vroom:::check_path(path) / 10.     \\-cli::cli_abort(msg, call = call) / 11.       \\-rlang::abort(...) / Execution halted"
+      },
+      {
+        "file": "code/S3_Fig_figure_3_script.R",
+        "lines": 42,
+        "status": "failed",
+        "detail": "stopped with an error: 6.   \\-ggplot2:::validate_path(path, filename, create.dir) / 7.     \\-cli::cli_abort(...) / 8.       \\-rlang::abort(...) / Execution halted"
+      },
+      {
+        "file": "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do",
+        "lines": 6979,
+        "status": "not run",
+        "detail": ""
+      }
+    ],
+    "files_read": [
+      "data/Figure3/fig3_STEM_initstem_20190307.csv",
+      "data/Figure3/fig3_STEM_intpers_20190307.csv",
+      "data/Figure3/fig3_log_salary_initpers_20190307.csv",
+      "data/Figure3/fig3_log_salary_initstem_20190307.csv"
+    ],
+    "file_sources": {
+      "data/Figure3/fig3_STEM_initstem_20190307.csv": "Author data tables (CSV)",
+      "data/Figure3/fig3_STEM_intpers_20190307.csv": "Author data tables (CSV)",
+      "data/Figure3/fig3_log_salary_initpers_20190307.csv": "Author data tables (CSV)",
+      "data/Figure3/fig3_log_salary_initstem_20190307.csv": "Author data tables (CSV)"
+    },
+    "tables_read": [
+      {
+        "table": "data/Figure3/fig3_log_salary_initpers_20190307.csv",
+        "rows": 8,
+        "columns": 5
+      },
+      {
+        "table": "data/Figure3/fig3_log_salary_initstem_20190307.csv",
+        "rows": 8,
+        "columns": 5
+      },
+      {
+        "table": "data/Figure3/fig3_STEM_initstem_20190307.csv",
+        "rows": 8,
+        "columns": 5
+      },
+      {
+        "table": "data/Figure3/fig3_STEM_intpers_20190307.csv",
+        "rows": 8,
+        "columns": 5
+      }
+    ],
+    "supplements_read": [
+      "supplements/S1_Appendix_ethics_approval_letter.pdf",
+      "supplements/S1_File_supplementary_text_and_tables.pdf",
+      "supplements/S2_Appendix_data_request_specification.pdf"
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Claim 5 cannot be checked against the material provided: The persistence advantage of a STEM position six months after graduation is considerably smaller for unpaid workers than for paid workers.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see the data availability statement). `data/` holds only four CSV input files for the figure scripts (a `Figure3` folder).",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · README.md, line 12]",
+        "kind": "availability"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the supplement; the Fig 2 script reads files from the authors' local Dropbox path.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · README.md, line 13]",
+        "kind": "availability"
+      },
+      {
+        "text": "Code code/S1_Fig_figure_1_script.R failed: stopped: it reads figure_1_data.csv, which the folder does not contain",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/S1_Fig_figure_1_script.R]"
+      },
+      {
+        "text": "Code code/S2_Fig_figure_2_script.R failed: stopped with an error: 9.   \\-vroom:::check_path(path) / 10.     \\-cli::cli_abort(msg, call = call) / 11.       \\-rlang::abort(...) / Execution halted",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/S2_Fig_figure_2_script.R]"
+      },
+      {
+        "text": "Code code/S3_Fig_figure_3_script.R failed: stopped with an error: 6.   \\-ggplot2:::validate_path(path, filename, create.dir) / 7.     \\-cli::cli_abort(...) / 8.       \\-rlang::abort(...) / Execution halted",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/S3_Fig_figure_3_script.R]"
+      },
+      {
+        "text": "Code code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do not run:",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do]"
+      },
+      {
+        "text": "data/Figure3/fig3_STEM_initstem_20190307.csv was extracted from the paper itself (Input CSV files for recreating the figures (PLOS S4 Fig; the zip contains a Figure3 folder). Extracted from the zip archive; inner path: Figure3/fig3_STEM_initstem_20190307.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · sources.csv · data/Figure3/fig3_STEM_initstem_20190307.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figure3/fig3_STEM_intpers_20190307.csv was extracted from the paper itself (Input CSV files for recreating the figures (PLOS S4 Fig; the zip contains a Figure3 folder). Extracted from the zip archive; inner path: Figure3/fig3_STEM_intpers_20190307.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · sources.csv · data/Figure3/fig3_STEM_intpers_20190307.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figure3/fig3_log_salary_initpers_20190307.csv was extracted from the paper itself (Input CSV files for recreating the figures (PLOS S4 Fig; the zip contains a Figure3 folder). Extracted from the zip archive; inner path: Figure3/fig3_log_salary_initpers_20190307.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · sources.csv · data/Figure3/fig3_log_salary_initpers_20190307.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figure3/fig3_log_salary_initstem_20190307.csv was extracted from the paper itself (Input CSV files for recreating the figures (PLOS S4 Fig; the zip contains a Figure3 folder). Extracted from the zip archive; inner path: Figure3/fig3_log_salary_initstem_20190307.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · sources.csv · data/Figure3/fig3_log_salary_initstem_20190307.csv]",
+        "kind": "context"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "Claim 5: Can the authors report the persistence-in-STEM advantage of a six-month STEM position separately for paid and unpaid workers, with confidence intervals, and quantify what 'considerably smaller' means?",
+    "Claims 2 and 9: Given that the persistence association is not significant in the linear specification (p = 0.106), how do the authors justify describing unpaid work as associated with lower persistence in STEM, and which specification is their preferred estimate?",
+    "Claims 3 and 13: Since the null result for personal connections versus paid work (difference 0.2 pp, p = 0.970) is interpreted as near equivalence, can the authors provide an equivalence test or confidence interval bounding plausible differences?",
+    "Claim 14: Can the authors confirm the standard error for the -0.015 coefficient on six-month STEM employment, since SE 0.005 implies p≈0.003 rather than p<0.001, and report the exact value?",
+    "Claim 8: Can the authors clarify whether the follow-up interval is 3 or 3.5 years throughout, and explain how the 22.5% figure is derived from the Tobit coefficient (e.g., exp(β)-1 versus a percentage-point reading)?",
+    "Claims 11 and 12: Can the authors provide effect sizes, standard errors and confidence intervals for the unpaid-to-unpaid comparisons (personal connections versus other means) on earnings and STEM persistence?",
+    "Claim 6: Given the authors themselves state causal inference is not possible, can they justify the diversity and inequality conclusion or reword it as a hypothesis, and what additional data would be needed to test it?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "medium",
+    "reason": "Headline claim 1 is stated, but the tool found no independent passage or data cell that checks it: We compared the success of UK science graduates who took paid or unpaid work six-months after graduation in… 6 of 15 main claims VERIFIED, 0 CONTRADICTED, 9 CANNOT BE ASSESSED (2 of them verified in part); 0 documented problem(s). The expert assessment finds that the conclusions follow only in part from the evidence (4 major concerns)."
+  },
+  "stats": {
+    "seconds": 73.1,
+    "sentences": 328,
+    "pages": 15,
+    "verdicts": {
+      "Supported": 13,
+      "Partially supported": 1,
+      "Not supported": 0,
+      "Cannot be assessed": 1
+    },
+    "statuses": {
+      "VERIFIED": 6,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 9
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "Using UK DLHE survey data linked to university records, the paper profiles science graduates in unpaid versus paid work six months after graduation and relates this to salary and STEM employment 3.5 years later. The descriptive findings are solid and well powered: unpaid workers are disproportionately women, high-SES and good-degree holders, and they earn less later. The persistence findings are much weaker. The overall unpaid–paid STEM gap is not significant, and the personal-connections and unpaid-STEM subgroups are very small. The main reservation is that the abstract and discussion draw directional, quasi-causal and policy conclusions (the personal-connections 'offset', the stepping-stone role, SES barriers) from non-significant estimates in a sample conditioned on being in paid work later.",
+    "conclusion": {
+      "text": "The earnings penalty and the demographic profile of unpaid workers are supported. The claims of lower STEM persistence, of personal connections offsetting it, and of SES-based barriers to entering STEM go beyond the non-significant or indirect evidence shown.",
+      "quote": "Initially taking unpaid work was associated with lower earnings and lower persistence in STEM compared with paid work",
+      "sid": "p1.s9",
+      "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 1 · abstract · sentence p1.s9]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The abstract and p12.s7 call the unpaid–paid STEM persistence gap a 'significant negative association'. The Results report this gap as 5.1 percentage points with p = 0.106, i.e. not significant. The headline claim of 'lower persistence' rests on a point estimate the paper itself reports as not significant.",
+        "quote": "despite the significant negative association overall between unpaid work and persistence in STEM, unpaid workers who found their position through personal connections",
+        "sid": "p12.s7",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]"
+      },
+      {
+        "text": "The personal-connections result is presented in the Discussion as connections 'offsetting' the persistence penalty. It rests on a non-significant 9.1 pp difference (p = 0.205) and on a non-significant 0.2 pp gap versus paid workers (p = 0.970), which is absence of evidence rather than demonstrated equivalence. The cell is also small: unpaid-and-personal-connections is 0.77% of the 10,545 weighted 3.5-year sample. No equivalence test or interval-based argument supports 'as likely to persist'.",
+        "quote": "Unpaid work found through personal connections was associated with higher rates of persistence in STEM, compared with that found in other ways",
+        "sid": "p12.s21",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · discussion · sentence p12.s21]"
+      },
+      {
+        "text": "Long-term outcomes are estimated only for those in paid work at 3.5 years. This drops former unpaid workers who stayed unpaid, entered further study or left the labour market, a selection that may differ by initial unpaid status. Selection into unpaid work on unobservables (motivation, family resources, field preferences) is acknowledged, yet the Discussion still uses causal and normative language ('rational decision', 'stepping stone', policy 'unintended consequence'). These inferences cannot be supported by conditional associations in this design.",
+        "quote": "doing the former is a rational decision for those who have the resources or (especially) connections to do so",
+        "sid": "p13.s6",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 13 · discussion · sentence p13.s6]"
+      },
+      {
+        "text": "The conclusion that SES-based concerns about unpaid entry into STEM are well-founded is not directly tested. The paper does not estimate SES gradients in entering unpaid STEM positions, and high vs low SES did not differ significantly in being in STEM at six months (p = 0.172). The conclusion is inferred indirectly from STEM-to-STEM persistence plus a modest SES difference in unpaid work.",
+        "quote": "the concerns about access to unpaid work based on socioeconomic status are potentially well-founded",
+        "sid": "p13.s21",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 13 · discussion · sentence p13.s21]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "The abstract states that the STEM persistence advantage is 'considerably smaller' for unpaid workers (27.6 vs 51.6). The paper reports no test or confidence interval for this difference, and the unpaid-in-STEM cell is only 0.51% of the weighted 3.5-year sample. A formal interaction test and its uncertainty should be shown.",
+        "quote": "This positive association between being initially and subsequently in a STEM position holds separately for both paid and unpaid workers",
+        "sid": "p12.s17",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s17]"
+      },
+      {
+        "text": "'Unpaid work' pools very heterogeneous activities ('voluntary work or other unpaid work', including unpaid work combined with study). These likely differ from career internships, so the comparison may not speak to the internships the legislation targets.",
+        "quote": "we defined ‘unpaid work’ as reporting employment circumstance six months after graduation as being in ‘voluntary work or other unpaid work’",
+        "sid": "p3.s14",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 3 · acknowledgments · sentence p3.s14]"
+      },
+      {
+        "text": "The STEM outcome is coded with a conservative 'definitely STEM' rule applied to coarse DLHE occupation codes. This will misclassify some science jobs as non-STEM, possibly differentially across the job types unpaid and paid workers enter. A sensitivity analysis including 'possibly STEM' would help.",
+        "quote": "We defined a respondent’s job as ‘definitely STEM’ if all the possible jobs",
+        "sid": "p5.s8",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 5 · acknowledgments · sentence p5.s8]"
+      },
+      {
+        "text": "The attrition weights correct only for observables. The authors also cannot distinguish non-selection from non-response at follow-up, so residual selection into the 3.5-year sample remains possible.",
+        "quote": "It is not possible in our data extract to differentiate between those not selected for participation at 3.5 years and those not responding",
+        "sid": "p9.s19",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 9 · results · sentence p9.s19]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "The study draws on near-population administrative-linked survey data with large samples, so the descriptive profiling of who takes unpaid work is precise.",
+        "quote": "with the six-month survey comprising responses from 1,932,775 graduates from Bachelors’ degrees",
+        "sid": "p9.s10",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 9 · results · sentence p9.s10]"
+      },
+      {
+        "text": "Inverse-probability weighting for follow-up participation and robustness checks (excluding mature students and imputed salaries) address obvious data concerns.",
+        "quote": "we re-estimated our main specifications excluding first mature students",
+        "sid": "p9.s15",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 9 · results · sentence p9.s15]"
+      },
+      {
+        "text": "The authors explicitly caution against causal interpretation and acknowledge unobserved determinants of outcomes.",
+        "quote": "It is important to note, however, that these associations cannot be given a strong causal interpretation.",
+        "sid": "p13.s9",
+        "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 13 · discussion · sentence p13.s9]"
+      }
+    ],
+    "dropped": 0
+  },
+  "code_vs_methods": {
+    "by": "claude-sonnet-5-5",
+    "differ": [],
+    "agree": [
+      {
+        "what": "Code restricts the sample to full-time students (Bachelors/first degrees), consistent with the graduate sample described",
+        "sid": "p9.s10",
+        "paper_quote": "six-month survey comprising responses from 1,932,775 graduates from Bachelors’ degrees",
+        "file": "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do",
+        "line": 211,
+        "code_quote": "drop if xqmode01!=1",
+        "paper_cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 9 · results · sentence p9.s10]",
+        "code_cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do · line 211]"
+      },
+      {
+        "what": "Gender coded as a male dummy variable, as in the regression equations",
+        "sid": "p5.s16",
+        "paper_quote": "malei was a dummy variable equal to 1 for individuals who report their sex as male",
+        "file": "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do",
+        "line": 72,
+        "code_quote": "rename gender male",
+        "paper_cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 5 · methods · sentence p5.s16]",
+        "code_cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do · line 72]"
+      }
+    ],
+    "files": [
+      "code/S1_Fig_figure_1_script.R",
+      "code/S2_Fig_figure_2_script.R",
+      "code/S3_Fig_figure_3_script.R",
+      "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do"
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 77,
+    "confirmed": 77,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

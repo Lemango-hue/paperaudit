@@ -1,0 +1,42 @@
+[
+  {
+    "file": "code/S1_Script_in_text_calculations.R",
+    "lang": "R",
+    "status": "not run",
+    "seconds": 0.3,
+    "detail": "the R session stopped before this script (run in one R session after S3_Script_rearrange_data_for_regression.R, S5_Script_figures.R, S2_Script_transmission_model.R, S4_Script_regression_models.R)",
+    "output": ""
+  },
+  {
+    "file": "code/S2_Script_transmission_model.R",
+    "lang": "R",
+    "status": "timed out",
+    "seconds": 0.2,
+    "detail": "the R session ran out of time in it (run in one R session after S3_Script_rearrange_data_for_regression.R, S5_Script_figures.R)",
+    "output": "ran/code_S2_Script_transmission_model.R.Rout"
+  },
+  {
+    "file": "code/S3_Script_rearrange_data_for_regression.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 0.9,
+    "detail": "stopped with an error: Error in `$<-.data.frame`(`*tmp*`, Observed, value = 0) : / replacement has 1 row, data has 0 / Calls: source ... withVisible -> eval -> eval -> $<- -> $<-.data.frame / Execution halted",
+    "output": "ran/code_S3_Script_rearrange_data_for_regression.R.Rout"
+  },
+  {
+    "file": "code/S4_Script_regression_models.R",
+    "lang": "R",
+    "status": "not run",
+    "seconds": 0.9,
+    "detail": "the R session stopped before this script (run in one R session after S3_Script_rearrange_data_for_regression.R, S5_Script_figures.R, S2_Script_transmission_model.R)",
+    "output": ""
+  },
+  {
+    "file": "code/S5_Script_figures.R",
+    "lang": "R",
+    "status": "ran",
+    "seconds": 31.2,
+    "detail": "finished in 31 s; printed 93 lines",
+    "output": "ran/code_S5_Script_figures.R.Rout"
+  }
+]

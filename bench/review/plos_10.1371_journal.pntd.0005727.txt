@@ -1,0 +1,365 @@
+[p1.s1] (front matter, text, p1) RESEARCH ARTICLE Disease severity in patients with visceral leishmaniasis is not altered by co-infection with intestinal parasites
+[p1.s2] (front matter, text, p1) Fitsumbrhan Tajebe1☯, Mulusew Getahun1☯¤, Emebet Adem2, Asrat Hailu3, Mulualem Lemma4, Helina Fikre2, John Raynes5, Aschalew Tamiru2, Zemenay Mulugeta2, Ermias Diro2,4, Frederic Toulza6, Ziv Shkedy7, Tadesse Ayele7, Manuel Modolell8, Markus Munder9, Ingrid Mu¨ller10, Yegnasew Takele2,10, Pascale Kropf10*
+[p1.s3] (front matter, text, p1) 1 Department of Immunology and Molecular Biology, University of Gondar, Gondar, Ethiopia, 2 Leishmaniasis Research and Treatment Centre, University of Gondar, Gondar, Ethiopia, 3 Department of Microbiology, Immunology and Parasitology, Addis Ababa University, Addis Ababa, Ethiopia, 4 Department of Internal Medicine, University of Gondar, Gondar, Ethiopia, 5 Department of Immunology and Infection, London School of Hygiene and Tropical Medicine, London, United Kingdom, 6 Department of Haematological Medicine, Faculty of Life Sciences, King’s College, London, United Kingdom, 7 Department of Mathematics and Statistics, University of Hasselt, Hasselt, Belgium, 8 Department of Cellular Immunology, Max-Planck- Institute for Immunobiology and Epigenetics, Freiburg, Germany, 9 Third Department of Medicine (Hematology, Oncology, and Pneumology), University Medical Center Mainz, Mainz, Germany, 10 Department of Medicine, Imperial College London, London, United Kingdom
+[p1.s4] (front matter, fragment, p1) a1111111111 a1111111111 a1111111111 a1111111111 a1111111111
+[p1.s5] (front matter, fragment, p1) OPEN ACCESS
+[p1.s6] (front matter, text, p1) ☯These authors contributed equally to this work. ¤ Current address: Ethiopian Public Health Institute, Addis Ababa, Ethiopia * p.kropf@imperial.ac.uk
+[p1.s7] (front matter, fragment, p1) Citation: Tajebe F, Getahun M, Adem E, Hailu A, Lemma M, Fikre H, et al. (2017) Disease severity in patients with visceral leishmaniasis is not altered by co-infection with intestinal parasites. PLoS Negl Trop Dis 11(7): e0005727. https://doi.org/10.1371/ journal.pntd.0005727
+[p1.s8] (abstract, heading, p1) Abstract
+[p1.s9] (abstract, text, p1) Visceral leishmaniasis (VL) is a neglected tropical disease that affects the poorest communities and can cause substantial morbidity and mortality.
+[p1.s10] (abstract, text, p1) Visceral leishmaniasis is characterized by the presence of Leishmania parasites in the spleen, liver and bone marrow, hepatosplenomegaly, pancytopenia, prolonged fever, systemic inflammation and low body mass index (BMI).
+[p1.s11] (abstract, text, p1) The factors impacting on the severity of VL are poorly characterized.
+[p1.s12] (abstract, text, p1) Here we performed a cross-sectional study to assess whether co-infection of VL patients with intestinal parasites influences disease severity, assessed with clinical and haematological data, inflammation, cytokine profiles and BMI.
+[p1.s13] (abstract, text, p1) Data from VL patients was similar to VL patients co-infected with intestinal parasites, suggesting that co-infection of VL patients with intestinal parasites does not alter disease severity.
+[p1.s14] (abstract, fragment, p1) Editor: Shaden Kamhawi, National Institutes of Health, UNITED STATES
+[p1.s15] (abstract, fragment, p1) Received: October 8, 2016
+[p1.s16] (abstract, fragment, p1) Accepted: June 19, 2017
+[p1.s17] (abstract, fragment, p1) Published: July 21, 2017
+[p1.s18] (abstract, fragment, p1) Copyright: © 2017 Tajebe et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+[p1.s19] (abstract, fragment, p1) Data Availability Statement: All relevant data are within the paper and its Supporting Information files
+[p1.s20] (abstract, heading, p1) Author summary
+[p1.s21] (abstract, text, p1) Visceral leishmaniasis (VL), a disease caused by a parasite, Leishmania, belongs to the most neglected tropical diseases: they mainly occur in low-income countries and affect the poorest populations.
+[p1.s22] (abstract, text, p1) The parasites are transmitted via the bite of an insect vector and migrate to the internal organs.
+[p1.s23] (abstract, text, p1) When VL occurs, the patients will present with enlarged spleen and liver, a disturbed haematological profile with low blood cell counts, systemic inflammation and malnutrition.
+[p1.s24] (abstract, text, p1) This stage of the disease is fatal if left untreated.
+[p1.s25] (abstract, text, p1) The factors that influence VL disease severity are poorly characterized. Here, we recruited
+[p1.s26] (abstract, fragment, p1) Funding: The authors would like to thank DNDi for their in-kind support in funding the staff of Gondar University Leishmaniasis Research and Treatment Centre. YT is supported by a fellowship from The Wellcome Trust (104027/B/14/Z). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s1] (abstract, fragment, p2) Competing interests: The authors have declared that no competing interests exist
+[p2.s2] (abstract, text, p2) patients with VL in an area of Ethiopia with a high prevalence of intestinal parasites.
+[p2.s3] (abstract, text, p2) Our aim was to assess whether the disease was more severe in VL patients co-infected with intestinal parasites.
+[p2.s4] (abstract, text, p2) Our results show that clinical and haematological data, inflammation, cytokine profile and nutritional status of VL patients are similar in VL patients and in VL patients co-infected with intestinal parasites.
+[p2.s5] (abstract, text, p2) These results suggest that co-infection of VL patients with intestinal parasites does not impact on disease severity.
+[p2.s6] (introduction, heading, p2) Introduction
+[p2.s7] (introduction, text, p2) The leishmaniases are a group of neglected tropical diseases (NTDs), largely affecting the least developed regions of the world.
+[p2.s8] (introduction, text, p2) There is an estimated 350 million people in 98 countries at risk of leishmaniasis [1, 2].
+[p2.s9] (introduction, text, p2) Leishmaniases are a spectrum of diseases: presentations vary from subclinical infection through a range of dermal presentations of varying severity (cutaneous leishmaniasis, CL) to visceral leishmaniasis (VL).
+[p2.s10] (introduction, text, p2) VL is caused by Leishmania (L.) donovani or L. infantum and is the most severe form of the disease.
+[p2.s11] (introduction, text, p2) An estimated 200,000 to 400,000 new cases of VL with an incidence of 50,000 deaths occur each year, however these numbers are widely acknowledged to be a gross underestimation of the real burden [3, 4].
+[p2.s12] (introduction, text, p2) In global estimates, Sudan, South Sudan, Ethiopia, Kenya and Somalia account for the second largest number of annual VL cases, after South Asia [3].
+[p2.s13] (introduction, text, p2) VL inflicts an immense toll on the developing world and impedes economic development, with an estimated loss of 2.3 million disability-adjusted life years.
+[p2.s14] (introduction, text, p2) There is no effective vaccine; currently used chemotherapy is toxic and increasing drug resistance is reported [5].
+[p2.s15] (introduction, text, p2) Infection with Leishmania parasites can be asymptomatic or can manifest as a progressive disease.
+[p2.s16] (introduction, text, p2) VL is characterised by hepatosplenomegaly, fever, weight loss, hyperglobulinemia and pancytopenia [6]; if left untreated, it is almost always fatal.
+[p2.s17] (introduction, text, p2) In Ethiopia, VL is caused by L. donovani and it is one of the most significant vector-borne diseases; Ethiopia has the second largest number of VL cases in sub-Saharan Africa with an estimated annual burden of 4500 to 5000 new cases.
+[p2.s18] (introduction, text, p2) VL is worsened by malnutrition and HIV co-infection, and it has been suggested that intestinal parasitic infections might also impact on disease severity by modulating cell-mediated immunity and by worsening malnutrition [6].
+[p2.s19] (introduction, text, p2) Helminth infections are characterised by a strong Th2 response [7] and it has been suggested that this might suppress a protective Th1 response in VL patients and therefore contribute to the strong immunosuppression characteristic of these patients [8].
+[p2.s20] (introduction, text, p2) In addition, intestinal parasites may also contribute to malnutrition by competing for nutrients in the gut, inducing chronic inflammation and causing malabsorption.
+[p2.s21] (introduction, text, p2) The Northwest of Ethiopia, where the current study took place, has a high prevalence of intestinal parasitic infections (both protozoa and helminths) [6] and malnutrition appears to be relatively common [9].
+[p2.s22] (introduction, text, p2) However, precise information about the impact of coinfection with intestinal parasites on the severity of patients with VL is scarce.
+[p2.s23] (introduction, text, p2) In the current study, we measured the impact of intestinal parasite co-infections on the disease status of patients with VL, before the start of anti-leishmanial treatment.
+[p2.s24] (introduction, text, p2) Clinical data were collected and haematological data, inflammatory mediators and cytokines were determined.
+[p2.s25] (introduction, text, p2) All these parameters were compared between patients presenting with VL and VL patients co-infected with intestinal parasites.
+[p2.s26] (methods, heading, p2) Methods
+[p2.s27] (methods, heading, p2) Subjects and sample collection
+[p2.s28] (methods, text, p2) The study was approved by the Institutional Review Board of the University of Gondar (IRB, reference SBMLS/1199/07).
+[p2.s29] (methods, text, p2) For this cross-sectional study, a cohort of 42 male non-endemic
+[p3.s1] (methods, text, p3) healthy controls were recruited amongst the staff of Gondar University Hospital and 60 male VL patients were recruited from the Leishmaniasis Research and Treatment Center of Gondar University Hospital before treatment.
+[p3.s2] (methods, text, p3) All patients were male and migrant workers, and indeed the large majority of VL patients at the Leishmaniasis Research and Treatment Center are migrant workers.
+[p3.s3] (methods, text, p3) No women presented with visceral leishmaniasis during our study.
+[p3.s4] (methods, text, p3) The exclusion criteria were age (<18 years), and co-infection with tuberculosis, malaria and HIV.
+[p3.s5] (methods, text, p3) The diagnosis of VL was based on positive serology (rK39) and the presence of Leishmania amastigotes in spleen or bone marrow aspirates [10].
+[p3.s6] (methods, text, p3) Written Informed consent was obtained from each patient and control.
+[p3.s7] (methods, text, p3) Patients were treated with a combination of sodium stibogluconate (20mg/kg body weight/day), and paromomycin (15mg/kg body weight/day) injections, given intramuscularly for 17 days or with Ambisome1 (max of 30mg/kg body weight, with 6 injections of 5mg/kg body weight /day) and showed an initial clinical cure rate of 100% after treatment, defined as follows: at the end of successful treatment, patients look improved, afebrile, and usually have a smaller spleen size than on admission and an improved hematological profile.
+[p3.s8] (methods, text, p3) The diagnosis of intestinal parasites was made in fresh stools, before the start of anti-leishmanial treatment, collected in a clean screw top container.
+[p3.s9] (methods, text, p3) Part of the collected stool was processed using the direct saline wet mount procedure [11, 12]; part was examined using the Katokatz technique [11, 12] and the rest was processed using the "formol ether concentration" technique [12].
+[p3.s10] (methods, text, p3) All preparations were examined for the presence of parasites by microscopy, within 30 minutes after collection; each stool sample was examined by two experienced laboratory technicians.
+[p3.s11] (methods, text, p3) Of note, only active intestinal infections were taken into account: Giardia and Entamoeba cysts were observed in 3 and 5 patients, respectively, however, no trophozoites were detected in their stools and therefore were not categorized as causing an active infection.
+[p3.s12] (methods, text, p3) Six ml of blood was collected in EDTA tubes before the start of treatment and was processed within 10 minutes after collection: following density gradient centrifugation on Histopaque-1077 (Sigma), the plasma was isolated from the top layer and frozen immediately.
+[p3.s13] (methods, text, p3) To count the percentages of eosinophils, a drop of whole blood was smeared onto a glass slide, stained with Giemsa and the percentages of eosinophils per 100 white blood cells were counted microscopically.
+[p3.s14] (methods, text, p3) The BMI was measured as follows: Weight (kg)/ (height (m)) 2.
+[p3.s15] (methods, text, p3) Normal BMI was defined as 18.5, moderate malnutrition as BMI = 18.4–16.5 and severe malnutrition as BMI < 16.5.
+[p3.s16] (methods, heading, p3) Haematological analysis
+[p3.s17] (methods, text, p3) The haematological profiles were determined by using an automated CELL-DYN1800 Haematology Analyser, USA.
+[p3.s18] (methods, heading, p3) ELISA/Luminex
+[p3.s19] (methods, text, p3) The ELISA for the determination of the acute phase C-reactive protein (CRP) was performed as described in [13] (detection limit: 0.3μg/ml).
+[p3.s20] (methods, text, p3) ELISA kits were used for the determination of IFN-γ, IL-6, IL-8 and IL-10 levels (Ready-SET-Go!
+[p3.s21] (methods, text, p3) ELISA Sets) in plasma, according to the manufacturers’ protocol.
+[p3.s22] (methods, text, p3) The detection limits for these ELISA were 4pg/ml, 2pg/ml, 2pg/ml and 32pg/ml, respectively.
+[p3.s23] (methods, text, p3) Elastase and Myeloperoxidase (BioVendor) were used according to the manufacturers’ protocol.
+[p3.s24] (methods, text, p3) The detection limits for these ELISA were 0.2pg/ml and 0.4ng/ ml, respectively.
+[p3.s25] (methods, text, p3) Cytokine analysis for interleukin (IL)-2, -4, -5, -12 and IL -13 was performed by using the Luminex 200 system (USA, Multiplex Map Kit) and the plate was analyzed using the Luminex 100 system.
+[p3.s26] (methods, text, p3) The detection limits for these tests were 2.5pg/ml, 0.1pg/ml, 3.1 pg/ml, 2.5pg/ml and 3pg/ml, respectively.
+[p4.s1] (methods, heading, p4) Arginase activity
+[p4.s2] (methods, text, p4) The enzymatic activity of arginase in the plasma was measured as previously described [14].
+[p4.s3] (methods, text, p4) Briefly, urea concentrations were first determined without the activation and hydrolysis steps; these values were subtracted from those obtained by measuring the urea levels.
+[p4.s4] (methods, text, p4) One unit of enzyme activity is defined as the amount of enzyme that catalyzes the formation of 1 μmol of urea per min.
+[p4.s5] (methods, heading, p4) Statistical analysis
+[p4.s6] (methods, text, p4) Data were evaluated for statistical differences using two-tailed Mann-Whitney (GraphPad Prism 6) and differences were considered statistically significant at p<0.05.
+[p4.s7] (methods, text, p4) Results are expressed as median± SEM.
+[p4.s8] (results, heading, p4) Results
+[p4.s9] (results, heading, p4) Clinical data
+[p4.s10] (results, text, p4) Sixty male VL patients were recruited into our study and their clinical data are summarized in Table 1.
+[p4.s11] (results, text, p4) Their intestinal parasite (IP) status was determined and as shown in Table 2: 48.3% (29 patients = IP+) were positive for intestinal parasites: 18 VL patients were co-infected with hookworms, 8 with Ascaris (A.) lumbricoides, 4 with Schistosoma(S.) mansoni, 2 with Entamoeba (E.) histolytica, 1 with Trichuris(T.) trichiura, and 1 with Strongyloides (S.) stercoralis.
+[p4.s12] (results, text, p4) Of note, both S. mansoni and S. haematobium are prevalent in Ethiopia, mainly in school-age children [15, 16], but since our aim was to study the impact of intestinal parasites on VL disease severity, we focus on S. mansoni.
+[p4.s13] (results, text, p4) Out of the 29 VL patients co-infected with intestinal parasites, 5 patients were co-infected with 2 different intestinal parasites (Table 2).
+[p4.s14] (results, fragment, p4) When stratified according to their intestinal parasite (IP) status, the two groups were of similar age (IP+: 22.0±1.3 and IP-: 24.0±0.9, p>0.05); had a similar duration of illness (IP+: 8.0±0.8 and IP-: 6.0±1.0 weeks, p>0.05); similar parasite grade (spleen IP+: 3.0±0.2 and IP-: 3.0±0.3, p>0.05); similar spleen size (IP+: 10.0±0.8 and IP-: 10.0±0.7, p>0.05) and liver size (IP+: 12.0±0.5 and IP-: 3.5±0.4, p>0.05); and similar BMI (IP+: 17.4±0.3 and IP-: 17.2±0.3, p>0.05) (Table 1 and Fig 1).
+[p4.s15] (results, text, p4) We cannot exclude that we have underestimated strongyloidiasis due to the sensitivity of diagnostic tests based on parasitological examination, however, we did not have access to PCR or serological tests.
+[p4.s16] (results, text, p4) 30.4% of the VL patients IP+ and 22.7% of VL patients IP- presented with diarrhoea.
+[p4.s17] (results, text, p4) Importantly, co-infection with intestinal parasites did not affect the treatment of VL patients, as all 29 IP+ VL patients were successfully treated in the same time frame and had a positive initial clinical cure.
+[p4.s18] (results, heading, p4) Haematological data
+[p4.s19] (results, text, p4) Next, we assessed the haematological profile of the 2 cohorts of patients and as shown in Table 3 and Fig 2, VL patients presented with severe pancytopenia, and anaemia, as compared to healthy non-endemic controls (S1 Table).
+[p4.s20] (results, text, p4) No significant differences (p>0.05) were observed in neutrophil, white blood cell (WBC) and platelet (Plt) counts, haemoglobin (Hgb) and haematocrit (Hct) between VL patients and VL patients co-infected with IP.
+[p4.s21] (results, text, p4) The percentages of eosinophils in whole blood was low (<3) or undetectable in both groups, therefore no statistical differences could be evaluated.
+[p5.s1] (results, caption, p5) Table 1. Clinical data.
+[p5.s2] (results, table, p5) Table 1 row — Patient: 1 | Age: 22 | Duration of illness (weeks): 12 | Parasite grade (spleen): 1 | Spleen size (cm): 6 | Liver size (cm): 11 | BMI: 15.2
+[p5.s3] (results, table, p5) Table 1 row — Patient: 2 | Age: 25 | Duration of illness (weeks): 8 | Parasite grade (spleen): 5 | Spleen size (cm): 10 | Liver size (cm): 13 | BMI: 16
+[p5.s4] (results, table, p5) Table 1 row — Patient: 3 | Age: 22 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 15 | Liver size (cm): 15 | BMI: 15.2
+[p5.s5] (results, table, p5) Table 1 row — Patient: 4 | Age: 35 | Duration of illness (weeks): 4 | Parasite grade (spleen): 1 | Spleen size (cm): 12 | Liver size (cm): 12 | BMI: 20.4
+[p5.s6] (results, table, p5) Table 1 row — Patient: 5 | Age: 43 | Duration of illness (weeks): 4 | Parasite grade (spleen): 1 | Spleen size (cm): 15 | Liver size (cm): 12 | BMI: 18.2
+[p5.s7] (results, table, p5) Table 1 row — Patient: 6 | Age: 50 | Duration of illness (weeks): 8 | Parasite grade (spleen): 4 | Spleen size (cm): 10 | Liver size (cm): 13 | BMI: 14.7
+[p5.s8] (results, table, p5) Table 1 row — Patient: 7 | Age: 26 | Duration of illness (weeks): 12 | Parasite grade (spleen): 1 | Spleen size (cm): 6 | Liver size (cm): 12 | BMI: 16.8
+[p5.s9] (results, table, p5) Table 1 row — Patient: 8 | Age: 22 | Duration of illness (weeks): 8 | Parasite grade (spleen): 2 | Spleen size (cm): 7 | Liver size (cm): 13 | BMI: 17.3
+[p5.s10] (results, table, p5) Table 1 row — Patient: 9 | Age: 18 | Duration of illness (weeks): 12 | Parasite grade (bone marrow): 2 | Spleen size (cm): 11 | Liver size (cm): 16 | BMI: 15.2
+[p5.s11] (results, table, p5) Table 1 row — Patient: 10 | Age: 30 | Duration of illness (weeks): 6 | Parasite grade (spleen): 2 | Spleen size (cm): 9 | Liver size (cm): 12 | BMI: 17.8
+[p5.s12] (results, table, p5) Table 1 row — Patient: 11 | Age: 21 | Duration of illness (weeks): 16 | Parasite grade (spleen): 4 | Spleen size (cm): 11 | Liver size (cm): 15 | BMI: 15.2
+[p5.s13] (results, table, p5) Table 1 row — Patient: 12 | Age: 23 | Duration of illness (weeks): 8 | Parasite grade (spleen): 1 | Spleen size (cm): not palpable | Liver size (cm): 14 | BMI: 17.6
+[p5.s14] (results, table, p5) Table 1 row — Patient: 13 | Age: 20 | Duration of illness (weeks): 4 | Parasite grade (bone marrow): 1 | Spleen size (cm): 7 | Liver size (cm): 12 | BMI: 14.4
+[p5.s15] (results, table, p5) Table 1 row — Patient: 14 | Age: 28 | Duration of illness (weeks): 12 | Parasite grade (spleen): 3 | Spleen size (cm): 8 | Liver size (cm): 12 | BMI: 16.3
+[p5.s16] (results, table, p5) Table 1 row — Patient: 15 | Age: 28 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 13 | Liver size (cm): 14 | BMI: 16.2
+[p5.s17] (results, table, p5) Table 1 row — Patient: 16 | Age: 19 | Duration of illness (weeks): 4 | Parasite grade (spleen): 2 | Spleen size (cm): 18 | Liver size (cm): 13 | BMI: 16.3
+[p5.s18] (results, table, p5) Table 1 row — Patient: 17 | Age: 28 | Duration of illness (weeks): 4 | Parasite grade (spleen): 1 | Spleen size (cm): 7 | Liver size (cm): 13 | BMI: 17.3
+[p5.s19] (results, table, p5) Table 1 row — Patient: 18 | Age: 20 | Duration of illness (weeks): 8 | Parasite grade (spleen): 1 | Spleen size (cm): 7 | Liver size (cm): 9 | BMI: 16.6
+[p5.s20] (results, table, p5) Table 1 row — Patient: 19 | Age: 28 | Duration of illness (weeks): 8 | Parasite grade (spleen): 4 | Spleen size (cm): 15 | Liver size (cm): 10 | BMI: 18.6
+[p5.s21] (results, table, p5) Table 1 row — Patient: 20 | Age: 28 | Duration of illness (weeks): 8 | Parasite grade (spleen): 3 | Spleen size (cm): 6 | Liver size (cm): 12 | BMI: 14
+[p5.s22] (results, table, p5) Table 1 row — Patient: 21 | Age: 20 | Duration of illness (weeks): 4 | Parasite grade (spleen): 1 | Spleen size (cm): 14 | Liver size (cm): 13 | BMI: 19.2
+[p5.s23] (results, table, p5) Table 1 row — Patient: 22 | Age: 26 | Duration of illness (weeks): 8 | Parasite grade (spleen): 3 | Spleen size (cm): not done | Liver size (cm): not done | BMI: 17.2
+[p5.s24] (results, table, p5) Table 1 row — Patient: 23 | Age: 18 | Duration of illness (weeks): 3 | Parasite grade (spleen): 3 | Spleen size (cm): 3 | Liver size (cm): not done | BMI: 17.4
+[p5.s25] (results, table, p5) Table 1 row — Patient: 24 | Age: 30 | Duration of illness (weeks): 2 | Parasite grade (spleen): 2 | Spleen size (cm): not done | Liver size (cm): not done | BMI: 18
+[p5.s26] (results, table, p5) Table 1 row — Patient: 25 | Age: 24 | Duration of illness (weeks): 2 | Parasite grade (spleen): 3 | Spleen size (cm): 6 | Liver size (cm): not done | BMI: 17.2
+[p5.s27] (results, table, p5) Table 1 row — Patient: 26 | Age: 32 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 6 | Liver size (cm): not palpable | BMI: 17.5
+[p5.s28] (results, table, p5) Table 1 row — Patient: 27 | Age: 19 | Duration of illness (weeks): not done | Parasite grade (spleen): 3 | Spleen size (cm): 10 | Liver size (cm): not done | BMI: 17.6
+[p5.s29] (results, table, p5) Table 1 row — Patient: 28 | Age: 19 | Duration of illness (weeks): 12 | Parasite grade (spleen): 3 | Spleen size (cm): 7 | Liver size (cm): 15 | BMI: 12.9
+[p5.s30] (results, table, p5) Table 1 row — Patient: 29 | Age: 24 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 8 | Liver size (cm): 14 | BMI: 20
+[p5.s31] (results, table, p5) Table 1 row — Patient: 30 | Age: 20 | Duration of illness (weeks): 4 | Parasite grade (spleen): 6 | Spleen size (cm): 12 | Liver size (cm): 14 | BMI: 17.3
+[p5.s32] (results, table, p5) Table 1 row — Patient: 31 | Age: 23 | Duration of illness (weeks): 12 | Parasite grade (spleen): 3 | Spleen size (cm): 7 | Liver size (cm): 14 | BMI: 15.4
+[p5.s33] (results, table, p5) Table 1 row — Patient: 32 | Age: 18 | Duration of illness (weeks): 12 | Parasite grade (bone marrow): 3 | Spleen size (cm): 9 | Liver size (cm): 14 | BMI: 17.2
+[p5.s34] (results, table, p5) Table 1 row — Patient: 33 | Age: 20 | Duration of illness (weeks): 4 | Parasite grade (spleen): 5 | Spleen size (cm): 12 | Liver size (cm): 14 | BMI: 17.3
+[p5.s35] (results, table, p5) Table 1 row — Patient: 34 | Age: 22 | Duration of illness (weeks): 12 | Parasite grade (spleen): 4 | Spleen size (cm): 8 | Liver size (cm): 11 | BMI: 15.6
+[p5.s36] (results, table, p5) Table 1 row — Patient: 35 | Age: 22 | Duration of illness (weeks): 2 | Parasite grade (bone marrow): 1 | Spleen size (cm): 10 | Liver size (cm): 13 | BMI: 16.4
+[p5.s37] (results, table, p5) Table 1 row — Patient: 36 | Age: 22 | Duration of illness (weeks): 8 | Parasite grade (spleen): 2 | Spleen size (cm): 16 | Liver size (cm): 12 | BMI: 17.4
+[p5.s38] (results, table, p5) Table 1 row — Patient: 37 | Age: 23 | Duration of illness (weeks): 12 | Parasite grade (bone marrow): 2 | Spleen size (cm): 5 | Liver size (cm): 14 | BMI: 18.7
+[p5.s39] (results, table, p5) Table 1 row — Patient: 38 | Age: 18 | Duration of illness (weeks): 8 | Parasite grade (spleen): 2 | Spleen size (cm): 5 | Liver size (cm): 10 | BMI: 14.1
+[p5.s40] (results, table, p5) Table 1 row — Patient: 39 | Age: 20 | Duration of illness (weeks): 3 | Parasite grade (spleen): 5 | Spleen size (cm): 11 | Liver size (cm): 12 | BMI: 16.3
+[p5.s41] (results, table, p5) Table 1 row — Patient: 40 | Age: 25 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 4 | Liver size (cm): 13 | BMI: 15.6
+[p5.s42] (results, table, p5) Table 1 row — Patient: 41 | Age: 26 | Duration of illness (weeks): 4 | Parasite grade (bone marrow): 1 | Spleen size (cm): 19 | Liver size (cm): 12 | BMI: 19.5
+[p5.s43] (results, table, p5) Table 1 row — Patient: 42 | Age: 20 | Duration of illness (weeks): 8 | Parasite grade (spleen): 1 | Spleen size (cm): 12 | Liver size (cm): 11 | BMI: 18.8
+[p5.s44] (results, table, p5) Table 1 row — Patient: 43 | Age: 24 | Duration of illness (weeks): 28 | Parasite grade (spleen): 1 | Spleen size (cm): 11 | Liver size (cm): 19 | BMI: 18.1
+[p5.s45] (results, table, p5) Table 1 row — Patient: 44 | Age: 40 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 11 | Liver size (cm): 8 | BMI: 15
+[p5.s46] (results, table, p5) Table 1 row — Patient: 45 | Age: 22 | Duration of illness (weeks): 4 | Parasite grade (spleen): 2 | Spleen size (cm): 13 | Liver size (cm): 6 | BMI: 14.9
+[p5.s47] (results, table, p5) Table 1 row — Patient: 46 | Age: 22 | Duration of illness (weeks): 4 | Parasite grade (spleen): 2 | Spleen size (cm): 4 | Liver size (cm): 12 | BMI: 19.7
+[p5.s48] (results, fragment, p5) (Continued)
+[p6.s1] (results, caption, p6) Table 1. (Continued)
+[p6.s2] (results, table, p6) Table 1 row — Patient: 47 | Age: 21 | Duration of illness (weeks): 8 | Parasite grade (spleen): 3 | Spleen size (cm): 4 | Liver size (cm): 12 | BMI: 15.2
+[p6.s3] (results, table, p6) Table 1 row — Patient: 48 | Age: 32 | Duration of illness (weeks): 4 | Parasite grade (spleen): 1 | Spleen size (cm): 4 | Liver size (cm): 13 | BMI: 17.6
+[p6.s4] (results, table, p6) Table 1 row — Patient: 49 | Age: 22 | Duration of illness (weeks): 3 | Parasite grade (spleen): 2 | Spleen size (cm): 15 | Liver size (cm): 13 | BMI: 18.4
+[p6.s5] (results, table, p6) Table 1 row — Patient: 50 | Age: 21 | Duration of illness (weeks): 16 | Parasite grade (spleen): 3 | Spleen size (cm): 6 | Liver size (cm): 12 | BMI: 19.4
+[p6.s6] (results, table, p6) Table 1 row — Patient: 51 | Age: 28 | Duration of illness (weeks): 8 | Parasite grade (spleen): 4 | Spleen size (cm): 13 | Liver size (cm): 15 | BMI: 17.7
+[p6.s7] (results, table, p6) Table 1 row — Patient: 52 | Age: 25 | Duration of illness (weeks): 6 | Parasite grade (spleen): not done | Spleen size (cm): 17 | Liver size (cm): 12 | BMI: 18.8
+[p6.s8] (results, table, p6) Table 1 row — Patient: 53 | Age: 28 | Duration of illness (weeks): 4 | Parasite grade (spleen): 2 | Spleen size (cm): 12 | Liver size (cm): 14 | BMI: 19.7
+[p6.s9] (results, table, p6) Table 1 row — Patient: 54 | Age: 18 | Duration of illness (weeks): 8 | Parasite grade (spleen): 5 | Spleen size (cm): 10 | Liver size (cm): 15 | BMI: 15
+[p6.s10] (results, table, p6) Table 1 row — Patient: 55 | Age: 20 | Duration of illness (weeks): 20 | Parasite grade (spleen): 3 | Spleen size (cm): 9 | Liver size (cm): 14 | BMI: 14.2
+[p6.s11] (results, table, p6) Table 1 row — Patient: 56 | Age: 22 | Duration of illness (weeks): 16 | Parasite grade (spleen): 3 | Spleen size (cm): 13 | Liver size (cm): 16 | BMI: 17.7
+[p6.s12] (results, table, p6) Table 1 row — Patient: 57 | Age: 22 | Duration of illness (weeks): 6 | Parasite grade (bone marrow): 3 | Spleen size (cm): 13 | Liver size (cm): 15 | BMI: 15.6
+[p6.s13] (results, table, p6) Table 1 row — Patient: 58 | Age: 25 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 9 | Liver size (cm): 6 | BMI: 17.3
+[p6.s14] (results, table, p6) Table 1 row — Patient: 59 | Age: 23 | Duration of illness (weeks): 3 | Parasite grade (spleen): 6 | Spleen size (cm): 15 | Liver size (cm): 17 | BMI: 17.9
+[p6.s15] (results, table, p6) Table 1 row — Patient: 60 | Age: 18 | Duration of illness (weeks): 4 | Parasite grade (spleen): 3 | Spleen size (cm): 14 | Liver size (cm): not done | BMI: 15
+[p6.s16] (results, text, p6) Duration of illness is defined as the number of weeks since the patients noticed symptoms associated with visceral leishmaniasis, such as fever, and/or enlarged abdomen (as a sign of enlarged spleen or liver).
+[p6.s17] (results, fragment, p6) https://doi.org/10.1371/journal.pntd.0005727.t001
+[p6.s18] (results, heading, p6) Inflammatory response
+[p6.s19] (results, text, p6) VL is characterized by a strong systemic inflammation as measured by high levels of inflammatory cytokines in the plasma of these patients [8].
+[p6.s20] (results, text, p6) To assess whether co-infection of VL patients with IP had an impact on the systemic inflammation, the levels of CRP, IL-6 and IL-8 were measured in the plasma of the two groups of VL patients.
+[p6.s21] (results, text, p6) The results confirm the strong inflammatory status, and as shown in Table 4 and Fig 3, no significant differences were observed.
+[p6.s22] (results, text, p6) We also assessed the levels of arginase, myeloperoxidase and elastase in the plasma of the two groups of VL patients; these enzymes are all found in primary granules of neutrophils, which are the last granules to be released following activation of neutrophils.
+[p6.s23] (results, text, p6) Results presented in Table 4 and Fig 3 show that the levels of these enzymes were similar in the plasma of the two groups of VL patients.
+[p6.s24] (results, heading, p6) Th1, Th2 and regulatory cytokines
+[p6.s25] (results, text, p6) VL infections in human are characterised by high levels of IL-10 and IFN-γ [17].
+[p6.s26] (results, text, p6) To assess whether co-infection of VL patients with IP affects the systemic cytokine profile, we measured by Luminex and ELISA an array of different cytokines.
+[p6.s27] (results, text, p6) Our results show that the Th1 (Table 5), Th2 (Table 6) and IL-10 (Table 7) cytokine profiles were similar in the plasma of both groups of VL patients.
+[p6.s28] (discussion, heading, p6) Discussion
+[p6.s29] (discussion, text, p6) Our results show that the clinical and haematological data, inflammatory markers, cytokine profiles and BMI are similar in VL patients co-infected with intestinal parasites and VL patients with no intestinal parasites.
+[p6.s30] (discussion, text, p6) The logistic regression model was used to test the association of IL-10, IL-8, IFN-γ, Plt, HCT, Hgb, WBC and BMI with IP.
+[p6.s31] (discussion, text, p6) The IP variable was defined as positive response for at least one variable presented in Table 2.
+[p6.s32] (discussion, text, p6) Due to low frequency of infections for the variables T. trichiura, E. histolytica and S. stercoralis (the last three variables
+[p7.s1] (discussion, caption, p7) Table 2. Intestinal parasite distribution amongst VL patients.
+[p7.s2] (discussion, table, p7) Table 2 row — Patients: 1 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: + | S. stercoralis: -
+[p7.s3] (discussion, table, p7) Table 2 row — Patients: 2 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s4] (discussion, table, p7) Table 2 row — Patients: 3 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s5] (discussion, table, p7) Table 2 row — Patients: 4 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s6] (discussion, table, p7) Table 2 row — Patients: 5 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s7] (discussion, table, p7) Table 2 row — Patients: 6 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s8] (discussion, table, p7) Table 2 row — Patients: 7 | Hook worms: + | S. mansoni: + | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s9] (discussion, table, p7) Table 2 row — Patients: 8 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s10] (discussion, table, p7) Table 2 row — Patients: 9 | Hook worms: - | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s11] (discussion, table, p7) Table 2 row — Patients: 10 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s12] (discussion, table, p7) Table 2 row — Patients: 11 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s13] (discussion, table, p7) Table 2 row — Patients: 12 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s14] (discussion, table, p7) Table 2 row — Patients: 13 | Hook worms: + | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s15] (discussion, table, p7) Table 2 row — Patients: 14 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s16] (discussion, table, p7) Table 2 row — Patients: 15 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s17] (discussion, table, p7) Table 2 row — Patients: 16 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s18] (discussion, table, p7) Table 2 row — Patients: 17 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s19] (discussion, table, p7) Table 2 row — Patients: 18 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s20] (discussion, table, p7) Table 2 row — Patients: 19 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s21] (discussion, table, p7) Table 2 row — Patients: 20 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s22] (discussion, table, p7) Table 2 row — Patients: 21 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s23] (discussion, table, p7) Table 2 row — Patients: 22 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s24] (discussion, table, p7) Table 2 row — Patients: 23 | Hook worms: - | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s25] (discussion, table, p7) Table 2 row — Patients: 24 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s26] (discussion, table, p7) Table 2 row — Patients: 25 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s27] (discussion, table, p7) Table 2 row — Patients: 26 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: + | S. stercoralis: -
+[p7.s28] (discussion, table, p7) Table 2 row — Patients: 27 | Hook worms: - | S. mansoni: + | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s29] (discussion, table, p7) Table 2 row — Patients: 28 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s30] (discussion, table, p7) Table 2 row — Patients: 29 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s31] (discussion, table, p7) Table 2 row — Patients: 30 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s32] (discussion, table, p7) Table 2 row — Patients: 31 | Hook worms: - | S. mansoni: + | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s33] (discussion, table, p7) Table 2 row — Patients: 32 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s34] (discussion, table, p7) Table 2 row — Patients: 33 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s35] (discussion, table, p7) Table 2 row — Patients: 34 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s36] (discussion, table, p7) Table 2 row — Patients: 35 | Hook worms: - | S. mansoni: + | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s37] (discussion, table, p7) Table 2 row — Patients: 36 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s38] (discussion, table, p7) Table 2 row — Patients: 37 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s39] (discussion, table, p7) Table 2 row — Patients: 38 | Hook worms: - | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s40] (discussion, table, p7) Table 2 row — Patients: 39 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s41] (discussion, table, p7) Table 2 row — Patients: 40 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s42] (discussion, table, p7) Table 2 row — Patients: 41 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s43] (discussion, table, p7) Table 2 row — Patients: 42 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s44] (discussion, table, p7) Table 2 row — Patients: 43 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s45] (discussion, table, p7) Table 2 row — Patients: 44 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: +
+[p7.s46] (discussion, table, p7) Table 2 row — Patients: 45 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s47] (discussion, table, p7) Table 2 row — Patients: 46 | Hook worms: + | S. mansoni: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p7.s48] (discussion, table, p7) Table 2 row — Patients: 47 | Hook worms: - | S. mansoni: - | A. lumbricoides: + | T. Trichiura: + | E. histolytica: - | S. stercoralis: -
+[p7.s49] (discussion, fragment, p7) (Continued)
+[p8.s1] (discussion, caption, p8) Table 2. (Continued)
+[p8.s2] (discussion, table, p8) Table 2 row — Patients: 48 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s3] (discussion, table, p8) Table 2 row — Patients: 49 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s4] (discussion, table, p8) Table 2 row — Patients: 50 | Hook worms: - | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s5] (discussion, table, p8) Table 2 row — Patients: 51 | Hook worms: + | S. mansoni: - | A. lumbricoides: + | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s6] (discussion, table, p8) Table 2 row — Patients: 52 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s7] (discussion, table, p8) Table 2 row — Patients: 53 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s8] (discussion, table, p8) Table 2 row — Patients: 54 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s9] (discussion, table, p8) Table 2 row — Patients: 55 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s10] (discussion, table, p8) Table 2 row — Patients: 56 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s11] (discussion, table, p8) Table 2 row — Patients: 57 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s12] (discussion, table, p8) Table 2 row — Patients: 58 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s13] (discussion, table, p8) Table 2 row — Patients: 59 | Hook worms: - | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s14] (discussion, table, p8) Table 2 row — Patients: 60 | Hook worms: + | S. mansoni: - | A. lumbricoides: - | T. Trichiura: - | E. histolytica: - | S. stercoralis: -
+[p8.s15] (discussion, fragment, p8) https://doi.org/10.1371/journal.pntd.0005727.t002
+[p8.s16] (discussion, caption, p8) Fig 1. The age, duration of illness (defined as the number of weeks since the patients noticed symptoms associated with visceral leishmaniasis, such as fever, and/or enlarged abdomen (as a sign of enlarged spleen or liver), parasite grades, spleen and liver sizes and BMI was measured as described in Materials and Method in VL patients without intestinal parasite co-infections (IP-) and in VL patients co-infected with intestinal parasites (IP+). Statistical significance was established using a Mann-Whitney test, ns = not significant (p<0.05).
+[p8.s17] (discussion, fragment, p8) https://doi.org/10.1371/journal.pntd.0005727.g001
+[p9.s1] (discussion, caption, p9) Table 3. Comparison of complete blood count.
+[p9.s2] (discussion, table, p9) Table 3 row — Neutrophils (x103)/μl | IP-: 0.7±0.1 | IP+: 1.1±0.1 | p values: 0.2300
+[p9.s3] (discussion, table, p9) Table 3 row — WBC (x103)/μl | IP-: 2.1±0.3 | IP+: 2.1±0.2 | p values: 0.5705
+[p9.s4] (discussion, table, p9) Table 3 row — Plt (x103)/μl | IP-: 53.0±9.5 | IP+: 73.0±6.2 | p values: 0.2278
+[p9.s5] (discussion, table, p9) Table 3 row — Hgb (g/dl) | IP-: 7.0±0.4 | IP+: 8.2±0.4 | p values: 0.4292
+[p9.s6] (discussion, table, p9) Table 3 row — Hct (%) | IP-: 24.5±1.2 | IP+: 25.8±1.3 | p values: 0.4207
+[p9.s7] (discussion, heading, p9) WBC = white blood cells Plt = platelets
+[p9.s8] (discussion, heading, p9) Hct = haematocrit
+[p9.s9] (discussion, text, p9) Hb = haemoglobin. Normal range: neutrophils (x103)/μl = 2–7.5; platelets (x103)/μl = 150–450; white blood cells (x103)/μl = 4.5–
+[p9.s10] (discussion, fragment, p9) 10.5; Hct (%) = 35–60; Hgb (g/dl) = 11–18.
+[p9.s11] (discussion, text, p9) These parameters were measured in the blood of VL patients without intestinal parasite co-infection (IP-) and in VL patients co-infected with intestinal parasites (IP+), using a CELL-DYN 1800 Haematology
+[p9.s12] (discussion, text, p9) Analyser, USA.
+[p9.s13] (discussion, text, p9) Statistical significance was established using a Mann-Whitney test.
+[p9.s14] (discussion, fragment, p9) https://doi.org/10.1371/journal.pntd.0005727.t003
+[p9.s15] (discussion, text, p9) reported in Table 2 with maximum number of infections of 1,2 and 2, respectively), co-infection patterns were investigated for hookworms, S. mansoni and A. lumbricoides using Fisher exact test (for the three possible pairs: hookworms and S. mansoni, hook worms and A. lumbricoides and S. mansoni and A. lumbricoides).
+[p9.s16] (discussion, text, p9) In all cases it was found to be not significant.
+[p9.s17] (discussion, text, p9) All VL patients recruited at the LRTC presented with severe disease.
+[p9.s18] (discussion, text, p9) Disease severity in VL patients has been associated with hepatosplenomegaly, low BMI, pancytopenia, anaemia and high parasite burden in splenic aspirates.
+[p9.s19] (discussion, text, p9) Our results show hepatosplenomegaly in all but one patient (these measurements were not taken in two patients); that the majority of the VL patients were malnourished: 11 had a normal BMI (>18.5), 23 were moderately malnourished (BMI 16.5–18.4) and 26 were severely malnourished (<16.5) and there was no significant difference in BMI between VL patients with and without co-infection with intestinal parasites.
+[p9.s20] (discussion, text, p9) Of note, we collected only one stool sample, however we maximised our chances to detect parasites by using three different techniques: direct saline wet mount, Kato-katz and "formol ether concentration" techniques.
+[p9.s21] (discussion, text, p9) Furthermore, the neutrophil and white blood cell counts of both cohorts of VL patients were below the normal range.
+[p9.s22] (discussion, text, p9) It is likely that the undetectable or very low percentages of eosinophils are due to the severe pancytopenia characteristic of VL patients.
+[p9.s23] (discussion, text, p9) Finally, Leishmania parasites were present in the spleen or bone marrow aspirates of both patient cohorts.
+[p9.s24] (discussion, text, p9) The results showing that VL patients are malnourished are in agreement with our previous results, showing that the large majority of VL patients are malnourished [18, 19].
+[p9.s25] (discussion, text, p9) Intestinal parasitic infections have long been associated with malnutrition in children [20, 21]: clinical manifestations of intestinal parasitic infection range from acute or persistent diarrhoea to dysentery, resulting in inflammation and nutrient malabsorption [22].
+[p9.s26] (discussion, text, p9) However, studies about intestinal parasitic infections and malnutrition in adults are less common and sometimes conflicting.
+[p9.s27] (discussion, text, p9) For example, a study performed in Brazil showed that hookworm infection was associated with low BMI in adults [23].
+[p9.s28] (discussion, text, p9) But in a recent study performed in Ethiopia, the prevalence of undernutrition was similar in individuals infected with or without intestinal parasite infections [24].
+[p9.s29] (discussion, text, p9) In line with these results we show that the BMI of VL patients co-infected with IP were similar to those of VL patients.
+[p9.s30] (discussion, text, p9) VL patients in the North West of Ethiopia are usually admitted with progressed, severe visceral leishmaniasis and since undernutrition and therefore a low BMI is characteristic of acute disease in patients with VL, [18, 19], any impact
+[p10.s1] (discussion, caption, p10) Fig 2. WBC = white blood cells; Plt = platelets; Hct = hematocrit; Hb = haemoglobin. Normal range: neutrophils (x103)/μl = 2–7.5, platelets (x103)/ μl = 150–450; white blood cells (x103)/μl = 4.5–10.5; Hct (%) = 35–60; hb (g/dl) = 11–18,Neutrophil (x103) These parameters were measured in the blood of VL patients without intestinal parasite co-infections (IP-) and in VL patients co-infected with intestinal parasites (IP+), using a CELL-DYN 1800 Haematology Analyser, USA. Statistical significance was established using a Mann-Whitney test, ns = not significant (p<0.05).
+[p10.s2] (discussion, fragment, p10) https://doi.org/10.1371/journal.pntd.0005727.g002
+[p10.s3] (discussion, text, p10) of intestinal parasite-related malnutrition might be hidden by the extent of malnutrition due to VL.
+[p10.s4] (discussion, text, p10) Our results are in disagreement with those by Mengesha et al. [25], which show that VL patients were more likely to be severely malnourished when co-infected with IP.
+[p10.s5] (discussion, text, p10) There are important differences between the recruitment of patients between our study and that of Mengesha et al., as we excluded other co-infection, such as TB, malaria and most importantly HIV; and indeed, we had previously shown that the BMI of HIV/VL patients was even lower as the
+[p10.s6] (discussion, caption, p10) Table 4. Comparison of inflammatory markers.
+[p10.s7] (discussion, table, p10) Table 4 row — CRP (μg/ml) | IP-: 25.5±8.7 | IP+: 41.0±15.5 | p values: 0.1736
+[p10.s8] (discussion, table, p10) Table 4 row — IL-6 (pg/ml) | IP-: 30.1±23.7 | IP+: 14.1±25.1 | p values: 0.1715
+[p10.s9] (discussion, table, p10) Table 4 row — IL-8 (pg/ml) | IP-: 10.8±2.7 | IP+: 15.6±2.7 | p values: 0.9942
+[p10.s10] (discussion, table, p10) Table 4 row — Arginase (mU/ml) | IP-: 19.1±3.0 | IP+: 22.1±3.8 | p values: 0.9929
+[p10.s11] (discussion, table, p10) Table 4 row — Myeloperoxidase (ng/ml) | IP-: 208.5±102.7 | IP+: 212.5±55.1 | p values: 0.6627
+[p10.s12] (discussion, table, p10) Table 4 row — Elastase (pg/ml) | IP-: 34.6±7.1 | IP+: 15.4±11.6 | p values: 0.5578
+[p10.s13] (discussion, text, p10) The levels of CRP, IL-6, IL-8, myeloperoxidase and elastase were measured by ELISA and the levels of arginase activities by enzymatic assay, as
+[p10.s14] (discussion, text, p10) described in Materials and Methods, in the plasma from VL patients without intestinal parasite co-infection (IP-) and in VL patients co-infected with intestinal
+[p10.s15] (discussion, text, p10) parasites (IP+). Statistical significance was established using a Mann-Whitney test.
+[p10.s16] (discussion, fragment, p10) https://doi.org/10.1371/journal.pntd.0005727.t004
+[p11.s1] (discussion, caption, p11) Fig 3. The plasma from VL patients without intestinal parasite co-infections (IP-) and in VL patients co-infected with intestinal parasites (IP+) was tested by ELISA (CRP, IL-6, IL-8, myeloperoxidase and elastase) or enzymatic activity (arginase) as described in Materials and Methods. Statistical significance was established using a Mann-Whitney test, ns = not significant (p<0.05).
+[p11.s2] (discussion, fragment, p11) https://doi.org/10.1371/journal.pntd.0005727.g003
+[p11.s3] (discussion, text, p11) BMI of VL patients [18]. In addition, we only considered patients with active intestinal parasitic infections, i.e. for example, patients with cysts of Giardia or Entamoeba, but no trophozoites, were excluded from our study.
+[p11.s4] (discussion, text, p11) We did not find any significant differences in the median age, duration of illness, size of the spleen or liver and parasite grade in the spleen.
+[p11.s5] (discussion, text, p11) Of note, in contrast to VL patients, none of the VL patients co-infected with IP had a maximum parasite grade of 5+ or 6+; however, the numbers of patients with high parasite burden are too low to make a significant conclusion.
+[p11.s6] (discussion, text, p11) All the haematological data measured in the two groups were also similar and characteristic of VL patients [19].
+[p11.s7] (discussion, text, p11) VL is associated with high levels of systemic inflammation [8].
+[p11.s8] (discussion, text, p11) We have recently shown that neutrophils, which are major players in the induction and maintenance of inflammation, are highly activated and have degranulated, as shown by increased levels of arginase, myeloperoxidase and elastase in the plasma of VL patients [26].
+[p11.s9] (discussion, text, p11) These results suggested that the elevated
+[p11.s10] (discussion, caption, p11) Table 5. Comparison of Th1 cytokine levels.
+[p11.s11] (discussion, table, p11) Table 5 row — IFN-γ (pg/ml) | IP-: 433.0±107.1 | IP+: 774±125.7 | p values: 0.1748
+[p11.s12] (discussion, table, p11) Table 5 row — IL-2 (pg/ml) | IP-: 0.0±4.3 | IP+: 0.0±1.6 | p values: 0.5898
+[p11.s13] (discussion, table, p11) Table 5 row — IL-12 (pg/ml) | IP-: 0.8±0.9 | IP+: 0.1±15.7 | p values: 0.5083
+[p11.s14] (discussion, text, p11) The levels of IFN-γ were measured by ELISA and the levels of IL-2 and IL-12 were measured by Luminex,
+[p11.s15] (discussion, text, p11) as described in Materials and Methods, in the plasma from VL patients without intestinal parasite co-
+[p11.s16] (discussion, text, p11) infection (IP-) and in VL patients co-infected with intestinal parasites (IP+).
+[p11.s17] (discussion, text, p11) Statistical significance was established using a Mann-Whitney test.
+[p11.s18] (discussion, fragment, p11) https://doi.org/10.1371/journal.pntd.0005727.t005
+[p12.s1] (discussion, caption, p12) Table 6. Comparison of Th2 cytokine levels.
+[p12.s2] (discussion, table, p12) Table 6 row — IL-4 (pg/ml) | IP-: Not detectable | IP+: Not detectable | p values: Not applicable
+[p12.s3] (discussion, table, p12) Table 6 row — IL-5 (pg/ml) | IP-: 1.4±3.1 | IP+: 1.3±1.9 | p values: 0.5086
+[p12.s4] (discussion, table, p12) Table 6 row — IL-13 (pg/ml) | IP-: Not detectable | IP+: Not detectable | p values: Not applicable
+[p12.s5] (discussion, text, p12) The levels of IL-4, IL-5 and IL-13 were measured by Luminex, as described in Materials and Methods, in the plasma from VL patients without intestinal parasite co-infection (IP-) and in VL patients co-infected with
+[p12.s6] (discussion, text, p12) intestinal parasites (IP+).
+[p12.s7] (discussion, text, p12) Statistical significance was established using a Mann-Whitney test.
+[p12.s8] (discussion, fragment, p12) https://doi.org/10.1371/journal.pntd.0005727.t006
+[p12.s9] (discussion, text, p12) levels of arginase, MPO and elastase are markers of a severe and systemic inflammatory response that is at least in part caused by high neutrophil activation.
+[p12.s10] (discussion, text, p12) In our two cohorts of IP + and IP- VL patients, the levels of arginase activity, myeloperoxidase and elastase were comparable.
+[p12.s11] (discussion, text, p12) Furthermore, in addition to their potential role as markers of inflammation, these enzymes could also exacerbate immunopathological processes and therefore disease severity: arginase has been shown to play a role in T cell suppression [19] and in Leishmania parasite replication [14]; and both myeloperoxidase and elastase have the potential to affect parasite survival [27–29].
+[p12.s12] (discussion, text, p12) However, our results suggest that co-infection of VL patients with intestinal parasites does not impact on the levels of these three enzymes in the plasma.
+[p12.s13] (discussion, text, p12) Since parasitic infections are associated with an increased Th2-type response, we anticipated that the Th2 cytokines might be increased in VL patients co-infected with IP and that this might affect inflammation, but as shown by the similar levels of inflammatory mediators, the levels of inflammation are not altered in VL patients co-infected with IP; and indeed the levels of IL-5 were similar and those of IL-4 and IL-13 were below the detection limits of the ELISA we used.
+[p12.s14] (discussion, text, p12) In contrast to experimental models of leishmaniasis [30], the cytokine profile in VL patients is not associated with a Th1 or Th2 type cytokine profile.
+[p12.s15] (discussion, text, p12) Indeed, high levels of both IL-10 and IFN-γ in the plasma are a hallmark of VL patients [17], IL-4 has been shown to be increased in VL patients [31], but only minimally [32] or even undetectable [33] in other studies.
+[p12.s16] (discussion, text, p12) In line with the parameters we measured in the two groups of patients, the cytokine profiles of VL patients co-infected with IP are similar to that of VL patients.
+[p12.s17] (discussion, text, p12) The lack of apparent differences in the parameters we measured between the two groups of patients is likely to be due to the severity of VL, which might mask any differences that might be driven by the presence of intestinal parasites.
+[p12.s18] (discussion, text, p12) Indeed, our previous study has shown that VL is severe in patients admitted to the Leishmania Research and Treatment Center in Gondar, as the duration of illness was considerably longer in the patients from the North West of Ethiopia as compared to those from Bihar, in India [34]; and that all patients presented with hepatosplenomegaly, low BMI, pancytopenia, anaemia and high parasite burden in splenic aspirates.
+[p12.s19] (discussion, caption, p12) Table 7. Comparison of IL-10 levels.
+[p12.s20] (discussion, table, p12) Table 7 row — IP- IP+: IL-10 (pg/ml) 287.1±38.4 241.1±21.2 | p values: 0.2274
+[p12.s21] (discussion, table, p12) Table 7 row — IP- IP+: The levels of IL-10 were measured by ELISA, as described in Materials and Methods, in the plasma from VL
+[p12.s22] (discussion, table, p12) Table 7 row — IP- IP+: patients without intestinal parasite co-infection (IP-) and in VL patients co-infected with intestinal parasites
+[p12.s23] (discussion, table, p12) Table 7 row — IP- IP+: (IP+).
+[p12.s24] (discussion, table, p12) Table 7 row — IP- IP+: Statistical significance was established using a Mann-Whitney test.
+[p12.s25] (discussion, fragment, p12) https://doi.org/10.1371/journal.pntd.0005727.t007
+[p13.s1] (discussion, text, p13) Further studies would benefit from a better characterization of the intestinal parasites in VL patients by using additional techniques, such as PCR, serological tests, as well as quantification of the load of each parasite and the collection of three consecutive samples.
+[p13.s2] (discussion, text, p13) In summary, our results show that co-infection of VL patients with IP does not affect VL disease severity, since clinical, haematological data and the treatment outcome are not altered by co-infection; in addition, none of the immunological markers we measured were different.
+[p13.s3] (discussion, text, p13) However, in the light of the continuing debate about deworming [35], these results should be taken with care; our cohort of VL patients suffer from a highly debilitating disease, that is fatal if left untreated, and it might be therefore difficult to accurately dissect the contribution of a less severe disease, such as soil transmitted helminths.
+[p13.s4] (discussion, text, p13) Notably, we did not address the medical conditions of these patients during follow-up, and whereas the relapse rate of VL patients is low [36] in this setting, we cannot exclude that these relapses might be linked to the presence of intestinal parasites.
+[p13.s5] (discussion, text, p13) Interestingly, one recent study show that intestinal helminth infections, but not protozoan parasites, had a deleterious impact on the clinical course of cutaneous leishmaniasis (CL) caused by Leishmania braziliensis, as shown by increased frequency of mucosal lesions, poorer and longer response to therapy in co-infected CL patients [37].
+[p13.s6] (discussion, text, p13) Importantly, more work is needed to determine whether infection with an intestinal parasite prior to acquiring Leishmania parasites might lead to increased risks of developing leishmaniasis.
+[p13.s7] (discussion, heading, p13) Supporting information
+[p13.s8] (discussion, heading, p13) S1 Checklist. STROBE checklist. (DOCX)
+[p13.s9] (discussion, text, p13) S1 Table. Complete blood count of healthy controls.
+[p13.s10] (discussion, text, p13) WBC = white blood cells; Plt = platelets; Hct = hematocrit; Hb = haemoglobin.
+[p13.s11] (discussion, fragment, p13) Normal range: neutrophils (x103)/ μl = 2–7.5; platelets (x103)/μl = 150–450; white blood cells (x103)/μl = 4.5–10.5; Hct (%) = 35– 60; Hgb (g/dl) = 11–18.
+[p13.s12] (discussion, text, p13) These parameters were measured in the blood of healthy non-endemic controls (n = 42) using a CELL-DYN 1800 Haematology Analyser, USA. (DOCX)
+[p13.s13] (acknowledgments, heading, p13) Acknowledgments
+[p13.s14] (acknowledgments, text, p13) We thank Tadele Mulaw, Saba Atnafu, Tigist Mekonen, Yohannes Sinku and Eden G/Hiwot from University of Gondar for their invaluable help and enthusiastic cooperation in this study.
+[p13.s15] (acknowledgments, heading, p13) Author Contributions
+[p13.s16] (acknowledgments, text, p13) Conceptualization: Pascale Kropf.
+[p13.s17] (acknowledgments, text, p13) Formal analysis: Ziv Shkedy, Tadesse Ayele, Manuel Modolell, Markus Munder.
+[p13.s18] (acknowledgments, fragment, p13) Funding acquisition: Yegnasew Takele, Pascale Kropf.
+[p13.s19] (acknowledgments, text, p13) Investigation: Fitsumbrhan Tajebe, Mulusew Getahun, Emebet Adem, Asrat Hailu, Mulualem
+[p13.s20] (acknowledgments, text, p13) Lemma, Helina Fikre, John Raynes, Aschalew Tamiru, Zemenay Mulugeta, Ermias Diro, Frederic Toulza, Ingrid Mu¨ller, Yegnasew Takele, Pascale Kropf.
+[p13.s21] (acknowledgments, text, p13) Methodology: Asrat Hailu, Ermias Diro, Ingrid Mu¨ller, Yegnasew Takele, Pascale Kropf.
+[p13.s22] (acknowledgments, text, p13) Resources: John Raynes.
+[p13.s23] (acknowledgments, text, p13) Supervision: Ingrid Mu¨ller, Yegnasew Takele, Pascale Kropf.
+[p13.s24] (acknowledgments, text, p13) Validation: Pascale Kropf.
+[p14.s1] (acknowledgments, text, p14) Writing – original draft: Pascale Kropf.
+[p14.s2] (acknowledgments, text, p14) Writing – review & editing: Fitsumbrhan Tajebe, Mulusew Getahun, Asrat Hailu, Ermias
+[p14.s3] (acknowledgments, text, p14) Diro, Manuel Modolell, Markus Munder, Ingrid Mu¨ller, Yegnasew Takele.
+[p14.s4] (references, heading, p14) References

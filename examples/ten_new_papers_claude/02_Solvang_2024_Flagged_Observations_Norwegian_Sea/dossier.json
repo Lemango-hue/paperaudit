@@ -1,0 +1,787 @@
+{
+  "paper_id": "02_Solvang_2024_Flagged_Observations_Norwegian_Sea",
+  "title": "Flagged observation analyses as a tool for scoping and communication in integrated ecosystem assessments",
+  "key_findings": [
+    {
+      "text": "Headline claim 1 is stated, but the tool found no independent passage or data cell that checks it: The algorithm obtains one- or more-years-ahead prediction values using all past information from the data.",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s12]"
+    },
+    {
+      "text": "Headline claim 2 is stated, but the tool found no independent passage or data cell that checks it: Observations from the most recent years that fall outside forecast bands around the predicted trend may be…",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+    },
+    {
+      "text": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: A procedure is also presented for assessing whether the combined information from all the most recent…",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s16]"
+    },
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: Flagged observations can provide the basis for communicating with managers and stakeholders about recent…",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s17]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper proposes Flagged Observation analysis, a procedure for screening many ecosystem time series in integrated ecosystem assessments to decide which ones to prioritise for closer study. It fits a structural time series model with a stochastic trend in state space form, with the trend estimated by a Kalman filter that predicts the recent years using only earlier data. Forecast bands around these predictions are then used to identify recent observations falling outside them, which are flagged. A further procedure tests whether the most recent observations jointly form a pattern deviating from the predicted trend. The authors also suggest flagged observations can support communication with managers and stakeholders about recent ecosystem change. Two worked examples illustrate the framework.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "The algorithm obtains one- or more-years-ahead prediction values using all past information from the data.",
+      "type": "result",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s12]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages show that the Kalman-filter-based procedure produces one-step and multi-step (j-ahead) predictions recursively from past observations, which matches the claim; 'all past information' is a slight generalization since the procedure uses observations up to time n, and the passages do not explicitly state it uses all data. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The Kalman filter algorithm can make one- or multistep-ahead predictions in the numerical procedure.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 2 · introduction · sentence p2.s17]",
+          "role": "supports"
+        },
+        {
+          "quote": "In general, j-ahead prediction based on the observations until time point n is obtained by repeating the prediction step j times.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 5 · methods · sentence p5.s40]",
+          "role": "supports"
+        },
+        {
+          "quote": "Then, two-ahead prediction z(n+2|n) and variance V(n+2|n) are obtained by z(n+1|n) and V(n+1|n), respectively.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 5 · methods · sentence p5.s39]",
+          "role": "supports"
+        },
+        {
+          "quote": "the state estimation problem results in the estimation of the future state based on the present and past observations and is called prediction.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 4 · methods · sentence p4.s31]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 2,
+      "claim": "Observations from the most recent years that fall outside forecast bands around the predicted trend may be identified as flagged observations.",
+      "type": "result",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s14]",
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s15]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper reports multiple recent-year observations falling outside forecast bands and identifying them as flagged observations (FOs), which directly matches the claim's conditional 'may be identified' wording. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "but the observation for 2014 fall outside the 70% FB and for 2015 outside the 80% FB.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "FOs for individual years were observed for relative freshwater content (RFW), where the observation for 2018 fall outside the 80% FB and for 2019 outside the 95% FB.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · Figure 4 · sentence p11.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "For zooplankton biomass (ZooB), the estimate for 2017 fall above the 70% FB.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · sentence p11.s20]",
+          "role": "supports"
+        },
+        {
+          "quote": "only two single possible FOs are identified when looking at each of the seven most recent years individually,",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s13]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim's 'may' hedging matches the paper, but the paper's examples are illustrative case-study results rather than a general validated criterion."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 3,
+      "claim": "A procedure is also presented for assessing whether the combined information from all the most recent observations form a pattern that deviates from the predicted trend and thus represents an unexpected tendency that may be flagged.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s16]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper describes and applies a procedure (put) assessing whether all recent observations together, consecutively above or below the predicted trend, form an unexpected tendency that can be flagged; this matches the claim. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "We have also introduced a procedure for assessing the probability that the most recent observations together represent an unexpected tendency (put).",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "Here we estimate the probability of an unexpected tendency (put) by multiplying the upper or lower probabilities, where the upper probabilities are calculated if all the observations from n+1 to n+j time points are located above the predicted trend,",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s22]",
+          "role": "supports"
+        },
+        {
+          "quote": "If all the observations from n+1 to n+j consecutively fall either above or below the predicted trend, this is recognized as a potentially unexpected tendency.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s21]",
+          "role": "supports"
+        },
+        {
+          "quote": "whether all the observations from the recent years together represent an unexpected tendency that is classified as a FO.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim's 'deviates from the predicted trend' is a consecutive-sign pattern test rather than a general deviation measure; the passages describe it as a probability of a tendency, which is consistent but narrower than the wording suggests."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 4,
+      "claim": "Flagged observations can provide the basis for communicating with managers and stakeholders about recent ecosystem change.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim is a modest 'can provide the basis' interpretation. The discussion states the approach should facilitate dialogue with stakeholders, and the worked example uses flagging to decide what to highlight in communication with stakeholders. The claim's hedged wording matches this. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "the approach should be useful for facilitating the necessary dialogue between scientists and stakeholders about recent ecosystem change within the process of an IEA.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s8]",
+          "role": "supports"
+        },
+        {
+          "quote": "suggesting that there is not a tendency in the data that should be flagged for closer analyses or highlighted in communication with stakeholders.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s14]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No empirical test of stakeholder communication; the support is discussion-level reasoning, but the claim itself is hedged and interpretive."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 5,
+      "claim": "FO analysis corresponds to a scoping exercise in an integrated ecosystem assessment that guides the assessment work and can also be used for communication purposes.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages show FO analysis is used to prioritize time series for further analysis, guide IEA work, and support communication. That is what the claim means by a scoping exercise, even though the exact term does not appear. The paper presents this as an interpretive framing, and the claim is worded the same way. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "FO analysis is a practical tool for IAE groups for prioritizing time series for in depth analyses, communication, and other purposes.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 2 · introduction · sentence p2.s22]",
+          "role": "supports"
+        },
+        {
+          "quote": "which illustrate how FOs with different probabilities can be used to guide the work in an IEA.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "where it may be decided to follow some of them up by more detailed analyses within an integrated ecosystem assessment (IEA).",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s6]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The term 'scoping exercise' is not used in the passages; the equivalence is an interpretive label.",
+        "Communication use is described as an expected benefit ('should be useful') rather than demonstrated."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 6,
+      "claim": "The Bayesian state space framework with Kalman filter used here appears more theoretically appropriate than alternative approaches such as the Box Jenkins model for short marine time series.",
+      "type": "comparison",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The discussion argues that Box-Jenkins needs longer series than marine data typically offer, while the Bayesian state space approach can handle short series. This matches the hedged claim of theoretical appropriateness. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "effective fitting using this method, again, requires longer time series than what is normally available for marine ecosystems",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "which may properly assess trends in short time series [57].",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "are typically short (i.e., < 50 time points)",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s11]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No empirical comparison with Box-Jenkins was performed",
+        "Premises rely partly on cited work ([57], [19, 43])"
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 7,
+      "claim": "Null hypothesis testing with autoregressive or auto-correlation models for short time series (fewer than 50 time points) can produce misleading results, including false positive and negative results.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s11]",
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s13]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "The passages establish that the study's series are short (<50 observations) and that the authors chose a Bayesian state-space approach over null hypothesis testing. The claim that NHST with AR/autocorrelation models misleads on short series is only backed by citing [57], not by any analysis in this paper. The claim rests on cited prior work that is not in this collection.",
+      "evidence": [
+        {
+          "quote": "which may properly assess trends in short time series [57].",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s14]",
+          "role": "context"
+        },
+        {
+          "quote": "Most of the time series examples in this study are short (i.e., < 50 observations),",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 7 · methods · sentence p7.s13]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The discussion sentence that contains the claim is the claim's own source sentence and is not counted as evidence.",
+        "p14.s14 frames the Bayesian approach as 'may properly assess' trends, which is hedged and does not establish the misleading-results claim for NHST."
+      ],
+      "raw_verdict": "cited_external",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Its figures come from an analysis whose data are not in the folder (Not available: `data/` holds only the yearly AMO series; the other WGINOR time series of the assessment are not provided. The code reads a file named `AMOS_exam; Not available: Reviewer-correspondence attachments of the PLOS record are not included.). The authors' code could not reproduce it here: S4_File_grid_search_Q.R stopped: it reads AMOS_exampledata_SupplementaryFileS4.txt, which the folder does not contain."
+    },
+    {
+      "n": 8,
+      "claim": "Unexpected tendencies were still identified in the examples despite the conservative threshold for put.",
+      "type": "result",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s25]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper describes the 0.05j threshold as conservative and reports examples (mackerel SSB, blue whiting weight, AMO) with put well below the threshold, so unexpected tendencies were identified. The first reviewer's objections are minor: \"It may be argued\" is the paper's own framing, and the claim only restates it. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "It may be argued that this gives a conservative approach for identifying unexpected tendencies.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s24]",
+          "role": "context"
+        },
+        {
+          "quote": "an unexpected decline is seen in spawning stock biomass (MacB), for which two of the three most recent years fall below the 80% FB and the third also below the predicted trend, with put well below 0.053",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 13 · methods · sentence p13.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "there are indications of unexpected declines in blue whiting individual growth, shown for weight at age 6 (BWW),",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · sentence p11.s25]",
+          "role": "supports"
+        },
+        {
+          "quote": "Year: put | AMO: 1.1e-08",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · Table 2 · sentence p11.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The conservative framing is the authors' argument, not a demonstrated property."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 9,
+      "claim": "FO analysis, using a seven-years prediction, shows observations from two of the recent years falling outside the expected trend.",
+      "type": "result",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The methods section for the seven-years-ahead prediction reports exactly two observations (2014 and 2015) falling outside the prediction bands, matching the claim's count of two years outside the expected trend. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "the observation for 2014 fall outside the 70% FB and for 2015 outside the 80% FB.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "only two single possible FOs are identified when looking at each of the seven most recent years individually,",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s13]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim says 'two of the recent years' without specifying they are 2014 and 2015 or the band levels (70% and 80%); this is a minor omission rather than a conflict."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 10,
+      "claim": "FO analysis provides a different perspective of recent change than anomaly plots, whose interpretation is less evident when the trend changes through time.",
+      "type": "comparison",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s3]",
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim is a qualitative comparison, and the passages state it directly: anomaly plots show deviations from a constant mean, so with a changing trend it is harder to assess recent deviations. FO analysis targets deviations from the expected trend. The paper itself frames this as an argument, so no quantitative evidence is needed. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "recent change appears as deviations from a long-term mean, often estimated for the whole length of the time series",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s2]",
+          "role": "supports"
+        },
+        {
+          "quote": "FO analysis can provide useful additional information for the practical work in IEA groups,",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s7]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim is argued, not tested quantitatively. The supporting S1 Fig is not among the passages, but the claim is worded as an argued interpretation, so this does not reduce support."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 11,
+      "claim": "The cumulative output of FO analysis gives an overview of recent dynamics of all measured ecosystem elements, highlighting variables with unexpected change, and should facilitate dialogue between scientists and stakeholders about recent ecosystem change.",
+      "type": "interpretation",
+      "stated_at": [
+        "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s8]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The examples show that FO analysis flags variables with unexpected change and shows the others alongside them. The dialogue-facilitation part is a hedged expectation ('should'), and no stakeholder evidence is given. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "these increases in freshwater content point to a recent intensification of this that might require the attention in IEAs of the Norwegian Sea.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · Figure 4 · sentence p11.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "suggesting that there is not a tendency in the data that should be flagged for closer analyses or highlighted in communication with stakeholders.",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "We have also illustrated how FO analysis can be applied using two examples,",
+          "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No evidence that the approach facilitates scientist-stakeholder dialogue; this is a prediction only.",
+        "'All measured ecosystem elements' is demonstrated only for two example datasets."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 1,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 10
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [],
+    "statistics": [],
+    "could_not_run": [
+      {
+        "file": "code/S1_File_grid_search_Q.m",
+        "why": "not run"
+      },
+      {
+        "file": "code/S2_File_numerical_optimization_Q.m",
+        "why": "not run"
+      },
+      {
+        "file": "code/S3_File_function_used_in_S2.m",
+        "why": "not run"
+      },
+      {
+        "file": "code/S4_File_grid_search_Q.R",
+        "why": "stopped: it reads AMOS_exampledata_SupplementaryFileS4.txt, which the folder does not contain"
+      },
+      {
+        "file": "code/S5_File_numerical_optimization_Q.R",
+        "why": "stopped: it reads AMO_exampledata_SupplementaryFileS4.txt, which the folder does not contain"
+      }
+    ],
+    "fetched": [],
+    "code": [
+      {
+        "file": "code/S1_File_grid_search_Q.m",
+        "lines": 407,
+        "status": "not run",
+        "detail": ""
+      },
+      {
+        "file": "code/S2_File_numerical_optimization_Q.m",
+        "lines": 290,
+        "status": "not run",
+        "detail": ""
+      },
+      {
+        "file": "code/S3_File_function_used_in_S2.m",
+        "lines": 79,
+        "status": "not run",
+        "detail": ""
+      },
+      {
+        "file": "code/S4_File_grid_search_Q.R",
+        "lines": 320,
+        "status": "failed",
+        "detail": "stopped: it reads AMOS_exampledata_SupplementaryFileS4.txt, which the folder does not contain"
+      },
+      {
+        "file": "code/S5_File_numerical_optimization_Q.R",
+        "lines": 299,
+        "status": "failed",
+        "detail": "stopped: it reads AMO_exampledata_SupplementaryFileS4.txt, which the folder does not contain"
+      }
+    ],
+    "files_read": [],
+    "file_sources": {},
+    "tables_read": [],
+    "supplements_read": [
+      "supplements/S1_Fig_AMO_anomalies_bar_plots.pdf",
+      "supplements/S1_Table_abbreviations_WGINOR_time_series.pdf",
+      "supplements/S2_Fig_monthly_and_longer_series_outputs.pdf"
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Claim 7 cannot be checked against the material provided: Null hypothesis testing with autoregressive or auto-correlation models for short time series (fewer than 50 time points) can produce misleading results, including false positive and negative results.",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s11]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: `data/` holds only the yearly AMO series; the other WGINOR time series of the assessment are not provided. The code reads a file named `AMOS_exampledata_SupplementaryFileS4.txt` (R grid search) / `AMO_exampledata_SupplementaryFileS4.txt` (R optimisation), while the supplied data file ",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · README.md, line 12]",
+        "kind": "availability"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: Reviewer-correspondence attachments of the PLOS record are not included.",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · README.md, line 13]",
+        "kind": "availability"
+      },
+      {
+        "text": "Code code/S1_File_grid_search_Q.m not run:",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m]"
+      },
+      {
+        "text": "Code code/S2_File_numerical_optimization_Q.m not run:",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S2_File_numerical_optimization_Q.m]"
+      },
+      {
+        "text": "Code code/S3_File_function_used_in_S2.m not run:",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S3_File_function_used_in_S2.m]"
+      },
+      {
+        "text": "Code code/S4_File_grid_search_Q.R failed: stopped: it reads AMOS_exampledata_SupplementaryFileS4.txt, which the folder does not contain",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S4_File_grid_search_Q.R]"
+      },
+      {
+        "text": "Code code/S5_File_numerical_optimization_Q.R failed: stopped: it reads AMO_exampledata_SupplementaryFileS4.txt, which the folder does not contain",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S5_File_numerical_optimization_Q.R]"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "Claim 7: Can you provide direct evidence or a cited simulation study showing that NHST with autoregressive models on short series (<50 points) yields false positives and negatives, since the current discussion only frames the Bayesian approach as 'may properly assess' trends?",
+    "Claims 5, 4 and 11: Do you have any empirical evidence, such as a stakeholder workshop or survey, that flagged observation outputs actually improve communication or facilitate dialogue with managers, or should these be reframed as hypotheses?",
+    "Claim 6: Could you include an empirical comparison of the Bayesian state space/Kalman filter approach against a Box-Jenkins model on one or more of the example marine time series to support the claim that it is more appropriate?",
+    "Claim 3: Can you clarify how the consecutive-sign pattern test relates to a general measure of deviation from the predicted trend, and report its sensitivity to the number of recent observations considered?",
+    "Claim 8: What quantitative evidence shows the chosen threshold is conservative, for example the false-flag rate under simulated data with no true change?",
+    "Claim 9: Please state explicitly which recent years (e.g., 2014 and 2015) were flagged and at which forecast band levels (70% and 80%) for the seven-year prediction example.",
+    "Code availability: The R scripts S4 and S5 stop because they reference example data files (AMOS_exampledata_SupplementaryFileS4.txt and AMO_exampledata_SupplementaryFileS4.txt) that are absent from the code folder, and the MATLAB scripts S1–S3 did not run. Can you supply the missing data files and verify that all supplementary code runs end-to-end from the repository?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "low",
+    "reason": "Headline claim 1 is stated, but the tool found no independent passage or data cell that checks it: The algorithm obtains one- or more-years-ahead prediction values using all past information from the data. 1 of 11 main claims VERIFIED, 0 CONTRADICTED, 10 CANNOT BE ASSESSED; 0 documented problem(s). Most claims (10 of 11) could not be checked by the tool: a limit of the check, not a fault found in the paper. The expert assessment finds that the conclusions follow only in part from the evidence (3 major concerns)."
+  },
+  "stats": {
+    "seconds": 36.7,
+    "sentences": 383,
+    "pages": 16,
+    "verdicts": {
+      "Supported": 9,
+      "Partially supported": 1,
+      "Not supported": 0,
+      "Cannot be assessed": 1
+    },
+    "statuses": {
+      "VERIFIED": 1,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 10
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "The paper proposes Flagged Observation (FO) analysis. A second-order stochastic trend model fitted by Kalman filter produces multistep-ahead forecasts for the most recent years, and observations falling outside forecast bands, or forming a run on one side of the trend (put), are flagged for prioritisation in integrated ecosystem assessments. The method is coherently described, built on established state-space machinery, and illustrated on AMO and 16 Norwegian Sea series with code supplied. However, the evidence for its usefulness is purely illustrative: the operating characteristics of the flags are never assessed. The put statistic also relies on an independence assumption that multistep forecast errors from a common origin do not satisfy, so the flags reported in the examples cannot yet be read as reliable signals of unexpected change.",
+    "conclusion": {
+      "text": "The procedure is shown to be implementable and to produce plausible-looking flags. The claims that it reliably identifies unexpected change, and that it improves scoping and stakeholder dialogue, are asserted rather than demonstrated, since there is no ground truth, simulation or user evaluation.",
+      "quote": "the approach should be useful for facilitating the necessary dialogue between scientists and stakeholders about recent ecosystem change within the process of an IEA",
+      "sid": "p15.s8",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s8]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "put multiplies per-year tail probabilities as if the residuals were independent. All j forecasts, however, share one origin and one extrapolated trend, so an error in the predicted slope shifts every residual in the same direction and makes them positively correlated. The tail probabilities also appear to use only the observation variance rather than the forecast variance, which grows with horizon. Under these conditions the product overstates how unusual a one-sided run is, and the tendencies flagged for RFW, MacB, MacL, BWR and BWW may partly reflect this rather than genuine unexpected change.",
+        "quote": "upper/lower probabilities are calculated based on the residuals expressing the difference between the observations and the predicted trend, which can be assumed to follow an identical independent distribution",
+        "sid": "p6.s24",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s24]"
+      },
+      {
+        "text": "No simulation or retrospective test shows how often FOs or put flags arise when nothing unusual happens, or how often real shifts are detected. The examples have no known truth, so they cannot show that the flags are meaningful. Without such calibration the 0.05^j threshold has no demonstrated interpretation. It is also applied loosely: BWB and RFW lie above it but are still read as possible tendencies.",
+        "quote": "The put of this pattern is slightly larger but close to 0.053 (Table 3), suggesting that there may be a tendency for an increase in biomass beyond the expected.",
+        "sid": "p11.s24",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · sentence p11.s24]"
+      },
+      {
+        "text": "The forecast bands and put depend directly on two variances, and both are handled questionably. The observation-noise variance is set to the total variance of the series, which absorbs trend variation and widens the bands. The system variance Q is chosen by grid search, and nearly all series sit at the lowest grid value, suggesting the optimum may lie outside the searched range. Which series get flagged may therefore be driven by these choices. A sensitivity analysis, or full maximum-likelihood estimation of both variances, is needed.",
+        "quote": "The Q for most time series were estimated as 0.01, which gives a smoothed predicted trend.",
+        "sid": "p11.s17",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 11 · methods · sentence p11.s17]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "Single-year FOs are declared at the 70% band, where roughly 30% of observations would fall outside by chance. Applied across 16 series and three years, many such flags are expected under no change. This multiplicity should be acknowledged in the prioritisation guidance.",
+        "quote": "the only FOs for a single year is one estimate of recruitment (HerR), which falls above the 70% FB",
+        "sid": "p13.s12",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 13 · methods · sentence p13.s12]"
+      },
+      {
+        "text": "For AMO, conclusions change with the choice of recent window (3 versus 7 years). The paper gives no principled guidance for choosing j, which leaves room for analyst-driven selection.",
+        "quote": "suggesting that an assessment group may need to look differently at change over these two time periods",
+        "sid": "p9.s20",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 9 · methods · sentence p9.s20]"
+      },
+      {
+        "text": "The comparison with anomaly plots uses a constant-mean anomaly. That is a weak comparator; detrended anomalies or simple trend-extrapolation residuals would be a fairer benchmark. The Box-Jenkins argument is likewise theoretical rather than shown.",
+        "quote": "We argue that the same interpretation is less evident from an anomaly plot of the same time series",
+        "sid": "p15.s5",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 15 · discussion · sentence p15.s5]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "The predicted trend for the recent years uses only data prior to them, giving a genuine out-of-sample comparison rather than in-sample smoothing.",
+        "quote": "the expected trend for these years is estimated through the statistical procedure by using only information from the years prior to them",
+        "sid": "p1.s13",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      },
+      {
+        "text": "MATLAB and R implementations and example data are supplied, making the procedure reproducible and readily usable by IEA groups.",
+        "quote": "MATLAB codes are given in S1 File (grid searching method for Q and the calculation of put)",
+        "sid": "p7.s6",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 7 · methods · sentence p7.s6]"
+      },
+      {
+        "text": "The paper clearly positions FOs as a generic prioritisation tool, distinct from early-warning indicators of critical transitions, which avoids overclaiming mechanistic meaning.",
+        "quote": "FO analysis focuses on identifying unexpected patterns of change that is not specific to any type of underlying dynamics or outcomes",
+        "sid": "p2.s21",
+        "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 2 · introduction · sentence p2.s21]"
+      }
+    ],
+    "dropped": 0
+  },
+  "code_vs_methods": {
+    "by": "claude-sonnet-5-5",
+    "differ": [
+      {
+        "what": "Paper compares put with 0.05^j after computing upper/lower tail probabilities; in the R numerical-optimization code the residuals are compared to N(0,1) without standardisation",
+        "sid": "p6.s26",
+        "paper_quote": "where X is the random variable given by the Gaussian distribution with 0 and variance",
+        "file": "code/S5_File_numerical_optimization_Q.R",
+        "line": 280,
+        "code_quote": "prob <- pnorm(res, 0, 1)",
+        "paper_says": "residual tail probabilities from N(0, sigma_w^2)",
+        "code_does": "pnorm of raw residuals with sd 1",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s26]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S5_File_numerical_optimization_Q.R · line 280]"
+      },
+      {
+        "what": "Paper's probabilities are upper tail if observations above the trend; code always uses the lower tail cdf",
+        "sid": "p6.s22",
+        "paper_quote": "the upper probabilities are calculated if all the observations from n+1 to n+j time points are located above the predicted trend",
+        "file": "code/S4_File_grid_search_Q.R",
+        "line": 301,
+        "code_quote": "prob <- pnorm(stobs, 0, 1)",
+        "paper_says": "upper tail probability when observations above trend",
+        "code_does": "always lower-tail cdf",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s22]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S4_File_grid_search_Q.R · line 301]"
+      }
+    ],
+    "agree": [
+      {
+        "what": "Second-order trend model with state space form",
+        "sid": "p5.s30",
+        "paper_quote": "we set the differential order as d = 2 to obtain a smooth trend for all time series data",
+        "file": "code/S1_File_grid_search_Q.m",
+        "line": 33,
+        "code_quote": "tr = 2; % trend's order",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 5 · methods · sentence p5.s30]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m · line 33]"
+      },
+      {
+        "what": "Grid search of Q in 0.01 to 0.1",
+        "sid": "p8.s8",
+        "paper_quote": "we set 0.01Q0.1 as a range of grid serach.",
+        "file": "code/S1_File_grid_search_Q.m",
+        "line": 34,
+        "code_quote": "qqs = 0.01:0.01:0.1;",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s8]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m · line 34]"
+      },
+      {
+        "what": "AIC from log-likelihood and number of parameters",
+        "sid": "p5.s23",
+        "paper_quote": "AIC = −2l(θ)+2×number of parameters.",
+        "file": "code/S1_File_grid_search_Q.m",
+        "line": 197,
+        "code_quote": "aic = -2*f1 + 2 * npar;sig2s = sum(sig2(:,sigp:ordy));",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 5 · methods · sentence p5.s23]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m · line 197]"
+      },
+      {
+        "what": "Initial state zero and variance 0.1",
+        "sid": "p4.s54",
+        "paper_quote": "Setting the initial state z(1|0) as zero and the initial variance V(1|0) of the state as an arbitrary real number (e.g. 0.1)",
+        "file": "code/S1_File_grid_search_Q.m",
+        "line": 71,
+        "code_quote": "P = 0.1 * eye(tr,tr);",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 4 · methods · sentence p4.s54]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m · line 71]"
+      },
+      {
+        "what": "Prediction period 2014-2020 using data to 2013 for AMO, 1980-2020",
+        "sid": "p8.s7",
+        "paper_quote": "the seven-years ahead prediction for 2014–2020",
+        "file": "code/S1_File_grid_search_Q.m",
+        "line": 36,
+        "code_quote": "sety = 2013;  % 2013 for 7 years-ahead-prediction",
+        "paper_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 8 · methods · sentence p8.s7]",
+        "code_cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · code/S1_File_grid_search_Q.m · line 36]"
+      }
+    ],
+    "files": [
+      "code/S1_File_grid_search_Q.m",
+      "code/S2_File_numerical_optimization_Q.m",
+      "code/S3_File_function_used_in_S2.m",
+      "code/S4_File_grid_search_Q.R",
+      "code/S5_File_numerical_optimization_Q.R"
+    ],
+    "dropped": 1
+  },
+  "citation_check": {
+    "checked": 76,
+    "confirmed": 76,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

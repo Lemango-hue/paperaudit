@@ -1,0 +1,19 @@
+# competition data and downloaded papers are not redistributed
+kaggle_data/
+papers/
+papers2/
+bench/runs/
+bench/review/*.pdf
+out*/
+*.log
+__pycache__/
+.pytest_cache/
+*.jpg
+papers3/*
+!papers3/manifest.json
+papers_final/
+video/
+*.mp4
+.claude/
+# page images of the open-access (CC BY) papers, for the evidence viewer
+!examples/ten_new_papers_claude/*/evidence/*.jpg

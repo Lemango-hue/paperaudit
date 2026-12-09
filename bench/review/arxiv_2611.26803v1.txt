@@ -1,0 +1,1039 @@
+[p1.s1] (front matter, heading, p1) Don’t Discard Your Rollouts: Reusing Teacher RL
+[p1.s2] (front matter, heading, p1) Traces for Student Distillation
+[p1.s3] (front matter, heading, p1) Vashisth Tiwari∗ Carnegie Mellon University
+[p1.s4] (front matter, heading, p1) Emma Strubell† Carnegie Mellon University
+[p1.s5] (front matter, heading, p1) arXiv:2611.26803v1 [cs.LG] 19 Nov 2026
+[p1.s6] (front matter, heading, p1) J. Zico Kolter† Carnegie Mellon University
+[p1.s7] (abstract, heading, p1) Abstract
+[p1.s8] (abstract, text, p1) RL post-training methods such as PPO and GRPO are computationally expensive, with substantial resources devoted to sampling rollouts, which contain multiple completions per prompt along with their respective rewards.
+[p1.s9] (abstract, text, p1) Canonical distillation, however, discards these traces and uses more compute to regenerate data from the final teacher.
+[p1.s10] (abstract, text, p1) We ask if and how we can reuse the saved teacher RL rollouts to distil student models.
+[p1.s11] (abstract, text, p1) Reusing rollouts is non-trivial: naive SFT on the rollouts underperforms canonical distillation, and naive DPO, while performant, is unstable, collapsing on weaker students.
+[p1.s12] (abstract, text, p1) We show that treating rollout reuse as a data selection problem using metadata already recorded during GRPO substantially reduces this gap.
+[p1.s13] (abstract, text, p1) We use prompt pass rates to order the data, using the easiest prompts for an SFT warm start prior to using mixed-success prompts for DPO.
+[p1.s14] (abstract, text, p1) For each prompt, we use saved teacher log-likelihoods as a proxy for selecting student-compatible completions.
+[p1.s15] (abstract, text, p1) Across mathematical reasoning and Python coding tasks, with students from multiple model families, our two-stage recipe achieves comparable average performance to canonical distillation, while incurring no additional inference cost for dataset construction.
+[p1.s16] (introduction, heading, p1) Introduction
+[p1.s17] (introduction, text, p1) Much of the recent progress in large language model reasoning has been driven by online reinforcement learning (RL) methods such as PPO and GRPO during post-training.
+[p1.s18] (introduction, text, p1) These methods instil self-correction, long chain-of-thought, and search-like behaviour into strong base models [Shao et al., 2024, OpenAI et al., 2024, GLM-5-Team et al., 2026].
+[p1.s19] (introduction, text, p1) Smaller and weaker base models typically inherit these behaviours through distillation from the resulting teachers [Yang et al., 2025a].
+[p1.s20] (introduction, text, p1) Rollout generation during the RL phase dominates post-training compute: Morrison et al. [2026] report that rollout generation accounts for 87% of the energy used in OLMo 3 32B Think-specific post-training.
+[p1.s21] (introduction, text, p1) Ordinarily, despite taking most of the post-training compute, these rollouts (Drollouts) are discarded.
+[p1.s22] (introduction, text, p1) Instead, canonical distillation pipelines spend additional compute on a separate generation pass by taking the final teacher model, generating new solutions for a prompt set, and filtering for correct responses via rejection sampling (Dsynthetic).
+[p1.s23] (introduction, text, p1) Students are then trained with supervised fine-tuning (SFT) to imitate teacher outputs [Muennighoff et al., 2025, Guha et al., 2025, Bespoke Labs, 2025, DeepSeek-AI, 2025].
+[p1.s24] (introduction, text, p1) Intuitively, this process seems wasteful: teacher RL spans the same diverse, longer-horizon tasks such as maths, software engineering, and tool use that distillation targets [NVIDIA, 2026a,b].
+[p1.s25] (introduction, text, p1) Reusing these rollouts (Figure 1) should remove the need for regeneration while exposing rich information like preference pairs and rewards already computed during teacher RL.
+[p1.s26] (introduction, text, p1) However, effectively reusing these data is non-trivial.
+[p1.s27] (introduction, text, p1) Teacher rollouts are generated from evolving policies where potentially only the later steps have the reasoning behaviours that we want to instil
+[p1.s28] (introduction, text, p1) ∗Correspondence to vashistt@cs.cmu.edu †Equal advising.
+[p1.s29] (introduction, text, p1) 40th Conference on Neural Information Processing Systems (NeurIPS 2026).
+[p2.s1] (introduction, text, p2) in the student, and the teacher completions can be arbitrarily off-policy for the student [Tang et al., 2024, Tajwar et al., 2024, Miao et al., 2024, Shenfeld et al., 2025, Chu et al., 2025].
+[p2.s2] (introduction, text, p2) Consistent with previous work, we observe that naively using teacher rollouts for SFT underperforms canonical distillation.
+[p2.s3] (introduction, text, p2) Similarly, we find that using the pairwise correct–incorrect information with Direct Preference Optimisation [Rafailov et al., 2023] is high variance, improving strong students but collapsing for weaker ones (Figure 3).
+[p2.s4] (introduction, text, p2) In this paper we ask: Given access to a teacher’s RL rollouts, how can we use them effectively for student distillation?
+[p2.s5] (introduction, text, p2) To answer this question, we treat rollout reuse as a data selection problem over the saved teacher RL rollouts using two pieces of metadata already recorded during GRPO: prompt pass rate and teacher log-likelihoods.
+[p2.s6] (introduction, text, p2) Inspired by the success of curriculum learning [Gunasekar et al., 2023, Abdin et al., 2024, Mukherjee et al., 2023, Wen et al., 2025], we use the prompt pass rate both to split the archive into an SFT warm start on the easiest (all-correct) questions followed by DPO on mixed-success questions, and to order prompts from easy to hard.
+[p2.s7] (introduction, text, p2) For each prompt we have multiple completions; we keep the responses with the highest cached teacher log-likelihood.
+[p2.s8] (introduction, text, p2) This selection is based on the observation that student preferences agree with the teacher preferences cached during rollouts—the completions with the highest likelihood under the base student are also likely under the teacher, across all five students (Figure 2).
+[p2.s9] (introduction, text, p2) Cached teacher likelihood is therefore a student-agnostic proxy for student-compatible completions [Zhang et al., 2025], requiring no scoring pass over the archive for each new student.
+[p2.s10] (introduction, text, p2) We compare our curation recipe against the canonical distillation pipeline on Python coding and maths.
+[p2.s11] (introduction, text, p2) Across students from various model families, our SFT→DPO recipe on average matches canonical distillation, without any additional teacher generation or student scoring passes.
+[p2.s12] (introduction, text, p2) In our setting, this avoids generating 58.3M maths tokens and 17.6M coding tokens, and such generation passes can be large at industrial scale: DeepSeek-R1, for example, reports about 600k reasoning samples kept after rejection sampling from an RL checkpoint [DeepSeek-AI, 2025].
+[p2.s13] (introduction, text, p2) In addition, we study the failure of naive rollout usage, compare our selection rules with other curation baselines, and analyse when an SFT warm start is required before preference learning.
+[p2.s14] (introduction, text, p2) More broadly, we hope that these findings encourage the community to treat rollouts as a resource instead of discarding them.
+[p2.s15] (introduction, text, p2) We ask practitioners to save and share their rollouts, so that the compute spent on RL for large models can also train smaller models for the “compute-poor”.3
+[p2.s16] (related work, heading, p2) Related Work
+[p2.s17] (related work, text, p2) Reasoning distillation. Distillation by generating synthetic data from strong teachers underlies recent open reasoning models [Abdin et al., 2024, Yang et al., 2025a, DeepSeek-AI, 2025, OpenThoughts- Agent Team, 2025]; we keep this setup but ask if we can replace the separate generation pass with rollouts saved during teacher RL.
+[p2.s18] (related work, text, p2) Learning negative signals in RL rollouts.
+[p2.s19] (related work, text, p2) Xu et al. [2025] also observe that negative traces can be useful and study how to better use traces from the Open-R1 dataset, where they suggest asymmetric weighting.
+[p2.s20] (related work, text, p2) Our question is orthogonal: we ask how to select which rollouts to imitate or contrast, using only metadata that is free under GRPO.
+[p2.s21] (related work, text, p2) While their baseline is naive SFT on rollouts, we compare against the canonical separate-inference distillation pipeline (Dsynthetic), treating naive SFT on rollouts as our lower bound.
+[p2.s22] (related work, text, p2) Student-aligned data selection.
+[p2.s23] (related work, text, p2) Zhang et al. [2025], in their work GRAPE, show that aligning supervision with the student’s own distribution improves SFT.
+[p2.s24] (related work, text, p2) They distil on the responses that the student finds most likely (Section 4.3), while our proxy uses scores recorded during teacher training.
+[p2.s25] (related work, text, p2) We compare the cost and performance of GRAPE and our proxy in Section 7.2.
+[p2.s26] (related work, heading, p2) Preliminaries
+[p2.s27] (related work, text, p2) Teacher Training Using GRPO.
+[p2.s28] (related work, text, p2) When training a teacher policy πBase
+[p2.s29] (related work, text, p2) T with Group Relative Policy Optimisation (GRPO) [Shao et al., 2024], we sample a group {y1, . . . , yG} for a given prompt x, assign each completion a reward ri ∈{0, 1} (for verifiable tasks), and compute the group-relative
+[p2.s30] (related work, text, p2) 3Our code and saved rollouts are available at https://github.com/vashistht/rollout_reuse.
+[p3.s1] (related work, heading, p3) Teacher RL Final Teacher
+[p3.s2] (related work, fragment, p3) T ⋯ ⋯
+[p3.s3] (related work, fragment, p3) T ¼(n)
+[p3.s4] (related work, fragment, p3) T ¼(1)
+[p3.s5] (related work, fragment, p3) ¼Base
+[p3.s6] (related work, fragment, p3) x » Dtrain
+[p3.s7] (related work, fragment, p3) yi
+[p3.s8] (related work, fragment, p3) ri
+[p3.s9] (related work, fragment, p3) T ¼RL
+[p3.s10] (related work, heading, p3) Regenerate + Filter
+[p3.s11] (related work, fragment, p3) 0 0 0 1 1 0 1 0 0 1 1 0
+[p3.s12] (related work, heading, p3) Drollouts ©
+[p3.s13] (related work, fragment, p3) ª
+[p3.s14] (related work, fragment, p3) T (yi j x); [r](x); n)
+[p3.s15] (related work, fragment, p3) (x; yi; ri; ¹`(n)
+[p3.s16] (related work, fragment, p3) 1 1 0 1
+[p3.s17] (related work, heading, p3) Dsynthetic
+[p3.s18] (related work, fragment, p3) SFT ¼S
+[p3.s19] (related work, fragment, p3) Rollouts Discarded Can We Reuse These Rollouts?
+[p3.s20] (related work, heading, p3) Rollout Distillation
+[p3.s21] (related work, fragment, p3) x1 x2
+[p3.s22] (related work, fragment, p3) [r](x) = 1
+[p3.s23] (related work, fragment, p3) LSFT(~y+ j x)
+[p3.s24] (related work, fragment, p3) Drollouts yi j x; ri; ¹`T(yi j x)
+[p3.s25] (related work, fragment, p3) highest-likelihood y+
+[p3.s26] (related work, heading, p3) Student
+[p3.s27] (related work, fragment, p3) 0 < [r](x) < 1 easy hard
+[p3.s28] (related work, fragment, p3) ¼SFT
+[p3.s29] (related work, fragment, p3) ¼S
+[p3.s30] (related work, fragment, p3) S LDPO(~y+; ~y¡ j x)
+[p3.s31] (related work, heading, p3) Student
+[p3.s32] (related work, fragment, p3) highest-likelihood (y+
+[p3.s33] (related work, fragment, p3) i ; y¡
+[p3.s34] (related work, fragment, p3) i )
+[p3.s35] (related work, fragment, p3) i
+[p3.s36] (related work, caption, p3) Figure 1: Reusing teacher RL rollouts for student distillation. Top: Canonical distillation discards the rollouts saved at every teacher RL step n (completions yi, rewards ri, log-likelihoods
+[p3.s37] (related work, fragment, p3) ¯ℓ(n)
+[p3.s38] (related work, text, p3) T ) and pays for a separate generation pass from the teacher (Dsynthetic).
+[p3.s39] (related work, text, p3) Bottom: Our method curates the saved rollouts using the pass rate E[r](x): we first run SFT on the all-correct prompts (E[r](x) = 1), then DPO on the mixed-success prompts (0 < E[r](x) < 1), ordered from easy to hard.
+[p3.s40] (related work, text, p3) Within each prompt, we rank the responses by their saved teacher log-likelihood ¯ℓT and use the top correct ˜y+ and incorrect ˜y−.
+[p3.s41] (related work, text, p3) advantage. The final teacher is referred to as πRL
+[p3.s42] (related work, text, p3) T . For a generator policy πθold and training policy πθ, the length-normalised, non-KL-regularised GRPO update is given by:
+[p3.s43] (related work, fragment, p3) G X
+[p3.s44] (related work, heading, p3) G
+[p3.s45] (related work, fragment, p3) JGRP O(πθ) = Ex∼DRL, {yi}G
+[p3.s46] (related work, fragment, p3) i=1∼πθold(·|x)
+[p3.s47] (related work, fragment, p3) i=1
+[p3.s48] (related work, fragment, p3) where ˆAi =
+[p3.s49] (related work, fragment, p3)  
+[p3.s50] (related work, fragment, p3) 
+[p3.s51] (related work, fragment, p3) ri −µG(x)
+[p3.s52] (related work, fragment, p3) |yi| X
+[p3.s53] (related work, fragment, p3) h πθ(yi,t|x, yi,<t)
+[p3.s54] (related work, fragment, p3) |yi|
+[p3.s55] (related work, fragment, p3) n
+[p3.s56] (related work, fragment, p3) ˆAi,
+[p3.s57] (related work, fragment, p3) min
+[p3.s58] (related work, fragment, p3) πθold(yi,t|x, yi,<t)
+[p3.s59] (related work, fragment, p3) io (1)
+[p3.s60] (related work, fragment, p3) t=1
+[p3.s61] (related work, fragment, p3)  πθ(yi,t|x, yi,<t)
+[p3.s62] (related work, fragment, p3) 
+[p3.s63] (related work, fragment, p3) ˆAi
+[p3.s64] (related work, fragment, p3) πθold(yi,t|x, yi,<t), 1 −ϵ, 1 + ϵ
+[p3.s65] (related work, fragment, p3) clip
+[p3.s66] (related work, text, p3) /σG(x), with ri = R(x, yi) the verifier reward and µG(x), σG(x) the mean and standard deviation of {rj}G
+[p3.s67] (related work, text, p3) j=1. We pool µG(x) over steps into the pass rate E[r](x).
+[p3.s68] (related work, text, p3) In addition, for every yi, we store its mean log-likelihood under the generator policy:
+[p3.s69] (related work, fragment, p3) |yi| X
+[p3.s70] (related work, fragment, p3) T (yi | x) = |yi|
+[p3.s71] (related work, fragment, p3) ¯ℓ(n)
+[p3.s72] (related work, fragment, p3) t=1
+[p3.s73] (related work, fragment, p3) log π(n)
+[p3.s74] (related work, fragment, p3) T (yi,t | x, yi,<t). (2)
+[p3.s75] (related work, text, p3) Creation of Drollouts. The highlighted quantities are computed for every GRPO update anyway.
+[p3.s76] (related work, text, p3) We use these by-products to construct Drollouts, a dataset of prompts (x), their completions (yi) with corresponding rewards (ri), pass rates (E[r](x)), and mean log-likelihoods (Eq. (2)).
+[p3.s77] (related work, text, p3) Together, these give the rollout dataset, where n runs over the RL steps up to the final teacher:
+[p3.s78] (related work, fragment, p3) Drollouts = {(x, yi, ri, ¯ℓ(n)
+[p3.s79] (related work, fragment, p3) T (yi | x), E[r](x), n)}. (3)
+[p3.s80] (related work, text, p3) We note that for a GRPO run of N training steps with batch size B, the total number of completions in Drollouts is |Drollouts| = N × B × G. At production scale this archive is large: the public Nemotron 3 Ultra recipe uses a global batch of 8,192 (512 prompts × 16 generations) for 178 steps, producing about 1.46M trajectories [NVIDIA, 2026a].
+[p4.s1] (related work, text, p4) Distillation Objectives. Canonical distillation samples from the final teacher (y+ ∼πRL
+[p4.s2] (related work, text, p4) T ) and trains a student policy πS by SFT on correct completions,
+[p4.s3] (related work, fragment, p4) LSFT(θ) = −E(x,y+)∼DSFT log πS(y+ | x). (4)
+[p4.s4] (related work, text, p4) For a prompt x, let P(x) = {i : ri = 1} and N(x) = {i : ri = 0} denote its correct and incorrect completion indices.
+[p4.s5] (related work, text, p4) To construct data for SFT from Drollouts, we can filter for correct completions.
+[p4.s6] (related work, text, p4) In addition to SFT, we can leverage the preference pairs from the rollouts for contrastive learning.
+[p4.s7] (related work, text, p4) Every mixed-success prompt from Drollouts supplies such pairs (y+ from P(x), y−from N(x)).
+[p4.s8] (related work, text, p4) These pairs can be used to train a contrastive objective such as DPO [Rafailov et al., 2023].
+[p4.s9] (related work, text, p4) Given a reference student policy πSref and a pair (y+, y−), DPO optimises
+[p4.s10] (related work, fragment, p4) log πS(y+ | x)
+[p4.s11] (related work, fragment, p4) πSref(y+ | x) −log πS(y−| x)
+[p4.s12] (related work, fragment, p4) 
+[p4.s13] (related work, fragment, p4) 
+[p4.s14] (related work, fragment, p4) LDPO(θ) = −log σ
+[p4.s15] (related work, fragment, p4) β
+[p4.s16] (related work, fragment, p4) 
+[p4.s17] (related work, fragment, p4) . (5)
+[p4.s18] (related work, fragment, p4) πSref(y−| x)
+[p4.s19] (related work, text, p4) DPO uses the contrastive signal and learns to widen the margin between y+ and y−: Eq. (5) depends on a difference of student/reference log-likelihood ratios.
+[p4.s20] (related work, text, p4) A question then is which positive completion to imitate from P(x) and which of the |P(x)| × |N(x)| preference pairs to use for DPO.
+[p4.s21] (related work, heading, p4) Motivation
+[p4.s22] (related work, text, p4) After Section 3, you are hopefully convinced that Drollouts is a valuable resource, especially when coupled with information like likelihoods and average pass rates.
+[p4.s23] (related work, text, p4) Using it directly for distillation is, however, non-trivial.
+[p4.s24] (related work, text, p4) In this section we first discuss why, and then motivate our solutions.
+[p4.s25] (related work, fragment, p4) 4.1 Difficulty in Using Rollout Data Naively
+[p4.s26] (related work, text, p4) As seen in Eq. (4), during SFT the student learns to mimic the teacher’s distribution.
+[p4.s27] (related work, text, p4) In canonical distillation, this target is the final teacher that regenerates the data: yregeneration ∼πRL
+[p4.s28] (related work, text, p4) T (· | x). On the other hand, rollout reuse draws from the union of the responses saved throughout teacher training, Drollouts = S
+[p4.s29] (related work, fragment, p4) rollouts with y(n) ∼π(n)
+[p4.s30] (related work, fragment, p4) n D(n)
+[p4.s31] (related work, text, p4) T (· | x) at step n. Intuitively, the student is therefore asked to imitate a mixture of policies: earlier policies, even when correct, may not yet exhibit behaviours acquired later in RL, and the teacher changes substantially over training (Figure 6; Appendix C.3).
+[p4.s32] (related work, text, p4) This motivates selecting which correct rollouts the student should imitate.
+[p4.s33] (related work, text, p4) 4.2 Off-Policy Methods (SFT/DPO) and the Need for Data Selection
+[p4.s34] (related work, text, p4) Both SFT (Eq. (4)) and DPO (Eq. (5)) are off-policy: the policy that generated the data is not the one being trained.
+[p4.s35] (related work, text, p4) During SFT, the student learns to imitate y+, but the distribution of y+ can be arbitrarily far from the student’s own.
+[p4.s36] (related work, text, p4) Previous work has shown that imitating a distribution far from the student’s pre-training distribution can degrade generalisation and induce forgetting [Shenfeld et al., 2025, Chu et al., 2025].
+[p4.s37] (related work, text, p4) DPO dependence on student support.
+[p4.s38] (related work, text, p4) DPO has the same issue, as it learns to separate y+ from y−when either can be far off-policy for the student, with mistakes the student itself may never make.
+[p4.s39] (related work, text, p4) As seen in Eq. (5), at initialisation (πS = πSref), the implicit reward gap starts at zero regardless of absolute likelihood; Yang et al. [2025b] show that when both completions lie far outside the base student’s support, early gradient steps push the policy into a region where the log-ratio β log πS(y|x) πSref (y|x) grows large in magnitude and the sigmoid can saturate.
+[p4.s40] (related work, text, p4) This can stall preference learning before the model learns to meaningfully separate the two traces [Yang et al., 2025b].
+[p4.s41] (related work, text, p4) Thus, preference learning might be difficult when completions lie far outside the base student’s support.
+[p4.s42] (related work, text, p4) This motivates an SFT warm start on the easy questions before DPO, so that the chosen responses are already likely under the student when preference learning begins.
+[p4.s43] (related work, text, p4) This leads to our first hypothesis (H1), tested in Section 7.3:
+[p4.s44] (related work, text, p4) H1 (Student Support for Preference Learning).
+[p4.s45] (related work, text, p4) DPO on the rollouts may fail for students that assign low likelihood to the chosen responses; an SFT warm start that makes these responses likely before DPO can potentially help recover these cases.
+[p5.s1] (related work, heading, p5) Among correct responses
+[p5.s2] (related work, fragment, p5) Top-k agreement (%)
+[p5.s3] (related work, fragment, p5) Gemma-2-2B
+[p5.s4] (related work, fragment, p5) SmolLM3-3B
+[p5.s5] (related work, fragment, p5) LFM2.5-1.2B
+[p5.s6] (related work, fragment, p5) Qwen2.5-1.5B
+[p5.s7] (related work, heading, p5) Among incorrect responses
+[p5.s8] (related work, fragment, p5) top-1
+[p5.s9] (related work, fragment, p5) top-2
+[p5.s10] (related work, fragment, p5) top-3
+[p5.s11] (related work, fragment, p5) Gemma-2-2B
+[p5.s12] (related work, fragment, p5) SmolLM3-3B
+[p5.s13] (related work, fragment, p5) LFM2.5-1.2B
+[p5.s14] (related work, fragment, p5) Qwen2.5-1.5B
+[p5.s15] (related work, fragment, p5) Qwen3-4B
+[p5.s16] (related work, fragment, p5) Qwen3-8B
+[p5.s17] (related work, fragment, p5) Qwen3-4B
+[p5.s18] (related work, fragment, p5) Qwen3-8B
+[p5.s19] (related work, caption, p5) Figure 2: Agreement between cached teacher and base-student preferences (T1). Fraction of prompts where the base student’s preferred completion (arg max ¯ℓS0) lies in the teacher’s top-k by cached mean log-likelihood ¯ℓ(n)
+[p5.s20] (related work, text, p5) T (k ∈{1, 2, 3}), shown separately for correct (left) and incorrect (right) responses.
+[p5.s21] (related work, text, p5) Across all student families, completions with the highest likelihood under the teacher policy are also highly likely under the student, motivating our proxy in Section 5.
+[p5.s22] (related work, text, p5) 4.3 Student-Compatible Traces and Approximating Them with Cached Teacher Likelihoods
+[p5.s23] (related work, text, p5) To tackle some of these idiosyncrasies, GRAPE [Zhang et al., 2025] gathers responses from various sources and keeps the one closest to the base student’s distribution.
+[p5.s24] (related work, text, p5) Given correct completions yi, i ∈P(x), each of length Ti = |yi|, and base student S0, GRAPE chooses the highest probability completion:
+[p5.s25] (related work, heading, p5) Ti
+[p5.s26] (related work, fragment, p5) ¯ℓS0(yi | x), y⋆
+[p5.s27] (related work, fragment, p5) log PS0(yi,1:Ti | x) = arg max
+[p5.s28] (related work, fragment, p5) i⋆
+[p5.s29] (related work, fragment, p5) S(x) = arg max
+[p5.s30] (related work, fragment, p5) i∈P (x)
+[p5.s31] (related work, fragment, p5) S(x) = yi⋆
+[p5.s32] (related work, fragment, p5) S(x), (6)
+[p5.s33] (related work, fragment, p5) i∈P (x)
+[p5.s34] (related work, text, p5) where ¯ℓS0 is the mean completion-token log-likelihood of Eq. (2) under the base student.
+[p5.s35] (related work, text, p5) As can be seen from Eq. (6), creating the GRAPE dataset from rollouts would require a pass over the full rollout pool for each student.
+[p5.s36] (related work, text, p5) Therefore, ideally, we wish to have a student-agnostic way to select completions.
+[p5.s37] (related work, text, p5) Approximating student preferences with cached teacher likelihoods.
+[p5.s38] (related work, text, p5) We use the cached normalised log-likelihoods (Eq. (2)) that we are already saving in Drollouts as a student-agnostic proxy.
+[p5.s39] (related work, text, p5) The intuition is that teacher and student rank completions similarly (if one is preferred under the teacher policy, it is also more likely under the student policy than the other completions):
+[p5.s40] (related work, fragment, p5) rankS(yi; x) ≈rankT (yi; x), (7)
+[p5.s41] (related work, text, p5) where the student and teacher rankings are induced by ¯ℓS0(yi | x) and ¯ℓ(n)
+[p5.s42] (related work, text, p5) T (yi | x), respectively.
+[p5.s43] (related work, text, p5) To test whether this holds across students, we score every saved completion with each base student and, within each GRPO group, report top-k agreement: how often the student’s preferred completion lies among the teacher’s top k (top-1 agreement means that both select the same completion for a given prompt).
+[p5.s44] (related work, text, p5) Figure 2 shows this on T1 for our five base students and Qwen3-8B-Base, from four model families: as expected, agreement is highest for the in-family Qwen3 students and lowest for Gemma-2-2B.
+[p5.s45] (related work, text, p5) This leads to our second hypothesis (H2):
+[p5.s46] (related work, text, p5) H2 (Likelihood-Rank Agreement).
+[p5.s47] (related work, text, p5) Teacher and student preferences over the set of completions of a prompt are highly correlated; therefore, the teacher-top1 rollout is a better training target than a random correct rollout.
+[p5.s48] (related work, text, p5) We compare the downstream performance of teacher-top1 and GRAPE (student-top1) in maths and coding in Section 7.2.
+[p5.s49] (methods, heading, p5) Method
+[p5.s50] (methods, text, p5) Building on the observations in Section 4, we treat rollout reuse as a data selection problem using metadata already recorded during GRPO, namely the pooled prompt pass rate and the cached loglikelihood.
+[p5.s51] (methods, text, p5) This framing raises the following three questions:
+[p6.s1] (methods, text, p6) Q1: Which questions should we reuse, and in what order?
+[p6.s2] (methods, text, p6) We use E[r](x) as a proxy for prompt difficulty and partition Drollouts into consistently solved prompts (E[r](x) = 1) for an SFT warm start and mixed-success prompts (0 < E[r](x) < 1) for DPO.
+[p6.s3] (methods, text, p6) All-correct prompts provide a natural candidate for SFT, while mixed-success prompts provide the correct–incorrect pairs for DPO.
+[p6.s4] (methods, text, p6) Following curriculum learning, we order the mixed-success prompts from easy to hard by decreasing E[r](x).
+[p6.s5] (methods, text, p6) Q2: Given multiple completions for a question, how do we select which ones to train on?
+[p6.s6] (methods, text, p6) Rather than scoring all rollouts under each new student as in GRAPE, we exploit the rank agreement between teacher and student preferences (Eq. (7)) and select the highest-likelihood correct and incorrect rollouts under the generating teacher policy (teacher-top1). Maximising ¯ℓ(n)
+[p6.s7] (methods, text, p6) T selects studentcompatible positives and plausible, in-support negatives (Figure 2, right).
+[p6.s8] (methods, text, p6) Q3: Rollouts have both positive and negative completions; if and when does preference learning on these help over SFT?
+[p6.s9] (methods, text, p6) DPO on its own works well for many students, but it fails for the students that assign the lowest likelihood to the chosen responses.
+[p6.s10] (methods, text, p6) Because DPO can stall or collapse when chosen responses lie far outside the base student’s support, we first warm-start the student with SFT on the easiest prompts, and then initialise DPO from this checkpoint on the curriculum-ordered preference pairs.
+[p6.s11] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: πS0
+[p6.s12] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: Require: rollout dataset Drollouts (Eq. (3)) of prompts x, completions yi, | rewards ri, | mean log-likelihoods
+[p6.s13] (methods, table, p6) Table row — ¯ℓ(n) T (yi | x) and pass rates E[r](x); base student πS0.
+[p6.s14] (methods, table, p6) Table row — T 0 P(x), N(x) as in Section 3. D
+[p6.s15] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 1: | Split Drollouts by pass rate into all-correct and mixed-success prompts: allp E mix E | student: ▷Q1
+[p6.s16] (methods, table, p6) Table row — Splitrollouts by pass rate into all-correct and mixed-success prompts X allp ←{x : E[r](x) = 1}, X mix ←{x : 0 < E[r](x) < 1} | s: | student: 1
+[p6.s17] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 2: | Use the highest-likelihood y+ and y−of each prompt: | student: ▷Q2
+[p6.s18] (methods, table, p6) Table row — ˜y+ x ←arg maxyi: i∈P (x) ¯ℓ(n) T (yi | x), ˜y− x ←arg maxyi: i∈N(x) allp,top1 | ¯ℓ(n) T (yi | x)
+[p6.s19] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 3: | i i Build the SFT data from the all-correct prompts: Dallp,top1 SFT ←{(x, ˜y+ x ) : x ∈X allp} E
+[p6.s20] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 4: | SFT Build the DPO data from the mixed prompts, ordered from easy to hard (decreasing | E[r](x)): | student: ▷Q1
+[p6.s21] (methods, table, p6) Table row — Dcurr,top1 DPO ←{(x, ˜y+ x , ˜y− x ) : x ∈X mix} allp,top1
+[p6.s22] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 5: | DPO Run SFT on the base student: πSFT S ←SFT(πS0; Dallp,top1 SFT ) curr,top1 | student: ▷Q3
+[p6.s23] (methods, table, p6) Table row — Algorithm 1 Two-stage rollout distillation (Dallp,top1 SFT →Dcurr,top1 DPO ) from Drollouts for a base π: 6: | S 0 SFT Run DPO from the SFT checkpoint: πS ←DPO(πSFT S ; Dcurr,top1 DPO ) | student: ▷Q3
+[p6.s24] (methods, text, p6) The answers to these questions lead us to our method (Algorithm 1), which uses metadata cached during teacher RL.
+[p6.s25] (methods, text, p6) Notably, this method does not require any new generations from the teacher or any student-specific forward passes for data selection and creation.
+[p6.s26] (methods, heading, p6) Experimental Setup
+[p6.s27] (methods, text, p6) Setting. We study rollout reuse in two domains with verifiable rewards, mathematical reasoning and Python coding.
+[p6.s28] (methods, text, p6) As described in Figure 1, the setup includes first training a teacher model with GRPO, then distilling into students either from the final teacher or by reusing the saved rollouts, and evaluating the distilled students on a set of benchmarks.
+[p6.s29] (methods, text, p6) Training Datasets for Teacher RL.
+[p6.s30] (methods, text, p6) In maths, we use Math12K [Hendrycks et al., 2021], the 12,000 MATH training problems in the split of Lightman et al. [2023] (holding out MATH500), and DeepScaler [Luo et al., 2025], a broader collection of competition maths problems, from which we use a random 20,000-problem subset.
+[p6.s31] (methods, text, p6) For coding, we use AceCode-87K [Zeng et al., 2025]: 20,480 Python training tasks and a disjoint 256-task validation split after deduplication and test-set decontamination (rewarded only if all tests pass).
+[p6.s32] (methods, text, p6) Teacher RL. We train all teachers with GRPO in verl [Sheng et al., 2024], with G=16 rollouts per prompt and binary verifier rewards.
+[p6.s33] (methods, text, p6) We instantiate two maths teachers that differ in the relationship between the teacher’s RL prompt distribution and the student’s evaluation distribution:
+[p7.s1] (methods, text, p7) • T1 — in-distribution (DRL d= Deval).
+[p7.s2] (methods, text, p7) The teacher (Qwen3-4B-Base) is trained with fullparameter GRPO on the Math12K training split, and the student is evaluated on MATH500.
+[p7.s3] (methods, text, p7) The saved rollouts therefore come from the same distribution as the test prompts (∴in-dist.).
+[p7.s4] (methods, text, p7) • T2 — cross-distribution (DRL d = Deval).
+[p7.s5] (methods, text, p7) The teacher (Qwen3-8B-Base) is trained with GRPO using LoRA [Hu et al., 2022] on DeepScaler-20K [Luo et al., 2025], and the student is again evaluated on MATH500.
+[p7.s6] (methods, text, p7) The saved rollouts therefore come from a related but different distribution than the test prompts (∴out-dist.), making this the harder setting for rollout distillation.
+[p7.s7] (methods, text, p7) In coding, we fully fine-tune Qwen3-4B-Base on AceCode and evaluate students on HumanEval+ and MBPP+.
+[p7.s8] (methods, text, p7) We choose the final teachers on validation performance: step 234 for T1 and step 120 for T2 and coding (Appendix A).
+[p7.s9] (methods, table, p7) Table 1 row — Dataset: Drandom SFT shuffled, top1 | Stage: SFT | Prompts: E[r](x) ∈(0, 1] E | Order: shuffled | Completion selector: random
+[p7.s10] (methods, table, p7) Table 1 row — Dataset: SFT Dshuffled, top1 SFT GRAPE curr,top1 | Stage: SFT SFT | Prompts: E[r](x) ∈(0, 1] E[r](x) ∈(0, 1] E | Order: shuffled shuffled | Completion selector: teacher-top1 student-top1
+[p7.s11] (methods, table, p7) Table 1 row — Dataset: Dcurr,top1 SFT allp,top1 | Stage: SFT | Prompts: E[r](x) ∈(0, 1] E | Order: easy →hard | Completion selector: teacher-top1
+[p7.s12] (methods, table, p7) Table 1 row — Dataset: SFT Dallp,top1 SFT | Stage: SFT | Prompts: E[r](x) = 1 | Order: — | Completion selector: teacher-top1
+[p7.s13] (methods, table, p7) Table 1 row — Dataset: Drandom DPO shuffled, top1 | Stage: DPO | Prompts: E[r](x) ∈(0, 1) E | Order: shuffled | Completion selector: random
+[p7.s14] (methods, table, p7) Table 1 row — Dataset: DPO Dshuffled, top1 DPO curr,top1 | Stage: DPO | Prompts: E[r](x) ∈(0, 1) E | Order: shuffled | Completion selector: teacher-top1
+[p7.s15] (methods, table, p7) Table 1 row — Dataset: DPO Dcurr,top1 DPO | Stage: DPO | Prompts: E[r](x) ∈(0, 1) | Order: easy →hard | Completion selector: teacher-top1
+[p7.s16] (methods, caption, p7) Table 1: Descriptions of the rollout datasets studied. Each dataset keeps one correct completion per prompt for SFT or one correct–incorrect pair for DPO. Following Q1–Q2, we vary which questions to use (by pass rate E[r](x)), what order to present them in (shuffled vs. easy →hard), and which completions to select: random, cached teacher log-likelihood (teacher-top1), or base-student loglikelihood (student-top1; GRAPE [Zhang et al., 2025]).
+[p7.s17] (methods, text, p7) Student Models. We distil our teachers into five base students from several families and architectures: Qwen2.5-1.5B [Yang et al., 2024] and Qwen3-4B-Base [Yang et al., 2025a] from the Qwen family, SmolLM3-3B-Base [Bakouch et al., 2025] and Gemma-2-2B [Gemma Team, 2024] as non-Qwen transformers, and LFM2.5-1.2B-Base [Liquid AI, 2025] as a hybrid student.
+[p7.s18] (methods, text, p7) In coding, we use the same students except Gemma-2-2B (given its 8K context limit).
+[p7.s19] (methods, text, p7) Baselines and Rollout Datasets.
+[p7.s20] (methods, text, p7) Our main baseline is canonical distillation, Dsynthetic: we sample eight responses per training prompt from the final teacher and train on the correct ones (one random correct response per prompt in coding), regenerating on Math12K for both maths teachers and on AceCode in coding.
+[p7.s21] (methods, text, p7) From Drollouts, we compare our recipe with naive random baselines (Drandom
+[p7.s22] (methods, fragment, p7) SFT , Drandom
+[p7.s23] (methods, text, p7) DPO ), GRAPE, and other variants (the datasets are detailed in Table 1).
+[p7.s24] (methods, text, p7) Training Students. We use TRL [von Werra et al., 2020] to train SFT with AdamW and DPO with β = 0.1.
+[p7.s25] (methods, text, p7) For Dsynthetic, we sweep the learning rates and the scheduler (10−5 or 5 × 10−5, constant or cosine) and keep the best run for each student; rollout SFT uses 10−5 with a cosine schedule.
+[p7.s26] (methods, text, p7) DPO runs use 5 × 10−6 with a constant schedule, chosen on Drandom
+[p7.s27] (methods, text, p7) DPO (Appendix A).
+[p7.s28] (methods, text, p7) Evaluations. In maths, we evaluate the distilled students on MATH500 from the OpenAI split [Lightman et al., 2023, Hendrycks et al., 2021], GSM8K [Cobbe et al., 2021] (1,319 grade-school word problems), and AIME 2024, AIME 2025 and AMC 2023 [Mathematical Association of America, 2025], graded with Math-Verify [Kydlíˇcek, 2024].
+[p7.s29] (methods, text, p7) In coding, we evaluate on HumanEval+ (164 problems) and MBPP+ (378 problems) [Liu et al., 2023], which add tests to HumanEval [Chen et al., 2021] and MBPP [Austin et al., 2021].
+[p7.s30] (methods, text, p7) We report the average accuracy over 8 samples at temperature 0.7 (avg@8).
+[p7.s31] (methods, text, p7) Checkpoints are selected on MATH500 in maths and on the AceCode validation split in coding.
+[p7.s32] (methods, text, p7) In addition, we report one standard deviation as error bars and 95% confidence intervals from a paired bootstrap over test problems (Appendix B).
+[p8.s1] (results, heading, p8) Results
+[p8.s2] (results, fragment, p8) 7.1 Closing the Gap to Canonical Distillation
+[p8.s3] (results, text, p8) Naive rollout reuse underperforms canonical distillation.
+[p8.s4] (results, text, p8) Figure 3 compares distillation from the saved rollouts against canonical distillation (Table 5).
+[p8.s5] (results, text, p8) Consistent with our motivation, naively training SFT on a random correct rollout per prompt (Drandom
+[p8.s6] (results, text, p8) SFT ) underperforms Dsynthetic across all ten maths teacher–student settings and in seven of eight coding comparisons (−1.95 points in maths and −4.44 in coding, averaged across students and benchmarks).
+[p8.s7] (results, text, p8) Training DPO on random preference pairs (Drandom
+[p8.s8] (results, text, p8) DPO ) is unstable: while it improves over Dsynthetic for three students on T1, it collapses to near-base accuracy on Gemma-2-2B and underperforms Dsynthetic for every student on T2.
+[p8.s9] (results, text, p8) Simply having a large rollout pool is therefore not enough; how we select from Drollouts matters.
+[p8.s10] (results, fragment, p8) T1 · MATH500
+[p8.s11] (results, fragment, p8) Avg@8 (%)
+[p8.s12] (results, fragment, p8) Qwen2.5
+[p8.s13] (results, fragment, p8) 1.5B SmolLM3
+[p8.s14] (results, fragment, p8) 3B Gemma-2
+[p8.s15] (results, fragment, p8) 2B LFM2.5
+[p8.s16] (results, fragment, p8) 1.2B Qwen3
+[p8.s17] (results, fragment, p8) 4B
+[p8.s18] (results, heading, p8) Coding · HumanEval+
+[p8.s19] (results, fragment, p8) Avg@8 (%)
+[p8.s20] (results, fragment, p8) Qwen2.5
+[p8.s21] (results, fragment, p8) 1.5B SmolLM3
+[p8.s22] (results, fragment, p8) 3B LFM2.5
+[p8.s23] (results, fragment, p8) 1.2B Qwen3
+[p8.s24] (results, fragment, p8) 4B
+[p8.s25] (results, fragment, p8) Base Dsynthetic Drandom
+[p8.s26] (results, fragment, p8) T2 · MATH500
+[p8.s27] (results, fragment, p8) Qwen2.5
+[p8.s28] (results, fragment, p8) 1.5B SmolLM3
+[p8.s29] (results, fragment, p8) 3B Gemma-2
+[p8.s30] (results, fragment, p8) 2B LFM2.5
+[p8.s31] (results, fragment, p8) 1.2B Qwen3
+[p8.s32] (results, fragment, p8) 4B
+[p8.s33] (results, fragment, p8) Coding · MBPP+
+[p8.s34] (results, fragment, p8) Qwen2.5
+[p8.s35] (results, fragment, p8) 1.5B SmolLM3
+[p8.s36] (results, fragment, p8) 3B LFM2.5
+[p8.s37] (results, fragment, p8) 1.2B Qwen3
+[p8.s38] (results, fragment, p8) 4B
+[p8.s39] (results, fragment, p8) DPO Dallp; top1
+[p8.s40] (results, fragment, p8) SFT !Dcurr; top1
+[p8.s41] (results, heading, p8) SFT Drandom
+[p8.s42] (results, heading, p8) DPO
+[p8.s43] (results, caption, p8) Figure 3: Comparison of canonical distillation and rollout reuse. Avg@8 on MATH500 for T1 (Math12K rollouts) and T2 (DeepScaler rollouts) in the top row, and on HumanEval+ and MBPP+ in coding (bottom row); base students are shown in grey. Dsynthetic is generated on Math12K for both maths teachers. Naive rollout reuse falls short of canonical distillation, and our two-stage recipe closes most of the gap.
+[p8.s44] (results, text, p8) Our recipe closes most of the gap.
+[p8.s45] (results, text, p8) Our two-stage recipe (Dallp,top1
+[p8.s46] (results, fragment, p8) SFT →Dcurr,top1
+[p8.s47] (results, text, p8) DPO ) improves over both naive rollout baselines for nearly every student.
+[p8.s48] (results, text, p8) Averaged across students and benchmarks, it matches Dsynthetic closely in maths (−0.37 points, compared with −1.95 for Drandom
+[p8.s49] (results, text, p8) SFT ) and is on par with Dsynthetic in coding (+0.89 points; refer to Appendix B for CI).
+[p8.s50] (results, text, p8) It also outperforms GRAPE-SFT in six of eight maths settings and six of eight coding cells (Table 5), without requiring any new teacher generation (Table 2) or student forward passes over the rollouts.
+[p8.s51] (results, table, p8) Table 2 row — Completions / response tokens: Saved during teacher RL, reused by our recipe New teacher generation for canonical distillation New teacher generation for our recipe | Maths (T1, step 234): 239,592 / 167.7M 96,000 / 58.3M 0 / 0 | Coding (step 120): 61,440 / 26.7M 163,840 / 17.6M 0 / 0
+[p8.s52] (results, caption, p8) Table 2: Teacher generation cost of canonical distillation versus our recipe. Total completions and response tokens (in millions, M) for the Qwen3-4B-Base maths (T1) and coding teachers. Canonical distillation samples eight new responses per prompt from the final teacher, whereas our recipe reuses rollouts already generated during teacher RL, saving millions of generated tokens.
+[p8.s53] (results, text, p8) Cross-dataset transfer. Unlike T1 (Math12K rollouts), T2 trains on DeepScaler, while its Dsynthetic baseline regenerates solutions from the final 8B teacher on the same Math12K training prompts used
+[p9.s1] (results, fragment, p9) T1 · MATH500
+[p9.s2] (results, fragment, p9) Avg@8 (%)
+[p9.s3] (results, fragment, p9) Qwen2.5
+[p9.s4] (results, fragment, p9) 1.5B SmolLM3
+[p9.s5] (results, fragment, p9) 3B Gemma-2
+[p9.s6] (results, fragment, p9) 2B LFM2.5
+[p9.s7] (results, fragment, p9) 1.2B Qwen3
+[p9.s8] (results, fragment, p9) 4B
+[p9.s9] (results, fragment, p9) T2 · MATH500
+[p9.s10] (results, fragment, p9) Qwen2.5
+[p9.s11] (results, fragment, p9) 1.5B SmolLM3
+[p9.s12] (results, fragment, p9) 3B Gemma-2
+[p9.s13] (results, fragment, p9) 2B LFM2.5
+[p9.s14] (results, fragment, p9) 1.2B Qwen3
+[p9.s15] (results, fragment, p9) 4B
+[p9.s16] (results, fragment, p9) SFT, random SFT, teacher-top1 SFT, GRAPE DPO, random DPO, teacher-top1
+[p9.s17] (results, caption, p9) Figure 4: Comparison of different completion selection methods. MATH500 avg@8 for T1 (Math12K rollouts, left) and T2 (DeepScaler rollouts, right), for SFT and DPO using random, teachertop1, and GRAPE (student-top1) selection on the same prompts in shuffled order (Table 12). We see that teacher-top1 selection improves over random selection.
+[p9.s18] (results, text, p9) by the T1 baseline. Even under this harder test, our recipe is 1.5 points below Dsynthetic on average on MATH500, whereas naive SFT (Drandom
+[p9.s19] (results, text, p9) SFT ) is 4.3 points below.
+[p9.s20] (results, text, p9) While the average gap to Dsynthetic is slightly larger than in the in-distribution setting (T1), rollouts from a related prompt pool transfer effectively.
+[p9.s21] (results, fragment, p9) 7.2 The Need for Data Selection
+[p9.s22] (results, text, p9) Teacher-top1 selection improves over random selection.
+[p9.s23] (results, text, p9) To test the effect of the selection rule, we train on the exact same prompts using either a random rollout or our proxy (the teacher-top1 rollout).
+[p9.s24] (results, text, p9) Teacher-top1 improves both SFT and DPO on average under both maths teachers, and improves SFT in coding as well (Table 11).
+[p9.s25] (results, text, p9) This is consistent with H2: the rollout the teacher found most likely is also high-likelihood under the student, making it a better target for student training than a random completion.
+[p9.s26] (results, text, p9) GRAPE shows gains at the cost of a student-scoring pass.
+[p9.s27] (results, text, p9) GRAPE needs to score every correct rollout in the large rollout archive under each base student.
+[p9.s28] (results, text, p9) On the same prompts (E[r](x) > 0), GRAPE achieves higher accuracy than teacher-top1 in maths (+1.05 and +1.23 points on MATH500 for T1 and T2; Figure 4), while in coding teacher-top1 is on par (+0.43 points; Appendix C.2).
+[p9.s29] (results, text, p9) On the student with the lowest likelihood overlap, Gemma-2-2B (Figure 2), GRAPE-SFT also beats our two-stage recipe, by 4.7 and 1.1 points for T1 and T2.
+[p9.s30] (results, text, p9) This shows that GRAPE gives us gains at the cost of extra student passes over the rollout pool, while ours is zero-pass and student-agnostic.
+[p9.s31] (results, text, p9) Both methods show that rollouts are worth saving, which is the broader point of our paper.
+[p9.s32] (results, text, p9) Prompt order matters little.
+[p9.s33] (results, text, p9) Our curriculum datasets combine two choices: teacher-top1 selection and easy-to-hard ordering by pass rate.
+[p9.s34] (results, text, p9) Holding the selected completions fixed, ordering prompts from easy to hard instead of shuffling them gives only a small average gain on MATH500 (+0.2 points in SFT and +0.9 in DPO; Table 12), helping most in DPO on T2 and for the weaker students, where standalone DPO is most fragile.
+[p9.s35] (results, text, p9) Since pass rates are cached, our recipe orders prompts at no extra cost.
+[p9.s36] (results, text, p9) We see that the completion selection rules discussed above matter more than prompt order (+1.5 points in SFT and +1.7 in DPO).
+[p9.s37] (results, text, p9) 7.3 When Does Preference Learning Help?
+[p9.s38] (results, text, p9) Preference learning helps most students, but fails when base-student support is low.
+[p9.s39] (results, text, p9) To test whether learning to contrast correct and incorrect responses (DPO) helps over imitating the correct ones (SFT), we compare Dcurr,top1
+[p9.s40] (results, heading, p9) DPO with Dcurr,top1
+[p9.s41] (results, text, p9) SFT . They both use teacher-top1 correct responses ordered from easy to hard (Figure 5).
+[p9.s42] (results, text, p9) DPO matches or outperforms SFT for most students, but leaves Gemma-2-2B near its base accuracy, and on T2 it also falls behind SFT for LFM2.5-1.2B.
+[p9.s43] (results, text, p9) Consistent with H1, these are the students whose base policies assign the lowest log-likelihood to the chosen responses.
+[p9.s44] (results, text, p9) As discussed in Section 4.2, this motivates an SFT warm start to increase the student’s support for correct responses before DPO.
+[p10.s1] (results, fragment, p10) T1 · MATH500
+[p10.s2] (results, fragment, p10) Acc(DPO) ¡ Acc(SFT)
+[p10.s3] (results, fragment, p10) −5
+[p10.s4] (results, fragment, p10) −15 −10
+[p10.s5] (results, fragment, p10) −1.00 −0.75 −0.50 −0.25 0.00
+[p10.s6] (results, fragment, p10) [¹`S0(y + j x)]
+[p10.s7] (results, fragment, p10) T2 · MATH500
+[p10.s8] (results, fragment, p10) Qwen2.5-1.5B
+[p10.s9] (results, fragment, p10) SmolLM3-3B
+[p10.s10] (results, fragment, p10) Gemma-2-2B
+[p10.s11] (results, fragment, p10) LFM2.5-1.2B
+[p10.s12] (results, fragment, p10) Qwen3-4B
+[p10.s13] (results, fragment, p10) −1.00 −0.75 −0.50 −0.25 0.00
+[p10.s14] (results, fragment, p10) [¹`S0(y + j x)]
+[p10.s15] (results, caption, p10) Figure 5: DPO versus SFT against base-student support. Difference in MATH500 avg@8 between Dcurr,top1
+[p10.s16] (results, heading, p10) DPO and Dcurr,top1
+[p10.s17] (results, text, p10) SFT , which use the teacher-top1 correct responses, for T1 (left) and T2 (right), against base-student support E[¯ℓS0(y+ | x)]: the mean log-likelihood of the chosen DPO responses under the base student.
+[p10.s18] (results, text, p10) DPO falls behind SFT for the students with the lowest base-student support (Gemma-2-2B, and LFM2.5-1.2B under T2); this trend is more apparent under T1.
+[p10.s19] (results, text, p10) An SFT warm start helps the low-support students.
+[p10.s20] (results, text, p10) For the higher-support students (Qwen2.5- 1.5B, SmolLM3-3B and Qwen3-4B), standalone DPO is already strong, and adding the warm start changes MATH500 by at most three points either way.
+[p10.s21] (results, text, p10) For the low-support students, the warm start is useful: it lifts Gemma-2-2B from 4.3% to 17.1% on MATH500 under T1 and improves LFM2.5-1.2B under both teachers (Tables 6 and 8).
+[p10.s22] (results, text, p10) This supports the second part of H1: an SFT warm start can recover the students for which standalone DPO fails.
+[p10.s23] (results, text, p10) The two-stage recipe is reliable across students.
+[p10.s24] (results, text, p10) We see that neither stage works for all students on its own: standalone DPO fails on the low-support students, while the SFT warm start alone underperforms the full recipe for most students.
+[p10.s25] (results, text, p10) Our two-stage recipe is therefore a reliable way to reuse rollouts: it stays within 1.3 points of the better of the two stages in every maths setting and outperforms running both stages on random rollouts (Drandom
+[p10.s26] (results, heading, p10) SFT →Drandom
+[p10.s27] (results, fragment, p10) DPO ) in eight of ten maths settings on MATH500 (Appendix B.1).
+[p10.s28] (discussion, heading, p10) Discussion
+[p10.s29] (discussion, text, p10) We showed that the separate generation pass of canonical distillation can be replaced by curating saved teacher RL rollouts: selecting from Drollouts using the pass rates E[r](x) and log-likelihoods
+[p10.s30] (discussion, fragment, p10) ¯ℓ(n)
+[p10.s31] (discussion, text, p10) T that GRPO already computes matches canonical distillation on average across maths and coding, whereas naive rollout reuse falls short.
+[p10.s32] (discussion, text, p10) While spending extra compute to score the archive under each student (as in GRAPE) yields a small additional gain in maths, cached teacher likelihood provides a zero-cost, student-agnostic alternative.
+[p10.s33] (discussion, text, p10) At frontier scale, where a single RL run spans millions of trajectories across diverse environments, the saved rollout pool can distil students without additional teacher inference.
+[p10.s34] (discussion, text, p10) Limitations. Our experiments study 4B and 8B teachers distilling into 1.2B–4B students; whether our curation rules transfer across much larger teacher–student capacity gaps remains an open question.
+[p10.s35] (discussion, text, p10) We focus on mathematical reasoning and Python coding with binary verifier rewards; in domains with non-verifiable rewards, partitioning prompts into positive and negative traces is less well defined.
+[p10.s36] (discussion, text, p10) Finally, while we report evaluation variance over 8 repeats, we run a single training seed per configuration.
+[p10.s37] (discussion, text, p10) Future Directions. Our study opens two natural directions for making fuller use of teacher training artefacts.
+[p10.s38] (discussion, text, p10) First, we can test whether SFT →DPO rollout distillation provides a stronger initialisation than standard SFT distillation for subsequent on-policy distillation or RL.
+[p10.s39] (discussion, text, p10) Second, teacher training also produces intermediate checkpoints π(1)
+[p10.s40] (discussion, fragment, p10) T , . . . , π(N)
+[p10.s41] (discussion, text, p10) T ; using them and their stage-specific rollouts for progressive curriculum (on/off-policy) distillation is another promising direction.
+[p10.s42] (discussion, text, p10) We hope our findings encourage practitioners to save and share their RL rollouts along with information like rewards and likelihoods computed during RL—in short, don’t discard your rollouts; reuse them for distillation.
+[p11.s1] (acknowledgments, heading, p11) Acknowledgments and Disclosure of Funding
+[p11.s2] (acknowledgments, text, p11) This research was funded by the National Institute of Standards and Technology under Federal Award ID Number 60NANB24D231 and Carnegie Mellon University AI Measurement Science and Engineering Center (AIMSEC).
+[p11.s3] (acknowledgments, text, p11) This material is also based upon work supported by the National Science Foundation Grant 2326610.
+[p11.s4] (acknowledgments, text, p11) Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
+[p11.s5] (acknowledgments, text, p11) The authors thank the CMU FLAME Center and the CMU Babel Compute Cluster for computational support.
+[p11.s6] (acknowledgments, text, p11) We also thank Lintang Sutawika and Xiaochuan Li for insightful discussions, and Petros Karypis for feedback on the manuscript.
+[p11.s7] (references, heading, p11) References
+[p16.s1] (references, heading, p16) A
+[p16.s2] (results, heading, p16) Experimental Details
+[p16.s3] (results, heading, p16) A.1 Teacher Training
+[p16.s4] (results, text, p16) We train all teachers with GRPO in verl [Sheng et al., 2024], with G=16 rollouts per prompt, sampling temperature 1.0 and no KL penalty.
+[p16.s5] (results, text, p16) In maths, we consider two teacher settings, grading final answers with Math-Verify [Kydlíˇcek, 2024]:
+[p16.s6] (results, text, p16) • T1 (train: Math12K; test: MATH500 and the other maths benchmarks).
+[p16.s7] (results, text, p16) We fully fine-tune Qwen3-4B-Base for 234 steps on eight L40S GPUs, with learning rate 10−6, 64 prompts per step and a 3,072-token response cap.
+[p16.s8] (results, text, p16) We see a plateau in MATH500 validation accuracy during teacher training, so we use the last step (234) as the final teacher. • T2 (train: DeepScaler-20K; test: the same benchmarks).
+[p16.s9] (results, text, p16) We train Qwen3-8B-Base with LoRA (r=128, α=64), learning rate 5 × 10−5, 64 prompts per step, and an 8,192-token response cap on eight L40S GPUs (tensor parallelism 2) for 205 steps.
+[p16.s10] (results, text, p16) We use step 120, its best MATH500 validation checkpoint, as the final teacher.
+[p16.s11] (results, caption, p16) Figure 6 shows the training reward, response length and policy entropy of both teachers.
+[p16.s12] (results, fragment, p16) T1: Qwen3-4B-Base, Math12K T2: Qwen3-8B-Base (LoRA), DeepScaler
+[p16.s13] (results, fragment, p16) 1.0
+[p16.s14] (results, heading, p16) Training reward
+[p16.s15] (results, fragment, p16) 0.8
+[p16.s16] (results, fragment, p16) 0.6
+[p16.s17] (results, fragment, p16) 0.4
+[p16.s18] (results, fragment, p16) 0.2
+[p16.s19] (results, fragment, p16) 0.0
+[p16.s20] (results, heading, p16) Length (tokens)
+[p16.s21] (results, fragment, p16) 1.00
+[p16.s22] (results, heading, p16) Entropy (nats)
+[p16.s23] (results, fragment, p16) 0.75
+[p16.s24] (results, fragment, p16) 0.50
+[p16.s25] (results, fragment, p16) 0.25
+[p16.s26] (results, fragment, p16) 0.00
+[p16.s27] (results, heading, p16) Teacher RL step
+[p16.s28] (results, heading, p16) Teacher RL step
+[p16.s29] (results, caption, p16) Figure 6: Maths teacher training. Training reward, response length and policy entropy of T1 (left) and T2 (right) during GRPO. Faint lines show each step and solid lines a ten-step moving average. Dashed lines mark the final teachers (steps 234 and 120), up to which we save the rollouts; T2 is shown up to step 150.
+[p16.s30] (results, text, p16) In coding (train: AceCode; test: HumanEval+ and MBPP+), we fully fine-tune Qwen3-4B-Base on four GB200 GPUs, with learning rate 10−6, 32 prompts per step, and 4,096-token prompt and 8,192-token response caps.
+[p16.s31] (results, text, p16) A program gets reward one only if it passes all of its unit tests.
+[p16.s32] (results, text, p16) We track validation accuracy with greedy decoding on 256 held-out AceCode tasks; it levels off after step 120
+[p17.s1] (results, table, p17) Table 3 row — Dataset Selection: Canonical distillation: a new generation pass from the final teacher Dsynthetic correct responses from eight samples per training prompt Dsynthetic, one per prompt one random correct response per prompt of Dsynthetic | T1: 57,380 8,739 | T2: 64,767 8,980 | Coding: 16,702 16,702
+[p17.s2] (results, table, p17) Table 3 row — Dataset Selection: Rollout by-products: no new teacher generation Drollouts every rollout saved during teacher RL random | T1: 239,592 | T2: 122,880 | Coding: 61,440
+[p17.s3] (results, table, p17) Table 3 row — Dataset Selection: Drandom SFT one random correct rollout per solvable prompt SFT, teacher-top1 or GRAPE one correct rollout per solvable prompt, by likelihood curr,top1 | T1: 10,897 10,897 | T2: 6,460 6,460 | Coding: 3,252 3,252
+[p17.s4] (results, table, p17) Table 3 row — Dataset Selection: Dcurr,top1 SFT teacher-top1 correct rollout, easy →hard allp,top1 E | T1: 10,897 | T2: 6,460 | Coding: 3,252
+[p17.s5] (results, table, p17) Table 3 row — Dataset Selection: SFT Dallp,top1 SFT teacher-top1 rollout on prompts with E[r](x) = 1 random | T1: 519 | T2: 1,495 | Coding: 338
+[p17.s6] (results, table, p17) Table 3 row — Dataset Selection: SFT Drandom DPO one random correct–incorrect pair per mixed-success prompt curr,top1 | T1: 10,378 | T2: 4,965 | Coding: 2,914
+[p17.s7] (results, table, p17) Table 3 row — Dataset Selection: DPO Dcurr,top1 DPO teacher-top1 pair per mixed-success prompt, easy →hard | T1: 10,378 | T2: 4,965 | Coding: 2,914
+[p17.s8] (results, caption, p17) Table 3: Number of training examples in each dataset. SFT rows are responses and DPO rows are correct–incorrect pairs. Dsynthetic needs a new generation pass from the final teacher and keeps every correct response in maths and one per prompt in coding. The rollout datasets are all extracted from Drollouts, the completions saved during GRPO, so they need no new teacher generation; they differ in which prompts they use and how they pick responses (Table 1).
+[p17.s9] (results, text, p17) (Figure 7, right), so we use step 120 as the final teacher and keep the rollouts up to that step.
+[p17.s10] (results, text, p17) Over these steps, the teacher’s avg@8 rises from 50.2% to 74.9% on HumanEval+ and from 48.8% to 63.8% on MBPP+.
+[p17.s11] (results, heading, p17) Training reward
+[p17.s12] (results, fragment, p17) Mean reward (%)
+[p17.s13] (results, heading, p17) Teacher RL step
+[p17.s14] (results, heading, p17) Validation
+[p17.s15] (results, fragment, p17) Accuracy (%)
+[p17.s16] (results, heading, p17) Teacher RL step
+[p17.s17] (results, caption, p17) Figure 7: Coding teacher training. Left: mean training reward, per step (faint) and as a ten-step moving average (solid). Right: validation accuracy on the 256 held-out AceCode tasks, with greedy decoding, every 40 steps. The dashed line marks the final teacher at step 120, up to which we save the rollouts.
+[p17.s18] (results, fragment, p17) A.2 Datasets
+[p17.s19] (results, caption, p17) Table 3 lists the size of every training set. To avoid test contamination in coding, we remove exact duplicates from AceCode, along with any task that shares a normalised 9-gram with a HumanEval+ or MBPP+ prompt.
+[p17.s20] (results, heading, p17) A.3 Student Training
+[p17.s21] (results, text, p17) We train all students with TRL [von Werra et al., 2020] and AdamW (Table 4).
+[p17.s22] (results, text, p17) In maths, we train on eight H100 GPUs with a global batch of 256; DPO uses β=0.1 and DeepSpeed ZeRO-2.
+[p17.s23] (results, text, p17) We tune learning rates only on the baselines: for Dsynthetic on T1, we sweep 10−5 and 5 × 10−5 with a constant or cosine schedule and keep the best run for each student.
+[p17.s24] (results, text, p17) All rollout SFT runs then use 10−5 with a cosine schedule, and all DPO runs 5 × 10−6 with a constant schedule.
+[p17.s25] (results, text, p17) In coding, we train on four GB200 GPUs with a global batch of 64 and a maximum sequence length of 12,288 tokens.
+[p18.s1] (results, table, p18) Table 4 row — Dsynthetic | Maths SFT: Rollouts | Dallp,top1 SFT | Coding: SFT DPO
+[p18.s2] (results, table, p18) Table 4 row — Learning rate Epochs Max. sequence length Global batch | swept∗ 1 4,096 256 | Maths SFT: 10−5 cosine 2 4,096 256 | 10−5 cosine 6 4,096 256 | Maths DPO: 5 × 10−6 constant 2 2,048 256 | Coding: 10−5 cosine 5 × 10−6 constant 2 2 12,288 12,288 64 64
+[p18.s3] (results, table, p18) Table 4 row — Global batch DPO β | 256 – | Maths SFT: 256 – | 256 – | Maths DPO: 256 0.1 | Coding: 64 64 – 0.1
+[p18.s4] (results, caption, p18) Table 4: Student training hyperparameters for each method. All runs use AdamW. ∗For Dsynthetic on T1, we sweep 10−5 and 5 × 10−5 with a constant or cosine schedule and keep the best run for each student; Dsynthetic on T2 uses 10−5 with a cosine schedule. For coding, LFM2.5-1.2B uses 5 × 10−5 for Drandom SFT and Dsynthetic.
+[p18.s5] (results, heading, p18) A.4 Evaluation
+[p18.s6] (results, text, p18) We sample with vLLM [Kwon et al., 2023] at temperature 0.7 (top-p 0.95 in coding) and report avg@8, the mean accuracy over eight samples per problem.
+[p18.s7] (results, text, p18) We allow 3,072 generated tokens for MATH500, GSM8K and AMC 2023, 16,384 for AIME (7,168 for Gemma-2-2B, whose context is 8K tokens) and 8,192 in coding.
+[p18.s8] (results, text, p18) We select checkpoints on MATH500 in maths and on the 256-task AceCode validation split in coding.
+[p18.s9] (results, text, p18) For differences between methods, we report 95% confidence intervals from a paired bootstrap over the test problems (100,000 resamples).
+[p18.s10] (results, text, p18) For Gemma-2-2B, we use FlashAttention-2 in vLLM, since its FlashAttention-3 path lacks tanh soft-capping.
+[p18.s11] (results, heading, p18) B
+[p18.s12] (results, heading, p18) Complete Results
+[p18.s13] (results, table, p18) Table 5 row — Student Base | Dsynthetic Drandom SFT Drandom DPO GRAPE Ours | T2: Qwen3-8B / DeepScaler: Dsynthetic Drandom SFT Drandom DPO GRAPE Ours
+[p18.s14] (results, table, p18) Table 5 row — Qwen2.5-1.5B 35.3 SmolLM3-3B 55.1 Gemma-2-2B 3.8 LFM2.5-1.2B 37.9 | 51.0 57.8 23.2 49.7 | T1: Qwen3-4B / Math12K: 46.3 52.2 49.8 54.6 54.6 58.8 59.1 59.9 18.6 7.2 21.8 17.1 47.5 42.8 50.9 51.0 | T2: Qwen3-8B / DeepScaler: 46.1 40.8 42.0 44.8 47.4 64.6 62.3 57.2 61.0 63.1 20.6 13.6 5.0 17.7 16.6 57.4 51.1 41.5 52.5 54.1
+[p18.s15] (results, table, p18) Table 5 row — LFM2.5-1.2B 37.9 Qwen3-4B† 41.7 | 49.7 74.9 | T1: Qwen3-4B / Math12K: 47.5 42.8 50.9 51.0 72.2 76.2 – 75.5 | T2: Qwen3-8B / DeepScaler: 57.4 51.1 41.5 52.5 54.1 78.4 77.8 75.0 – 78.4
+[p18.s16] (results, heading, p18) Coding: HumanEval+ Coding: MBPP+
+[p18.s17] (results, table, p18) Table 5 row — Student Base Dsynthetic Drandom SFT GRAPE Ours: Qwen2.5-1.5B 17.4 22.8 8.5 10.1 21.3 SmolLM3-3B 17.6 44.4 41.0 41.6 43.4 LFM2.5-1.2B 25.7 21.4 28.4 28.0 28.4 | Base Dsynthetic Drandom SFT GRAPE Ours: 14.0 17.5 4.2 5.0 23.3 30.0 55.1 50.8 51.2 51.0 23.5 24.3 21.0 27.0 26.0
+[p18.s18] (results, table, p18) Table 5 row — Student Base Dsynthetic Drandom SFT GRAPE Ours: LFM2.5-1.2B 25.7 21.4 28.4 28.0 28.4 Qwen3-4B† 50.2 76.8 73.9 74.8 76.4 | Base Dsynthetic Drandom SFT GRAPE Ours: 23.5 24.3 21.0 27.0 26.0 48.8 65.5 64.4 62.8 65.0
+[p18.s19] (results, caption, p18) Table 5: Main results on MATH500, HumanEval+ and MBPP+. Avg@8 (%) on MATH500 for both maths teachers (top) and on HumanEval+ and MBPP+ in coding (bottom). Dsynthetic needs a new generation pass from the final teacher; every other column reuses the teacher’s saved rollouts. Ours is Dallp,top1
+[p18.s20] (results, fragment, p18) SFT →Dcurr,top1
+[p18.s21] (results, text, p18) DPO . GRAPE is SFT on the correct rollout that the base student finds most likely.
+[p18.s22] (results, text, p18) Bold marks the best result in each row for each teacher or benchmark.
+[p18.s23] (results, text, p18) Tables 6–9 and 11 give the full results on every benchmark, with all rollout variants. †Same base model as the T1 and coding teachers.
+[p18.s24] (results, heading, p18) B.1 Mathematical Reasoning
+[p18.s25] (results, text, p18) Tables 6–9 report every maths method except GRAPE (Figures 12 and 13) across all five benchmarks, and Figure 8 shows MATH500 and GSM8K for every student.
+[p18.s26] (results, text, p18) Averaged over both teachers, five students, and all five benchmarks weighted equally, our two-stage recipe (Dallp,top1
+[p18.s27] (results, fragment, p18) SFT →Dcurr,top1
+[p18.s28] (results, fragment, p18) DPO ) is
+[p19.s1] (results, text, p19) 0.37 points below Dsynthetic (95% CI [−0.82, +0.08], which includes zero), whereas naive rollout SFT (Drandom
+[p19.s2] (results, fragment, p19) SFT ) is 1.95 points below ([−2.33, −1.58]).
+[p19.s3] (results, text, p19) In maths, curated SFT data matches bigger SFT data.
+[p19.s4] (results, text, p19) Our SFT warm start (Dallp,top1
+[p19.s5] (results, text, p19) SFT ) keeps the teacher-top1 response for only the consistently solved prompts (E[r](x) = 1).
+[p19.s6] (results, text, p19) Despite using 21× fewer prompts than Drandom
+[p19.s7] (results, heading, p19) SFT on T1, it matches or outperforms Drandom
+[p19.s8] (results, text, p19) SFT for nearly every maths student and is on par with teacher-top1 SFT over all solvable prompts (Dcurr,top1
+[p19.s9] (results, text, p19) SFT ) on average (Tables 6 and 8).
+[p19.s10] (results, text, p19) We therefore use this split as the SFT warm start of our two-stage recipe, reserving the mixed-success prompts for DPO.
+[p19.s11] (results, fragment, p19) T1 · MATH500
+[p19.s12] (results, fragment, p19) Avg@8 (%)
+[p19.s13] (results, fragment, p19) Qwen2.5-1.5B
+[p19.s14] (results, fragment, p19) Qwen3-4B
+[p19.s15] (results, fragment, p19) LFM2.5-1.2B
+[p19.s16] (results, fragment, p19) SmolLM3-3B
+[p19.s17] (results, fragment, p19) Gemma-2-2B
+[p19.s18] (results, fragment, p19) T2 · MATH500
+[p19.s19] (results, fragment, p19) Avg@8 (%)
+[p19.s20] (results, fragment, p19) Qwen2.5-1.5B
+[p19.s21] (results, fragment, p19) Qwen3-4B
+[p19.s22] (results, fragment, p19) LFM2.5-1.2B
+[p19.s23] (results, fragment, p19) SmolLM3-3B
+[p19.s24] (results, fragment, p19) Gemma-2-2B
+[p19.s25] (results, fragment, p19) Dallp; top1
+[p19.s26] (results, heading, p19) Dsynthetic
+[p19.s27] (results, heading, p19) SFT
+[p19.s28] (results, heading, p19) Drandom
+[p19.s29] (results, heading, p19) Drandom
+[p19.s30] (results, heading, p19) SFT
+[p19.s31] (results, heading, p19) DPO
+[p19.s32] (results, fragment, p19) T1 · GSM8K
+[p19.s33] (results, fragment, p19) Qwen2.5-1.5B
+[p19.s34] (results, fragment, p19) Qwen3-4B
+[p19.s35] (results, fragment, p19) LFM2.5-1.2B
+[p19.s36] (results, fragment, p19) SmolLM3-3B
+[p19.s37] (results, fragment, p19) Gemma-2-2B
+[p19.s38] (results, fragment, p19) T2 · GSM8K
+[p19.s39] (results, fragment, p19) Qwen2.5-1.5B
+[p19.s40] (results, fragment, p19) Qwen3-4B
+[p19.s41] (results, fragment, p19) LFM2.5-1.2B
+[p19.s42] (results, fragment, p19) SmolLM3-3B
+[p19.s43] (results, fragment, p19) Gemma-2-2B
+[p19.s44] (results, fragment, p19) Dcurr; top1
+[p19.s45] (results, heading, p19) DPO
+[p19.s46] (results, fragment, p19) Dallp; top1
+[p19.s47] (results, fragment, p19) SFT !Dcurr; top1
+[p19.s48] (results, heading, p19) DPO
+[p19.s49] (results, caption, p19) Figure 8: Maths results for every method and student. Avg@8 on MATH500 (left) and GSM8K (right) for T1 (top) and T2 (bottom); the MATH500 panels match Figure 3 in the main text. Dsynthetic is generated on Math12K for both teachers.
+[p20.s1] (results, table, p20) Table 6 row — Student: Qwen2.5-1.5B | Data: Base Dsynthetic random | AIME: 0.004±0.008 0.010±0.017 | AMC: 0.134±0.030 0.263±0.052 | MATH500: 0.353±0.012 0.510±0.017 | GSM8K: 0.546±0.032 0.697±0.011 | Avg: 0.259 0.370
+[p20.s2] (results, table, p20) Table 6 row — Data: Drandom SFT | AIME: 0.019±0.011 | AMC: 0.200±0.057 | MATH500: 0.463±0.019 | GSM8K: 0.652±0.021 | Avg: 0.334
+[p20.s3] (results, table, p20) Table 6 row — Data: SFT Drandom DPO | AIME: 0.017±0.012 | AMC: 0.256±0.029 | MATH500: 0.522±0.015 | GSM8K: 0.707±0.007 | Avg: 0.375
+[p20.s4] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.015±0.017 | AMC: 0.247±0.034 | MATH500: 0.506±0.011 | GSM8K: 0.704±0.011 | Avg: 0.368
+[p20.s5] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.023±0.015 | AMC: 0.263±0.050 | MATH500: 0.513±0.013 | GSM8K: 0.691±0.006 | Avg: 0.372
+[p20.s6] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.013±0.017 | AMC: 0.241±0.038 | MATH500: 0.525±0.011 | GSM8K: 0.712±0.009 | Avg: 0.373
+[p20.s7] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.013±0.019 | AMC: 0.234±0.053 | MATH500: 0.546±0.020 | GSM8K: 0.707±0.007 | Avg: 0.375
+[p20.s8] (results, table, p20) Table 6 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.021±0.021 | AMC: 0.259±0.063 | MATH500: 0.521±0.012 | GSM8K: 0.719±0.009 | Avg: 0.380
+[p20.s9] (results, table, p20) Table 6 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.015±0.015 0.017±0.013 | AMC: 0.194±0.032 0.238±0.050 | MATH500: 0.499±0.018 0.544±0.014 | GSM8K: 0.683±0.010 0.719±0.008 | Avg: 0.348 0.379
+[p20.s10] (results, table, p20) Table 6 row — Student: SmolLM3-3B-Base | Data: Base Dsynthetic random | AIME: 0.019±0.018 0.023±0.021 | AMC: 0.281±0.055 0.294±0.065 | MATH500: 0.551±0.025 0.578±0.015 | GSM8K: 0.763±0.011 0.774±0.009 | Avg: 0.404 0.417
+[p20.s11] (results, table, p20) Table 6 row — Data: Drandom SFT | AIME: 0.025±0.020 | AMC: 0.322±0.067 | MATH500: 0.546±0.012 | GSM8K: 0.767±0.012 | Avg: 0.415
+[p20.s12] (results, table, p20) Table 6 row — Data: SFT Drandom DPO | AIME: 0.031±0.026 | AMC: 0.322±0.021 | MATH500: 0.588±0.010 | GSM8K: 0.793±0.008 | Avg: 0.433
+[p20.s13] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.021±0.015 | AMC: 0.300±0.048 | MATH500: 0.567±0.012 | GSM8K: 0.759±0.008 | Avg: 0.412
+[p20.s14] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.027±0.020 | AMC: 0.284±0.042 | MATH500: 0.565±0.012 | GSM8K: 0.764±0.009 | Avg: 0.410
+[p20.s15] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.033±0.023 | AMC: 0.350±0.042 | MATH500: 0.612±0.011 | GSM8K: 0.804±0.009 | Avg: 0.450
+[p20.s16] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.048±0.018 | AMC: 0.341±0.073 | MATH500: 0.599±0.013 | GSM8K: 0.792±0.008 | Avg: 0.445
+[p20.s17] (results, table, p20) Table 6 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.046±0.024 | AMC: 0.350±0.079 | MATH500: 0.597±0.012 | GSM8K: 0.798±0.009 | Avg: 0.448
+[p20.s18] (results, table, p20) Table 6 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.029±0.020 0.038±0.020 | AMC: 0.303±0.028 0.347±0.063 | MATH500: 0.570±0.012 0.605±0.019 | GSM8K: 0.766±0.009 0.799±0.011 | Avg: 0.417 0.447
+[p20.s19] (results, table, p20) Table 6 row — Student: Gemma-2-2B | Data: Base Dsynthetic random | AIME: 0.000±0.000 0.000±0.000 | AMC: 0.013±0.019 0.094±0.032 | MATH500: 0.038±0.011 0.232±0.014 | GSM8K: 0.020±0.006 0.356±0.018 | Avg: 0.017 0.171
+[p20.s20] (results, table, p20) Table 6 row — Data: Drandom SFT | AIME: 0.004±0.008 | AMC: 0.044±0.029 | MATH500: 0.186±0.007 | GSM8K: 0.326±0.019 | Avg: 0.140
+[p20.s21] (results, table, p20) Table 6 row — Data: SFT Drandom DPO | AIME: 0.000±0.000 | AMC: 0.028±0.034 | MATH500: 0.072±0.012 | GSM8K: 0.057±0.010 | Avg: 0.039
+[p20.s22] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.004±0.008 | AMC: 0.056±0.037 | MATH500: 0.174±0.015 | GSM8K: 0.317±0.010 | Avg: 0.138
+[p20.s23] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.002±0.006 | AMC: 0.069±0.026 | MATH500: 0.208±0.014 | GSM8K: 0.348±0.005 | Avg: 0.157
+[p20.s24] (results, table, p20) Table 6 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.000±0.000 | AMC: 0.003±0.009 | MATH500: 0.043±0.009 | GSM8K: 0.030±0.006 | Avg: 0.019
+[p20.s25] (results, table, p20) Table 6 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.000±0.000 | AMC: 0.059±0.033 | MATH500: 0.171±0.012 | GSM8K: 0.313±0.011 | Avg: 0.136
+[p20.s26] (results, table, p20) Table 6 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.000±0.000 | AMC: 0.084±0.048 | MATH500: 0.189±0.015 | GSM8K: 0.324±0.014 | Avg: 0.149
+[p20.s27] (results, table, p20) Table 6 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.006±0.010 0.000±0.000 | AMC: 0.062±0.035 0.022±0.016 | MATH500: 0.202±0.009 0.043±0.009 | GSM8K: 0.339±0.012 0.031±0.004 | Avg: 0.152 0.024
+[p20.s28] (results, caption, p20) Table 6: Maths accuracy of every method and student on all benchmarks (T1). Avg@8 ± standard deviation over the eight samples, at temperature 0.7. AIME averages the 2024 and 2025 scores; Avg averages MATH500, GSM8K, AMC, and the combined AIME score. Bold marks the highest value per student and column. The rows below the rule are the shuffled teacher-top1 runs of Figure 4. Drandom
+[p20.s29] (results, heading, p20) SFT →Drandom
+[p20.s30] (results, text, p20) DPO runs DPO on random pairs from the random-SFT checkpoint.
+[p21.s1] (results, table, p21) Table 7 row — Student: LFM2.5-1.2B-Base | Data: Base Dsynthetic random | AIME: 0.021±0.020 0.010±0.011 | AMC: 0.156±0.044 0.234±0.048 | MATH500: 0.379±0.037 0.497±0.016 | GSM8K: 0.385±0.037 0.613±0.009 | Avg: 0.235 0.339
+[p21.s2] (results, table, p21) Table 7 row — Data: Drandom SFT | AIME: 0.013±0.012 | AMC: 0.238±0.057 | MATH500: 0.475±0.015 | GSM8K: 0.587±0.012 | Avg: 0.328
+[p21.s3] (results, table, p21) Table 7 row — Data: SFT Drandom DPO | AIME: 0.019±0.025 | AMC: 0.194±0.037 | MATH500: 0.428±0.018 | GSM8K: 0.464±0.037 | Avg: 0.276
+[p21.s4] (results, table, p21) Table 7 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.027±0.018 | AMC: 0.244±0.046 | MATH500: 0.516±0.015 | GSM8K: 0.613±0.007 | Avg: 0.350
+[p21.s5] (results, table, p21) Table 7 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.023±0.021 | AMC: 0.253±0.043 | MATH500: 0.479±0.014 | GSM8K: 0.589±0.015 | Avg: 0.336
+[p21.s6] (results, table, p21) Table 7 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.021±0.019 | AMC: 0.241±0.048 | MATH500: 0.491±0.015 | GSM8K: 0.586±0.021 | Avg: 0.335
+[p21.s7] (results, table, p21) Table 7 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.025±0.019 | AMC: 0.213±0.071 | MATH500: 0.510±0.011 | GSM8K: 0.629±0.006 | Avg: 0.344
+[p21.s8] (results, table, p21) Table 7 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.021±0.015 | AMC: 0.206±0.040 | MATH500: 0.486±0.014 | GSM8K: 0.581±0.010 | Avg: 0.324
+[p21.s9] (results, table, p21) Table 7 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.023±0.017 0.019±0.018 | AMC: 0.266±0.060 0.191±0.027 | MATH500: 0.504±0.017 0.459±0.018 | GSM8K: 0.628±0.009 0.543±0.022 | Avg: 0.355 0.303
+[p21.s10] (results, table, p21) Table 7 row — Student: Qwen3-4B-Base | Data: Base Dsynthetic random | AIME: 0.069±0.032 0.079±0.028 | AMC: 0.216±0.072 0.534±0.044 | MATH500: 0.417±0.062 0.749±0.014 | GSM8K: 0.488±0.050 0.897±0.006 | Avg: 0.298 0.565
+[p21.s11] (results, table, p21) Table 7 row — Data: Drandom SFT | AIME: 0.100±0.029 | AMC: 0.509±0.055 | MATH500: 0.722±0.016 | GSM8K: 0.890±0.007 | Avg: 0.556
+[p21.s12] (results, table, p21) Table 7 row — Data: SFT Drandom DPO | AIME: 0.110±0.028 | AMC: 0.519±0.046 | MATH500: 0.762±0.011 | GSM8K: 0.904±0.004 | Avg: 0.574
+[p21.s13] (results, table, p21) Table 7 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.083±0.028 | AMC: 0.516±0.080 | MATH500: 0.743±0.012 | GSM8K: 0.901±0.010 | Avg: 0.561
+[p21.s14] (results, table, p21) Table 7 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.098±0.033 | AMC: 0.534±0.046 | MATH500: 0.747±0.008 | GSM8K: 0.901±0.004 | Avg: 0.570
+[p21.s15] (results, table, p21) Table 7 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.090±0.034 | AMC: 0.509±0.035 | MATH500: 0.762±0.017 | GSM8K: 0.901±0.006 | Avg: 0.566
+[p21.s16] (results, table, p21) Table 7 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.108±0.026 | AMC: 0.544±0.046 | MATH500: 0.755±0.010 | GSM8K: 0.905±0.005 | Avg: 0.578
+[p21.s17] (results, table, p21) Table 7 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.090±0.023 | AMC: 0.522±0.043 | MATH500: 0.740±0.012 | GSM8K: 0.902±0.003 | Avg: 0.563
+[p21.s18] (results, table, p21) Table 7 row — Data: DPO, teacher-top1 (shuffled) | AIME: 0.131±0.026 | AMC: 0.550±0.033 | MATH500: 0.786±0.008 | GSM8K: 0.906±0.005 | Avg: 0.593
+[p21.s19] (results, caption, p21) Table 7: Maths accuracy of every method and student on all benchmarks (T1, continued from Table 6): LFM2.5-1.2B-Base and Qwen3-4B-Base.
+[p22.s1] (results, table, p22) Table 8 row — Student: Qwen2.5-1.5B | Data: Base Dsynthetic random | AIME: 0.004±0.008 0.019±0.015 | AMC: 0.134±0.030 0.231±0.066 | MATH500: 0.353±0.012 0.461±0.016 | GSM8K: 0.546±0.032 0.699±0.011 | Avg: 0.259 0.353
+[p22.s2] (results, table, p22) Table 8 row — Data: Drandom SFT | AIME: 0.013±0.014 | AMC: 0.172±0.074 | MATH500: 0.408±0.014 | GSM8K: 0.663±0.010 | Avg: 0.314
+[p22.s3] (results, table, p22) Table 8 row — Data: SFT Drandom DPO | AIME: 0.006±0.009 | AMC: 0.172±0.057 | MATH500: 0.420±0.014 | GSM8K: 0.595±0.015 | Avg: 0.298
+[p22.s4] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.010±0.011 | AMC: 0.172±0.041 | MATH500: 0.424±0.019 | GSM8K: 0.672±0.014 | Avg: 0.320
+[p22.s5] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.008±0.009 | AMC: 0.191±0.038 | MATH500: 0.428±0.010 | GSM8K: 0.675±0.007 | Avg: 0.325
+[p22.s6] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.021±0.016 | AMC: 0.194±0.050 | MATH500: 0.486±0.025 | GSM8K: 0.689±0.009 | Avg: 0.347
+[p22.s7] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.019±0.017 | AMC: 0.219±0.032 | MATH500: 0.474±0.021 | GSM8K: 0.703±0.009 | Avg: 0.354
+[p22.s8] (results, table, p22) Table 8 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.029±0.021 | AMC: 0.247±0.039 | MATH500: 0.469±0.016 | GSM8K: 0.690±0.011 | Avg: 0.359
+[p22.s9] (results, table, p22) Table 8 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.010±0.011 0.023±0.018 | AMC: 0.194±0.040 0.222±0.049 | MATH500: 0.407±0.014 0.483±0.019 | GSM8K: 0.673±0.006 0.672±0.012 | Avg: 0.321 0.350
+[p22.s10] (results, table, p22) Table 8 row — Student: SmolLM3-3B-Base | Data: Base Dsynthetic random | AIME: 0.019±0.018 0.075±0.028 | AMC: 0.281±0.055 0.387±0.030 | MATH500: 0.551±0.025 0.646±0.013 | GSM8K: 0.763±0.011 0.825±0.004 | Avg: 0.404 0.483
+[p22.s11] (results, table, p22) Table 8 row — Data: Drandom SFT | AIME: 0.079±0.033 | AMC: 0.369±0.042 | MATH500: 0.623±0.010 | GSM8K: 0.799±0.008 | Avg: 0.467
+[p22.s12] (results, table, p22) Table 8 row — Data: SFT Drandom DPO | AIME: 0.029±0.017 | AMC: 0.353±0.049 | MATH500: 0.572±0.013 | GSM8K: 0.774±0.008 | Avg: 0.432
+[p22.s13] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.088±0.026 | AMC: 0.356±0.026 | MATH500: 0.623±0.011 | GSM8K: 0.808±0.008 | Avg: 0.469
+[p22.s14] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.073±0.033 | AMC: 0.359±0.033 | MATH500: 0.619±0.009 | GSM8K: 0.798±0.007 | Avg: 0.462
+[p22.s15] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.029±0.019 | AMC: 0.344±0.070 | MATH500: 0.601±0.012 | GSM8K: 0.795±0.008 | Avg: 0.442
+[p22.s16] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.092±0.025 | AMC: 0.362±0.044 | MATH500: 0.631±0.020 | GSM8K: 0.814±0.007 | Avg: 0.475
+[p22.s17] (results, table, p22) Table 8 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.081±0.038 | AMC: 0.378±0.047 | MATH500: 0.632±0.017 | GSM8K: 0.812±0.011 | Avg: 0.476
+[p22.s18] (results, table, p22) Table 8 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.083±0.022 0.038±0.019 | AMC: 0.359±0.035 0.316±0.057 | MATH500: 0.621±0.015 0.583±0.014 | GSM8K: 0.800±0.009 0.792±0.005 | Avg: 0.466 0.432
+[p22.s19] (results, table, p22) Table 8 row — Student: Gemma-2-2B | Data: Base Dsynthetic random | AIME: 0.000±0.000 0.004±0.008 | AMC: 0.013±0.019 0.069±0.026 | MATH500: 0.038±0.011 0.206±0.013 | GSM8K: 0.020±0.006 0.388±0.013 | Avg: 0.017 0.167
+[p22.s20] (results, table, p22) Table 8 row — Data: Drandom SFT | AIME: 0.002±0.006 | AMC: 0.041±0.033 | MATH500: 0.136±0.007 | GSM8K: 0.303±0.012 | Avg: 0.120
+[p22.s21] (results, table, p22) Table 8 row — Data: SFT Drandom DPO | AIME: 0.000±0.000 | AMC: 0.013±0.019 | MATH500: 0.050±0.005 | GSM8K: 0.030±0.007 | Avg: 0.023
+[p22.s22] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.004±0.008 | AMC: 0.031±0.035 | MATH500: 0.167±0.013 | GSM8K: 0.322±0.009 | Avg: 0.131
+[p22.s23] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.002±0.006 | AMC: 0.062±0.023 | MATH500: 0.169±0.017 | GSM8K: 0.330±0.015 | Avg: 0.141
+[p22.s24] (results, table, p22) Table 8 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.000±0.000 | AMC: 0.028±0.021 | MATH500: 0.074±0.007 | GSM8K: 0.067±0.012 | Avg: 0.042
+[p22.s25] (results, table, p22) Table 8 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.000±0.000 | AMC: 0.056±0.032 | MATH500: 0.166±0.010 | GSM8K: 0.312±0.012 | Avg: 0.134
+[p22.s26] (results, table, p22) Table 8 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.002±0.006 | AMC: 0.041±0.030 | MATH500: 0.144±0.014 | GSM8K: 0.304±0.011 | Avg: 0.123
+[p22.s27] (results, table, p22) Table 8 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.000±0.000 0.000±0.000 | AMC: 0.038±0.030 0.009±0.019 | MATH500: 0.161±0.015 0.044±0.008 | GSM8K: 0.318±0.015 0.028±0.008 | Avg: 0.129 0.020
+[p22.s28] (results, caption, p22) Table 8: Maths accuracy of every method and student on all benchmarks (T2). Avg@8 ± standard deviation over the eight samples, at temperature 0.7. AIME averages the 2024 and 2025 scores; Avg averages MATH500, GSM8K, AMC, and the combined AIME score. Bold marks the highest value per student and column. The rows below the rule are the shuffled teacher-top1 runs of Figure 4. Here Dsynthetic regenerates on Math12K, the training split of MATH500, while every rollout dataset reuses the DeepScaler rollouts of T2.
+[p23.s1] (results, table, p23) Table 9 row — Student: LFM2.5-1.2B-Base | Data: Base Dsynthetic random | AIME: 0.021±0.020 0.058±0.019 | AMC: 0.156±0.044 0.284±0.078 | MATH500: 0.379±0.037 0.574±0.013 | GSM8K: 0.385±0.037 0.658±0.008 | Avg: 0.235 0.393
+[p23.s2] (results, table, p23) Table 9 row — Data: Drandom SFT | AIME: 0.048±0.023 | AMC: 0.266±0.038 | MATH500: 0.511±0.011 | GSM8K: 0.614±0.012 | Avg: 0.360
+[p23.s3] (results, table, p23) Table 9 row — Data: SFT Drandom DPO | AIME: 0.017±0.015 | AMC: 0.184±0.030 | MATH500: 0.415±0.028 | GSM8K: 0.438±0.044 | Avg: 0.264
+[p23.s4] (results, table, p23) Table 9 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.054±0.028 | AMC: 0.247±0.034 | MATH500: 0.526±0.014 | GSM8K: 0.621±0.012 | Avg: 0.362
+[p23.s5] (results, table, p23) Table 9 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.052±0.024 | AMC: 0.253±0.056 | MATH500: 0.522±0.011 | GSM8K: 0.613±0.012 | Avg: 0.360
+[p23.s6] (results, table, p23) Table 9 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.027±0.023 | AMC: 0.216±0.053 | MATH500: 0.469±0.020 | GSM8K: 0.527±0.026 | Avg: 0.310
+[p23.s7] (results, table, p23) Table 9 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.042±0.011 | AMC: 0.244±0.029 | MATH500: 0.541±0.012 | GSM8K: 0.625±0.009 | Avg: 0.363
+[p23.s8] (results, table, p23) Table 9 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.056±0.029 | AMC: 0.250±0.065 | MATH500: 0.513±0.019 | GSM8K: 0.611±0.012 | Avg: 0.358
+[p23.s9] (results, table, p23) Table 9 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.050±0.032 0.019±0.018 | AMC: 0.256±0.044 0.166±0.042 | MATH500: 0.522±0.018 0.422±0.032 | GSM8K: 0.619±0.010 0.475±0.036 | Avg: 0.362 0.270
+[p23.s10] (results, table, p23) Table 9 row — Student: Qwen3-4B-Base | Data: Base Dsynthetic random | AIME: 0.069±0.032 0.213±0.034 | AMC: 0.216±0.072 0.534±0.048 | MATH500: 0.417±0.062 0.784±0.013 | GSM8K: 0.488±0.050 0.915±0.005 | Avg: 0.298 0.611
+[p23.s11] (results, table, p23) Table 9 row — Data: Drandom SFT | AIME: 0.185±0.034 | AMC: 0.497±0.062 | MATH500: 0.778±0.005 | GSM8K: 0.909±0.005 | Avg: 0.592
+[p23.s12] (results, table, p23) Table 9 row — Data: SFT Drandom DPO | AIME: 0.169±0.030 | AMC: 0.459±0.019 | MATH500: 0.750±0.039 | GSM8K: 0.804±0.116 | Avg: 0.546
+[p23.s13] (results, table, p23) Table 9 row — Data: DPO Dallp,top1 SFT curr,top1 | AIME: 0.204±0.045 | AMC: 0.528±0.025 | MATH500: 0.779±0.017 | GSM8K: 0.907±0.005 | Avg: 0.605
+[p23.s14] (results, table, p23) Table 9 row — Data: SFT Dcurr,top1 SFT curr,top1 | AIME: 0.188±0.042 | AMC: 0.522±0.045 | MATH500: 0.781±0.008 | GSM8K: 0.910±0.005 | Avg: 0.600
+[p23.s15] (results, table, p23) Table 9 row — Data: SFT Dcurr,top1 DPO allp,top1 curr,top1 | AIME: 0.185±0.028 | AMC: 0.519±0.053 | MATH500: 0.780±0.005 | GSM8K: 0.908±0.002 | Avg: 0.598
+[p23.s16] (results, table, p23) Table 9 row — Data: DPO Dallp,top1 SFT →Dcurr,top1 DPO random random | AIME: 0.200±0.030 | AMC: 0.537±0.052 | MATH500: 0.784±0.006 | GSM8K: 0.904±0.004 | Avg: 0.606
+[p23.s17] (results, table, p23) Table 9 row — Data: SFT DPO Drandom SFT →Drandom DPO | AIME: 0.217±0.029 | AMC: 0.494±0.050 | MATH500: 0.780±0.013 | GSM8K: 0.904±0.007 | Avg: 0.599
+[p23.s18] (results, table, p23) Table 9 row — Data: SFT, teacher-top1 (shuffled) DPO, teacher-top1 (shuffled) | AIME: 0.190±0.024 0.177±0.031 | AMC: 0.500±0.061 0.500±0.046 | MATH500: 0.778±0.007 0.782±0.023 | GSM8K: 0.906±0.009 0.871±0.068 | Avg: 0.593 0.583
+[p23.s19] (results, caption, p23) Table 9: Maths accuracy of every method and student on all benchmarks (T2, continued from Table 8): LFM2.5-1.2B-Base and Qwen3-4B-Base.
+[p23.s20] (results, heading, p23) B.2 Longer DPO Training Sequences
+[p23.s21] (results, text, p23) We also rerun every maths DPO experiment (standalone random and curriculum DPO, and both two-stage variants) with a 4,096-token maximum sequence length instead of 2,048 (Figures 9 and 10).
+[p23.s22] (results, text, p23) We do not run a hyperparameter sweep for the 4,096-token runs; we use the same hyperparameters as the 2,048-token runs and the same SFT checkpoints as warm starts.
+[p23.s23] (results, text, p23) Standalone DPO regresses at 4,096 tokens, most for the Qwen students and LFM2.5-1.2B, while the two-stage results stay similar except for Qwen2.5-1.5B under T2.
+[p24.s1] (results, fragment, p24) T1 · curated SFT ! DPO
+[p24.s2] (results, fragment, p24) MATH500 Avg@8 (%)
+[p24.s3] (results, fragment, p24) 2K DPO 4K DPO
+[p24.s4] (results, fragment, p24) Qwen2.5
+[p24.s5] (results, fragment, p24) 1.5B SmolLM3
+[p24.s6] (results, fragment, p24) 3B Gemma-2
+[p24.s7] (results, fragment, p24) 2B LFM2.5
+[p24.s8] (results, fragment, p24) 1.2B Qwen3
+[p24.s9] (results, fragment, p24) 4B
+[p24.s10] (results, fragment, p24) T2 · curated SFT ! DPO
+[p24.s11] (results, fragment, p24) MATH500 Avg@8 (%)
+[p24.s12] (results, fragment, p24) 2K DPO 4K DPO
+[p24.s13] (results, fragment, p24) Qwen2.5
+[p24.s14] (results, fragment, p24) 1.5B SmolLM3
+[p24.s15] (results, fragment, p24) 3B Gemma-2
+[p24.s16] (results, fragment, p24) 2B LFM2.5
+[p24.s17] (results, fragment, p24) 1.2B Qwen3
+[p24.s18] (results, fragment, p24) 4B
+[p24.s19] (results, fragment, p24) T1 · random SFT ! DPO
+[p24.s20] (results, fragment, p24) 2K DPO 4K DPO
+[p24.s21] (results, fragment, p24) Qwen2.5
+[p24.s22] (results, fragment, p24) 1.5B SmolLM3
+[p24.s23] (results, fragment, p24) 3B Gemma-2
+[p24.s24] (results, fragment, p24) 2B LFM2.5
+[p24.s25] (results, fragment, p24) 1.2B Qwen3
+[p24.s26] (results, fragment, p24) 4B
+[p24.s27] (results, fragment, p24) T2 · random SFT ! DPO
+[p24.s28] (results, fragment, p24) 2K DPO 4K DPO
+[p24.s29] (results, fragment, p24) Qwen2.5
+[p24.s30] (results, fragment, p24) 1.5B SmolLM3
+[p24.s31] (results, fragment, p24) 3B Gemma-2
+[p24.s32] (results, fragment, p24) 2B LFM2.5
+[p24.s33] (results, fragment, p24) 1.2B Qwen3
+[p24.s34] (results, fragment, p24) 4B
+[p24.s35] (results, caption, p24) Figure 9: Two-stage training with 2,048- and 4,096-token DPO. MATH500 avg@8 for curated (Dallp,top1
+[p24.s36] (results, fragment, p24) SFT →Dcurr,top1
+[p24.s37] (results, fragment, p24) DPO , left) and random (Drandom
+[p24.s38] (results, heading, p24) SFT →Drandom
+[p24.s39] (results, text, p24) DPO , right) two-stage training under T1 (top) and T2 (bottom), with the same SFT warm starts.
+[p24.s40] (results, text, p24) Error bars show one standard deviation over the eight samples.
+[p25.s1] (results, fragment, p25) T1 · random DPO
+[p25.s2] (results, fragment, p25) MATH500 Avg@8 (%)
+[p25.s3] (results, fragment, p25) 2K DPO 4K DPO
+[p25.s4] (results, fragment, p25) Qwen2.5
+[p25.s5] (results, fragment, p25) 1.5B SmolLM3
+[p25.s6] (results, fragment, p25) 3B Gemma-2
+[p25.s7] (results, fragment, p25) 2B LFM2.5
+[p25.s8] (results, fragment, p25) 1.2B Qwen3
+[p25.s9] (results, fragment, p25) 4B
+[p25.s10] (results, fragment, p25) T2 · random DPO
+[p25.s11] (results, fragment, p25) MATH500 Avg@8 (%)
+[p25.s12] (results, fragment, p25) 2K DPO 4K DPO
+[p25.s13] (results, fragment, p25) Qwen2.5
+[p25.s14] (results, fragment, p25) 1.5B SmolLM3
+[p25.s15] (results, fragment, p25) 3B Gemma-2
+[p25.s16] (results, fragment, p25) 2B LFM2.5
+[p25.s17] (results, fragment, p25) 1.2B Qwen3
+[p25.s18] (results, fragment, p25) 4B
+[p25.s19] (results, fragment, p25) T1 · curriculum DPO
+[p25.s20] (results, fragment, p25) 2K DPO 4K DPO
+[p25.s21] (results, fragment, p25) Qwen2.5
+[p25.s22] (results, fragment, p25) 1.5B SmolLM3
+[p25.s23] (results, fragment, p25) 3B Gemma-2
+[p25.s24] (results, fragment, p25) 2B LFM2.5
+[p25.s25] (results, fragment, p25) 1.2B Qwen3
+[p25.s26] (results, fragment, p25) 4B
+[p25.s27] (results, fragment, p25) T2 · curriculum DPO
+[p25.s28] (results, fragment, p25) 2K DPO 4K DPO
+[p25.s29] (results, fragment, p25) Qwen2.5
+[p25.s30] (results, fragment, p25) 1.5B SmolLM3
+[p25.s31] (results, fragment, p25) 3B Gemma-2
+[p25.s32] (results, fragment, p25) 2B LFM2.5
+[p25.s33] (results, fragment, p25) 1.2B Qwen3
+[p25.s34] (results, fragment, p25) 4B
+[p25.s35] (results, caption, p25) Figure 10: Standalone DPO with 2,048- and 4,096-token training. MATH500 avg@8 for Drandom
+[p25.s36] (results, fragment, p25) DPO (left) and Dcurr,top1
+[p25.s37] (results, text, p25) DPO (right) under T1 (top) and T2 (bottom).
+[p25.s38] (results, text, p25) Error bars show one standard deviation over the eight samples.
+[p26.s1] (results, table, p26) Table 11 row — Benchmark: HumanEval+ | Student: Qwen2.5-1.5B SmolLM3-3B LFM2.5-1.2B Qwen3-4B-Base | Base: 17.38±1.46 17.61±3.10 25.69±2.17 50.15±2.54 | Dsynthetic: 22.79±1.87 44.36±2.37 21.42±2.58 76.83±1.81 | Drandom SFT: 8.54±1.53 41.01±2.82 28.43±2.75 73.86±2.02 | Dallp,top1 SFT: 18.06±2.71 29.34±2.51 24.24±1.41 75.84±2.39 | SFT, teacher-top1: 10.75±2.42 39.02±2.71 30.56±1.61 76.30±3.25 | SFT, GRAPE: 10.14±2.01 41.62±2.18 28.05±2.06 74.77±2.95 | Dallp,top1 SFT →Dcurr,top1 DPO: 21.34±1.56 43.45±1.69 28.43±2.59 76.37±1.16
+[p26.s2] (results, table, p26) Table 11 row — Benchmark: MBPP+ | Student: Qwen2.5-1.5B SmolLM3-3B LFM2.5-1.2B Qwen3-4B-Base | Base: 13.99±1.07 29.96±2.26 23.48±2.53 48.78±2.04 | Dsynthetic: 17.49±2.11 55.06±1.22 24.27±0.85 65.54±1.10 | Drandom SFT: 4.17±0.88 50.83±1.77 21.00±2.15 64.38±1.88 | Dallp,top1 SFT: 18.06±1.68 47.16±1.86 23.21±2.41 64.42±1.62 | SFT, teacher-top1: 5.46±1.09 49.83±1.41 27.94±1.08 64.15±0.51 | SFT, GRAPE: 4.99±0.81 51.19±2.03 27.02±1.34 62.80±0.71 | Dallp,top1 SFT →Dcurr,top1 DPO: 23.31±1.45 50.96±1.80 25.96±1.52 65.05±0.92
+[p26.s3] (results, caption, p26) Table 11: Coding accuracy of the reported methods on HumanEval+ and MBPP+. Avg@8 (%) ± standard deviation over the eight samples, at temperature 0.7. Bold marks the best trained model in each row.
+[p26.s4] (results, heading, p26) B.3 One Synthetic Response per Prompt
+[p26.s5] (results, text, p26) In maths, Dsynthetic keeps every correct response from the eight samples per prompt, whereas our rollout datasets keep one response per prompt.
+[p26.s6] (results, text, p26) To isolate the effect of dataset size, we subsample one random correct response for each of the 8,739 solved prompts in the T1 Dsynthetic pool and train under identical settings (Table 10).
+[p26.s7] (results, text, p26) For four of the five students, using one response per prompt lies within 1.3 points of full Dsynthetic on MATH500; Gemma-2-2B is the exception, dropping from 23.2% to 18.0%.
+[p26.s8] (results, table, p26) Table 11 row — Rows: Qwen2.5-1.5B SmolLM3-3B Gemma-2-2B LFM2.5-1.2B Qwen3-4B | Drandom SFT 10,897: 46.3 54.6 18.6 47.5 72.2 | Dsynthetic, one per prompt 8,739: 51.6 57.3 18.0 48.4 75.7 | Dsynthetic, all correct 57,380: 51.0 57.8 23.2 49.7 74.9 | Dallp,top1 SFT →Dcurr,top1 DPO 519 + 10,378: 54.6 59.9 17.1 51.0 75.5
+[p26.s9] (results, fragment, p26) Qwen2.5-1.5B 46.3 51.6 51.0 54.6 SmolLM3-3B 54.6 57.3 57.8 59.9 Gemma-2-2B 18.6 18.0 23.2 17.1 LFM2.5-1.2B 47.5 48.4 49.7 51.0 Qwen3-4B 72.2 75.7 74.9 75.5 Table 10: Canonical distillation with one versus all correct synthetic responses per prompt. MATH500 avg@8 (%) on T1. The one-per-prompt Dsynthetic keeps one random correct response for each prompt of Dsynthetic and uses the same training settings.
+[p26.s10] (results, heading, p26) B.4 Python Coding
+[p26.s11] (results, caption, p26) Table 11 reports the coding methods for the four students, and Figure 3 in the main text shows the main comparison. Across the eight student–benchmark cells, the two-stage recipe improves on the base model in every cell and is on par with Dsynthetic on average (+0.89 points, 95% CI [−0.12, +1.91]), whereas naive SFT falls 4.44 points below Dsynthetic ([−5.37, −3.53]).
+[p26.s12] (results, heading, p26) C
+[p26.s13] (results, heading, p26) Response Selection
+[p26.s14] (results, text, p26) This section gives the data behind Section 7.2: the selection and ordering controls, the comparison with GRAPE, and the RL steps that the selected responses come from.
+[p26.s15] (results, heading, p26) C.1 Selection and Ordering Controls
+[p26.s16] (results, caption, p26) Table 12 gives the MATH500 values behind Figure 4 and the ordering comparison of Section 7.2.
+[p27.s1] (results, table, p27) Table row — Student | SFT, all solvable prompts: random top1 top1 shuffled shuffled curriculum | DPO, mixed-success prompts: random top1 top1 shuffled shuffled curriculum
+[p27.s2] (results, table, p27) Table row — T1 Qwen2.5-1.5B SmolLM3-3B Gemma-2-2B LFM2.5-1.2B Qwen3-4B | SFT, all solvable prompts: 46.3 49.9 51.3 54.6 57.0 56.5 18.6 20.2 20.8 47.5 50.4 47.9 72.2 – 74.7 | DPO, mixed-success prompts: 52.2 54.4 52.5 58.8 60.5 61.2 7.2 4.3 4.3 42.8 45.9 49.1 76.2 78.6 76.2
+[p27.s3] (results, table, p27) Table row — T2 Qwen2.5-1.5B SmolLM3-3B Gemma-2-2B LFM2.5-1.2B Qwen3-4B | SFT, all solvable prompts: 40.8 40.7 42.8 62.3 62.1 61.9 13.6 16.1 16.9 51.1 52.2 52.2 77.8 77.8 78.1 | DPO, mixed-success prompts: 42.0 48.3 48.6 57.2 58.3 60.1 5.0 4.4 7.4 41.5 42.2 46.9 75.0 78.2 78.0
+[p27.s4] (results, table, p27) Table row — Mean change | SFT, all solvable prompts: +1.5 (6/9) +0.2 (5/9) | DPO, mixed-success prompts: +1.7 (8/10) +0.9 (6/10)
+[p27.s5] (results, text, p27) Mean change +1.5 (6/9) +0.2 (5/9) +1.7 (8/10) +0.9 (6/10) Table 12: Isolating the effects of response selection and prompt ordering.
+[p27.s6] (results, text, p27) MATH500 avg@8 (%). Within each stage, all three runs use the same prompts.
+[p27.s7] (results, text, p27) We compare random and teacher-top1 selection with the prompts shuffled, and shuffled and easy →hard order with teacher-top1 selection.
+[p27.s8] (results, text, p27) The last row averages each change over all settings, with the number of settings that improve in parentheses.
+[p27.s9] (results, fragment, p27) C.2 Random, Teacher-Top1 and GRAPE
+[p27.s10] (results, caption, p27) Figure 11 compares single-stage SFT on one correct rollout per solvable prompt selected at random (Drandom
+[p27.s11] (results, text, p27) SFT ), by cached teacher log-likelihood (teacher-top1), or by base-student log-likelihood (GRAPE [Zhang et al., 2025]) across identical solvable prompts.
+[p27.s12] (results, text, p27) In maths, GRAPE is 1.05 and 1.23 points above teacher-top1 on MATH500 for T1 and T2, and 0.61 and 0.34 points above it averaged across all five maths benchmarks (Figures 12 and 13).
+[p27.s13] (results, text, p27) In coding, across the 3,252 solvable tasks, teacher-top1 is 0.43 points above GRAPE on average (95% CI [−0.08, +0.97]).
+[p28.s1] (results, fragment, p28) T1 · MATH500
+[p28.s2] (results, fragment, p28) Avg@8 (%)
+[p28.s3] (results, fragment, p28) Qwen2.5-1.5B
+[p28.s4] (results, fragment, p28) LFM2.5-1.2B
+[p28.s5] (results, fragment, p28) SmolLM3-3B
+[p28.s6] (results, fragment, p28) Gemma-2-2B
+[p28.s7] (results, heading, p28) Coding · HumanEval+
+[p28.s8] (results, fragment, p28) Avg@8 (%)
+[p28.s9] (results, fragment, p28) Qwen2.5-1.5B
+[p28.s10] (results, fragment, p28) Qwen3-4B
+[p28.s11] (results, fragment, p28) LFM2.5-1.2B
+[p28.s12] (results, fragment, p28) SmolLM3-3B
+[p28.s13] (results, fragment, p28) T2 · MATH500
+[p28.s14] (results, fragment, p28) Qwen2.5-1.5B
+[p28.s15] (results, fragment, p28) LFM2.5-1.2B
+[p28.s16] (results, fragment, p28) SmolLM3-3B
+[p28.s17] (results, fragment, p28) Gemma-2-2B
+[p28.s18] (results, fragment, p28) Coding · MBPP+
+[p28.s19] (results, fragment, p28) Qwen2.5-1.5B
+[p28.s20] (results, fragment, p28) Qwen3-4B
+[p28.s21] (results, fragment, p28) LFM2.5-1.2B
+[p28.s22] (results, fragment, p28) SmolLM3-3B
+[p28.s23] (results, fragment, p28) SFT, random SFT, teacher-top1 SFT, GRAPE
+[p28.s24] (results, caption, p28) Figure 11: Random, teacher-top1 and GRAPE selection. SFT on one correct rollout per solvable prompt, chosen at random, by saved teacher likelihood or by base-student likelihood on MATH500 for T1 and T2 (top, the four non-Qwen3 students) and on HumanEval+ and MBPP+ in coding (bottom).
+[p29.s1] (results, fragment, p29) MATH500
+[p29.s2] (results, fragment, p29) Avg@8 (%)
+[p29.s3] (results, fragment, p29) Qwen2.5 1.5B
+[p29.s4] (results, fragment, p29) LFM2.5 1.2B
+[p29.s5] (results, fragment, p29) SmolLM3 3B
+[p29.s6] (results, fragment, p29) Gemma2 2B
+[p29.s7] (results, fragment, p29) AMC23
+[p29.s8] (results, fragment, p29) Avg@8 (%)
+[p29.s9] (results, fragment, p29) Qwen2.5 1.5B
+[p29.s10] (results, fragment, p29) LFM2.5 1.2B
+[p29.s11] (results, fragment, p29) SmolLM3 3B
+[p29.s12] (results, fragment, p29) Gemma2 2B
+[p29.s13] (results, fragment, p29) AIME25
+[p29.s14] (results, fragment, p29) Avg@8 (%)
+[p29.s15] (results, fragment, p29) Qwen2.5 1.5B
+[p29.s16] (results, fragment, p29) LFM2.5 1.2B
+[p29.s17] (results, fragment, p29) SmolLM3 3B
+[p29.s18] (results, fragment, p29) Gemma2 2B
+[p29.s19] (results, heading, p29) GSM8K
+[p29.s20] (results, fragment, p29) Qwen2.5 1.5B
+[p29.s21] (results, fragment, p29) LFM2.5 1.2B
+[p29.s22] (results, fragment, p29) SmolLM3 3B
+[p29.s23] (results, fragment, p29) Gemma2 2B
+[p29.s24] (results, fragment, p29) AIME24
+[p29.s25] (results, fragment, p29) Qwen2.5 1.5B
+[p29.s26] (results, fragment, p29) LFM2.5 1.2B
+[p29.s27] (results, fragment, p29) SmolLM3 3B
+[p29.s28] (results, fragment, p29) Gemma2 2B
+[p29.s29] (results, heading, p29) Teacher-top1
+[p29.s30] (results, heading, p29) GRAPE
+[p29.s31] (results, heading, p29) Dsynthetic
+[p29.s32] (results, caption, p29) Figure 12: Teacher-top1 and GRAPE across all maths benchmarks (T1). Avg@8 (%) of SFT on one correct rollout per solvable prompt, chosen by saved teacher likelihood (teacher-top1) or by base-student likelihood (GRAPE), with Dsynthetic for reference.
+[p30.s1] (results, fragment, p30) MATH500
+[p30.s2] (results, fragment, p30) Avg@8 (%)
+[p30.s3] (results, fragment, p30) Qwen2.5 1.5B
+[p30.s4] (results, fragment, p30) LFM2.5 1.2B
+[p30.s5] (results, fragment, p30) SmolLM3 3B
+[p30.s6] (results, fragment, p30) Gemma2 2B
+[p30.s7] (results, fragment, p30) AMC23
+[p30.s8] (results, fragment, p30) Avg@8 (%)
+[p30.s9] (results, fragment, p30) Qwen2.5 1.5B
+[p30.s10] (results, fragment, p30) LFM2.5 1.2B
+[p30.s11] (results, fragment, p30) SmolLM3 3B
+[p30.s12] (results, fragment, p30) Gemma2 2B
+[p30.s13] (results, fragment, p30) AIME25
+[p30.s14] (results, fragment, p30) Avg@8 (%)
+[p30.s15] (results, fragment, p30) Qwen2.5 1.5B
+[p30.s16] (results, fragment, p30) LFM2.5 1.2B
+[p30.s17] (results, fragment, p30) SmolLM3 3B
+[p30.s18] (results, fragment, p30) Gemma2 2B
+[p30.s19] (results, heading, p30) GSM8K
+[p30.s20] (results, fragment, p30) Qwen2.5 1.5B
+[p30.s21] (results, fragment, p30) LFM2.5 1.2B
+[p30.s22] (results, fragment, p30) SmolLM3 3B
+[p30.s23] (results, fragment, p30) Gemma2 2B
+[p30.s24] (results, fragment, p30) AIME24
+[p30.s25] (results, fragment, p30) Qwen2.5 1.5B
+[p30.s26] (results, fragment, p30) LFM2.5 1.2B
+[p30.s27] (results, fragment, p30) SmolLM3 3B
+[p30.s28] (results, fragment, p30) Gemma2 2B
+[p30.s29] (results, heading, p30) Teacher-top1
+[p30.s30] (results, heading, p30) GRAPE
+[p30.s31] (results, heading, p30) Dsynthetic
+[p30.s32] (results, caption, p30) Figure 13: Teacher-top1 and GRAPE across all maths benchmarks (T2). The same comparison for T2, whose rollouts come from DeepScaler while Dsynthetic regenerates on Math12K.
+[p30.s33] (results, text, p30) C.3 Which RL Steps the Selected Responses Come From
+[p30.s34] (results, text, p30) Most T1 prompts are seen at a single RL step, so the selection rule usually chooses among the 16 rollouts of one step.
+[p30.s35] (results, text, p30) Even so, our recipe leans towards later teacher checkpoints in two ways (Table 13 and Figure 14).
+[p30.s36] (results, text, p30) First, the warm start (Dallp,top1
+[p30.s37] (results, text, p30) SFT ) takes most of its responses from the second half of training, since all-correct prompts (E[r](x) = 1) become more common as the teacher improves.
+[p30.s38] (results, text, p30) Second, for the 2,859 prompts seen at more than one step, teacher-top1 picks a response from the latest step 72% of the time (compared with 57% for random selection).
+[p31.s1] (results, table, p31) Table row — Responses: Drandom SFT curr,top1 | Rows: 10,897 | Mean step: 112.1 | Median step: 112 | Steps 1–117: 52.8%
+[p31.s2] (results, table, p31) Table row — Responses: SFT SFT, teacher-top1 (Dcurr,top1 SFT ) allp,top1 | Rows: 10,897 | Mean step: 118.1 | Median step: 119 | Steps 1–117: 49.2%
+[p31.s3] (results, table, p31) Table row — Responses: SFT Dallp,top1 SFT curr,top1 | Rows: 519 | Mean step: 140.1 | Median step: 147 | Steps 1–117: 28.1%
+[p31.s4] (results, table, p31) Table row — Responses: SFT Dcurr,top1 DPO , chosen curr,top1 | Rows: 10,378 | Mean step: 117.0 | Median step: 117 | Steps 1–117: 50.3%
+[p31.s5] (results, table, p31) Table row — Responses: DPO Dcurr,top1 DPO , rejected | Rows: 10,378 | Mean step: 108.9 | Median step: 107 | Steps 1–117: 55.0%
+[p31.s6] (results, text, p31) DPO , rejected 10,378 108.9 55.0% Table 13: Source RL steps of the selected T1 responses.
+[p31.s7] (results, text, p31) The teacher is trained for 234 steps; the last column gives the share of responses from the first half of training.
+[p31.s8] (results, heading, p31) SFT data
+[p31.s9] (results, fragment, p31) share of responses (%)
+[p31.s10] (results, fragment, p31) teacher RL step
+[p31.s11] (results, heading, p31) SFT Dcurriculum; top1
+[p31.s12] (results, fragment, p31) SFT Dallp; top1
+[p31.s13] (results, heading, p31) Drandom
+[p31.s14] (results, heading, p31) DPO data (Dcurriculum; top1
+[p31.s15] (results, fragment, p31) DPO )
+[p31.s16] (results, fragment, p31) teacher RL step
+[p31.s17] (results, fragment, p31) SFT (warm start) DPO chosen DPO rejected
+[p31.s18] (results, caption, p31) Figure 14: Teacher RL steps of the selected T1 responses. Share of responses per 18-step bin for the SFT datasets (left) and for the chosen and rejected responses of Dcurr,top1
+[p31.s19] (results, text, p31) DPO (right); the dotted line marks the middle of training (step 117).
+[p31.s20] (results, text, p31) The warm start (Dallp,top1
+[p31.s21] (results, text, p31) SFT ) draws mostly from the second half of training, while the DPO pairs span the whole run, with rejected responses slightly earlier on average.
+[p31.s22] (results, heading, p31) D
+[p31.s23] (results, heading, p31) Base-Student Likelihood of the DPO Pairs
+[p31.s24] (results, caption, p31) Figure 5 in the main text plots the difference between DPO and SFT against the base-student likelihood of the chosen responses. Figure 15 compares the chosen and rejected responses in maths: the chosen responses are more likely than the rejected ones for almost every student, and Gemma-2-2B assigns both the lowest likelihood.
+[p32.s1] (results, fragment, p32) T1
+[p32.s2] (results, fragment, p32) Qwen2.5 1.5B
+[p32.s3] (results, fragment, p32) SmolLM3 3B
+[p32.s4] (results, fragment, p32) Gemma2 2B
+[p32.s5] (results, fragment, p32) LFM2.5 1.2B
+[p32.s6] (results, fragment, p32) Qwen3 4B
+[p32.s7] (results, fragment, p32) Qwen3 8B
+[p32.s8] (results, fragment, p32) T2
+[p32.s9] (results, fragment, p32) −1.0 −0.5 0.0
+[p32.s10] (results, fragment, p32) Mean log-prob. (nats/token)
+[p32.s11] (results, fragment, p32) −1.0 −0.5 0.0
+[p32.s12] (results, fragment, p32) Mean log-prob. (nats/token)
+[p32.s13] (results, heading, p32) Chosen Rejected
+[p32.s14] (results, caption, p32) Figure 15: Base-student log-likelihood of DPO pairs. Mean base-student log-likelihood (nats/token) of the chosen and rejected DPO responses, normalised by completion length. Chosen responses receive higher likelihood for every student except Gemma-2-2B on T2; Qwen3-8B-Base, the base model of T2, is shown for reference. Values use each student’s tokenizer.
+[p32.s15] (results, heading, p32) E
+[p32.s16] (results, heading, p32) Assets and Licenses
+[p32.s17] (results, text, p32) We use every asset under its license or terms of use, and the benchmarks for evaluation only.
+[p32.s18] (results, text, p32) • Models. Qwen2.5-1.5B [Yang et al., 2024], Qwen3-4B-Base and Qwen3-8B-Base [Yang et al., 2025a]: Apache-2.0.
+[p32.s19] (results, text, p32) SmolLM3-3B-Base [Bakouch et al., 2025]: Apache-2.0.
+[p32.s20] (results, text, p32) Gemma-2- 2B [Gemma Team, 2024]: Gemma Terms of Use.
+[p32.s21] (results, text, p32) LFM2.5-1.2B-Base [Liquid AI, 2025]: LFM Open License v1.0. • Training data.
+[p32.s22] (results, text, p32) MATH and Math12K [Hendrycks et al., 2021]: MIT.
+[p32.s23] (results, text, p32) DeepScaler [Luo et al., 2025]: MIT.
+[p32.s24] (results, text, p32) AceCode-87K [Zeng et al., 2025]: MIT. • Evaluation benchmarks.
+[p32.s25] (results, text, p32) MATH500 (PRM800K split) [Lightman et al., 2023]: MIT.
+[p32.s26] (results, text, p32) GSM8K [Cobbe et al., 2021]: MIT.
+[p32.s27] (results, text, p32) HumanEval+ and MBPP+ (EvalPlus) [Liu et al., 2023]: Apache-2.0.
+[p32.s28] (results, text, p32) AIME 2024, AIME 2025 and AMC 2023: problems published by the Mathematical Association of America [Mathematical Association of America, 2025]. • Software. verl [Sheng et al., 2024], TRL [von Werra et al., 2020], vLLM [Kwon et al., 2023], DeepSpeed, Math-Verify [Kydlíˇcek, 2024] and SandboxFusion [ByteDance Seed Foundation Code Team et al., 2025]: Apache-2.0.
+[p32.s29] (results, heading, p32) F
+[p32.s30] (results, heading, p32) Qualitative Examples from Teacher Training
+[p32.s31] (results, text, p32) Saved responses vary both across teacher checkpoints and among attempts at the same question.
+[p32.s32] (results, text, p32) Below, we compare responses retained by random and teacher-top1 selection, examine how solutions evolve across teacher RL checkpoints, and highlight a failure mode where likelihood selection favours repetitive text.
+[p32.s33] (results, heading, p32) F.1 Correct Responses Can Supply Different Training Targets
+[p32.s34] (results, text, p32) Correctness filtering alone does not remove all undesirable content from a completion.
+[p32.s35] (results, text, p32) In coding, the verifier extracts a Python code block for execution, whereas SFT trains the student on the full
+[p33.s1] (results, text, p33) completion. A correct program followed by unrelated continuation text can therefore pass the verifier while still introducing noisy supervision during SFT.
+[p33.s2] (results, caption, p33) Figure 16 shows such an example on unique_elements, a task requiring deduplication while preserving first-occurrence order. At teacher step 10, four of the 16 rollouts pass the verifier. Random selection (Drandom
+[p33.s3] (results, text, p33) SFT ) picks a 6,945-token rollout that gives a correct implementation and then continues into unrelated Android permission code.
+[p33.s4] (results, text, p33) From the same group, teacher-top1 selects a clean 114-token solution (which is also used as the chosen response in Dcurr,top1
+[p33.s5] (results, text, p33) DPO ). We see similar cases in maths: for a question asking what fraction of a wall Heidi can paint in 9 minutes if the full wall takes 45 minutes, random selection picks a step-15 rollout that reaches 1/5 but continues into an unrelated spelling discussion, whereas teacher-top1 picks a concise rate calculation from step 225.
+[p33.s6] (results, text, p33) Task. Implement unique_elements to preserve the order of first appearances.
+[p33.s7] (results, text, p33) Both selected functions maintain a set seen; the excerpts show their final loops and subsequent text.
+[p33.s8] (results, table, p33) Table row — Random selection, step 10 Correct; 6,945 tokens: for num in arr: if num not in seen: | Teacher-top1, same step 10 Correct; 114 tokens: for num in arr: if num not in seen:
+[p33.s9] (results, table, p33) Table row — Random selection, step 10 Correct; 6,945 tokens: if num not in seen: seen.add(num) result.append(num) return result | Teacher-top1, same step 10 Correct; 114 tokens: if num not in seen: seen.add(num) unique.append(num) return unique
+[p33.s10] (results, table, p33) Table row — Random selection, step 10 Correct; 6,945 tokens: The Python block ends. Unrelated text follows, in- cluding: | Teacher-top1, same step 10 Correct; 114 tokens: A short usage example follows; no unrelated continu- ation.
+[p33.s11] (results, table, p33) Table row — Random selection, step 10 Correct; 6,945 tokens: ActivityCompat.requestPermissions(
+[p33.s12] (results, table, p33) Table row — Random selection, step 10 Correct; 6,945 tokens: activity, arrayOf(permission), PERMISSIONS_REQUEST_CODE )
+[p33.s13] (results, caption, p33) Figure 16: Correctness filtering retains an unrelated continuation under random selection. The random and teacher-top1 responses are selected from the same step-10 GRPO group. Both pass unit tests, but random selection retains 6,945 tokens with unrelated Android boilerplate outside the Python block, whereas teacher-top1 selects a concise 114-token solution.
+[p33.s14] (results, heading, p33) F.2 Changes in Solutions during Teacher RL
+[p33.s15] (results, text, p33) Figures 17 and 18 illustrate how teacher solutions improve over the course of GRPO training, showing why pooling rollouts naively mixes early exploratory errors with cleaner later solutions.
+[p33.s16] (results, text, p33) In maths (Figure 17), an early T1 checkpoint (step 55) acknowledges that the boxes are indistinguishable but applies the stars-and-bars formula as though they were labelled (
+[p33.s17] (results, fragment, p33)  6
+[p33.s18] (results, fragment, p33) 
+[p33.s19] (results, text, p33) = 6), whereas the late checkpoint (step 230) correctly counts the three unordered partitions of 5 into at most 2 parts.
+[p33.s20] (results, text, p33) In coding (Figure 18, Mbpp/167), the prompt explicitly requires next_power_of_2(0) == 1; the base model nevertheless applies math.log2 at zero, whereas the step-120 teacher handles the zero boundary case and uses integer doubling.
+[p33.s21] (results, heading, p33) F.3 A Limitation of Likelihood-Based Selection
+[p33.s22] (results, text, p33) Saved likelihood is not a universal measure of response quality.
+[p33.s23] (results, text, p33) At coding step 39, the task employee_description asks for a formatted name and age.
+[p33.s24] (results, text, p33) Teacher-top1 selects a correct program followed by repetitions of assistant up to the 8,192-token generation cap, whereas the random selection is 37 tokens long.
+[p33.s25] (results, text, p33) Both pass the verifier, but the repetitive response has a higher saved mean log-likelihood because repeated tokens incur near-zero loss.
+[p33.s26] (results, text, p33) Across all 3,252 solvable coding groups, teacher-top1 lowers median response length from 100 to 79 tokens relative to random selection, but selects 34 responses that hit the maximum length of 8,192 tokens (versus 14 for random selection).
+[p33.s27] (results, text, p33) Pairing likelihood ranking with a simple length or repetition filter would be a useful practical safeguard.
+[p34.s1] (results, text, p34) Prompt. How many ways are there to put 5 balls in 2 boxes if the balls are not distinguishable and neither are the boxes?
+[p34.s2] (results, table, p34) Table row — Step 55: incorrect: ... | This is a classic problem of distributing indis- | Step 230: correct: . . . The partitions of 5 into up to 2 parts are:
+[p34.s3] (results, table, p34) Table row — Step 55: incorrect: tinguishable objects (balls) into distinguishable bins (boxes). ... In our case, n = 5 (balls) and k = 2 (boxes). So, we have: | Step 230: correct: 1. 5 (all balls in one box) 2. 4 + 1 (4 balls in one box and 1 ball in the other) 3. 3 + 2 (3 balls in one box and 2 balls in the other)
+[p34.s4] (results, table, p34) Table row — Step 55: incorrect: we have: C(5 + 2 −1, 2 −1) = C(6, 1) . . . 6 | Step 230: correct: ... Since the boxes are indistinguishable, the order of the parts does not matter . . . The final answer is 3 .
+[p34.s5] (results, caption, p34) Figure 17: The later T1 checkpoint correctly counts indistinguishable boxes. The step-55 response counts allocations to labelled boxes; the step-230 response counts unordered partitions.
+[p34.s6] (results, text, p34) Prompt. Write a python function to find the smallest power of 2 greater than or equal to n. assert next_power_of_2(0) == 1
+[p34.s7] (results, table, p34) Table row — Step 0: fails execution tests: import math | Step 120: passes execution tests: def next_power_of_2(n):
+[p34.s8] (results, table, p34) Table row — Step 0: fails execution tests: def next_power_of_2(n): return 2 ** math.ceil(math.log2(n)) | Step 120: passes execution tests: if n == 0: return 1 power = 1
+[p34.s9] (results, table, p34) Table row — Step 0: fails execution tests: assert next_power_of_2(0) == 1 | Step 120: passes execution tests: while power < n: power *= 2 return power
+[p34.s10] (results, table, p34) Table row — Step 120: passes execution tests: return power
+[p34.s11] (results, caption, p34) Figure 18: Later coding checkpoint handles an explicit zero-input boundary case. On Mbpp/167, the step-0 program applies a logarithm at zero; the step-120 program returns one for n = 0 and uses integer doubling.
+[p35.s1] (results, heading, p35) NeurIPS Paper Checklist
+[p35.s2] (results, heading, p35) 1. Claims
+[p35.s3] (results, text, p35) Question: Do the main claims made in the abstract and introduction accurately reflect the paper’s contributions and scope?
+[p35.s4] (results, text, p35) Answer: [Yes]. Justification: The abstract and introduction claim that curated reuse of saved teacher RL rollouts achieves comparable average performance to canonical distillation without additional generation, not that it wins in every setting.
+[p35.s5] (results, text, p35) Averaged over two maths teachers (T1 in-distribution, T2 cross-distribution), five students and five benchmarks, the two-stage recipe is 0.37 points below Dsynthetic (95% CI [−0.82, +0.08]), compared with 1.95 points below for naive rollout SFT; in Python coding, it is 0.89 points above Dsynthetic over four students on HumanEval+ and MBPP+ (Section 7.1; Appendix B).
+[p35.s6] (results, text, p35) Section 7 states where the recipe falls short, most clearly for Gemma-2-2B, and the limitations are discussed in Section 8.
+[p35.s7] (results, text, p35) 2. Limitations Question: Does the paper discuss the limitations of the work performed by the authors?
+[p35.s8] (results, text, p35) Answer: [Yes]. Justification: The Limitations paragraph of Section 8 covers the scale we study (4B and 8B teachers, 1.2–4B students), the restriction to tasks with binary verifier rewards, and the use of a single training run per setting; Appendix F.3 shows that teacher likelihood can prefer repetitive responses.
+[p35.s9] (results, text, p35) 3. Theory assumptions and proofs Question: For each theoretical result, does the paper provide the full set of assumptions and a complete (and correct) proof?
+[p35.s10] (results, text, p35) Answer: [N/A]. Justification: The paper is purely empirical; there are no theorems, lemmas, or formal claims that require proof.
+[p35.s11] (results, text, p35) The only mathematical objects are dataset definitions and the standard GRPO/DPO/SFT objectives, which are stated as setup rather than as results.
+[p35.s12] (results, text, p35) We make an intuitive assumption that teacher and student likelihoods have some correlation (Section 4.3); this is not a formal claim and is supported by the top-k agreement analysis (Figure 2).
+[p35.s13] (results, text, p35) 4. Experimental result reproducibility Question: Does the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the extent that it affects the main claims and/or conclusions of the paper (regardless of whether the code and data are provided or not)?
+[p35.s14] (results, text, p35) Answer: [Yes]. Justification: Section 6 describes the maths and coding teachers, the students, the baselines and the training settings, and Section 5 and Table 1 give the construction rule for every dataset, with Eq. (2) defining the mean completion-token log-likelihood used for teachertop1 selection.
+[p35.s15] (results, text, p35) Appendix A lists the GRPO, SFT, DPO and evaluation settings, including the coding data preparation, execution reward and checkpoint selection, and our code is released.
+[p35.s16] (results, text, p35) 5. Open access to data and code Question: Does the paper provide open access to the data and code, with sufficient instructions to faithfully reproduce the main experimental results, as described in supplemental material?
+[p35.s17] (results, text, p35) Answer: [Yes]. Justification: At https://github.com/vashistht/rollout_reuse, we release (a) the training and evaluation code for the GRPO teachers and for the student SFT, DPO and two-stage runs; (b) the saved rollouts of T1, T2 and the first 120 steps of the coding teacher, with each rollout’s verifier reward, mean log-likelihood under the generating policy, RL step and per-prompt pass rate; and (c) every derived dataset of Table 1, with instructions to rebuild the datasets and reproduce the tables.
+[p35.s18] (results, text, p35) Section 6 and Appendix A give the training and evaluation settings.
+[p36.s1] (results, heading, p36) 6. Experimental setting/details
+[p36.s2] (results, text, p36) Question: Does the paper specify all the training and test details (e.g., data splits, hyperparameters, how they were chosen, type of optimizer) necessary to understand the results? Answer: [Yes].
+[p36.s3] (results, text, p36) Justification: Section 6 and Appendix A specify the optimiser (AdamW; DeepSpeed ZeRO-2 for DPO), the learning rates and how we chose them, batch sizes and epochs, checkpoint selection (MATH500 in maths and the AceCode validation split in coding), and the evaluation protocol (avg@8 at T=0.7 on MATH500, GSM8K, AIME 2024, AIME 2025 and AMC 2023, and on HumanEval+ and MBPP+).
+[p36.s4] (results, text, p36) Per-student details, such as the vLLM attention backend for Gemma-2-2B, are also listed.
+[p36.s5] (results, text, p36) 7. Experiment statistical significance
+[p36.s6] (results, text, p36) Question: Does the paper report error bars suitably and correctly defined or other appropriate information about the statistical significance of the experiments?
+[p36.s7] (results, text, p36) Answer: [Yes]. Justification: Figures report avg@8 with one standard deviation over the eight decoding samples, and averages across students come with 95% confidence intervals from a paired bootstrap over test problems (Section 6); the appendix tables report standard deviations over the eight decoding samples of the same runs.
+[p36.s8] (results, text, p36) As Section 8 states, each setting uses a single training run, so the intervals reflect evaluation noise only.
+[p36.s9] (results, text, p36) 8. Experiments compute resources Question: For each experiment, does the paper provide sufficient information on the computer resources (type of compute workers, memory, time of execution) needed to reproduce the experiments?
+[p36.s10] (results, text, p36) Answer: [Yes]. Justification: The central compute claim concerns generation.
+[p36.s11] (results, text, p36) Table 2 (Section 7.1) reports the rollouts already produced during teacher RL (239,592 completions for T1 and 61,440 for the coding archive) and the regeneration pass that reuse avoids (96,000 completions and 58.26M tokens in maths for T1; 163,840 completions and 17.56M tokens in coding, which took 2.01 generation-stage GB200 GPU-hours).
+[p36.s12] (results, text, p36) Each maths GRPO teacher trained for about four days on eight L40S GPUs (about 770 GPU-hours per teacher), and student training, evaluation and development used two eight-GPU H100 nodes for about ten days (about 3.8k GPU-hours); the coding teacher and students ran on four-GPU GB200 nodes.
+[p36.s13] (results, text, p36) Scoring the coding archive for GRAPE took 0.11–0.27 allocated GPU-hours per student.
+[p36.s14] (results, text, p36) 9. Code of ethics Question: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics https://neurips.cc/public/EthicsGuidelines?
+[p36.s15] (results, text, p36) Answer: [Yes]. Justification: The work uses publicly released base models (Qwen2.5/Qwen3, SmolLM3, Gemma-2, LFM2.5) and publicly released maths datasets and benchmarks (MATH, GSM8K, AIME 2024/2025, AMC 2023, DeepScaler).
+[p36.s16] (results, text, p36) No human subjects, no private data, no scraped content beyond what is already redistributed by the cited datasets.
+[p36.s17] (results, text, p36) The public coding assets include AceCode, HumanEval+, and MBPP+; the coding splits are decontaminated and reference solutions are executed before use.
+[p36.s18] (results, text, p36) 10. Broader impacts Question: Does the paper discuss both potential positive societal impacts and negative societal impacts of the work performed?
+[p36.s19] (results, text, p36) Answer: [Yes]. Justification: The work targets the accessibility of reasoning distillation: the canonical Dsynthetic pipeline requires a separate post-RL teacher inference pass at scale, which adds teacher inference on top of the RL run.
+[p36.s20] (results, text, p36) Reusing rollouts that GRPO has already produced cuts that cost to zero and lowers the barrier to building strong small reasoning students.
+[p37.s1] (results, text, p37) We therefore also view this work as a call for the open community releasing RL posttraining artefacts to ship the rollout pool (x, completion, verifier reward, mean completiontoken behaviour-policy log-likelihood, originating RL step, pooled per-prompt pass rate) alongside the converged checkpoint, since these by-products are the input to our pipeline and are otherwise discarded.
+[p37.s2] (results, text, p37) On the negative side, cheaper distillation inherits the standard reasoning-LM misuse caveat – compressing capabilities (including undesirable ones) into smaller, more redistributable models – on a narrow verifier-graded maths and Python testbed; we do not introduce new misuse vectors beyond what the broader reasoning-LM distillation literature already exposes.
+[p37.s3] (results, text, p37) 11. Safeguards Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pre-trained language models, image generators, or scraped datasets)?
+[p37.s4] (results, text, p37) Answer: [N/A]. Justification: We release code and the saved rollouts of maths and coding teachers trained from public base models on public datasets.
+[p37.s5] (results, text, p37) These are task-specific responses to maths and Python problems, with no scraped data and no general-purpose model, so they pose no high risk of misuse.
+[p37.s6] (results, text, p37) 12. Licenses for existing assets Question: Are the creators or original owners of assets (e.g., code, data, models), used in the paper, properly credited and are the license and terms of use explicitly mentioned and properly respected?
+[p37.s7] (results, text, p37) Answer: [Yes]. Justification: Every model, dataset, benchmark and software asset is credited in Appendix E, and we use each under its license or terms of use, and the benchmarks for evaluation only.
+[p37.s8] (results, text, p37) Models: Qwen2.5-1.5B, Qwen3-4B-Base, Qwen3-8B-Base and SmolLM3-3B-Base (Apache-2.0), Gemma-2-2B (Gemma Terms of Use) and LFM2.5-1.2B-Base (LFM Open License v1.0).
+[p37.s9] (results, text, p37) Data: MATH, Math12K and MATH500 (PRM800K), GSM8K, DeepScaler and AceCode-87K (MIT); HumanEval+ and MBPP+ (EvalPlus, Apache-2.0); and AIME and AMC problems published by the MAA.
+[p37.s10] (results, text, p37) Software: verl, TRL, vLLM, DeepSpeed, Math-Verify and SandboxFusion (Apache-2.0).
+[p37.s11] (results, text, p37) 13. New assets Question: Are new assets introduced in the paper well documented and is the documentation provided alongside the assets?
+[p37.s12] (results, text, p37) Answer: [Yes]. Justification: The new assets are the saved rollouts of our three teachers and the datasets derived from them, released with the code.
+[p37.s13] (results, text, p37) A data card documents each file’s fields (prompt, response, verifier reward, mean log-likelihood, RL step and pass rate), the teacher and RL step that generated each rollout, how the derived datasets are built, and the sources and licenses of the underlying models and datasets.
+[p37.s14] (results, text, p37) 14. Crowdsourcing and research with human subjects Question: For crowdsourcing experiments and research with human subjects, does the paper include the full text of instructions given to participants and screenshots, if applicable, as well as details about compensation (if any)?
+[p37.s15] (results, text, p37) Answer: [N/A]. Justification: No crowdsourcing and no human-subject experiments.
+[p37.s16] (results, text, p37) All grading is automated via Math-Verify on closed-form numeric/symbolic ground truths.
+[p37.s17] (results, text, p37) Python coding uses deterministic execution tests.
+[p37.s18] (results, text, p37) 15. Institutional review board (IRB) approvals or equivalent for research with human subjects Question: Does the paper describe potential risks incurred by study participants, whether such risks were disclosed to the subjects, and whether Institutional Review Board (IRB) approvals (or an equivalent approval/review based on the requirements of your country or institution) were obtained?
+[p38.s1] (results, text, p38) Answer: [N/A]. Justification: No human subjects, so IRB review does not apply.
+[p38.s2] (results, text, p38) 16. Declaration of LLM usage Question: Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods in this research?
+[p38.s3] (results, text, p38) Note that if the LLM is used only for writing, editing, or formatting purposes and does not impact the core methodology, scientific rigor, or originality of the research, declaration is not required.
+[p38.s4] (results, text, p38) Answer: [Yes]. Justification: The teachers and students we study are LLMs; Section 6 and Appendix A describe them.
+[p38.s5] (results, text, p38) As declared at submission, we used LLM assistants to edit the text, as coding assistants when implementing and running experiments, and to prepare figures; these uses are not part of the method and do not affect its originality.

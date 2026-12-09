@@ -1,0 +1,1333 @@
+{
+  "paper_id": "09_Bhat_2024_Flapping_Wings_Water_Surface",
+  "title": "Proximity to the water surface markedly enhances the force production on underwater flapping wings",
+  "key_findings": [
+    {
+      "text": "Headline claim 2 is stated, but the tool found no independent passage or data cell that checks it: The mean lift and drag coefficients in both upright and inverted orientations decreased significantly (by up…",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+    },
+    {
+      "text": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: In the upright orientation, the mean lift coefficient was slightly decreased very close to the water…",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+    },
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: The study revealed an enhancement in aerodynamic forces closer to the water surface.",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s15]"
+    },
+    {
+      "text": "Headline claim 5 is stated, but the tool found no independent passage or data cell that checks it: The STE arrangement shows a monotonic decrease in mean lift coefficient with increasing h/c, similar to…",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s5]"
+    },
+    {
+      "text": "Headline claim 8 is stated, but the tool found no independent passage or data cell that checks it: The time traces of the lift and drag coefficients were observed to undergo similar trends irrespective of…",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s2]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper reports water-tank experiments on a rectangular flapping wing at Re = 3400 with prescribed kinematics, measuring aerodynamic forces to study how proximity to the water surface affects force production. Both upright and inverted orientations were tested. Mean lift and drag coefficients in both orientations decreased significantly, by up to 60%, as the distance from the water surface increased. For the upright orientation, mean lift was slightly reduced very close to the surface, with a peak at a normalized clearance of h/c = 0.07. The authors conclude that aerodynamic forces are enhanced closer to the water surface, motivated by underwater amphibian robots and the distinct response of a deformable, mobile air-water interface compared with solid surfaces.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "Motivated by underwater, amphibian robots and several underwater experimental studies on flapping wings, our study investigated the effects of the proximity of flapping wings to the water surface at low Reynolds numbers (Re = 3400).",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages state the study experimentally examined a wing near the water surface at Re = 3400, motivated by amphibian/underwater flapping-wing robots, and report a significant effect of proximity on forces. The claim's framing and Re value match. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "A rectangular wing was flapped symmetrically underwater at the Reynolds number of Re = 3400",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "The present study involves an experimental investigation of the proximity of the water surface on an underwater flapping wing.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "underwater flapping wings are of great interest to biologically inspired amphibian robots [7, 8]",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · introduction · sentence p1.s26]",
+          "role": "context"
+        },
+        {
+          "quote": "our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The motivation is partly drawn from cited literature [7-11]; the claim itself is a description of the study's aim rather than a result, so the motivational part is context rather than a finding."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim describes the study's motivation and scope (flapping wings near the water surface at Re = 3400) but reports no numerical value that could be reproduced from the tables."
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 2,
+      "claim": "The mean lift and drag coefficients in both upright and inverted orientations decreased significantly (by up to 60%) as the distance from the water surface was increased.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The passages show that the surface significantly influences the forces and that they approach far-field values with distance. However, the trend is non-monotonic very close to the surface, and the 60% figure is not given. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "the mean lift coefficient was slightly decreased very close to the water surface with its peak being observed at the normalized clearance of h=\u0016c ¼ 0:07.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s14]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "The variation in the mean aerodynamic forces with the clearance shows a different trend very close to the free surface",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s11]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "Overall, our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+          "role": "context"
+        },
+        {
+          "quote": "In both SLE and STE cases, the values of \u0016CL and \u0016CD approach those for the far-field case with minimal surface effects.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Upright lift is non-monotonic, with a peak at h/c=0.07 and a slight decrease very close to the surface.",
+        "'Decreased significantly' with distance is not backed by statistical tests; the passages only say the surface has a significant influence.",
+        "Numbers not found in the cited evidence: 60"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The visible tables are per-simulation CSVs named by a numeric suffix (e.g. _000, _007, _177) with time-series columns CL, CD, Phi_deg, Psi_deg, t_T. Nothing shown maps each suffix to a distance from the water surface, so I cannot tell which runs form the 'near' and 'far' sets. The claim's 'up to 60%"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [
+        "60"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). The supplied data do not hold what it needs: The visible tables are per-simulation CSVs named by a numeric suffix (e.g. _000, _007, _177) with time-series columns CL, CD, Phi_deg, Psi_deg, t_T. Nothing shown maps each suffix to a distance from the water surface, so I cannot tell which runs form the 'near…."
+    },
+    {
+      "n": 3,
+      "claim": "In the upright orientation, the mean lift coefficient was slightly decreased very close to the water surface, with its peak observed at a normalized clearance of h/c = 0.07.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Key figures of the claim were not found in the backing passages. The passage p9.s6 states the peak CL occurs at h/c = 0.07 for the upright (SLE) case, matching the claim; the 'slightly decreased very close to the surface' part is consistent with the abstract-level description and the 'different trend' statement, though no explicit quantitative passage for the decrease is quoted. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "Thus, the peak \u0016CL is observed with a clearance of h=\u0016c ¼ 0:07.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "The variations in (a) the mean lift coefficient normalized by the far-field mean lift coefficient (\u0016CL=\u0016CL;far)",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · Figure 6 · sentence p9.s1]",
+          "role": "context"
+        },
+        {
+          "quote": "The variation in the mean aerodynamic forces with the clearance shows a different trend very close to the free surface",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s11]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 'slightly decreased' magnitude near the surface is not quantified in the passages shown.",
+        "Numbers not found in the cited evidence: 0.07"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "failed",
+        "detail": "the code names no table of this paper",
+        "code": "import re\nmeans = {}\nfor k, tab in TABLES.items():\n    if 'SLE_data' not in k:\n        continue\n    m = re.search(r'_(\\d{3})\\.csv', k)\n    if not m:\n        continue\n    h = int(m.group(1)) / 100.0\n    vals = [num(r[0]) for r in tab['rows']]\n    vals = [v for v in vals if v is not None]\n    if vals:\n        means[h] = sum(vals) / len(vals)\nRESULT = max(means, key=lambda h: means[h])"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 4,
+      "claim": "The study revealed an enhancement in aerodynamic forces closer to the water surface.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s15]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results and introduction passages state that lift and drag are enhanced when the wing nears the surface, in both arrangements. This matches the claim's \"overall\" wording. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The sudden force enhancements after approaching the water surface will require appropriate controls to be applied to those robots.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Overall, our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's concern about a different trend very close to the free surface compared with a solid surface (p9.s11) is a comparison with solid boundaries, not a denial of enhancement.",
+        "The claim is hedged with \"overall\", so the lack of per-condition detail does not undermine it.",
+        "1 quote(s) proposed by the model were not found verbatim and were discarded."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 5,
+      "claim": "The STE arrangement shows a monotonic decrease in mean lift coefficient with increasing h/c, similar to ground and ceiling effects studies.",
+      "type": "comparison",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s5]",
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s7]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper directly reports a monotonic decrease in CL for STE. The ceiling-effect studies it cites show CL rising as h/c falls, which is the same trend in the opposite direction of h/c, so the similarity holds. The ground-effect comparison is asserted in the conclusion but not detailed in the passages. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In the STE case, however, a monotonic decrease in \u0016CL is observed.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s7]",
+          "role": "reports"
+        },
+        {
+          "quote": "The ceiling-effects studies on 3D flapping wings [18, 25, 51] report a monotonic increase in \u0016CL with a decrease in h=\u0016c.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 8 · results · sentence p8.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "The present data with SLE and STE arrangements are compared with the data for the ground and ceiling effects reported by [18].",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · Figure 6 · sentence p9.s1]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The passages describe the ceiling-effect trend in detail but do not spell out the ground-effect trend, so the 'similar to ground and ceiling effects' part rests mainly on the conclusion's assertion.",
+        "The claim's 'monotonic decrease' applies to the mean lift coefficient, while the cited trend is stated in terms of increasing CL with decreasing h/c; the equivalence is implicit rather than stated."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 6,
+      "claim": "The aerodynamic performance of a flapping wing in close proximity to the water surface was investigated experimentally at Re = 3400.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · conclusion · sentence p9.s16]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages state that experiments on an underwater flapping wing near the water surface were run at Re = 3400 and report measured lift/drag effects, which matches the claim's content. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "A rectangular wing was flapped symmetrically underwater at the Reynolds number of Re = 3400 with kinematics similar to those of hovering bees and wasps.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "The present study involves an experimental investigation of the proximity of the water surface on an underwater flapping wing.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "Experiments were conducted on an underwater flapping wing placed in a water tank.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · methods · sentence p3.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "Overall, our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Re = 3400 is stated for the wing kinematics in the introduction and table; the table row shown is partially garbled in extraction."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim is qualitative: it says a flapping wing near the water surface was studied experimentally at Re = 3400, but it reports no numerical result (no CL, CD, efficiency, or other value) for the tables to reproduce."
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 7,
+      "claim": "The wing was prescribed to undergo symmetric hovering kinematics with the stroke amplitude of 75˚ and pitch amplitude of 45˚.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · conclusion · sentence p9.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The methods passage explicitly states the prescribed stroke amplitude of 75˚ and pitch amplitude of 45˚ for the wing kinematics, and the hovering (symmetric, normal) kinematics are described; the claim matches these values. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The stroke amplitude of ϕA = 75˚, pitch amplitude ψA = 45˚, and flapping frequency of f = 0.125 Hz were fixed.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 4 · methods · sentence p4.s26]",
+          "role": "supports"
+        },
+        {
+          "quote": "normal hovering kinematics were applied, in which the wing moved along a horizontal flapping stroke without any deviation from the stroke plane.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 4 · methods · sentence p4.s23]",
+          "role": "supports"
+        },
+        {
+          "quote": "where the instantaneous pitch angle is ψ = 45˚",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim uses 'symmetric' while the passages describe 'normal hovering kinematics' without the word symmetric explicitly; this is a minor terminology difference, and the introduction describes symmetric flapping only for prior work."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The visible tables contain CL/CD force coefficients and time series of Phi_deg and Psi_deg for individual cases. They do not state the prescribed stroke or pitch amplitude as a design parameter. The two omitted tables might hold it, but they are not visible, so the claimed values cannot be verified "
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 8,
+      "claim": "The time traces of the lift and drag coefficients were observed to undergo similar trends irrespective of the normalized clearance h=\u0016c. However, their magnitudes reduced with an increase in h=\u0016c, approaching the values of a normal hovering wing.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s2]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages show that the time-trace magnitudes of CL and CD decrease as h/c increases and approach far-field values, which is a hovering wing without surface effects. The 'similar trends' part is only implicitly supported by the time-trace discussion. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In both SLE and STE cases, the values of \u0016CL and \u0016CD approach those for the far-field case with minimal surface effects.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's concerns are mostly about mean CL very near the free surface (peak at h/c=0.07, different SLE vs STE behavior). That concerns the cycle-averaged values, not the time-trace shapes the claim describes.",
+        "'Normal hovering wing' is taken to mean the far-field case, which is a reasonable reading.",
+        "2 quote(s) proposed by the model were not found verbatim and were discarded."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 9,
+      "claim": "The peak instantaneous lift and drag coefficients occur at t/T = 0.25.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s3]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The results place the peaks close to midstroke (t/T = 0.25) but explicitly say they were reached before t/T = 0.25, so the claim that they occur exactly at 0.25 is only approximately supported. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "the peak values of CL and CD were observed to be reached before t/T = 0.25.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "CL and CD values reach the maximum close to the midstroke,",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]",
+          "role": "supports"
+        },
+        {
+          "quote": "Beyond t/T = 0.25, the wing decelerates and hence, both CL and CD also start decreasing,",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s10]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "p7.s11 says peaks occur before t/T = 0.25, not at it",
+        "p7.s8 says only 'close to the midstroke', so no exact peak time is reported",
+        "No table or figure data pins down the peak time; this is a wording discrepancy rather than a clear numeric contradiction",
+        "Numbers not found in the cited evidence: 0.25"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "differs",
+        "value": 0.15,
+        "reported": "0.25",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+        "quantity": "t/T at which the instantaneous lift coefficient CL peaks (first SLE case; the claim also needs CD to peak at the same t/T, which is not checked here)",
+        "code": "rows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"rows\"]\nh = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"header\"]\ni_cl, i_t = h.index(\"CL\"), h.index(\"t_T\")\npts = [(num(r[i_cl]), num(r[i_t])) for r in rows]\npts = [(c, t) for c, t in pts if c is not None and t is not None]\nRESULT = max(pts, key=lambda p: p[0])[1]",
+        "detail": "recomputed 0.15, the paper reports 0.25"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [
+        "0.25"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). None of the 34 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them."
+    },
+    {
+      "n": 10,
+      "claim": "The SLE arrangement shows a peak mean lift coefficient at h/c = 0.07, with lower mean lift when moved closer to the surface.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s4]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Key figures of the claim were not found in the backing passages. The passage p9.s6 explicitly states the peak CL for the arrangement occurs at h/c = 0.07, and the conclusion's statement of a lower mean lift when closer to the surface is consistent with the SLE peak-then-decline description. The claim's specific numbers match the paper's text, though the lower-lift-closer trend is only partly quantified in the passages provided. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "Thus, the peak \u0016CL is observed with a clearance of h=\u0016c ¼ 0:07.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "This might be because, in this case, the leading edge is further away from the surface, having reduced influence from the mirroring effects than in the SLE case.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s8]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Claim is restricted to the SLE arrangement; evidence is from the paper's own measurements, which is appropriate.",
+        "1 quote(s) proposed by the model were not found verbatim and were discarded.",
+        "Numbers not found in the cited evidence: 0.07"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "failed",
+        "detail": "the model did not say which number of the claim it recomputes",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv",
+        "quantity": "mean lift coefficient CL over the 50 rows of the SLE arrangement at h/c = 0.07 (the claim's peak-location check needs the same mean compared across the other SLE heights)",
+        "code": "def num(x):\n    try:\n        return float(x)\n    except (TypeError, ValueError):\n        return None\n\nrows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_007.csv\"][\"rows\"]\nvals = [num(r[0]) for r in rows]\nvals = [v for v in vals if v is not None]\nRESULT = sum(vals) / len(vals)"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 11,
+      "claim": "As expected, the cycle-averaged lift and drag coefficients decreased with h=\u0016c. However, the SLE case experienced the highest mean lift coefficient at h=\u0016c ¼ 0:07 and a lower mean lift coefficient when moved closer to the surface.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The general decrease with h/c is stated for both arrangements (p7.s17). The SLE peak in CL at h/c=0.07 is stated in p9.s6, and the claim itself flags this as a 'however' exception, so it is consistent with the passages. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Thus, the peak \u0016CL is observed with a clearance of h=\u0016c ¼ 0:07.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "In the STE case, however, a monotonic decrease in \u0016CL is observed.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s7]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's concern about the SLE drag trend is minor, because the claim does not assert a drag peak.",
+        "1 quote(s) proposed by the model were not found verbatim and were discarded."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). None of the 34 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them."
+    },
+    {
+      "n": 12,
+      "claim": "Overall, the results indicate up to 60% enhancement in aerodynamic forces when the wing moves closer to the water surface.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s7]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The direction (enhancement near the surface) is established. The passages never give the 60% figure; the only quantified change is about 50% in peak values. So the magnitude in the claim is not backed. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "the experiments show enhancements in the lift and drag forces acting on the wing when it moves closer to the surface in both arrangements.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "However, the overall change in the peak values is approximately 50%, which is significant.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s19]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 50% may refer to a different quantity (peak values, one condition) than the claim's overall aerodynamic forces. Since 60% is a maximum, other conditions might reach it, but the passages do not show that.",
+        "Numbers not found in the cited evidence: 60"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The tables hold CL and CD time series for many files named by a numeric code (000 to 222), but nothing in the headers says what each code means physically (ground clearance or height ratio), which file is the 'closest to the surface' case, or which file is the baseline far from the surface. The clai"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [
+        "60"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). The supplied data do not hold what it needs: The tables hold CL and CD time series for many files named by a numeric code (000 to 222), but nothing in the headers says what each code means physically (ground clearance or height ratio), which file is the 'closest to the surface' case, or which file is the…."
+    },
+    {
+      "n": 13,
+      "claim": "CL and CD reach their maximum close to midstroke, where the instantaneous pitch angle is 45 degrees and the stroke velocity is maximum.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text directly reports that CL and CD peak near midstroke at a 45° pitch angle with near-maximum stroke velocity, and p7.s15 and p7.s10 corroborate the midstroke timing. The claim is a restatement of p7.s8, so the match is direct. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "CL and CD values reach the maximum close to the midstroke, where the instantaneous pitch angle is ψ = 45˚ and the flapping stroke velocity approaches the maximum.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]",
+          "role": "reports"
+        },
+        {
+          "quote": "Thus, CL is expected to reach its peak at the midstroke when _ is maximum and α = 45˚, as has been observed in the current case.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "Beyond t/T = 0.25, the wing decelerates and hence, both CL and CD also start decreasing, as expected.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s10]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "p7.s8 says the stroke velocity 'approaches' its maximum, while the claim says it 'is' maximum; this is a minor strengthening.",
+        "p7.s15 contains a garbled symbol where the angular velocity should be, so the exact variable is inferred."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "differs",
+        "value": 37.75021672847759,
+        "reported": "45",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+        "quantity": "instantaneous pitch angle Phi_deg (degrees) at the time of maximum CL in one SLE case; the claim's midstroke pitch of 45 degrees is checked against this",
+        "code": "rows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"rows\"]\nhdr = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"header\"]\ni_cl, i_phi = hdr.index('CL'), hdr.index('Phi_deg')\nvals = [(num(r[i_cl]), num(r[i_phi])) for r in rows]\nvals = [(c, p) for c, p in vals if c is not None and p is not None]\nbest = max(vals, key=lambda x: x[0])\nRESULT = best[1]",
+        "detail": "recomputed 37.75, the paper reports 45"
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 14,
+      "claim": "The peak values of CL and CD are reached before t/T = 0.25.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim's sentence reports the observation from the time traces (Fig 5). Passage p7.s10 is consistent with it: the coefficients decrease beyond t/T = 0.25 as the wing decelerates. \"Close to the midstroke\" is compatible with a peak just before 0.25, so there is no real tension. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Note that the peak values of CL and CD were observed to be reached before t/T = 0.25.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
+          "role": "reports"
+        },
+        {
+          "quote": "Beyond t/T = 0.25, the wing decelerates and hence, both CL and CD also start decreasing, as expected.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "CL and CD values reach the maximum close to the midstroke,",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "failed",
+        "detail": "the code names no table of this paper",
+        "code": "best = 0\nn = 0\nfor k, t in TABLES.items():\n    h = t[\"header\"]\n    if 'CL' not in h or 'CD' not in h or 't_T' not in h:\n        continue\n    iL, iD, it = h.index('CL'), h.index('CD'), h.index('t_T')\n    rows = [(num(r[it]), num(r[iL]), num(r[iD])) for r in t[\"rows\"]]\n    rows = [r for r in rows if None not in r]\n    n += len(rows)\n    if not rows:\n        continue\n    tL = max(rows, key=lambda r: r[1])[0]\n    tD = max(rows, key=lambda r: r[2])[0]\n    best = max(best, tL, tD)\nRESULT = best"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). None of the 34 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them."
+    },
+    {
+      "n": 15,
+      "claim": "Lift and drag decrease as the wing moves away from the surface, and at higher h/c they approach the time traces at h/c = 2.22 with only minimal changes.",
+      "type": "result",
+      "stated_at": [
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s17]",
+        "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s18]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text directly states both the decrease of CL and CD with increasing h/c and the approach to the h/c = 2.22 (far-field-like) traces with minimal change at higher h/c. The only tension is p7.s19, which reports a roughly 50% overall change in peak values, though it refers to the full range rather than the high-h/c regime. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In both SLE and STE arrangements, as the wing moves away from the surface, indicated by an increase in h=\u0016c, the values of CL and CD start to decrease.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s17]",
+          "role": "reports"
+        },
+        {
+          "quote": "At higher h=\u0016c, they appear to approach the time traces obtained at h=\u0016c ¼ 2:22 with only minimal changes.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s18]",
+          "role": "reports"
+        },
+        {
+          "quote": "In both SLE and STE cases, the values of \u0016CL and \u0016CD approach those for the far-field case with minimal surface effects.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "However, the overall change in the peak values is approximately 50%, which is significant.",
+          "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s19]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "p7.s19 reports a ~50% change in peak values as significant, which sits uneasily with 'only minimal changes' if read as applying to all h/c; the claim is best read as applying only to the high-h/c regime.",
+        "The 'decrease' trend is stated for both SLE and STE, but p9.s7 notes a monotonic decrease in CL for STE only, so CD behaviour across arrangements is less explicitly characterised.",
+        "Numbers not found in the cited evidence: 2.22"
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim is qualitative. It states that lift and drag decrease as h/c increases and that high-h/c time traces approach the h/c = 2.22 traces, but it gives no number that a computation could reproduce. Any RESULT would be my own construction rather than a value the claim reports."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder). The supplied data do not hold what it needs: The claim is qualitative. It states that lift and drag decrease as h/c increases and that high-h/c time traces approach the h/c = 2.22 traces, but it gives no number that a computation could reproduce. Any RESULT would be my own construction rather than a valu…."
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 4,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 11
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [
+      {
+        "claim": 1,
+        "status": "not computable",
+        "detail": "The claim describes the study's motivation and scope (flapping wings near the water surface at Re = 3400) but reports no numerical value that could be reproduced from the tables."
+      },
+      {
+        "claim": 2,
+        "status": "not computable",
+        "detail": "The visible tables are per-simulation CSVs named by a numeric suffix (e.g. _000, _007, _177) with time-series columns CL, CD, Phi_deg, Psi_deg, t_T. Nothing shown maps each suffix to a distance from the water surface, so I cannot tell which runs form the 'near' and 'far' sets. The claim's 'up to 60%"
+      },
+      {
+        "claim": 3,
+        "status": "failed",
+        "detail": "the code names no table of this paper",
+        "code": "import re\nmeans = {}\nfor k, tab in TABLES.items():\n    if 'SLE_data' not in k:\n        continue\n    m = re.search(r'_(\\d{3})\\.csv', k)\n    if not m:\n        continue\n    h = int(m.group(1)) / 100.0\n    vals = [num(r[0]) for r in tab['rows']]\n    vals = [v for v in vals if v is not None]\n    if vals:\n        means[h] = sum(vals) / len(vals)\nRESULT = max(means, key=lambda h: means[h])"
+      },
+      {
+        "claim": 6,
+        "status": "not computable",
+        "detail": "The claim is qualitative: it says a flapping wing near the water surface was studied experimentally at Re = 3400, but it reports no numerical result (no CL, CD, efficiency, or other value) for the tables to reproduce."
+      },
+      {
+        "claim": 7,
+        "status": "not computable",
+        "detail": "The visible tables contain CL/CD force coefficients and time series of Phi_deg and Psi_deg for individual cases. They do not state the prescribed stroke or pitch amplitude as a design parameter. The two omitted tables might hold it, but they are not visible, so the claimed values cannot be verified "
+      },
+      {
+        "claim": 9,
+        "status": "differs",
+        "value": 0.15,
+        "reported": "0.25",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+        "quantity": "t/T at which the instantaneous lift coefficient CL peaks (first SLE case; the claim also needs CD to peak at the same t/T, which is not checked here)",
+        "code": "rows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"rows\"]\nh = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"header\"]\ni_cl, i_t = h.index(\"CL\"), h.index(\"t_T\")\npts = [(num(r[i_cl]), num(r[i_t])) for r in rows]\npts = [(c, t) for c, t in pts if c is not None and t is not None]\nRESULT = max(pts, key=lambda p: p[0])[1]",
+        "detail": "recomputed 0.15, the paper reports 0.25"
+      },
+      {
+        "claim": 10,
+        "status": "failed",
+        "detail": "the model did not say which number of the claim it recomputes",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv",
+        "quantity": "mean lift coefficient CL over the 50 rows of the SLE arrangement at h/c = 0.07 (the claim's peak-location check needs the same mean compared across the other SLE heights)",
+        "code": "def num(x):\n    try:\n        return float(x)\n    except (TypeError, ValueError):\n        return None\n\nrows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_007.csv\"][\"rows\"]\nvals = [num(r[0]) for r in rows]\nvals = [v for v in vals if v is not None]\nRESULT = sum(vals) / len(vals)"
+      },
+      {
+        "claim": 12,
+        "status": "not computable",
+        "detail": "The tables hold CL and CD time series for many files named by a numeric code (000 to 222), but nothing in the headers says what each code means physically (ground clearance or height ratio), which file is the 'closest to the surface' case, or which file is the baseline far from the surface. The clai"
+      },
+      {
+        "claim": 13,
+        "status": "differs",
+        "value": 37.75021672847759,
+        "reported": "45",
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+        "quantity": "instantaneous pitch angle Phi_deg (degrees) at the time of maximum CL in one SLE case; the claim's midstroke pitch of 45 degrees is checked against this",
+        "code": "rows = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"rows\"]\nhdr = TABLES[\"data/Figshare_data_to_upload/SLE_data_100hByC_000.csv\"][\"header\"]\ni_cl, i_phi = hdr.index('CL'), hdr.index('Phi_deg')\nvals = [(num(r[i_cl]), num(r[i_phi])) for r in rows]\nvals = [(c, p) for c, p in vals if c is not None and p is not None]\nbest = max(vals, key=lambda x: x[0])\nRESULT = best[1]",
+        "detail": "recomputed 37.75, the paper reports 45"
+      },
+      {
+        "claim": 14,
+        "status": "failed",
+        "detail": "the code names no table of this paper",
+        "code": "best = 0\nn = 0\nfor k, t in TABLES.items():\n    h = t[\"header\"]\n    if 'CL' not in h or 'CD' not in h or 't_T' not in h:\n        continue\n    iL, iD, it = h.index('CL'), h.index('CD'), h.index('t_T')\n    rows = [(num(r[it]), num(r[iL]), num(r[iD])) for r in t[\"rows\"]]\n    rows = [r for r in rows if None not in r]\n    n += len(rows)\n    if not rows:\n        continue\n    tL = max(rows, key=lambda r: r[1])[0]\n    tD = max(rows, key=lambda r: r[2])[0]\n    best = max(best, tL, tD)\nRESULT = best"
+      },
+      {
+        "claim": 15,
+        "status": "not computable",
+        "detail": "The claim is qualitative. It states that lift and drag decrease as h/c increases and that high-h/c time traces approach the h/c = 2.22 traces, but it gives no number that a computation could reproduce. Any RESULT would be my own construction rather than a value the claim reports."
+      }
+    ],
+    "statistics": [],
+    "could_not_run": [],
+    "fetched": [],
+    "code": [],
+    "files_read": [
+      "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_011.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_022.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_033.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_044.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_055.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_067.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_078.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_089.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_100.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_111.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_133.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_155.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_177.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_200.csv",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_222.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_000.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_007.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_011.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_022.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_033.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_044.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_055.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_067.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_078.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_089.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_100.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_111.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_133.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_155.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_177.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_200.csv",
+      "data/Figshare_data_to_upload/STE_data_100hByC_222.csv"
+    ],
+    "file_sources": {
+      "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_011.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_022.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_033.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_044.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_055.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_067.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_078.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_089.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_100.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_111.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_133.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_155.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_177.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_200.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/SLE_data_100hByC_222.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_000.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_007.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_011.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_022.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_033.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_044.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_055.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_067.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_078.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_089.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_100.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_111.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_133.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_155.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_177.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_200.csv": "Author data tables (CSV)",
+      "data/Figshare_data_to_upload/STE_data_100hByC_222.csv": "Author data tables (CSV)"
+    },
+    "tables_read": [
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_011.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_022.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_033.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_044.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_055.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_067.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_078.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_089.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_100.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_111.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_133.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_155.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_177.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_200.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/SLE_data_100hByC_222.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_000.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_007.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_011.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_022.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_033.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_044.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_055.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_067.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_078.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_089.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_100.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_111.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_133.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_155.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_177.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_200.csv",
+        "rows": 50,
+        "columns": 5
+      },
+      {
+        "table": "data/Figshare_data_to_upload/STE_data_100hByC_222.csv",
+        "rows": 50,
+        "columns": 5
+      }
+    ],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Claim 3: Numbers not found in the cited evidence: 0.07",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+      },
+      {
+        "text": "Claim 10: Numbers not found in the cited evidence: 0.07",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s4]"
+      },
+      {
+        "text": "Claim 15: Numbers not found in the cited evidence: 2.22",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s17]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors' `Figshare_data_to_upload` folder).",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · README.md, line 10]",
+        "kind": "availability"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_000.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_000.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_000.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_007.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_007.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_007.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_011.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_011.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_011.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_022.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_022.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_022.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_033.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_033.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_033.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_044.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_044.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_044.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_055.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_055.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_055.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_067.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_067.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_067.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_078.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_078.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_078.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_089.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_089.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_089.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_100.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_100.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_100.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_111.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_111.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_111.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_133.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_133.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_133.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_155.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_155.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_155.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_177.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_177.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_177.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_200.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_200.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_200.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/SLE_data_100hByC_222.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/SLE_data_100hByC_222.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/SLE_data_100hByC_222.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_000.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_000.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_000.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_007.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_007.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_007.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_011.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_011.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_011.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_022.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_022.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_022.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_033.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_033.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_033.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_044.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_044.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_044.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_055.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_055.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_055.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_067.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_067.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_067.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_078.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_078.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_078.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_089.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_089.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_089.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_100.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_100.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_100.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_111.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_111.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_111.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_133.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_133.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_133.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_155.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_155.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_155.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_177.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_177.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_177.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_200.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_200.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_200.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/Figshare_data_to_upload/STE_data_100hByC_222.csv was extracted from the paper itself (Simulation datasets of force coefficients for flapping wings near the water surface (PLOS S1 Dataset). Extracted from the zip archive; inner path: Figshare_data_to_upload/STE_data_100hByC_222.csv.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · sources.csv · data/Figshare_data_to_upload/STE_data_100hByC_222.csv]",
+        "kind": "context"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "For Claim 2, what statistical test supports the claim that mean lift and drag decreased 'significantly' with distance from the surface, and what are the p-values or confidence intervals for the upright and inverted cases?",
+    "For Claims 2 and 12, the 'up to 60%' figure is reported alongside a 50% change elsewhere; which specific quantity, orientation, and h/c pair does the 60% refer to, and does the 50% refer to peak values for a single condition?",
+    "For Claims 3 and 10, what is the magnitude of the slight decrease in mean lift coefficient very close to the surface relative to the h/c = 0.07 peak, and how is h/c = 0.07 determined given the measurement resolution?",
+    "For Claims 9 and 14, what is the exact normalized time at which the peak CL and CD occur, and is it reported from data, given that the text describes peaks both 'before' and 'close to' midstroke at t/T = 0.25?",
+    "For Claim 13, can you quantify the stroke velocity and angular velocity at the time of peak CL and CD to confirm they coincide with maximum stroke velocity rather than merely approaching it?",
+    "For Claims 5 and 15, does the monotonic decrease of CL and CD with h/c hold for both SLE and STE arrangements, and what data support the ground-effect comparison and the 'minimal changes' at h/c = 2.22?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "low",
+    "reason": "Headline claim 2 is stated, but the tool found no independent passage or data cell that checks it: The mean lift and drag coefficients in both upright and inverted orientations decreased significantly (by up… 4 of 15 main claims VERIFIED, 0 CONTRADICTED, 11 CANNOT BE ASSESSED; 0 documented problem(s). Most claims (11 of 15) could not be checked by the tool: a limit of the check, not a fault found in the paper. The expert assessment finds that the conclusions follow only in part from the evidence (3 major concerns)."
+  },
+  "stats": {
+    "seconds": 73.2,
+    "sentences": 224,
+    "pages": 11,
+    "verdicts": {
+      "Supported": 10,
+      "Partially supported": 5,
+      "Not supported": 0,
+      "Cannot be assessed": 0
+    },
+    "statuses": {
+      "VERIFIED": 4,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 11
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "The paper measures lift and drag on a rotationally flapping rectangular wing at Re = 3400 while stepping its clearance from the water surface (h/c from 0 to about 2.2) in upright (SLE) and inverted (STE) orientations. It reports that cycle-averaged forces rise by up to about 60% near the surface, with a non-monotonic lift peak at h/c = 0.07 for SLE. The broad trend of force enhancement near the surface is plausibly supported by the fine, systematic clearance sweep. The fine-scale features (the h/c = 0.07 peak) and all mechanistic explanations rest on unquantified uncertainty and no flow or surface measurements.",
+    "conclusion": {
+      "text": "The general enhancement of forces near the surface is supported. The SLE peak at h/c = 0.07 and its attribution to LEV strength and a deflected mirroring effect go beyond what force data with no reported uncertainty and no flow or surface measurements can show.",
+      "quote": "The peak at h=c ¼ 0:07 observed in the SLE case might be attributed to the optimal space available to form a strong leading-edge vortex",
+      "sid": "p10.s6",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s6]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The SLE lift peak at h/c = 0.07, and the 'slight decrease' closer to the surface, rest on a comparison with essentially one clearance (h/c = 0). Only 3 trials are taken per clearance, and the stated sensor accuracy is about 10% of peak-to-peak force. No error bars, trial-to-trial spread on the means or statistical test are reported, so this non-monotonic feature, a headline result, cannot be distinguished from measurement uncertainty. The same applies to the word 'significantly' in the abstract.",
+        "quote": "with an accuracy of 12.5 mN (i. e. *10% of the typical peak-to-peak force magnitudes in this work)",
+        "sid": "p6.s3",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 6 · methods · sentence p6.s3]"
+      },
+      {
+        "text": "The mechanistic explanations (stronger LEV in the confined gap, surface deformation deflecting the mirroring effect) are offered without any flow visualisation, PIV or measurement of free-surface deformation or wave generation. They remain hypotheses. In the Discussion and Conclusion they are nonetheless used to explain the SLE/STE difference and the peak.",
+        "quote": "at sufficiently low h=c, the free surface would be highly deformed, and thus, the mirroring effect would be deflected at an angle",
+        "sid": "p9.s5",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s5]"
+      },
+      {
+        "text": "Clearance h is defined to the topmost wing edge, but the wing pitches by ±45° about a spanwise axis. The instantaneous gap between the leading or trailing edge and the surface therefore varies through the stroke, and it varies differently for SLE and STE depending on where the pitch axis sits on the chord. It is not stated at what phase h was set. As a result, the SLE vs STE comparison and the assignment of the STE monotonic trend to the leading edge being 'further away' are confounded by geometry rather than surface physics.",
+        "quote": "the clearance between the water surface and the topmost wing edge h was initially fixed and the wing was allowed to flap for 10 cycles",
+        "sid": "p5.s13",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 5 · methods · sentence p5.s13]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "There is an internal inconsistency on peak timing. The Results state the peaks occur before t/T = 0.25, while the Conclusion states they occur at t/T = 0.25.",
+        "quote": "The peak instantaneous lift and drag coefficients were observed at time t/T = 0.25.",
+        "sid": "p10.s3",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 10 · conclusion · sentence p10.s3]"
+      },
+      {
+        "text": "Free-surface effects are known to depend on Froude number, yet Fr is neither reported nor varied. Only one Re, one frequency and one kinematic set were tested. Generalising to robot design and experiment-depth guidelines, and the title's 'markedly enhances', should be qualified accordingly.",
+        "quote": "the variation in the mean lift coefficient CL as a function of the surface clearance is sensitive to the Froude number Fr",
+        "sid": "p2.s19",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 2 · introduction · sentence p2.s19]"
+      },
+      {
+        "text": "The ground and ceiling comparison uses data from a different study at Re = 3600 with likely different wing and kinematics. Statements that the water surface behaves differently from a solid surface are therefore indirect. A rigid-lid control in the same rig would make the comparison direct.",
+        "quote": "the data for ceiling and ground effects for a wing flapping at a similar Re (Re = 3600) from [18] are also compared",
+        "sid": "p8.s7",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 8 · results · sentence p8.s7]"
+      },
+      {
+        "text": "Normalising by h/c = 2.2 as 'far-field' assumes the forces have converged there. Raising the flapper also changes the distance to the tank bottom and the immersion of the shaft and root structure, and neither is quantified.",
+        "quote": "have been normalized by the corresponding far-field values at h=c ¼ 2:2, i.e. by CL;far and CD;far, respectively",
+        "sid": "p8.s4",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 8 · results · sentence p8.s4]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "The design is systematic and repeatable: the clearance is varied finely with a precise linear actuator, trials are repeated, and rest periods between runs let the wake decay.",
+        "quote": "The wing was held stationary for 2 minutes between every two experiments to allow the effects of the previously shed vorticity to diminish.",
+        "sid": "p5.s14",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 5 · methods · sentence p5.s14]"
+      },
+      {
+        "text": "Gravitational and inertial loads are carefully separated using static calibrations in air and water plus in-air flapping. Phase averaging is then applied only over repeatable strokes.",
+        "quote": "the gravitational forces, obtained by interpolating the static wing results over the varying wing angle, were subtracted from the measured forces",
+        "sid": "p6.s15",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 6 · methods · sentence p6.s15]"
+      },
+      {
+        "text": "Wing geometry and root offset are held constant across all cases, so relative trends with clearance are internally comparable despite the root-offset bias. The full time-resolved datasets are shared.",
+        "quote": "In the current study, the same wing geometry and offset were maintained across all cases.",
+        "sid": "p4.s20",
+        "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 4 · methods · sentence p4.s20]"
+      }
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 71,
+    "confirmed": 71,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

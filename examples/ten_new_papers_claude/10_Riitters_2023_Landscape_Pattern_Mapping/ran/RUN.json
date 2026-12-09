@@ -1,0 +1,26 @@
+[
+  {
+    "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 2.8,
+    "detail": "stopped with an error: 2: In system(\"./grayspatcon_lin64\") : './grayspatcon_lin64' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted",
+    "output": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout"
+  },
+  {
+    "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 2.7,
+    "detail": "stopped with an error: 2: In system(\"grayspatcon64.exe\") : 'grayspatcon64.exe' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted",
+    "output": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout"
+  },
+  {
+    "file": "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+    "lang": "R",
+    "status": "timed out",
+    "seconds": 90.0,
+    "detail": "did not finish within 90 s; what it printed before is kept",
+    "output": "ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout"
+  }
+]

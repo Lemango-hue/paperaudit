@@ -1,0 +1,369 @@
+{
+  "papers": [
+    "01_Fournier_2019_Unpaid_Work_Science_Professions",
+    "02_Solvang_2024_Flagged_Observations_Norwegian_Sea",
+    "03_Kotze_2021_Rabies_Elimination_Model",
+    "04_Nunes_2020_Heterogeneity_Normative_Models",
+    "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+    "06_Kukulowicz_2024_Enterococcus_Fish_Poland",
+    "07_Schwartz_2022_Gender_Mentoring_Life_Sciences",
+    "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+    "09_Bhat_2024_Flapping_Wings_Water_Surface",
+    "10_Riitters_2023_Landscape_Pattern_Mapping"
+  ],
+  "shared_data": [],
+  "not_independent": [],
+  "shared_authors": [],
+  "findings_compared": [],
+  "further_evidence_needed": [
+    {
+      "paper": "01_Fournier_2019_Unpaid_Work_Science_Professions",
+      "contradicted": 0,
+      "cannot_assess": 7,
+      "partially_supported": 2,
+      "items": [
+        "claim 1 CANNOT BE ASSESSED: We compared the success of UK science graduates who took paid or unpaid work six-months after…",
+        "claim 3 CANNOT BE ASSESSED (supported by claims 4, 14): Graduates who used personal connections to obtain unpaid positions were as likely to persist in…",
+        "claim 5 CANNOT BE ASSESSED (supported by claims 2, 4, 14): The persistence advantage of a STEM position six months after graduation is considerably smaller…",
+        "claim 8 CANNOT BE ASSESSED: Graduates who were in unpaid work six months after graduation and in paid work 3.5 years later had…",
+        "… and 3 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "code/S1_Fig_figure_1_script.R",
+        "code/S2_Fig_figure_2_script.R",
+        "code/S3_Fig_figure_3_script.R",
+        "code/stata/Stata_Code_20190401/DLHE_unpaid_work_science_professions_ALL.do"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): Not available: The individual-level HESA survey data analysed in the paper cannot be shared (licence restriction, see…",
+        "Not in the supplied folder (its README): Not available: The input file for Fig 1 (`figure_1_data.csv`) is read by the Fig 1 script but is not in the…"
+      ]
+    },
+    {
+      "paper": "02_Solvang_2024_Flagged_Observations_Norwegian_Sea",
+      "contradicted": 0,
+      "cannot_assess": 10,
+      "partially_supported": 0,
+      "items": [
+        "claim 1 CANNOT BE ASSESSED: The algorithm obtains one- or more-years-ahead prediction values using all past information from…",
+        "claim 2 CANNOT BE ASSESSED: Observations from the most recent years that fall outside forecast bands around the predicted…",
+        "claim 3 CANNOT BE ASSESSED: A procedure is also presented for assessing whether the combined information from all the most…",
+        "claim 4 CANNOT BE ASSESSED: Flagged observations can provide the basis for communicating with managers and stakeholders about…",
+        "… and 6 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "code/S1_File_grid_search_Q.m",
+        "code/S2_File_numerical_optimization_Q.m",
+        "code/S3_File_function_used_in_S2.m",
+        "code/S4_File_grid_search_Q.R",
+        "code/S5_File_numerical_optimization_Q.R"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): Not available: `data/` holds only the yearly AMO series; the other WGINOR time series of the assessment are not…",
+        "Not in the supplied folder (its README): Not available: Reviewer-correspondence attachments of the PLOS record are not included."
+      ]
+    },
+    {
+      "paper": "03_Kotze_2021_Rabies_Elimination_Model",
+      "contradicted": 0,
+      "cannot_assess": 8,
+      "partially_supported": 2,
+      "items": [
+        "claim 1 CANNOT BE ASSESSED: Dog rabies has been recognized from ancient times and remains widespread across the developing…",
+        "claim 2 CANNOT BE ASSESSED: It is often quoted that reducing population turnover (typically through sterilizations) raises the…",
+        "claim 5 CANNOT BE ASSESSED: Most guidelines for rabies control call for at least 70% vaccination coverage of dogs.",
+        "claim 6 CANNOT BE ASSESSED (supported by claim 3): Lower infectivity rates are present in areas with more restricted dog movements and have higher…",
+        "… and 4 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "code/S1_Script_in_text_calculations.R",
+        "code/S2_Script_transmission_model.R",
+        "code/S3_Script_rearrange_data_for_regression.R",
+        "code/S4_Script_regression_models.R"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): Not available: The R scripts read `paramCombos.csv`, `simulationData.csv` and `binData.csv`, which are not part of…",
+        "Not in the supplied folder (its README): Not available: Reviewer response-letter attachments of the PLOS record are not included."
+      ]
+    },
+    {
+      "paper": "04_Nunes_2020_Heterogeneity_Normative_Models",
+      "contradicted": 0,
+      "cannot_assess": 10,
+      "partially_supported": 0,
+      "items": [
+        "claim 2 CANNOT BE ASSESSED: Lower effective number of deviation patterns is associated with the presence of systematic…",
+        "claim 3 CANNOT BE ASSESSED: The association between lower effective number of deviation patterns and systematic differences…",
+        "claim 4 CANNOT BE ASSESSED: The association between lower effective number of deviation patterns and systematic differences…",
+        "claim 5 CANNOT BE ASSESSED: The Rényi heterogeneity measure satisfies the replication principle, so that a 50% increase in…",
+        "… and 6 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "code/S1_File_synthetic_data_experiment.ipynb",
+        "code/S2_File_MNIST_experiment.ipynb",
+        "code/S3_File_autism_neuroimaging_experiment.ipynb"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): Not available: The supplement has no separate data files for the synthetic-data and MNIST experiments."
+      ]
+    },
+    {
+      "paper": "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+      "contradicted": 2,
+      "cannot_assess": 9,
+      "partially_supported": 0,
+      "items": [
+        "claim 1 CONTRADICTED: Multivariable logistic regression was performed using STATA 16 to determine factors associated… [05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 1 · abstract · sentence p1.s17]",
+        "claim 8 CONTRADICTED: The prevalence of hypertension was 47% (n = 47, 95% CI: 37.2–56.8), and none of these participants… [05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+        "claim 4 CANNOT BE ASSESSED: There was a high burden of HBP among people with RMDs in Uganda with poor blood pressure control.",
+        "claim 6 CANNOT BE ASSESSED: Among patients with RMDs in this study, the prevalence of high blood pressure (HBP) was 61%.",
+        "claim 7 CANNOT BE ASSESSED: Among participants with HBP, 77% (n = 47, 95% CI: 66.5–87.6) were aware they had hypertension.",
+        "claim 9 CANNOT BE ASSESSED: Only 44.7% of participants had blood pressure under control.",
+        "… and 5 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).",
+        "Not in the supplied folder (its README): Not available: No analysis code is available."
+      ]
+    },
+    {
+      "paper": "06_Kukulowicz_2024_Enterococcus_Fish_Poland",
+      "contradicted": 1,
+      "cannot_assess": 7,
+      "partially_supported": 1,
+      "items": [
+        "claim 5 CONTRADICTED: Enterococcus counts ranged from not detected to 4.28-log cfu/g, with the lowest mean values for… [06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 1 · abstract · sentence p1.s13]",
+        "claim 8 CANNOT BE ASSESSED: Enterococcus counts did not differ statistically significantly based on origin, degree of…",
+        "claim 10 CANNOT BE ASSESSED: Differences in strain sensitivity to ampicillin were observed.",
+        "claim 11 CANNOT BE ASSESSED: Detected cases of resistance, especially to tetracycline, require careful monitoring and action to…",
+        "claim 12 CANNOT BE ASSESSED: Aquatic products may serve as a reservoir for pathogenic Enterococcus spp.",
+        "… and 3 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): Not available: No analysis code is available."
+      ]
+    },
+    {
+      "paper": "07_Schwartz_2022_Gender_Mentoring_Life_Sciences",
+      "contradicted": 0,
+      "cannot_assess": 6,
+      "partially_supported": 4,
+      "items": [
+        "claim 2 CANNOT BE ASSESSED: Trainees of women mentors are less likely to take on positions as academic mentors than trainees…",
+        "claim 5 CANNOT BE ASSESSED (supported by claim 1): Because trainees and mentors tend to be of the same gender, the association between mentor gender…",
+        "claim 6 CANNOT BE ASSESSED: On average, gender homophily in graduate training is unrelated to mentor status.",
+        "claim 12 CANNOT BE ASSESSED: The degree of homophily within a research area was uncorrelated with its gender composition.",
+        "… and 2 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "fetched/ (2 code files)"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): This folder is intentionally PDF-only.",
+        "Not in the supplied folder (its README): Data availability statement of the paper: \"All data used in this study are available from the Zenodo repository (DOI…"
+      ]
+    },
+    {
+      "paper": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+      "contradicted": 0,
+      "cannot_assess": 5,
+      "partially_supported": 2,
+      "items": [
+        "claim 1 CANNOT BE ASSESSED (supported by claim 12): Levels of sex differences for human body size and shape phenotypes are hypothesized to have…",
+        "claim 3 CANNOT BE ASSESSED: Using UK Biobank GWAS, 114,199 SNPs were significantly associated with at least one studied…",
+        "claim 4 CANNOT BE ASSESSED: We first analyzed genome-wide association (GWAS) results for UK Biobank individuals (~194,000…",
+        "claim 8 CANNOT BE ASSESSED: The singleton density score statistic identifies a signature of recent positive selection on…",
+        "… and 1 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "fetched/ (21 code files)"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): This folder is intentionally PDF-only."
+      ]
+    },
+    {
+      "paper": "09_Bhat_2024_Flapping_Wings_Water_Surface",
+      "contradicted": 0,
+      "cannot_assess": 11,
+      "partially_supported": 0,
+      "items": [
+        "claim 2 CANNOT BE ASSESSED: The mean lift and drag coefficients in both upright and inverted orientations decreased…",
+        "claim 3 CANNOT BE ASSESSED: In the upright orientation, the mean lift coefficient was slightly decreased very close to the…",
+        "claim 4 CANNOT BE ASSESSED: The study revealed an enhancement in aerodynamic forces closer to the water surface.",
+        "claim 5 CANNOT BE ASSESSED: The STE arrangement shows a monotonic decrease in mean lift coefficient with increasing h/c…",
+        "… and 7 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): Not available: No simulation or analysis code is available; `data/` contains only the CSV result tables (the authors'…"
+      ]
+    },
+    {
+      "paper": "10_Riitters_2023_Landscape_Pattern_Mapping",
+      "contradicted": 0,
+      "cannot_assess": 10,
+      "partially_supported": 0,
+      "items": [
+        "claim 4 CANNOT BE ASSESSED (supported by claims 2, 3): GraySpatCon conducts either a moving window analysis producing a continuous map of a pattern…",
+        "claim 6 CANNOT BE ASSESSED: Comparisons of computational efficiency indicate a substantial GraySpatCon advantage over related…",
+        "claim 7 CANNOT BE ASSESSED: GraySpatCon showed a significant advantage in computational efficiency compared with alternate…",
+        "claim 8 CANNOT BE ASSESSED: Through these efforts we hope to stimulate increased attention to application of numeric maps in…",
+        "… and 6 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R",
+        "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): Not available: The GraySpatCon source code and operating-system binaries named in the archive readme are not included…"
+      ]
+    }
+  ],
+  "status_counts": {
+    "total": {
+      "VERIFIED": 48,
+      "CONTRADICTED": 3,
+      "CANNOT BE ASSESSED": 94
+    },
+    "by_paper": {
+      "01_Fournier_2019_Unpaid_Work_Science_Professions": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 9
+      },
+      "02_Solvang_2024_Flagged_Observations_Norwegian_Sea": {
+        "VERIFIED": 1,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "03_Kotze_2021_Rabies_Elimination_Model": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "04_Nunes_2020_Heterogeneity_Normative_Models": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "05_Kibone_2023_Hypertension_Rheumatic_Uganda": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 2,
+        "CANNOT BE ASSESSED": 9
+      },
+      "06_Kukulowicz_2024_Enterococcus_Fish_Poland": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 1,
+        "CANNOT BE ASSESSED": 8
+      },
+      "07_Schwartz_2022_Gender_Mentoring_Life_Sciences": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "09_Bhat_2024_Flapping_Wings_Water_Surface": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 11
+      },
+      "10_Riitters_2023_Landscape_Pattern_Mapping": {
+        "VERIFIED": 4,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      }
+    }
+  },
+  "recommendations": {
+    "01_Fournier_2019_Unpaid_Work_Science_Professions": "Major revision",
+    "02_Solvang_2024_Flagged_Observations_Norwegian_Sea": "Major revision",
+    "03_Kotze_2021_Rabies_Elimination_Model": "Major revision",
+    "04_Nunes_2020_Heterogeneity_Normative_Models": "Major revision",
+    "05_Kibone_2023_Hypertension_Rheumatic_Uganda": "Major revision",
+    "06_Kukulowicz_2024_Enterococcus_Fish_Poland": "Major revision",
+    "07_Schwartz_2022_Gender_Mentoring_Life_Sciences": "Major revision",
+    "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size": "Major revision",
+    "09_Bhat_2024_Flapping_Wings_Water_Surface": "Major revision",
+    "10_Riitters_2023_Landscape_Pattern_Mapping": "Minor revision"
+  },
+  "look_first": [
+    {
+      "paper": "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+      "why": "2 claim(s) contradicted by the paper's own evidence, e.g. “Multivariable logistic regression was performed using STATA 16 to determine factors associated with HBP in…”",
+      "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 1 · abstract · sentence p1.s17]",
+      "score": 232.3,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "06_Kukulowicz_2024_Enterococcus_Fish_Poland",
+      "why": "1 claim(s) contradicted by the paper's own evidence, e.g. “Enterococcus counts ranged from not detected to 4.28-log cfu/g, with the lowest mean values for thawed fish…”",
+      "cite": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 1 · abstract · sentence p1.s13]",
+      "score": 136.0,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "03_Kotze_2021_Rabies_Elimination_Model",
+      "why": "the conclusions follow only in part: Initial incidence is a per-capita rate, so the absolute number of rabid dogs introduced grows with population size: one introduction per…",
+      "cite": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 5 · methods · sentence p5.s16]",
+      "score": 57.7,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "02_Solvang_2024_Flagged_Observations_Norwegian_Sea",
+      "why": "the conclusions follow only in part: put multiplies per-year tail probabilities as if the residuals were independent.",
+      "cite": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 6 · methods · sentence p6.s24]",
+      "score": 55.1,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "04_Nunes_2020_Heterogeneity_Normative_Models",
+      "why": "the conclusions follow only in part: Normative-cohort deviances come from out-of-fold models (10-fold CV), while clinical-cohort deviances come from a single model trained on…",
+      "cite": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 8 · results · sentence p8.s18]",
+      "score": 52.7,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+      "why": "the conclusions follow only in part: The only positive evolutionary finding rests on 9 LD-pruned SNPs, a two-tailed permutation P of 0.0038 and an FDR of 0.038 across ten tests.",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+      "score": 50.7,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "07_Schwartz_2022_Gender_Mentoring_Life_Sciences",
+      "why": "the conclusions follow only in part: Continuation is defined as having trainees listed in AFT.",
+      "cite": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 5 · results · sentence p5.s16]",
+      "score": 41.7,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "01_Fournier_2019_Unpaid_Work_Science_Professions",
+      "why": "the conclusions follow only in part: The abstract and p12.s7 call the unpaid–paid STEM persistence gap a 'significant negative association'.",
+      "cite": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s7]",
+      "score": 41.0,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "09_Bhat_2024_Flapping_Wings_Water_Surface",
+      "why": "the conclusions follow only in part: The SLE lift peak at h/c = 0.07, and the 'slight decrease' closer to the surface, rest on a comparison with essentially one clearance (h/c…",
+      "cite": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 6 · methods · sentence p6.s3]",
+      "score": 37.3,
+      "recommendation": "Major revision"
+    },
+    {
+      "paper": "10_Riitters_2023_Landscape_Pattern_Mapping",
+      "why": "the conclusions follow only in part: The benchmarks compare execution time without showing that each package computes the same quantity with the same settings.",
+      "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s5]",
+      "score": 35.1,
+      "recommendation": "Minor revision"
+    }
+  ]
+}

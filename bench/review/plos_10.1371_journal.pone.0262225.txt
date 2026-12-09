@@ -1,0 +1,199 @@
+[p1.s1] (front matter, text, p1) RESEARCH ARTICLE Evolution of pneumococcal serotype epidemiology in Botswana following introduction of 13-valent pneumococcal conjugate vaccine
+[p1.s2] (front matter, text, p1) Sweta M. PatelID1,2*, Yazdani B. Shaik-Dasthagirisaheb3, Morgan Congdon4, Rebecca R. YoungID5, Mohamed Z. Patel6, Tiny Mazhani6, Sefelani Boiditswe7, Tirayaone Leburu7, Kwana Lechiile7, Tonya Arscott-Mills4,6,7, Andrew P. Steenhoff4,6,8, Kristen A. Feemster8, Samir S. Shah9, Coleen K. Cunningham10, Stephen I. Pelton3, Matthew S. Kelly2,5
+[p1.s3] (front matter, fragment, p1) a1111111111 a1111111111 a1111111111 a1111111111 a1111111111
+[p1.s4] (front matter, text, p1) 1 Division of Pulmonary, Allergy and Critical Care Medicine, Duke University, Durham, NC, United States of America, 2 Duke Global Health Institute, Duke University, Durham, NC, United States of America, 3 Division of Pediatric Infectious Diseases, Boston University School of Medicine, Boston, MA, United States of America, 4 Division of General Pediatrics, Children’s Hospital of Philadelphia, Philadelphia, PA, United States of America, 5 Division of Pediatric Infectious Diseases, Duke University, Durham, NC, United States of America, 6 Department of Paediatric and Adolescent Health, Faculty of Medicine, University of Botswana, Gaborone, Botswana, 7 Botswana—University of Pennsylvania Partnership, Gaborone, Botswana, 8 Division of Pediatric Infectious Diseases and Global Health Center, Department of Pediatrics, Children’s Hospital of Philadelphia, Philadelphia, PA, United States of America, 9 Divisions of Hospital Medicine and Infectious Diseases, Cincinnati Children’s Medical Center, Cincinnati, OH, United States of America, 10 Department of Pediatrics, University of California, Irvine, Irvine, CA, United States of America
+[p1.s5] (front matter, fragment, p1) OPEN ACCESS
+[p1.s6] (front matter, fragment, p1) Citation: Patel SM, Shaik-Dasthagirisaheb YB, Congdon M, Young RR, Patel MZ, Mazhani T, et al. (2022) Evolution of pneumococcal serotype epidemiology in Botswana following introduction of 13-valent pneumococcal conjugate vaccine. PLoS ONE 17(1): e0262225. https://doi.org/10.1371/ journal.pone.0262225
+[p1.s7] (front matter, fragment, p1) * sweta.patel@duke.edu
+[p1.s8] (abstract, heading, p1) Abstract
+[p1.s9] (abstract, text, p1) Pneumococcal conjugate vaccines reduce the burden of invasive pneumococcal disease, but the sustained effect of these vaccines can be diminished by an increase in disease caused by non-vaccine serotypes.
+[p1.s10] (abstract, text, p1) To describe pneumococcal serotype epidemiology in Botswana following introduction of 13-valent pneumococcal conjugate vaccine (PCV-13) in July 2012, we performed molecular serotyping of 268 pneumococcal strains isolated from 221 children between 2012 and 2017.
+[p1.s11] (abstract, text, p1) The median (interquartile range) age of the children included in this analysis was 6 (3,12) months.
+[p1.s12] (abstract, text, p1) Fifty-nine percent of the children had received at least one dose of PCV-13 and 35% were fully vaccinated with PCV-13.
+[p1.s13] (abstract, text, p1) While colonization by vaccine serotypes steadily declined following PCV-13 introduction, 25% of strains isolated more than 3 years after vaccine introduction were PCV-13 serotypes.
+[p1.s14] (abstract, text, p1) We also observed an increase in colonization by non-vaccine serotypes 21 and 23B, which have been associated with invasive pneumococcal disease and antibiotic resistance in other settings.
+[p1.s15] (abstract, fragment, p1) Editor: Jose Melo-Cristino, Universidade de Lisboa Faculdade de Medicina, PORTUGAL
+[p1.s16] (abstract, fragment, p1) Received: June 27, 2021
+[p1.s17] (abstract, fragment, p1) Accepted: December 20, 2021
+[p1.s18] (abstract, fragment, p1) Published: January 5, 2022
+[p1.s19] (abstract, fragment, p1) Copyright: © 2022 Patel et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+[p1.s20] (abstract, fragment, p1) Data Availability Statement: All data files, code, and output are available on GitHub (URL: https:// github.com/swetamp/PCVSero).
+[p1.s21] (abstract, fragment, p1) Funding: This research was supported by a Merck Investigator Studies Program Grant (MISP #59310 to M.S.K; URL: https://engagezone.msd.com/misp. php). S.M.P. was supported by a VECD Global Health Fellowship, funded by the Office of AIDS Research (OAR) and the Fogarty International Center (FIC) of the National Institutes of Health
+[p2.s1] (introduction, heading, p2) Introduction
+[p2.s2] (introduction, text, p2) (NIH; D43 TW009337; URL: https://www.vumc. org/vecd/home).
+[p2.s3] (introduction, text, p2) M.S.K. was supported by an Early Career Award from the Thrasher Research Fund (URL: https://www.thrasherresearch.org/earlycareer-award?lang=eng), a Burroughs Wellcome/ American Society of Tropical Medicine and Hygiene Postdoctoral Fellowship in Tropical Infectious Diseases (URL: https://www.astmh.org/awardsfellowships-medals/awards-and-fellowships/ burroughs-wellcome-fund-astmh-postdoctoralfellows), an NIH Career Development Award (K23- AI135090; URL: https://www.niaid.nih.gov/grantscontracts/mentored-patient-oriented-researchcareer-development-award-k23), and a CIPHER grant from the International AIDS Society, supported by ViiV Healthcare (URL: https://www. iasociety.org/HIV-Programmes/Programmes/ Paediatrics-CIPHER/CIPHER-Grant-Programme).
+[p2.s4] (introduction, text, p2) The views expressed in this publication do not necessarily reflect the official policies of the International AIDS Society or ViiV Healthcare.
+[p2.s5] (introduction, text, p2) M.S. K. and C.K.C. received financial support from the NIH through the Duke Center for AIDS Research (P30-AI064518; URL: https://cfar.duke.edu/).
+[p2.s6] (introduction, text, p2) A.P.S and K.A.F received support from the Children’s Hospital of Philadelphia and A.P.S. and T.A-M. through core services from the Penn Center for AIDS Research, an NIH-funded program (P30- AI045008; URL https://www.med.upenn.edu/cfar/).
+[p2.s7] (introduction, text, p2) The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s8] (introduction, text, p2) Streptococcus pneumoniae is a leading cause of child mortality worldwide.
+[p2.s9] (introduction, text, p2) While pneumococcal conjugate vaccines effectively prevent invasive pneumococcal disease (IPD) caused by vaccine serotypes, their use has been accompanied by an increase in disease caused by nonvaccine serotypes [1].
+[p2.s10] (introduction, text, p2) Changes in nasopharyngeal carriage of pneumococcal serotypes often parallel changes in serotypes that cause IPD [2].
+[p2.s11] (introduction, text, p2) Carriage studies can thus provide valuable information on the impact of pneumococcal vaccines in countries lacking robust IPD surveillance.
+[p2.s12] (introduction, text, p2) We sought to describe temporal trends in pneumococcal serotype carriage among children in Botswana following introduction of 13-valent pneumococcal conjugate vaccine (PCV- 13).
+[p2.s13] (methods, heading, p2) Methods
+[p2.s14] (methods, heading, p2) Study setting and design
+[p2.s15] (methods, text, p2) Botswana introduced PCV-13 (Prevnar-13; Pfizer) into its immunization program in July 2012.
+[p2.s16] (methods, text, p2) The vaccine is administered at 2, 3, and 4 months of age and was introduced without a catch-up campaign.
+[p2.s17] (methods, text, p2) The estimated national coverage rate for the complete vaccine series in infants ranged from 52% after PCV-13 introduction in 2012 to 89% in 2017 [3].
+[p2.s18] (methods, text, p2) This research used nasopharyngeal swab samples collected from children under 24 months of age enrolled in two prospective cohort studies in Botswana between April 2012 and December 2017.
+[p2.s19] (methods, text, p2) Samples collected between 2012 and 2016 were obtained from children enrolled in a prospective cohort study of infants and young children with and without pneumonia, the design of which was previously described in detail [4].
+[p2.s20] (methods, text, p2) Briefly, children 1–23 months of age who either presented to a tertiary hospital in Gaborone with symptoms meeting the World Health Organization (WHO) definition of pneumonia or who presented for routine or acute care at a public clinic in the Gaborone area were eligible for enrollment.
+[p2.s21] (methods, text, p2) Exclusion criteria included the presence of a chronic medical condition predisposing to pneumonia (other than HIV infection), hospitalization in the prior 14 days, and asthma.
+[p2.s22] (methods, text, p2) One nasopharyngeal swab was collected from each child at the time of enrollment.
+[p2.s23] (methods, text, p2) Samples collected between 2016 and 2017 were obtained from infants enrolled in a birth cohort study of mother-infant pairs recruited within 72 hours of delivery in and around Gaborone, Botswana.
+[p2.s24] (methods, text, p2) Exclusion criteria for this study included birth weight <2000 g, birth by Caesarian section, and multiple gestation pregnancy.
+[p2.s25] (methods, text, p2) Infants were seen every 1 to 2 months until they reached 12 months of age, and a nasopharyngeal swab was collected at each visit.
+[p2.s26] (methods, text, p2) In both studies, children of mothers with documented negative HIV testing at or prior to enrollment were classified as HIV-unexposed, uninfected.
+[p2.s27] (methods, text, p2) Children of mothers with HIV were classified as HIV-exposed, uninfected (HEU) if they tested negative for HIV at or after 6 weeks of age if exclusively formula fed, at least 6 weeks after breastfeeding cessation, or at enrollment.
+[p2.s28] (methods, fragment, p2) Competing interests: The authors have declared that no competing interests exist.
+[p2.s29] (methods, heading, p2) Laboratory methods
+[p2.s30] (methods, text, p2) Nucleic acid from nasopharyngeal samples was extracted on the NucliSens easyMAG platform and tested for S. pneumoniae using a quantitative PCR assay targeting the autolysin gene (lytA) gene [5].
+[p2.s31] (methods, text, p2) Samples with >500 copies/mL of lytA were considered to have detectable S. pneumoniae DNA and underwent real-time sequential multiplex PCR as previously described [6] with primers characterized at Centers for Disease Control and Prevention (CDC) that detect 40 common serotypes or serogroups [7].
+[p2.s32] (methods, text, p2) Real-Time PCR (RT-PCR) reagents (SsoAdvanced Universal Supermixes) were purchased from Bio-Rad Laboratories (Hercules, CA).
+[p2.s33] (methods, text, p2) PCR primers and probes were synthesized by Sigma-Millipore (St. Louis, MO). RT-PCR conditions used
+[p3.s1] (methods, text, p3) were as follows: 95˚C for 15 min, followed by 35 amplification cycles of 94˚C for 30 sec, 54˚C for 90 sec, and 72˚C for 60 sec. A final hold was performed at 72˚C for 10 min. RT-PCR assays were performed according to manufacturer instructions using a CFX96 Touch Real-Time PCR Detection System (Bio-Rad, Hercules, CA).
+[p3.s2] (methods, text, p3) Before the multiplex assays, primers were tested using serotype-specific positive and negative controls for specificity.
+[p3.s3] (methods, text, p3) A Ct value 35 was considered positive for the reaction.
+[p3.s4] (methods, text, p3) In addition to the Ct value, melting curves of each reaction were carefully evaluated before considering results for the reaction.
+[p3.s5] (methods, text, p3) Cultures were not performed.
+[p3.s6] (methods, text, p3) For children with more than one nasopharyngeal sample collected over time, the earliest sample from which S. pneumoniae was detected was chosen for serotyping.
+[p3.s7] (methods, heading, p3) Statistical analysis
+[p3.s8] (methods, fragment, p3) We classified serotypes/serogroups into PCV-13 serotypes (1, 3, 4, 5, 6A, 6B, 7F/A, 9V/A, 14, 18C/F/B/A, 19A, 19F, 23F) and non-vaccine serotypes (2, 6C/D, 11A, 12F, 15A/F, 15B, 16F, 21, 22F, 23A, 23B, 33F, and 35B).
+[p3.s9] (methods, text, p3) Analyses were limited to nasopharyngeal samples with identifiable pneumococcal serotypes by PCR.
+[p3.s10] (methods, text, p3) We compared categorical variables using Chi-square or Fisher’s exact tests and continuous variables using Wilcoxon rank sum tests.
+[p3.s11] (methods, text, p3) We used multinomial logistic regression, adjusted a priori for age and HIV exposure status, to evaluate for an association between collection year and serotype category [8–11].
+[p3.s12] (methods, text, p3) Statistical analyses were conducted using R version 3.6.2.
+[p3.s13] (methods, heading, p3) Ethical statement
+[p3.s14] (methods, text, p3) Written informed consent was obtained from parents or legal guardians for all children enrolled in this study.
+[p3.s15] (methods, text, p3) This study was approved by the Health Research and Development Committee (Ministry of Health, Botswana) and institutional review boards at Princess Marina Hospital, the University of Pennsylvania, McMaster University, Boston University, and Duke University.
+[p3.s16] (results, heading, p3) Results
+[p3.s17] (results, heading, p3) Patient characteristics
+[p3.s18] (results, text, p3) S. pneumoniae was identified in 1,304 of 2,494 (52%) nasopharyngeal samples collected from 550 of 841 (65%) enrolled children.
+[p3.s19] (results, text, p3) Sufficient DNA extract was available for serotyping samples from 316 children, and we identified 268 S. pneumoniae strains from a final study population of 221 children (Fig 1).
+[p3.s20] (results, text, p3) Of the 221 children included in this analysis, 124 (56%) children had pneumonia.
+[p3.s21] (results, text, p3) Thirty-eight (17%) children were concurrently colonized with two or more serotypes.
+[p3.s22] (results, text, p3) The number of nonserotypeable samples identified by year during the study period is shown in S1 Table.
+[p3.s23] (results, text, p3) Characteristics of the study population are shown in Table 1.
+[p3.s24] (results, text, p3) Median (IQR) age of children with PCV-13 serotypes was higher than that of children with non-vaccine serotypes [8 (3, 14) months vs. 4 (2, 10) months; P = 0.001], but we did not observe a difference in serotype classification by HIV status, sex, or number of PCV-13 doses received.
+[p3.s25] (results, text, p3) Forty-eight percent of strains isolated from fully vaccinated children were PCV-13 serotypes.
+[p3.s26] (results, heading, p3) Serotype epidemiology over time
+[p3.s27] (results, text, p3) The serotypes isolated over the course of the study period are shown in Table 2.
+[p3.s28] (results, text, p3) The proportion of PCV-13 serotypes declined from 80 of 115 (70%) isolates in 2012–2013 to 22 of 88 (25%) isolates in 2016–2017 (Fig 2).
+[p3.s29] (results, text, p3) The most common serotypes isolated in 2012–2013 were 6A/6B and 19F.
+[p3.s30] (results, text, p3) In 2016–2017, the most frequently identified serotypes were 21 and 23B.
+[p3.s31] (results, text, p3) Four percent of strains between 2012–2015 were classified as serotype 21, compared to 9% of strains
+[p4.s1] (results, caption, p4) Fig 1. Specimen collection and selection for pneumococcal serotyping.
+[p4.s2] (results, fragment, p4) https://doi.org/10.1371/journal.pone.0262225.g001
+[p4.s3] (results, text, p4) in 2016–2017 (P = 0.09). One percent of strains between 2012–2015 were classified as serotype 23B, compared to 28% of strains in 2016–2017 (P < 0.001).
+[p4.s4] (results, text, p4) The likelihood of a pneumococcal strain being a PCV-13 serotype decreased by 36% per year during the study period (relative
+[p4.s5] (results, caption, p4) Table 1. Characteristics of the study population (n = 221).
+[p4.s6] (results, table, p4) Table 1 row — Total N (%): 6 (3, 12) | 2012–2016 cohort (N = 160): 9 (4, 15) | 2016–2017 cohort (N = 61): 2 (1, 4)
+[p4.s7] (results, table, p4) Table 1 row — Total N (%): 110 (50) | 2012–2016 cohort (N = 160): 73 (46) | 2016–2017 cohort (N = 61): 37 (61)
+[p4.s8] (results, table, p4) Table 1 row — HIV-infected | Total N (%): 9 (4) | 2012–2016 cohort (N = 160): 9 (6) | 2016–2017 cohort (N = 61): 0 (0)
+[p4.s9] (results, table, p4) Table 1 row — HIV-exposed, uninfected | Total N (%): 63 (30) | 2012–2016 cohort (N = 160): 38 (25) | 2016–2017 cohort (N = 61): 25 (41)
+[p4.s10] (results, table, p4) Table 1 row — HIV-unexposed | Total N (%): 141 (66) | 2012–2016 cohort (N = 160): 105 (69) | 2016–2017 cohort (N = 61): 36 (59)
+[p4.s11] (results, table, p4) Table 1 row — 0 | Total N (%): 91 (41) | 2012–2016 cohort (N = 160): 59 (37) | 2016–2017 cohort (N = 61): 32 (53)
+[p4.s12] (results, table, p4) Table 1 row — 1 | Total N (%): 29 (13) | 2012–2016 cohort (N = 160): 18 (11) | 2016–2017 cohort (N = 61): 11 (18)
+[p4.s13] (results, table, p4) Table 1 row — 2 | Total N (%): 23 (11) | 2012–2016 cohort (N = 160): 17 (11) | 2016–2017 cohort (N = 61): 6 (10)
+[p4.s14] (results, table, p4) Table 1 row — 3 | Total N (%): 77 (35) | 2012–2016 cohort (N = 160): 66 (41) | 2016–2017 cohort (N = 61): 11 (18)
+[p4.s15] (results, text, p4) Abbreviations: IQR, interquartile range. a Children were classified as HIV-unexposed, uninfected if their mothers had documented negative HIV testing at or prior to enrollment; children whose mothers tested
+[p4.s16] (results, text, p4) positive for HIV before or at delivery were classified as HIV-exposed, uninfected if they tested negative for HIV after 6 weeks of age if exclusively formula fed, at least 6
+[p4.s17] (results, text, p4) weeks after breastfeeding cessation, or at enrollment.
+[p4.s18] (results, fragment, p4) https://doi.org/10.1371/journal.pone.0262225.t001
+[p5.s1] (results, caption, p5) Table 2. Serotypes by vaccine classification and year.
+[p5.s2] (results, table, p5) Table 2 row — Serotypes: PCV-13 | 2012: 48 | 2013: 32 | 2014: 20 | 2015: 12 | 2016: 14 | 2017: 8 | Totals: 134
+[p5.s3] (results, table, p5) Table 2 row — Serotypes: 1 | 2012: 2 | 2013: 0 | 2014: 1 | 2015: 0 | 2016: 0 | 2017: 0 | Totals: 3
+[p5.s4] (results, table, p5) Table 2 row — Serotypes: 3 | 2012: 5 | 2013: 3 | 2014: 0 | 2015: 2 | 2016: 2 | 2017: 1 | Totals: 13
+[p5.s5] (results, table, p5) Table 2 row — Serotypes: 4 | 2012: 0 | 2013: 2 | 2014: 1 | 2015: 0 | 2016: 0 | 2017: 0 | Totals: 3
+[p5.s6] (results, table, p5) Table 2 row — Serotypes: 5 | 2012: 1 | 2013: 0 | 2014: 0 | 2015: 0 | 2016: 0 | 2017: 0 | Totals: 1
+[p5.s7] (results, table, p5) Table 2 row — Serotypes: 6 A/B | 2012: 15 | 2013: 8 | 2014: 5 | 2015: 2 | 2016: 2 | 2017: 2 | Totals: 34
+[p5.s8] (results, table, p5) Table 2 row — Serotypes: 9V/A | 2012: 5 | 2013: 3 | 2014: 0 | 2015: 0 | 2016: 0 | 2017: 1 | Totals: 9
+[p5.s9] (results, table, p5) Table 2 row — Serotypes: 14 | 2012: 2 | 2013: 0 | 2014: 2 | 2015: 1 | 2016: 0 | 2017: 0 | Totals: 5
+[p5.s10] (results, table, p5) Table 2 row — Serotypes: 18C/F/B/A | 2012: 0 | 2013: 1 | 2014: 0 | 2015: 0 | 2016: 1 | 2017: 0 | Totals: 2
+[p5.s11] (results, table, p5) Table 2 row — Serotypes: 19A | 2012: 4 | 2013: 4 | 2014: 0 | 2015: 1 | 2016: 2 | 2017: 1 | Totals: 12
+[p5.s12] (results, table, p5) Table 2 row — Serotypes: 19F | 2012: 10 | 2013: 7 | 2014: 7 | 2015: 3 | 2016: 4 | 2017: 2 | Totals: 33
+[p5.s13] (results, table, p5) Table 2 row — Serotypes: 23F | 2012: 4 | 2013: 4 | 2014: 4 | 2015: 3 | 2016: 3 | 2017: 1 | Totals: 19
+[p5.s14] (results, table, p5) Table 2 row — Serotypes: Non-PCV-13 | 2012: 16 | 2013: 19 | 2014: 19 | 2015: 14 | 2016: 41 | 2017: 25 | Totals: 134
+[p5.s15] (results, table, p5) Table 2 row — Serotypes: 6C/D | 2012: 0 | 2013: 0 | 2014: 0 | 2015: 0 | 2016: 1 | 2017: 0 | Totals: 1
+[p5.s16] (results, table, p5) Table 2 row — Serotypes: 11A/D | 2012: 2 | 2013: 2 | 2014: 1 | 2015: 1 | 2016: 2 | 2017: 4 | Totals: 12
+[p5.s17] (results, table, p5) Table 2 row — Serotypes: 12F/A/B/44/46 | 2012: 0 | 2013: 0 | 2014: 1 | 2015: 2 | 2016: 1 | 2017: 1 | Totals: 5
+[p5.s18] (results, table, p5) Table 2 row — Serotypes: 15A/F | 2012: 1 | 2013: 1 | 2014: 1 | 2015: 0 | 2016: 3 | 2017: 2 | Totals: 8
+[p5.s19] (results, table, p5) Table 2 row — Serotypes: 15B/C | 2012: 1 | 2013: 8 | 2014: 2 | 2015: 3 | 2016: 5 | 2017: 1 | Totals: 20
+[p5.s20] (results, table, p5) Table 2 row — Serotypes: 16F | 2012: 4 | 2013: 4 | 2014: 3 | 2015: 0 | 2016: 3 | 2017: 3 | Totals: 17
+[p5.s21] (results, table, p5) Table 2 row — Serotypes: 21 | 2012: 1 | 2013: 2 | 2014: 3 | 2015: 1 | 2016: 2 | 2017: 6 | Totals: 15
+[p5.s22] (results, table, p5) Table 2 row — Serotypes: 22F/A | 2012: 2 | 2013: 0 | 2014: 4 | 2015: 1 | 2016: 0 | 2017: 0 | Totals: 7
+[p5.s23] (results, table, p5) Table 2 row — Serotypes: 23A | 2012: 2 | 2013: 1 | 2014: 1 | 2015: 1 | 2016: 1 | 2017: 0 | Totals: 6
+[p5.s24] (results, table, p5) Table 2 row — Serotypes: 23B | 2012: 0 | 2013: 0 | 2014: 0 | 2015: 1 | 2016: 20 | 2017: 5 | Totals: 26
+[p5.s25] (results, table, p5) Table 2 row — Serotypes: 33F/33A/37 | 2012: 0 | 2013: 0 | 2014: 0 | 2015: 0 | 2016: 0 | 2017: 1 | Totals: 1
+[p5.s26] (results, table, p5) Table 2 row — Serotypes: 35B | 2012: 3 | 2013: 1 | 2014: 3 | 2015: 4 | 2016: 3 | 2017: 2 | Totals: 16
+[p5.s27] (results, table, p5) Table 2 row — Serotypes: Total # | 2012: 64 | 2013: 51 | 2014: 39 | 2015: 26 | 2016: 55 | 2017: 33 | Totals: 268
+[p5.s28] (results, fragment, p5) https://doi.org/10.1371/journal.pone.0262225.t002
+[p5.s29] (results, fragment, p5) risk 0.64; 95% confidence interval: 0.54, 0.76, P<0.001).
+[p5.s30] (results, text, p5) The detailed results of the multinomial regression analysis are shown in Table 3.
+[p5.s31] (results, text, p5) Among children enrolled between 2012 and 2016, the proportion of strains that were classified as PCV-13 was similar in children with pneumonia compared to healthy children (60% vs 67%, respectively; P = 0.43).
+[p5.s32] (discussion, heading, p5) Discussion
+[p5.s33] (discussion, text, p5) PCV-13 introduction was associated with a substantial reduction in nasopharyngeal carriage of vaccine serotypes among children in Botswana.
+[p5.s34] (discussion, text, p5) Despite high national vaccine uptake, however, the proportion of colonizing strains that were PCV-13 serotypes remained high (25%) five years after vaccine introduction.
+[p5.s35] (discussion, text, p5) Our findings are consistent with prior studies in children conducted after PCV-13 introduction in South Africa, where vaccine serotypes comprised 22% of colonizing pneumococcal isolates, and Malawi, where vaccine serotypes were isolated from 23% of children [12, 13].
+[p5.s36] (discussion, text, p5) However, our results contrast with prior studies conducted in England and Belgium, where the prevalence of carriage of vaccine serotypes declined to <6% within five years of PCV-13 introduction [14, 15].
+[p5.s37] (discussion, text, p5) These discordant findings could reflect differences in herd immunity due to varied vaccine administration schedules or population prevalence of HIV infection or other immunocompromising conditions.
+[p5.s38] (discussion, text, p5) Additionally, the pneumococcal antibody thresholds needed to protect against nasopharyngeal carriage among children in low- and middle-income countries may be higher than the thresholds needed in
+[p6.s1] (discussion, caption, p6) Fig 2. Serotypes of pneumococcal strains isolated from infants and young children in Botswana. The bars represent the serotypes of identified pneumococcal isolates collected from children in Botswana by year of enrollment. Vaccine serotypes are shaded red to orange, while non-vaccine serotypes are presented in shades of blue. The number of colonizing isolates serotyped is displayed below the enrollment year.
+[p6.s2] (discussion, fragment, p6) https://doi.org/10.1371/journal.pone.0262225.g002
+[p6.s3] (discussion, text, p6) high-income countries [16].
+[p6.s4] (discussion, text, p6) As PCV-13 serotypes remain responsible for a large proportion of IPD cases in low- and middle-income countries despite increasing use of PCV-13, residual carriage in these settings may blunt the impact of pneumococcal vaccination on childhood mortality [17].
+[p6.s5] (discussion, caption, p6) Table 3. Full results of multinomial regression analysis.
+[p6.s6] (discussion, table, p6) Table 3 row — Estimated regression coefficient: -0.449 | Standard error of regression coefficient: 0.087 | Exponentiated coefficient: 0.638 | Exponentiated 95% Confidence Intervals (CI): 0.538, 0.756
+[p6.s7] (discussion, table, p6) Table 3 row — Estimated regression coefficient: 0.009 | Standard error of regression coefficient: 0.023 | Exponentiated coefficient: 1.009 | Exponentiated 95% Confidence Intervals (CI): 0.964, 1.056
+[p6.s8] (discussion, table, p6) Table 3 row — Estimated regression coefficient: 0.181 | Standard error of regression coefficient: 0.751 | Exponentiated coefficient: 1.198 | Exponentiated 95% Confidence Intervals (CI): 0.275, 5.223
+[p6.s9] (discussion, table, p6) Table 3 row — Estimated regression coefficient: 0.216 | Standard error of regression coefficient: 0.719 | Exponentiated coefficient: 1.241 | Exponentiated 95% Confidence Intervals (CI): 0.303, 5.086
+[p6.s10] (discussion, fragment, p6) Variable Estimated regression coefficient
+[p6.s11] (discussion, heading, p6) Time elapsed since start of study
+[p6.s12] (discussion, heading, p6) HIV exposure without infection
+[p6.s13] (discussion, fragment, p6) https://doi.org/10.1371/journal.pone.0262225.t003
+[p6.s14] (discussion, heading, p6) P value
+[p7.s1] (discussion, text, p7) We also observed changes in the prevalence of several pneumococcal serotypes commonly implicated in clinical disease.
+[p7.s2] (discussion, text, p7) Early in the study period, serotypes 6A, 6B, and 19F were the most commonly identified serotypes.
+[p7.s3] (discussion, text, p7) Strains belonging to serogroups 6 and 19 were among the most common causes of IPD prior to the introduction of conjugate vaccines, and reduced circulation of these serotypes may have contributed to the decline in hospitalizations and deaths due to childhood pneumonia in Botswana following PCV-13 introduction [17, 18].
+[p7.s4] (discussion, text, p7) By comparison, the serotype epidemiology in Botswana following PCV-13 introduction differs from other settings in sub-Saharan Africa.
+[p7.s5] (discussion, text, p7) For example, serotype 15B/C became the dominant pneumococcal serotype in South Africa after PCV-13 introduction [12], but the proportion of serotype 15B/C isolates remained relatively stable over time among children in our cohort.
+[p7.s6] (discussion, text, p7) During the final two years of our study, the most common serotypes identified were the nonvaccine serotypes 21 and 23B.
+[p7.s7] (discussion, text, p7) Though it is unclear if this increase in serotype 23B will be sustained, its rise is particularly concerning given that it has become one of the most common serotypes isolated from children with IPD following PCV-13 introduction in other settings and is often resistant to common antimicrobials [15, 19].
+[p7.s8] (discussion, text, p7) The current contribution of these serotypes to IPD in Botswana is unknown, but their emergence illustrates the need for more effective vaccines to prevent pneumococcal infections during childhood.
+[p7.s9] (discussion, text, p7) This study has a number of limitations.
+[p7.s10] (discussion, text, p7) First, the study population was composed of children from two distinct cohorts that differed based on characteristics including age and PCV- 13 vaccination status.
+[p7.s11] (discussion, text, p7) For example, the association between age and pneumococcal serotype epidemiology may be confounded by time period, because children enrolled between 2012 and 2016 were older than children enrolled between 2016 and 2017.
+[p7.s12] (discussion, text, p7) Additionally, the inclusion of children with pneumonia may have biased our results towards the identification of PCV-13 serotypes.
+[p7.s13] (discussion, text, p7) However, the proportion of children with pneumonia colonized with PCV-13 serotypes was similar to that of healthy controls enrolled during the same study period.
+[p7.s14] (discussion, text, p7) Furthermore, children were recruited from a geographically restricted area of Botswana, which limits the generalizability of our findings.
+[p7.s15] (discussion, text, p7) The molecular assays that we used identified only 40 of the over 100 known pneumococcal serotypes.
+[p7.s16] (discussion, text, p7) We also did not identify a serotype in approximately one-third of samples that underwent molecular serotyping, which likely reflects the presence of serotypes not identified by the CDC primers, non-typeable strains, or other Streptococcus species containing the lytA gene.
+[p7.s17] (discussion, text, p7) While CDC primers encompass all PCV-13 serotypes, many non-vaccine serotypes are not represented in the CDC primer set; consequently, pneumococcal strains that were present in the nonserotypeable samples were more likely to be non-vaccine serotype strains and our decision to exclude these samples from our analysis may have biased our results.
+[p7.s18] (discussion, text, p7) Finally, we only had data on colonizing serotypes from young children and were unable to evaluate for changes in serotype epidemiology among the strains that cause IPD or colonize adults.
+[p7.s19] (discussion, text, p7) In summary, following PCV-13 introduction in Botswana, we observed a reduction in nasopharyngeal carriage of vaccine serotypes accompanied by an increase in carriage of nonvaccine serotypes associated with IPD and antibiotic resistance in other settings.
+[p7.s20] (discussion, text, p7) While existing vaccines dramatically reduced pneumococcal disease among children worldwide, further gains will depend on strategies to strengthen herd immunity and address the rise of clinically significant non-vaccine serotypes through the development of expanded valency or non-capsule-based pneumococcal vaccines.
+[p7.s21] (discussion, heading, p7) Supporting information
+[p7.s22] (discussion, heading, p7) S1 Table. Classification of all lytA+ samples. (DOCX)
+[p8.s1] (acknowledgments, heading, p8) Acknowledgments
+[p8.s2] (acknowledgments, text, p8) The authors would like to thank Copan Italia (Brescia, Italy) for donation of the media and flocked swabs used in the collection of nasopharyngeal specimens in these research studies.
+[p8.s3] (acknowledgments, text, p8) The authors offer sincere thanks to the children and families who participated in this study.
+[p8.s4] (acknowledgments, heading, p8) Author Contributions
+[p8.s5] (acknowledgments, text, p8) Conceptualization: Tonya Arscott-Mills, Andrew P. Steenhoff, Kristen A. Feemster, Samir S.
+[p8.s6] (acknowledgments, text, p8) Shah, Coleen K. Cunningham, Matthew S. Kelly.
+[p8.s7] (acknowledgments, text, p8) Data curation: Sweta M. Patel, Matthew S. Kelly.
+[p8.s8] (acknowledgments, text, p8) Formal analysis: Sweta M. Patel.
+[p8.s9] (acknowledgments, fragment, p8) Funding acquisition: Matthew S. Kelly.
+[p8.s10] (acknowledgments, text, p8) Investigation: Yazdani B. Shaik-Dasthagirisaheb, Mohamed Z. Patel, Tiny Mazhani, Sefelani
+[p8.s11] (acknowledgments, text, p8) Boiditswe, Tirayaone Leburu, Kwana Lechiile, Stephen I. Pelton, Matthew S. Kelly.
+[p8.s12] (acknowledgments, text, p8) Methodology: Sweta M. Patel, Morgan Congdon, Rebecca R. Young, Matthew S. Kelly.
+[p8.s13] (acknowledgments, text, p8) Project administration: Sefelani Boiditswe, Tonya Arscott-Mills, Matthew S. Kelly.
+[p8.s14] (acknowledgments, text, p8) Resources: Yazdani B. Shaik-Dasthagirisaheb.
+[p8.s15] (acknowledgments, text, p8) Supervision: Tonya Arscott-Mills, Andrew P. Steenhoff, Kristen A. Feemster, Samir S. Shah,
+[p8.s16] (acknowledgments, text, p8) Coleen K. Cunningham, Stephen I. Pelton, Matthew S. Kelly.
+[p8.s17] (acknowledgments, text, p8) Validation: Morgan Congdon, Rebecca R. Young.
+[p8.s18] (acknowledgments, text, p8) Visualization: Sweta M. Patel.
+[p8.s19] (acknowledgments, text, p8) Writing – original draft: Sweta M. Patel.
+[p8.s20] (acknowledgments, text, p8) Writing – review & editing: Yazdani B. Shaik-Dasthagirisaheb, Morgan Congdon, Rebecca R.
+[p8.s21] (acknowledgments, text, p8) Young, Mohamed Z. Patel, Tiny Mazhani, Sefelani Boiditswe, Tirayaone Leburu, Kwana Lechiile, Tonya Arscott-Mills, Andrew P. Steenhoff, Kristen A. Feemster, Samir S. Shah, Coleen K. Cunningham, Stephen I. Pelton, Matthew S. Kelly.
+[p8.s22] (references, heading, p8) References

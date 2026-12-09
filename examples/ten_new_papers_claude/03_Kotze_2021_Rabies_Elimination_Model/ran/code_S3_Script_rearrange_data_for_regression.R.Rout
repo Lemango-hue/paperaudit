@@ -1,0 +1,220 @@
+  X.2 X.1 X Population Fecundity Infectivity Exposure_survival Initial_immunity
+1   1   1 1        200      0.50        0.50                 0                0
+2   2   2 2        200      0.75        0.50                 0                0
+3   3   3 3        200      1.00        0.50                 0                0
+4   4   4 4        200      1.25        0.50                 0                0
+5   5   5 5        200      1.50        0.50                 0                0
+6   6   6 6        200      0.50        0.75                 0                0
+  In_migration   Incidence
+1            0 0.003333333
+2            0 0.003333333
+3            0 0.003333333
+4            0 0.003333333
+5            0 0.003333333
+6            0 0.003333333
+      X.2              X.1               X           Population   
+ Min.   :     1   Min.   :     1   Min.   :    1   Min.   :  200  
+ 1st Qu.: 25782   1st Qu.: 25782   1st Qu.: 5157   1st Qu.:  600  
+ Median : 51563   Median : 51563   Median :10313   Median : 1800  
+ Mean   : 51563   Mean   : 51563   Mean   :10313   Mean   : 4840  
+ 3rd Qu.: 77344   3rd Qu.: 77344   3rd Qu.:15469   3rd Qu.: 5400  
+ Max.   :103125   Max.   :103125   Max.   :20625   Max.   :16200  
+   Fecundity     Infectivity   Exposure_survival Initial_immunity
+ Min.   :0.50   Min.   :0.50   Min.   :0.00000   Min.   :0.0     
+ 1st Qu.:0.75   1st Qu.:0.75   1st Qu.:0.00025   1st Qu.:0.2     
+ Median :1.00   Median :1.00   Median :0.00050   Median :0.5     
+ Mean   :1.00   Mean   :1.00   Mean   :0.00050   Mean   :0.5     
+ 3rd Qu.:1.25   3rd Qu.:1.25   3rd Qu.:0.00075   3rd Qu.:0.8     
+ Max.   :1.50   Max.   :1.50   Max.   :0.00100   Max.   :1.0     
+  In_migration     Incidence       
+ Min.   :0.000   Min.   :0.003333  
+ 1st Qu.:0.025   1st Qu.:0.003333  
+ Median :0.050   Median :0.010000  
+ Mean   :0.050   Mean   :0.014444  
+ 3rd Qu.:0.075   3rd Qu.:0.030000  
+ Max.   :0.100   Max.   :0.030000  
+'data.frame':	103125 obs. of  10 variables:
+ $ X.2              : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ X.1              : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ X                : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ Population       : int  200 200 200 200 200 200 200 200 200 200 ...
+ $ Fecundity        : num  0.5 0.75 1 1.25 1.5 0.5 0.75 1 1.25 1.5 ...
+ $ Infectivity      : num  0.5 0.5 0.5 0.5 0.5 0.75 0.75 0.75 0.75 0.75 ...
+ $ Exposure_survival: num  0 0 0 0 0 0 0 0 0 0 ...
+ $ Initial_immunity : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ In_migration     : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ Incidence        : num  0.00333 0.00333 0.00333 0.00333 0.00333 ...
+  X.2 X.1        X qElim1 qExtinct1 qElimWithDogs1 qNoElimWithDogs1
+1   1   1 result.1      5         0              5                0
+2   2   2 result.2      5         0              5                0
+3   3   3 result.3      5         0              5                0
+4   4   4 result.4      5         0              5                0
+5   5   5 result.5      5         0              5                0
+6   6   6 result.6      5         0              5                0
+      X.2              X.1                 X              qElim1     
+ Min.   :     1   Min.   :     1   Length   :103125   Min.   :0.000  
+ 1st Qu.: 25782   1st Qu.: 25782   N.unique : 20625   1st Qu.:4.000  
+ Median : 51563   Median : 51563   N.blank  :     0   Median :5.000  
+ Mean   : 51563   Mean   : 51563   Min.nchar:     8   Mean   :4.138  
+ 3rd Qu.: 77344   3rd Qu.: 77344   Max.nchar:    12   3rd Qu.:5.000  
+ Max.   :103125   Max.   :103125                      Max.   :5.000  
+   qExtinct1        qElimWithDogs1  qNoElimWithDogs1
+ Min.   :0.000000   Min.   :0.000   Min.   :0.0000  
+ 1st Qu.:0.000000   1st Qu.:4.000   1st Qu.:0.0000  
+ Median :0.000000   Median :5.000   Median :0.0000  
+ Mean   :0.008562   Mean   :4.129   Mean   :0.8624  
+ 3rd Qu.:0.000000   3rd Qu.:5.000   3rd Qu.:1.0000  
+ Max.   :5.000000   Max.   :5.000   Max.   :5.0000  
+'data.frame':	103125 obs. of  7 variables:
+ $ X.2             : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ X.1             : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ X               : chr  "result.1" "result.2" "result.3" "result.4" ...
+ $ qElim1          : int  5 5 5 5 5 5 4 4 4 5 ...
+ $ qExtinct1       : int  0 0 0 0 0 0 0 0 0 0 ...
+ $ qElimWithDogs1  : int  5 5 5 5 5 5 4 4 4 5 ...
+ $ qNoElimWithDogs1: int  0 0 0 0 0 0 1 1 1 0 ...
+  X Population Fecundity Infectivity Exposure_survival Initial_immunity
+1 1        200      0.50        0.50                 0                0
+2 2        200      0.75        0.50                 0                0
+3 3        200      1.00        0.50                 0                0
+4 4        200      1.25        0.50                 0                0
+5 5        200      1.50        0.50                 0                0
+6 6        200      0.50        0.75                 0                0
+  In_migration qElim1 qExtinct1 qElimWithDogs1
+1            0      5         0              5
+2            0      5         0              5
+3            0      5         0              5
+4            0      5         0              5
+5            0      5         0              5
+6            0      5         0              5
+[1] 103125     10
+    X Population Fecundity Infectivity Exposure_survival Initial_immunity
+10 10        200      1.50        0.75           0.00000                0
+11 11        200      0.50        1.00           0.00000                0
+12 12        200      0.75        1.00           0.00000                0
+13 13        200      1.00        1.00           0.00000                0
+14 14        200      1.25        1.00           0.00000                0
+15 15        200      1.50        1.00           0.00000                0
+16 16        200      0.50        1.25           0.00000                0
+17 17        200      0.75        1.25           0.00000                0
+18 18        200      1.00        1.25           0.00000                0
+19 19        200      1.25        1.25           0.00000                0
+20 20        200      1.50        1.25           0.00000                0
+21 21        200      0.50        1.50           0.00000                0
+22 22        200      0.75        1.50           0.00000                0
+23 23        200      1.00        1.50           0.00000                0
+24 24        200      1.25        1.50           0.00000                0
+25 25        200      1.50        1.50           0.00000                0
+26 26        200      0.50        0.50           0.00025                0
+27 27        200      0.75        0.50           0.00025                0
+28 28        200      1.00        0.50           0.00025                0
+29 29        200      1.25        0.50           0.00025                0
+30 30        200      1.50        0.50           0.00025                0
+   In_migration qElim1 qExtinct1 qElimWithDogs1
+10            0      5         0              5
+11            0      3         0              3
+12            0      3         0              3
+13            0      5         0              5
+14            0      3         0              3
+15            0      2         0              2
+16            0      4         2              2
+17            0      5         2              3
+18            0      4         2              2
+19            0      4         2              2
+20            0      4         2              2
+21            0      5         2              3
+22            0      5         3              2
+23            0      4         2              2
+24            0      5         3              2
+25            0      5         5              0
+26            0      5         0              5
+27            0      5         0              5
+28            0      5         0              5
+29            0      5         0              5
+30            0      5         0              5
+
+  200   600  1800  5400 16200 
+  252   118    66    29     7 
+< table of extent 0 >
+
+  0 
+472 
+       X           Population      Fecundity       Infectivity   
+ Min.   :   16   Min.   :  200   Min.   :0.5000   Min.   :1.000  
+ 1st Qu.: 1473   1st Qu.:  200   1st Qu.:0.7500   1st Qu.:1.250  
+ Median : 6981   Median :  200   Median :1.0000   Median :1.500  
+ Mean   : 7976   Mean   : 1081   Mean   :0.9677   Mean   :1.399  
+ 3rd Qu.:13798   3rd Qu.:  600   3rd Qu.:1.2500   3rd Qu.:1.500  
+ Max.   :19347   Max.   :16200   Max.   :1.5000   Max.   :1.500  
+ Exposure_survival   Initial_immunity  In_migration          qElim1     
+ Min.   :0.0000000   Min.   :0        Min.   :0.000000   Min.   :1.000  
+ 1st Qu.:0.0002500   1st Qu.:0        1st Qu.:0.000000   1st Qu.:3.000  
+ Median :0.0005000   Median :0        Median :0.000000   Median :4.000  
+ Mean   :0.0004555   Mean   :0        Mean   :0.009269   Mean   :3.636  
+ 3rd Qu.:0.0007500   3rd Qu.:0        3rd Qu.:0.000000   3rd Qu.:4.250  
+ Max.   :0.0010000   Max.   :0        Max.   :0.100000   Max.   :5.000  
+   qExtinct1     qElimWithDogs1 
+ Min.   :1.000   Min.   :0.000  
+ 1st Qu.:1.000   1st Qu.:1.000  
+ Median :1.000   Median :2.000  
+ Mean   :1.871   Mean   :1.765  
+ 3rd Qu.:3.000   3rd Qu.:3.000  
+ Max.   :5.000   Max.   :4.000  
+'data.frame':	472 obs. of  10 variables:
+ $ X                : int  16 17 18 19 20 21 22 23 24 25 ...
+ $ Population       : int  200 200 200 200 200 200 200 200 200 200 ...
+ $ Fecundity        : num  0.5 0.75 1 1.25 1.5 0.5 0.75 1 1.25 1.5 ...
+ $ Infectivity      : num  1.25 1.25 1.25 1.25 1.25 1.5 1.5 1.5 1.5 1.5 ...
+ $ Exposure_survival: num  0 0 0 0 0 0 0 0 0 0 ...
+ $ Initial_immunity : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ In_migration     : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ qElim1           : int  4 5 4 4 4 5 5 4 5 5 ...
+ $ qExtinct1        : int  2 2 2 2 2 2 3 2 3 5 ...
+ $ qElimWithDogs1   : int  2 3 2 2 2 3 2 2 2 0 ...
+    X Population Fecundity Infectivity Exposure_survival Initial_immunity
+16 16        200      0.50        1.25                 0                0
+17 17        200      0.75        1.25                 0                0
+18 18        200      1.00        1.25                 0                0
+19 19        200      1.25        1.25                 0                0
+20 20        200      1.50        1.25                 0                0
+21 21        200      0.50        1.50                 0                0
+   In_migration qElim1 qExtinct1 qElimWithDogs1
+16            0      4         2              2
+17            0      5         2              3
+18            0      4         2              2
+19            0      4         2              2
+20            0      4         2              2
+21            0      5         2              3
+[1] 883
+[1] 0.008562424
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+    200     600    1800    4840    5400   16200 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+    200     200     200    1081     600   16200 
+[1] 0.02152727
+[1] 0.03107879
+[1] 0.09418667
+[1] 0
+[1] 425802
+[1] 0
+       X           Population      Fecundity       Infectivity   
+ Min.   :    1   Min.   :  200   Min.   :0.5000   Min.   :0.500  
+ 1st Qu.: 4972   1st Qu.:  600   1st Qu.:0.7500   1st Qu.:0.750  
+ Median :10051   Median : 1800   Median :1.0000   Median :1.000  
+ Mean   :10137   Mean   : 4267   Mean   :0.9967   Mean   :0.946  
+ 3rd Qu.:15161   3rd Qu.: 5400   3rd Qu.:1.2500   3rd Qu.:1.250  
+ Max.   :20625   Max.   :16200   Max.   :1.5000   Max.   :1.500  
+ Exposure_survival Initial_immunity  In_migration         qElim1     
+ Min.   :0.00000   Min.   :0.0000   Min.   :0.00000   Min.   :1.000  
+ 1st Qu.:0.00025   1st Qu.:0.3000   1st Qu.:0.02500   1st Qu.:5.000  
+ Median :0.00050   Median :0.6000   Median :0.05000   Median :5.000  
+ Mean   :0.00050   Mean   :0.5669   Mean   :0.04985   Mean   :4.758  
+ 3rd Qu.:0.00075   3rd Qu.:0.8000   3rd Qu.:0.07500   3rd Qu.:5.000  
+ Max.   :0.00100   Max.   :1.0000   Max.   :0.10000   Max.   :5.000  
+   qExtinct1        qElimWithDogs1     Observed
+ Min.   :0.000000   Min.   :1.000   Min.   :1  
+ 1st Qu.:0.000000   1st Qu.:5.000   1st Qu.:1  
+ Median :0.000000   Median :5.000   Median :1  
+ Mean   :0.002907   Mean   :4.756   Mean   :1  
+ 3rd Qu.:0.000000   3rd Qu.:5.000   3rd Qu.:1  
+ Max.   :4.000000   Max.   :5.000   Max.   :1  

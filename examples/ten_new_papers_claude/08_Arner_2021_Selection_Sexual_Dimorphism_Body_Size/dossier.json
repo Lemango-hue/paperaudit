@@ -1,0 +1,1192 @@
+{
+  "paper_id": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+  "title": "Patterns of recent natural selection on genetic loci associated with sexually differentiated human body size and shape phenotypes",
+  "key_findings": [
+    {
+      "text": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: Using UK Biobank GWAS, 114,199 SNPs were significantly associated with at least one studied phenotype in…",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+    },
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: We first analyzed genome-wide association (GWAS) results for UK Biobank individuals (~194,000 females and…",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+    },
+    {
+      "text": "Headline claim 5 is stated, but the tool found no independent passage or data cell that checks it: 3,016 SNPs (2.6%) showed significant differences in the strength of association between female- and…",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+    },
+    {
+      "text": "Headline claim 8 is stated, but the tool found no independent passage or data cell that checks it: The singleton density score statistic identifies a signature of recent positive selection on alleles…",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+    },
+    {
+      "text": "Headline claim 13 is stated, but the tool found no independent passage or data cell that checks it: In this study we identified thousands of genetic loci that differentially impact body size and shape trait…",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · abstract · sentence p2.s4]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper tests whether sex differences in human body size and shape (height, body mass, hip and waist circumference, body fat percentage) adaptively decreased after the agricultural transition. Using UK Biobank GWAS results, the authors identified 114,199 genome-wide significant SNPs and 3,016 showing significant female-male differences in association strength. These were enriched near genes with known roles in sexual differentiation (2.73-fold, P = 0.0041) and linked to larger effect sizes in the sex with the stronger association. Using the singleton density score to detect recent selection over about 3,000 years, the authors found positive selection on alleles associated with greater female body fat percentage, the opposite of the predicted direction. They found no evidence of selection for other traits, and conclude the results challenge the hypothesis that sex differences adaptively decreased after the shift to agriculture.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "Levels of sex differences for human body size and shape phenotypes are hypothesized to have adaptively reduced following the agricultural transition.",
+      "type": "interpretation",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s7]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The passages confirm that such a hypothesis exists and is described as prevailing, but they back it only by attribution, not by citing its origin. The paper's own results fail to support the hypothesis. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "the prevailing notion of recent (i.e., subsequent to agriculture) adaptive reductions in levels of sex differences for such traits.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s11]",
+          "role": "supports"
+        },
+        {
+          "quote": "we did not find positive support for the prevailing hypothesis concerning the evolution of sex differences in recent human evolution.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s17]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The paper's results do not support the hypothesis."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "related verified claims",
+      "status_detail": "no passage matching this claim was found by the tool; supported by claim 12 (VERIFIED), which share its key terms",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly.",
+      "supported_by": [
+        12
+      ]
+    },
+    {
+      "n": 2,
+      "claim": "In this study, we tested this hypothesis by studying genetic variants associated with five sexually differentiated human phenotypes: height, body mass, hip circumference, body fat percentage, and waist circumference.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages confirm that the study analyzed exactly these five phenotypes (height, body mass, hip circumference, body fat percentage, waist circumference) from UK Biobank GWAS summary statistics, matching the claim. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "We analyzed genome-wide association study (GWAS) summary statistics for the following five sexually differentiated anthropometric phenotypes",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "We chose these traits given their relevance to the motivating evolutionary hypothesis",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s7]",
+          "role": "context"
+        },
+        {
+          "quote": "We chose five sexually differentiated anthropometric phenotypes from the GWAS summary statistics for analysis (S9 Table).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s7]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim is a description of study design; it does not report results, so it is only supported as a statement of what was studied."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 3,
+      "claim": "Using UK Biobank GWAS, 114,199 SNPs were significantly associated with at least one studied phenotype in females, males, or both sexes (P<5x10-8).",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The per-phenotype counts sum exactly to 114,199 at P<5x10-8, but the summation implies no deduplication across phenotypes, so 'SNPs associated with at least one phenotype' (distinct SNPs) is not established. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "67,738 for height, 15,669 for body mass, 12,580 for hip circumference, 10,538 for body fat percent, and 7,674 for waist circumference",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "genome-wide significance threshold of P = 5x10-8",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Total equals the simple sum of per-phenotype counts, so SNPs shared across phenotypes may be counted more than once",
+        "Overlap between phenotypes is not reported, so the distinct-SNP count cannot be verified",
+        "Numbers not found in the cited evidence: -8, 114199"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Its figures come from an analysis whose data are not in the folder (This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The s)."
+    },
+    {
+      "n": 4,
+      "claim": "We first analyzed genome-wide association (GWAS) results for UK Biobank individuals (~194,000 females and ~167,000 males) to identify a total of 114,199 single nucleotide polymorphisms (SNPs) significantly associated with at least one of the studied phenotypes in females, males, or both sexes (P<5x10-8).",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Key figures of the claim were not found in the backing passages. The per-phenotype counts sum exactly to 114,199, the sample sizes match, and the threshold matches. The abstract's 2.6% for 3,016 SNPs is consistent with 114,199 as the denominator. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "67,738 for height, 15,669 for body mass, 12,580 for hip circumference, 10,538 for body fat percent, and 7,674 for waist circumference",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "(194,174 females and 167,020 males)",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p11.s21]",
+          "role": "supports"
+        },
+        {
+          "quote": "genome-wide significance threshold of P = 5x10-8",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The total is only implicit as a sum of per-phenotype counts; possible double-counting of SNPs shared across traits is not addressed in the passages.",
+        "The counts are not pruned for linkage disequilibrium (stated in the paper, not in the claim).",
+        "Numbers not found in the cited evidence: -8, 114199, 167000, 194000"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [
+        "167000",
+        "194000"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "Its figures come from an analysis whose data are not in the folder (This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The s)."
+    },
+    {
+      "n": 5,
+      "claim": "3,016 SNPs (2.6%) showed significant differences in the strength of association between female- and male-specific GWAS results at FDR<0.001.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The 3,016 SNPs at FDR<0.001 are directly stated. The 2.6% is not stated as a proportion in the results and can only be roughly reconstructed from per-trait totals. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "we identified 3,016 SNPs that were disproportionately associated with either female or male trait variation at a low false discovery rate (FDR<0.001).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · discussion · sentence p10.s23]",
+          "role": "supports"
+        },
+        {
+          "quote": "67,738 for height, 15,669 for body mass, 12,580 for hip circumference, 10,538 for body fat percent, and 7,674 for waist circumference",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s16]",
+          "role": "context"
+        },
+        {
+          "quote": "the 108,882 non-SexDiff-associated but still phenotypeassociated SNPs for this same FDR threshold",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s19]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "2.6% denominator is never stated; only reconstructable from per-trait counts (about 114,199 total, which may include overlaps)",
+        "The only explicit 2.6% in the passages (3 of 117 SNPs) is a different quantity",
+        "Numbers not found in the cited evidence: 2.6"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [
+        "2.6"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "Not shown: 2.6% denominator is never stated; only reconstructable from per-trait counts (about 114,199 total, which may include overlaps). Its figures come from an analysis whose data are not in the folder (This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The s)."
+    },
+    {
+      "n": 6,
+      "claim": "Genes with known roles in sexual differentiation are significantly enriched for co-localization with the SexDiff-associated SNPs versus phenotype-associated SNPs without sex differences (2.73-fold enrichment; permutation test; P = 0.0041).",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s11]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The 2.73-fold enrichment ratio and the permutation P = 0.0041 at FDR<0.001 are both reported directly in the results and figure legend, matching the claim. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "resulting in an enrichment ratio = 2.73 (0.0556/0.0204).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "GO:0007548 genes with known roles in sexual differentiation are >2.7 times more likely to be co-localized with one or more SexDiffassociated SNPs",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s20]",
+          "role": "supports"
+        },
+        {
+          "quote": "computed an empirical P-value (P = 0.0041) as the proportion of permutations with a greater than or equal number of GO:0007548 genes as the observed value for FDR<0.001 SexDiff-associated SNPs (9 genes).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 7 · results · Figure 2 · sentence p7.s1]",
+          "role": "supports"
+        },
+        {
+          "quote": "The observed proportion of GO:0007548 genes is very unlikely to be explained by chance at the most stringent FDR<0.001 threshold (P = 0.0041; Fig 2B),",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s5]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Comparison is against phenotype-associated but non-sex-differentiated SNPs; the claim's wording is consistent with this but the 2.73 ratio is a ratio of proportions, not a fold enrichment in gene counts per se."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "figure read from the image",
+      "status_detail": "Figure 2A shows it: Panel A ratio at FDR 0.001 is about 2.8, close to 2.73; panel B observed value of 9 genes lies beyond the 95th percentile, P=0.0041.",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [
+        {
+          "figure": "Figure 2A",
+          "page": 7,
+          "verdict": "supports",
+          "seen": "Panel A ratio at FDR 0.001 is about 2.8, close to 2.73; panel B observed value of 9 genes lies beyond the 95th percentile, P=0.0041.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 7 · Figure 2A (read from the image)]"
+        }
+      ],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 7,
+      "claim": "The identified variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s12]",
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s16]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Effect-size ratio analyses (Fig 3A) show female-SexDiff SNPs have larger female effects and male-SexDiff SNPs larger male effects, with permutation-based significance versus phenotype-associated SNPs. The 'not merely lower variance' aspect is not directly tested in the shown passages, so the claim is only partly backed. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Before proceeding, we sought to confirm that these identified variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value, and not merely with lower trait value variance.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s16]",
+          "role": "reports"
+        },
+        {
+          "quote": "Each of the five sets of female SexDiff-associated SNPs had strongly positive average ratios, meaning that the female effect sizes for these SNPs were larger than the male effect sizes, and vice versa for the male SexDiff-associated SNPs (Fig 3A).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s11]",
+          "role": "supports"
+        },
+        {
+          "quote": "Mean log2 ratios for each of the 10 SexDiff-associated SNPs were also significantly different from the corresponding mean log2 ratios of the phenotype-associated SNPs (Permutation analyses [see Methods]; P<0.001, FDR = 0.001).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "These results confirm that our statistical process successfully and reliably identifies SNPs with sex disproportionate effects on phenotypic trait variation.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Evidence is for the five anthropometric traits; the claim's generality is somewhat broader than the sampled passages, and the significance reported is for a subset (e.g., 10 SNPs at one threshold).",
+        "The abstract phrasing 'disproportionately associated with greater effect sizes' is supported by ratio analyses but the effect-size comparison relies on a permutation scheme whose details are not fully visible."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [
+        {
+          "figure": "Figure 3A",
+          "page": 9,
+          "verdict": "supports",
+          "seen": "Across all five traits, female SexDiff SNPs have positive log2(female:male effect size) ratios with medians of about +2.5 to +3.5, male SexDiff SNPs have negative ratios with medians of about -2 to -3.5, and all-SNP sets sit near 0 (FDR=0.0001 for each comparison).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 9 · Figure 3A (read from the image)]"
+        }
+      ],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 8,
+      "claim": "The singleton density score statistic identifies a signature of recent positive selection on alleles associated with greater body fat percentage in females (permutation test; P = 0.0038; FDR = 0.0380).",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages report the same P = 0.0038 and FDR = 0.038 (abstract gives 0.0380, a rounding-equivalent value) for elevated trait-SDS in female SexDiff-associated body fat SNPs, interpreted as recent positive selection. Minor overstatement: the discussion itself notes pleiotropy prevents concluding selection acted directly on female body fat percentage, and the claim omits the directional-opposite-to-hypothesis detail, but the core claim is backed. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "the average trait-SDS value for the set of female SexDiff-associated SNPs for this phenotype was significantly elevated (n = 9 pruned SNPs; average trait-SDS = 0.827; P = 0.0038; FDR = 0.038).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "the average frequencies of alleles associated with greater body fat percentage in females have increased in frequency over the past ~3,000 years at a faster rate than expected",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "to identify a signature of recent positive selection on SNPs associated with increased female body fat percentage in the British study population.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Passage p11.s16 cautions that pleiotropy means selection cannot be definitively concluded to act directly on female body fat percentage; the claim's wording 'identifies a signature' is a softer statement, but readers should note the caveat."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Its figures come from an analysis whose data are not in the folder (This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The s)."
+    },
+    {
+      "n": 9,
+      "claim": "The signature of recent positive selection on alleles associated with greater female body fat percentage is directionally opposite to that predicted by the sex differences reduction hypothesis.",
+      "type": "interpretation",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Results show elevated trait-SDS for female body-fat SexDiff SNPs, and the discussion explains that this direction is opposite to the reduction hypothesis's prediction. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "the average trait-SDS value for the set of female SexDiff-associated SNPs for this phenotype was significantly elevated",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "the direction of polygenic adaptation in the population we studied would actually be opposite to expectations under hypotheses of recent adaptive reductions in anthropometric trait sex differences",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Based on only 9 pruned SNPs",
+        "Authors caution that pleiotropy prevents attributing selection directly to female body fat percentage"
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 10,
+      "claim": "We then used the singleton density score statistic, which quantifies recent (within the last ~3,000 years; post-agriculture adoption in Britain) changes in the frequencies of alleles underlying polygenic traits, to identify a signature of recent positive selection on alleles associated with greater body fat percentage in females (permutation test; P = 0.0038; FDR = 0.0380), directionally opposite to that predicted by the sex differences reduction hypothesis.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages give P = 0.0038 and FDR = 0.038 (matching 0.0380), the ~3,000-year window, the post-agriculture context and the opposite direction to the sex-difference reduction hypothesis. The claim itself says 'signature', which is the paper's own hedged wording, so the first reviewer's concerns do not establish an overstatement. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "the average trait-SDS value for the set of female SexDiff-associated SNPs for this phenotype was significantly elevated (n = 9 pruned SNPs; average trait-SDS = 0.827; P = 0.0038; FDR = 0.038).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "the direction of polygenic adaptation in the population we studied would actually be opposite to expectations under hypotheses of recent adaptive reductions in anthropometric trait sex differences",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "a period following the transition to agriculture in present-day United Kingdom [21].",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · introduction · sentence p3.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The paper cautions that pleiotropy prevents concluding that selection acted directly on female body fat percentage; the claim says only 'signature', so this is not an overstatement."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "related verified claims",
+      "status_detail": "no passage matching this claim was found by the tool; supported by claim 15 (VERIFIED), which share its key terms",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Its figures come from an analysis whose data are not in the folder (This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The s).",
+      "supported_by": [
+        15
+      ]
+    },
+    {
+      "n": 11,
+      "claim": "There is no evidence of positive selection for sex difference-associated alleles for any trait other than female body fat percentage.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper found a significant signal only for female body fat percentage and failed to reject the null for the four other traits, so \"no evidence of positive selection\" is accurate. The claim says nothing about evidence of absence, and the authors' caveat concerns exactly that distinction. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "our failure to reject the null hypothesis for each of these four traits should not be interpreted as evidence that no selection on them occurred.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s13]",
+          "role": "context"
+        },
+        {
+          "quote": "we did find evidence that the average frequencies of alleles disproportionately associated with greater female body fat percentage significantly increased",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "P = 0.0038; FDR = 0.038).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's concerns do not reduce support: \"no evidence\" is not the same as \"evidence of no selection\", and the claim only asserts the former."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 12,
+      "claim": "Results challenge the hypothesis that sex differences adaptively decreased following the transition from hunting and gathering to agriculture.",
+      "type": "interpretation",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s15]",
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · abstract · sentence p2.s7]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim says the results \"challenge\" the hypothesis. The discussion reports no support for the hypothesis, and for body fat percentage it reports selection in the direction opposite to what the hypothesis predicts. That fits \"challenge\", which is weaker than \"refute\". The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "our results fail to provide support for the prevailing notion of recent (i.e., subsequent to agriculture) adaptive reductions in levels of sex differences for such traits.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s11]",
+          "role": "supports"
+        },
+        {
+          "quote": "the direction of polygenic adaptation in the population we studied would actually be opposite to expectations under hypotheses of recent adaptive reductions",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "we did not observe significant differences in the recent evolutionary trajectories of SNPs disproportionately associated with female or male variation",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s12]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The first reviewer's concerns are mostly about wording. \"Challenge\" does not claim refutation, and the paper itself limits the conclusion to \"no positive support\".",
+        "The data are from a single British (UK Biobank) population, so the result is not shown to hold more broadly. The claim does not say it does."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 13,
+      "claim": "In this study we identified thousands of genetic loci that differentially impact body size and shape trait variation between females and males using a large sample of UK Biobank individuals.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · abstract · sentence p2.s4]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Passages show SexDiff SNPs were identified in a large UK Biobank sample, but the counts given are for phenotype-associated SNPs, not sex-differential ones. The only SexDiff count shown is small (21 pruned SNPs for female height). Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "our statistical process successfully and reliably identifies SNPs with sex disproportionate effects on phenotypic trait variation.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "there were n = 21 pruned SexDiff-associated SNPs disproportionately associated with female height",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s27]",
+          "role": "context"
+        },
+        {
+          "quote": "67,738 for height, 15,669 for body mass, 12,580 for hip circumference,",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s16]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "'Thousands' of sex-differential loci is not established by the passages; the large counts are for all trait-associated SNPs.",
+        "SNP counts are conflated with independent loci; LD-pruned SexDiff sets are small.",
+        "Only five anthropometric traits were analyzed, and BMI was excluded."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "Not shown: 'Thousands' of sex-differential loci is not established by the passages; the large counts are for all trait-associated SNPs."
+    },
+    {
+      "n": 14,
+      "claim": "After confirming the biological plausibility of these loci, we used a population genomics approach to study the recent (over the past ~3,000 years) evolutionary histories of these loci in this population.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · abstract · sentence p2.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages report that after plausibility checks (GO enrichment, GWAS Catalog pleiotropy), the authors applied the SDS statistic to study recent (~3,000-year) selection on these SexDiff-associated SNPs in the British population, matching the claim's sequence and timeframe. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "We next tested whether the SexDiff-associated SNPs identified in our analyses are significantly enriched for signatures of recent (~3,000 years) positive selection, using the Singleton Density Score statistic (SDS) [20].",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s18]",
+          "role": "supports"
+        },
+        {
+          "quote": "We then used a statistic that quantifies changes in the frequencies of alleles underlying polygenic traits over the past ~3,000 years to identify a signature of recent positive selection",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "We confirmed the biological plausibility of these results by showing that genes with known roles in sexual differentiation are significantly enriched for SexDiff-associated SNPs.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s2]",
+          "role": "supports"
+        },
+        {
+          "quote": "We thus proceeded to study the evolutionary histories of these SNPs.",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s16]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim is somewhat generic; the population genomics analysis is specifically the SDS/trait-SDS approach, which the passages describe but the claim does not name.",
+        "The analysis is correlational and conservative in its conclusions; the claim itself does not overstate causality."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 15,
+      "claim": "Significant increases in the frequencies of alleles associated with greater body fat percentage in females were observed over the past ~3,000 years.",
+      "type": "result",
+      "stated_at": [
+        "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · abstract · sentence p2.s6]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results and discussion report a significant increase in trait-SDS for female SexDiff body fat alleles over ~3,000 years, matching the claim, which asserts an observation rather than selection. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "we did find evidence that the average frequencies of alleles disproportionately associated with greater female body fat percentage significantly increased over the past ~3,000 years,",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "average trait-SDS = 0.827; P = 0.0038; FDR = 0.038).",
+          "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The increase is relative to body fat percentage SNPs generally and rests on only 9 pruned SNPs; the claim does not say so, but this does not contradict it."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 8,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 7
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [],
+    "statistics": [],
+    "could_not_run": [
+      {
+        "file": "fetched/ (21 code files)",
+        "why": "code fetched from the repository the paper cites: read, not run"
+      }
+    ],
+    "fetched": [
+      {
+        "kind": "dryad",
+        "key": "nzs7h44rc",
+        "url": "https://datadryad.org/dataset/doi:10.5061/dryad.nzs7h44rc",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · introduction · sentence p1.s24]",
+        "files": [],
+        "skipped": [
+          "AllGenesGRCh37.txt (download failed: HTTPError)",
+          "AllPhenotypeSNPs.txt (download failed: HTTPError)",
+          "AllSexDiffSNPs.txt (download failed: HTTPError)",
+          "FemaleBodyFatPercentSexDiffSNPs.txt (download failed: HTTPError)",
+          "GOSexDifferenceGRCh37.txt (download failed: HTTPError)",
+          "LDBlocks.txt (download failed: HTTPError)",
+          "PhenotypeSNPsPleiotropy.txt (download failed: HTTPError)",
+          "PrunedPhenotypeSNPs.txt (download failed: HTTPError)",
+          "PrunedSexDiffSNPs.txt (download failed: HTTPError)",
+          "ReadMe.txt (download failed: HTTPError)",
+          "SexDiffGOGenes.txt (download failed: HTTPError)",
+          "SexDiffSNPsPleiotropy.txt (download failed: HTTPError)"
+        ],
+        "error": ""
+      },
+      {
+        "kind": "github",
+        "key": "audreyarner/dimorphism-evolution",
+        "url": "https://github.com/audreyarner/dimorphism-evolution",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 15 · methods · sentence p15.s9]",
+        "files": [
+          "fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R",
+          "fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R",
+          "fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R",
+          "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh",
+          "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R",
+          "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh",
+          "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+          "fetched/github_dimorphism-evolution/Phenotypes/Height/Script1HeightDownload.Initial.Cleaning.sh",
+          "fetched/github_dimorphism-evolution/Phenotypes/Height/Script2HeighttSDStoPdiff.R",
+          "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script1HCDownload.Initial.Cleaning.sh",
+          "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script2HCtSDStoPdiff.R",
+          "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script1WaistCircDownload.Initial.Cleaning.sh",
+          "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script2WaistCirctSDStoPdiff.R",
+          "fetched/github_dimorphism-evolution/README.md"
+        ],
+        "skipped": [],
+        "error": ""
+      }
+    ],
+    "code": [
+      {
+        "file": "fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R",
+        "lines": 306,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R",
+        "lines": 48,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R",
+        "lines": 85,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R",
+        "lines": 117,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R",
+        "lines": 38,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R",
+        "lines": 85,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R",
+        "lines": 100,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R",
+        "lines": 12,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R",
+        "lines": 87,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R",
+        "lines": 90,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R",
+        "lines": 139,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh",
+        "lines": 30,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R",
+        "lines": 390,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh",
+        "lines": 30,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+        "lines": 390,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/Height/Script1HeightDownload.Initial.Cleaning.sh",
+        "lines": 30,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/Height/Script2HeighttSDStoPdiff.R",
+        "lines": 390,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script1HCDownload.Initial.Cleaning.sh",
+        "lines": 30,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script2HCtSDStoPdiff.R",
+        "lines": 390,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script1WaistCircDownload.Initial.Cleaning.sh",
+        "lines": 30,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      },
+      {
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script2WaistCirctSDStoPdiff.R",
+        "lines": 390,
+        "status": "not run",
+        "detail": "fetched from the repository the paper cites: read, not run"
+      }
+    ],
+    "files_read": [],
+    "file_sources": {},
+    "tables_read": [],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Claim 3: Numbers not found in the cited evidence: -8, 114199",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      },
+      {
+        "text": "Claim 4: Numbers not found in the cited evidence: -8, 114199",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): This folder is intentionally PDF-only. The paper states that all data files are in the Dryad Digital Repository (https://doi.org/10.5061/dryad.nzs7h44rc). The supplementary figures and tables of the PLOS record are not included.",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · README.md, line 9]",
+        "kind": "availability"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/Height/Script1HeightDownload.Initial.Cleaning.sh not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/Height/Script1HeightDownload.Initial.Cleaning.sh]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/Height/Script2HeighttSDStoPdiff.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/Height/Script2HeighttSDStoPdiff.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script1HCDownload.Initial.Cleaning.sh not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script1HCDownload.Initial.Cleaning.sh]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script2HCtSDStoPdiff.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/HipCirc/Script2HCtSDStoPdiff.R]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script1WaistCircDownload.Initial.Cleaning.sh not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script1WaistCircDownload.Initial.Cleaning.sh]"
+      },
+      {
+        "text": "Code fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script2WaistCirctSDStoPdiff.R not run: fetched from the repository the paper cites: read, not run",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/WaistCirc/Script2WaistCirctSDStoPdiff.R]"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "Can you state explicitly how the 114,199 total SNPs was computed, and report the number of distinct SNPs after removing those shared across the five phenotypes and the two sexes?",
+    "What is the denominator for the 2.6% (3,016 SNPs) figure, and does it refer to the distinct-SNP total or the per-trait sum?",
+    "Given that the body fat percentage signal rests on only 9 LD-pruned SNPs, can you report how robust the SDS permutation result (P = 0.0038, FDR = 0.0380) is to alternative pruning thresholds and to the choice of SNP set?",
+    "Can you clarify how the 'thousands of genetic loci' claim is derived, since the counts reported are SNPs from all trait-associated sets rather than independent LD-pruned loci?",
+    "Please justify the 2.73-fold enrichment as a ratio of proportions and report the gene counts and background set used in the permutation test, so the enrichment can be interpreted as a fold change in gene numbers.",
+    "Could you report the results of the authors' code (the EvAnalysis and Enrichment scripts in the cited repository) on the full dataset, since these analyses are described but the outputs were not independently verified?",
+    "Given that the study uses only a single British UK Biobank population, what analyses or discussion address whether the conclusion that sex differences did not adaptively decrease after agriculture would generalize to other populations?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "medium",
+    "reason": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: Using UK Biobank GWAS, 114,199 SNPs were significantly associated with at least one studied phenotype in… 8 of 15 main claims VERIFIED, 0 CONTRADICTED, 7 CANNOT BE ASSESSED (2 of them verified in part); 0 documented problem(s). The expert assessment finds that the conclusions follow only in part from the evidence (3 major concerns)."
+  },
+  "stats": {
+    "seconds": 48.9,
+    "sentences": 293,
+    "pages": 17,
+    "verdicts": {
+      "Supported": 10,
+      "Partially supported": 5,
+      "Not supported": 0,
+      "Cannot be assessed": 0
+    },
+    "statuses": {
+      "VERIFIED": 8,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 7
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "The paper uses sex-stratified UK Biobank GWAS to identify 3,016 SNPs with sex-differential associations for five anthropometric traits. It then compares singleton density score (trait-SDS) signatures of these SNPs against all trait-associated SNPs, reporting a single positive signal: elevated trait-SDS for female body fat percentage SNPs. The discovery and plausibility steps are carefully built. However, the evolutionary inference rests on one test of 9 pruned SNPs and on nine null comparisons with small sets. The abstract's framing that the results 'challenge' the reduction hypothesis goes beyond what these data can show.",
+    "conclusion": {
+      "text": "One modest, unreplicated positive signal and nine low-powered nulls support 'no evidence for' the reduction hypothesis, not a challenge to it; the authors themselves concede this in the Discussion.",
+      "quote": "Overall, our results challenge the longstanding hypothesis that sex differences adaptively decreased following subsistence transitions from hunting and gathering to agriculture.",
+      "sid": "p1.s15",
+      "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 1 · abstract · sentence p1.s15]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The only positive evolutionary finding rests on 9 LD-pruned SNPs, a two-tailed permutation P of 0.0038 and an FDR of 0.038 across ten tests. A mean driven by so few loci is vulnerable to one or two outlier SDS values. Pleiotropy is acknowledged, but there is no replication (for example a different SDS or ancient-DNA dataset), no leave-one-out analysis and no check of per-SNP contributions. The selection inference should be treated as tentative.",
+        "quote": "the average trait-SDS value for the set of female SexDiff-associated SNPs for this phenotype was significantly elevated (n = 9 pruned SNPs; average trait-SDS = 0.827; P = 0.0038; FDR = 0.038)",
+        "sid": "p10.s13",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]"
+      },
+      {
+        "text": "The nine null comparisons use very small pruned sets (for example n = 21 for female height) tested against the general trait-SNP distribution. No power analysis shows that a plausible reduction in sex differences would have been detectable. These nulls therefore cannot weigh against the hypothesis, as the authors partly concede, yet the abstract and author summary use them to 'challenge' it.",
+        "quote": "our failure to reject the null hypothesis for each of these four traits should not be interpreted as evidence that no selection on them occurred",
+        "sid": "p11.s13",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s13]"
+      },
+      {
+        "text": "The design tests whether SexDiff SNPs differ in trait-SDS from trait SNPs generally. The reduction hypothesis predicts something more specific: alleles that widen the sex gap should decline relative to those that narrow it. This requires accounting for the direction of each allele's sex-differential effect (male-biased trait-increasing alleles versus female-biased ones). Splitting SNPs by which sex has the lower P-value, and testing only for differences from the background, does not map cleanly onto 'reduced sex differences'.",
+        "quote": "we split our SexDiff-associated SNPs into those that had lower P-values (as identified in the original sex-specific GWAS for phenotype-associated SNPs) in females than males",
+        "sid": "p13.s16",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 13 · methods · sentence p13.s16]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "The FDR<0.001 threshold used for all downstream analyses was chosen because it was the only threshold with significant GO enrichment (other thresholds gave P = 0.0513 to 0.2111). The enrichment itself rests on 9 genes. This data-driven threshold choice should be acknowledged.",
+        "quote": "Accordingly, all subsequent analyses were limited to SNPs classified based on the FDR<0.001 analysis.",
+        "sid": "p6.s6",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s6]"
+      },
+      {
+        "text": "The effect-size check is largely expected by construction. SNPs selected for significantly different betas will show log2 ratios away from zero. Winner's curse in the sex with the significant hit adds to this. If betas are in within-sex standardized units, the check also does not resolve the stated concern about variance differences. The word 'reliably' is overstated.",
+        "quote": "These results confirm that our statistical process successfully and reliably identifies SNPs with sex disproportionate effects on phenotypic trait variation.",
+        "sid": "p8.s15",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s15]"
+      },
+      {
+        "text": "The sex hormone binding globulin overlap is not statistically significant (P = 0.098 and P = 0.063), yet it is counted toward the conclusion of biological plausibility.",
+        "quote": "Altogether, these results suggest that the anthropometric trait SexDiff-associated SNPs we identified–especially those discovered with the most stringent FDR<0.001 threshold–are at least enriched",
+        "sid": "p6.s13",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s13]"
+      },
+      {
+        "text": "The hypothesis concerns change following the transition to agriculture (within ~10,000 years), but SDS captures only roughly the last 3,000 years. The paper should discuss whether selection during or shortly after the transition would be visible to either SDS or the ~25,000-year iHS window.",
+        "quote": "the degree of sexual differentiation for body size phenotypes in Europe likely decreased following recent (within the past ~10,000 years) shifts",
+        "sid": "p2.s22",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 2 · introduction · sentence p2.s22]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "Selection signals are compared against the trait's own associated SNPs rather than genome-wide, with a MAF-matched version. This controls for general trait selection and for residual stratification affecting trait-SDS.",
+        "quote": "We also performed a similar permutation but with the additional step of matching minor allele frequencies (+/- 0.05) between the original set of SexDiff-associated SNPs",
+        "sid": "p10.s10",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s10]"
+      },
+      {
+        "text": "The GO enrichment counts unique genes rather than SNPs, which limits LD-driven inflation, and uses a permutation test suited to genes overlapping both SNP classes.",
+        "quote": "By focusing this analysis on counts of genes rather than counts of SNPs, we limit potential linkage disequilibrium (LD)-based enrichment inflation.",
+        "sid": "p5.s15",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s15]"
+      },
+      {
+        "text": "The authors explicitly address stratification-driven false polygenic selection signals by restricting to UK Biobank summary statistics and genome-wide significant SNPs, and they appropriately caveat pleiotropy.",
+        "quote": "in our study we have i) used UK Biobank GWAS summary statistics only, ii) focused solely on phenotype-associated SNPs below the genome-wide significance threshold",
+        "sid": "p11.s9",
+        "cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s9]"
+      }
+    ],
+    "dropped": 0
+  },
+  "code_vs_methods": {
+    "by": "claude-sonnet-5-5",
+    "differ": [
+      {
+        "what": "The paper computes the t-SexDiff P-value as two-sided via pt(). The code uses degrees of freedom of male N + female N minus 1, a detail the paper does not give. This is not a clear contradiction. The clearer difference is in the SDS permutation: the paper's MAF-matched permutation randomizes SexDiff order, but the code shuffles the full Pdiff table (all sexes) and matches on it.",
+        "sid": "p14.s20",
+        "paper_quote": "We repeated this procedure 10,000 times, randomizing the input order of SexDiff-associated SNPs each time.",
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R",
+        "line": 31,
+        "code_quote": "PdiffFShuffle <- Pdiff[rows,]",
+        "paper_says": "MAF-matched permutation over the female SexDiff SNPs",
+        "code_does": "shuffles the whole Pdiff table (female and male SNPs) and matches MAF on the shuffled rows",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 14 · methods · sentence p14.s20]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R · line 31]"
+      },
+      {
+        "what": "The paper multiplies the SDS permutation proportion by two for a two-tailed test. The code's permutation script only computes the upper-tail proportion, with no doubling (the lower tail is computed separately). The iHS permutation likewise reports only the upper tail.",
+        "sid": "p14.s24",
+        "paper_quote": "we used a permutation scheme identical to that used for the primary trait-SDS analysis",
+        "file": "fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R",
+        "line": 54,
+        "code_quote": "CalcPercent <- df %>% filter(iHS>=AverageiHSFemale)",
+        "paper_says": "two-tailed empirical P (proportion x2)",
+        "code_does": "one-tailed upper proportion, no doubling in the iHS script",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 14 · methods · sentence p14.s24]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R · line 54]"
+      }
+    ],
+    "agree": [
+      {
+        "what": "Genome-wide significance threshold of 5e-8 applied to female and male GWAS",
+        "sid": "p12.s8",
+        "paper_quote": "we applied the commonly used genome wide significance threshold",
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+        "line": 293,
+        "code_quote": "cutoff <- 5e-8",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s8]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R · line 293]"
+      },
+      {
+        "what": "FDR via p.adjust, with the 0.001 threshold for SexDiff SNPs",
+        "sid": "p12.s17",
+        "paper_quote": "computing the False Discovery Rate (FDR) for each t-SexDiff P-value using the R function p.adjust",
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+        "line": 305,
+        "code_quote": "fdr <- p.adjust(BodyMassPdiffFDR, method = \"fdr\")",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s17]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R · line 305]"
+      },
+      {
+        "what": "Spearman correlation between male and female betas",
+        "sid": "p12.s16",
+        "paper_quote": "calculated as the Spearman rank correlation coefficient between bmale and bfemale using the cor.test() function",
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+        "line": 215,
+        "code_quote": "BodyMassCorr1 <- cor.test(~ BETAM + BETAW, data = BETABodyMass, method = 'spearman', exact = FALSE)",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s16]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R · line 215]"
+      },
+      {
+        "what": "MAF >= 0.05 filter",
+        "sid": "p12.s5",
+        "paper_quote": "We then subsequently filtered out SNPs with minor allele frequencies < 0.05",
+        "file": "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R",
+        "line": 167,
+        "code_quote": "Phenotype1Clean <- Phenotype1Clean %>% filter(minor_AF >= .05)",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s5]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R · line 167]"
+      },
+      {
+        "what": "10,000 permutations of GO gene counts",
+        "sid": "p6.s3",
+        "paper_quote": "We repeated this process 10,000 times for each FDR cutoff",
+        "file": "fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R",
+        "line": 114,
+        "code_quote": "for(j in 1:10000){",
+        "paper_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s3]",
+        "code_cite": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R · line 114]"
+      }
+    ],
+    "files": [
+      "fetched/github_dimorphism-evolution/Enrichment/AnthropometricGenePermutation.R",
+      "fetched/github_dimorphism-evolution/Enrichment/PleiotropyTable.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/ConcatandGetiHS.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/GenicAnalysis.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/GetMAF.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/MAFtSDSPermutation.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/MakeLDBlocks.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/PhenotypePruneandtraitSDS.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/PrunedConcatPhenos.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/iHSAnalysis.R",
+      "fetched/github_dimorphism-evolution/EvAnalysis/tSDSAnalysis.R",
+      "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script1BodyFatPercentDownload.Initial.Cleaning.sh",
+      "fetched/github_dimorphism-evolution/Phenotypes/BodyFatPercentage/Script2BodyFattSDStoPdiff.R",
+      "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script1BodyMassDownload.Initial.Cleaning.sh",
+      "fetched/github_dimorphism-evolution/Phenotypes/BodyMass/Script2BodyMasstSDStoPdiff.R"
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 107,
+    "confirmed": 107,
+    "page_corrected": 1,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,438 @@
+[p1.s1] (front matter, heading, p1) The Physical Basis of Prediction: World Model
+[p1.s2] (front matter, heading, p1) Formation in Neural Organoids via an
+[p1.s3] (front matter, heading, p1) LLM-Generated Curriculum
+[p1.s4] (front matter, text, p1) Brennen Hill Department of Computer Science University of Wisconsin-Madison
+[p1.s5] (front matter, heading, p1) arXiv:2509.04633v3 [cs.NE] 4 Nov 2025
+[p1.s6] (front matter, fragment, p1) Madison, WI 53706 bahill4@wisc.edu
+[p1.s7] (abstract, heading, p1) Abstract
+[p1.s8] (abstract, text, p1) The capacity of an embodied agent to understand, predict, and interact with its environment is fundamentally contingent on an internal world model.
+[p1.s9] (abstract, text, p1) This paper introduces a novel framework for investigating the formation and adaptation of such world models within a biological substrate: human neural organoids.
+[p1.s10] (abstract, text, p1) We present a curriculum of three scalable, closed-loop virtual environments designed to train these biological agents and probe the underlying synaptic mechanisms of learning, such as long-term potentiation (LTP) and long-term depression (LTD).
+[p1.s11] (abstract, text, p1) We detail the design of three distinct task environments that demand progressively more sophisticated world models for successful decision-making: (1) a conditional avoidance task for learning static state-action contingencies, (2) a one-dimensional predator-prey scenario for goal-directed interaction, and (3) a replication of the classic Pong game for modeling dynamic, continuous-time systems.
+[p1.s12] (abstract, text, p1) For each environment, we formalize the state and action spaces, the sensory encoding and motor decoding mechanisms, and the feedback protocols based on predictable (reward) and unpredictable (punishment) stimulation, which serve to drive model refinement.
+[p1.s13] (abstract, text, p1) In a significant methodological advance, we propose a meta-learning approach where a Large Language Model (LLM) automates the generative design and optimization of experimental protocols, thereby scaling the process of environment and curriculum design.
+[p1.s14] (abstract, text, p1) Finally, we outline a multi-modal evaluation strategy that moves beyond task performance to directly measure the physical correlates of the learned world model by quantifying synaptic plasticity at electrophysiological, cellular, and molecular levels.
+[p1.s15] (abstract, text, p1) This work bridges the gap between model-based reinforcement learning and computational neuroscience, offering a unique platform for studying embodiment, decision-making, and the physical basis of intelligence.
+[p1.s16] (introduction, heading, p1) Introduction
+[p1.s17] (introduction, text, p1) The development of sophisticated world models has emerged as a cornerstone of modern embodied artificial intelligence, enabling agents to reason, plan, and act effectively in complex environments [Sutton and Barto, 2018].
+[p1.s18] (introduction, text, p1) While progress in AI has been propelled by the concurrent scaling of model architectures, datasets, and computational resources [Brown et al., 2020], the crucial role of the environment itself as a driver of intelligence remains a frontier for exploration.
+[p1.s19] (introduction, text, p1) The structure, complexity, and interactivity of an agent’s world directly constrain and shape the internal models it can acquire.
+[p1.s20] (introduction, text, p1) Rich, dynamic environments provide the necessary data streams for agents to move
+[p1.s21] (introduction, fragment, p1) Published in the proceedings of the 39th Conference on Neural Information Processing Systems (NeurIPS 2025) Workshop: Scaling Environments for Agents (SEA). Additionally accepted for presentation in NeurIPS 2025 Workshop: Embodied World Models for Decision Making
+[p2.s1] (introduction, text, p2) beyond passive prediction and static imitation, fostering the development of robust, goal-directed behaviors through continuous interaction.
+[p2.s2] (introduction, text, p2) This paper explores these principles through the lens of a novel and powerful agent substrate: living neural organoids.
+[p2.s3] (introduction, text, p2) Recent breakthroughs in stem cell biology [Lancaster et al., 2013] and neuro-interfacing technologies have converged to create the field of Organoid Intelligence (OI), where three-dimensional human neural cultures are embodied within simulated, interactive worlds [Smirnova et al., 2023, Kagan et al., 2022].
+[p2.s4] (introduction, text, p2) These biological agents, derived from human cells, present an unprecedented opportunity to study the formation of learned world models not as an abstract computational process, but as a tangible biological phenomenon rooted in the physical principles of synaptic plasticity.
+[p2.s5] (introduction, text, p2) Here, we present a comprehensive framework for designing, scaling, and evaluating virtual environments specifically tailored to induce and investigate learning in organoid-based agents.
+[p2.s6] (introduction, text, p2) We make three primary contributions.
+[p2.s7] (introduction, text, p2) First, we introduce a curriculum of three distinct environments, each designed to probe a different facet of decision-making and world modeling, ranging from simple state avoidance to dynamic, long-horizon interception tasks.
+[p2.s8] (introduction, text, p2) We formalize the complete closed-loop system, including sensory state encoding, motor action decoding, and a reinforcement mechanism grounded in neuroscientific principles.
+[p2.s9] (introduction, text, p2) Second, we propose a novel approach for evaluating an agent’s learned world model, moving beyond behavioral metrics to directly measure the underlying biophysical changes in synaptic strength, namely Long-Term Potentiation (LTP) and Long-Term Depression (LTD).
+[p2.s10] (introduction, text, p2) This allows us to correlate task proficiency with the physical reorganization of the agent’s neural architecture.
+[p2.s11] (introduction, text, p2) Third, we introduce a generative, meta-learning framework that leverages a Large Language Model (LLM) to automate the design and optimization of experimental protocols.
+[p2.s12] (introduction, text, p2) This positions the LLM as a tool for goal-directed environment generation, enabling a new paradigm for scaling and accelerating research into embodied intelligence.
+[p2.s13] (introduction, text, p2) By wedding model-based reinforcement learning concepts with a physical biological system, our work offers a unique platform to advance our understanding of how embodied agents learn to understand, predict, and interact with their world.
+[p2.s14] (related work, heading, p2) Related work
+[p2.s15] (related work, text, p2) The concept of embodying living neural tissue within artificial environments to study learning and adaptation has a rich history.
+[p2.s16] (related work, text, p2) Foundational work with dissociated 2D neuronal cultures on multi-electrode arrays (MEAs) established the principle of in vitro embodiment, demonstrating that neurally-controlled animats could learn to navigate simulated worlds and exhibit goal-directed behavior when provided with a closed-loop system of sensory feedback and motor control [DeMarse et al., 2001].
+[p2.s17] (related work, text, p2) This research provided the first proof-of-concept that biological neural networks, de-coupled from a biological body, could form instrumental relationships with an external, virtual world.
+[p2.s18] (related work, text, p2) The evolution from flat, 2D cultures to 3D neural organoids marks a profound leap in biological fidelity [Lancaster et al., 2013].
+[p2.s19] (related work, text, p2) Organoids leverage the principles of developmental self-organization [Zhang et al., 2022] to recapitulate the complex cytoarchitecture, cellular diversity, and developmental trajectories of the human brain.
+[p2.s20] (related work, text, p2) This methodology has produced both unguided cerebral organoids, which stochastically generate multiple brain regions to model inter-regional interactions [Lancaster and Knoblich, 2014], and guided organoids, which use morphogens to direct differentiation toward specific brain regions (e.g., cortex) for improved reproducibility [Shaker et al., 2022, Pavlinek et al., 2025].
+[p2.s21] (related work, text, p2) This offers a far richer substrate for investigating the network-level phenomena that underpin complex decision-making and the formation of internal models.
+[p2.s22] (related work, text, p2) Recent work has successfully demonstrated that these organoid-based systems can learn to perform tasks, such as playing a simplified version of the game Pong, by harnessing their inherent plasticity [Kagan et al., 2022].
+[p2.s23] (related work, text, p2) Our framework builds directly upon these advancements by grounding the learning mechanism in the free-energy principle [Friston, 2010].
+[p2.s24] (related work, text, p2) This theoretical framework posits that self-organizing systems, including the brain, act to minimize prediction error or surprise.
+[p2.s25] (related work, text, p2) Within this paradigm, predictable sensory stimuli can be interpreted as an intrinsic reward, reinforcing the policies that led to them, while unpredictable, high-entropy stimuli act as an aversive signal or punishment, indicating a failure of the agent’s internal world model.
+[p2.s26] (related work, text, p2) This provides a powerful, neuro-plausible mechanism
+[p3.s1] (related work, text, p3) for implementing model-based reinforcement learning, where feedback directly drives the refinement of the agent’s predictive model of its environment.
+[p3.s2] (related work, text, p3) Furthermore, our work introduces a significant methodological innovation by employing an LLM to automate the design of experimental protocols.
+[p3.s3] (related work, text, p3) This aligns with an emergent trend of leveraging AI for autonomous scientific discovery.
+[p3.s4] (related work, text, p3) Such systems have already demonstrated success in optimizing complex processes in domains like chemistry and materials science [Boiko et al., 2023].
+[p3.s5] (related work, text, p3) By applying this paradigm to the training of embodied agents, we propose a system where the LLM acts as a meta-controller, designing the very worlds and curricula in which the biological agent learns.
+[p3.s6] (related work, text, p3) This approach addresses leveraging the knowledge within LLMs to guide agent decision-making, extending the concept to guide the entire learning and discovery process itself.
+[p3.s7] (methods, heading, p3) Methods
+[p3.s8] (methods, fragment, p3) 3.1 Multi-electrode array interface
+[p3.s9] (methods, text, p3) All proposed experiments are built upon a multi-electrode array (MEA) platform, which provides the critical bidirectional interface for embodying the biological agent.
+[p3.s10] (methods, text, p3) This platform must be capable of concurrent, high-fidelity stimulation and recording from the neural culture.
+[p3.s11] (methods, text, p3) For simplicity and reproducibility, we assume a setup with at least four distinct electrode groups (A, B, C, D), which can be spatially organized across the array.
+[p3.s12] (methods, text, p3) Each group can consist of one or more electrodes.
+[p3.s13] (methods, text, p3) Groups A and B are designated for recording spontaneous and evoked neural activity, serving as the agent’s motor output channels.
+[p3.s14] (methods, text, p3) Groups C and D are dedicated to delivering patterned electrical stimuli, functioning as the agent’s sensory input channels.
+[p3.s15] (methods, text, p3) However, the scaling of environments and the fine-grained evaluation of the world model ideally require more advanced interfaces.
+[p3.s16] (methods, text, p3) These include high-density CMOS-based MEAs (HD-MEAs), which offer thousands of electrodes for high-resolution field potential imaging [Yokoi et al., 2025], or flexible mesh and 3D-pillar MEAs that achieve superior volumetric integration and signal quality with 3D tissues [McDonald et al., 2023].
+[p3.s17] (methods, text, p3) This architecture forms the physical link between the virtual environment and the biological substrate.
+[p3.s18] (methods, fragment, p3) 3.2 Biological substrates and embodiment
+[p3.s19] (methods, text, p3) The primary biological substrate for this work is the human neural organoid, chosen for its structural and cellular complexity [Lancaster et al., 2013].
+[p3.s20] (methods, text, p3) The success of any training protocol is critically contingent on the developmental maturity and long-term viability of these organoids.
+[p3.s21] (methods, text, p3) Maturation and Culture Requirements: Neural organoids require a protracted in vitro culture period, typically a minimum of 60-90 days, to develop the cellular diversity (including neurons, astrocytes, and other glia [Porciúncula et al., 2021]) and functional network activity, such as synchronized bursting, required for learning [Fair et al., 2020, Giandomenico et al., 2021].
+[p3.s22] (methods, text, p3) During this extended maturation, organoids must be maintained in a dynamic culture system, such as on an orbital shaker or in a spinning bioreactor.
+[p3.s23] (methods, text, p3) This is essential to enhance nutrient and oxygen diffusion, preventing the formation of a hypoxic or necrotic core that compromises tissue health and experimental reproducibility [Zhang et al., 2022].
+[p3.s24] (methods, text, p3) Long-term viability is further supported by specialized, serum-free media formulations (e.g., BrainPhys-based media) supplemented with neurotrophic factors like BDNF and GDNF [Zhang et al., 2022, Fair et al., 2020].
+[p3.s25] (methods, text, p3) Protocol Choice and Reproducibility: The experiments proposed can utilize organoids from either guided or unguided differentiation protocols.
+[p3.s26] (methods, text, p3) Guided protocols, which use exogenous morphogens to direct differentiation towards a specific regional identity like the dorsal forebrain [Shaker et al., 2022], are preferred for tasks requiring high reproducibility and lower inter-organoid variability.
+[p3.s27] (methods, text, p3) Unguided protocols, which rely on intrinsic self-organization, generate a more complex and heterogeneous mix of brain regions [Lancaster and Knoblich, 2014], but this stochasticity presents a significant challenge for controlled learning experiments.
+[p3.s28] (methods, text, p3) Therefore, a semi-guided protocol [Fitzgerald et al., 2024] or the use of guided cortical organoids represents the most promising balance of complexity and consistency.
+[p3.s29] (methods, text, p3) Integration with the MEA: For all experiments, healthy, mature organoids must be selected and carefully plated onto the MEA surface, which is pre-treated with adhesion-promoting molecules like Poly-D-Lysine and Laminin [Hales et al., 2010].
+[p3.s30] (methods, text, p3) A stable, high-quality electrical interface is achieved by using surface tension to gently attach the organoid [Yokoi et al., 2025] and allowing the
+[p4.s1] (methods, text, p4) system to acclimatize at 37°C and 5% CO2 for at least 45-90 minutes before recording to establish a stable baseline [Fair et al., 2020].
+[p4.s2] (methods, text, p4) While this paper focuses on whole organoids, an alternative for higher-throughput screening of the LLM-generated protocols would be to use 2.5D dissociated organoid cultures, which sacrifice 3D architecture for improved homogeneity [Pavlinek et al., 2025].
+[p4.s3] (methods, text, p4) 3.3 Inducing world model formation via predictive coding and reinforcement
+[p4.s4] (methods, text, p4) The core learning mechanism of our framework is predicated on the principles of model-based reinforcement learning (RL), operationalized through the neuro-plausible lens of the free-energy principle [Friston, 2010].
+[p4.s5] (methods, text, p4) This principle suggests that biological agents inherently act to minimize the discrepancy between their predictions about the world and the sensory evidence they receive, a quantity known as surprise or prediction error.
+[p4.s6] (methods, text, p4) In our framework, we leverage this concept by designing feedback signals to be either highly predictable (low surprise) or highly unpredictable (high surprise), serving as functional proxies for positive and negative reinforcement, respectively.
+[p4.s7] (methods, text, p4) This mechanism provides the essential error signals required to drive synaptic plasticity, the biological substrate for updating the agent’s internal world model.
+[p4.s8] (methods, text, p4) Reward (Model Confirmation).
+[p4.s9] (methods, text, p4) A reward signal, delivered upon achieving a desirable state (e.g., capturing prey), is implemented as a predictable, low-entropy electrical stimulus.
+[p4.s10] (methods, text, p4) A concrete implementation involves delivering a consistent, low-frequency sinusoidal wave across all stimulation electrodes.
+[p4.s11] (methods, text, p4) This spatially and temporally predictable sensory input minimizes surprise, serving as a confirmation signal that reinforces the agent’s preceding policy and strengthens its internal model of successful state-action sequences.
+[p4.s12] (methods, text, p4) An alternative biological implementation involves the targeted delivery of dopamine via UV light-controlled uncaging.
+[p4.s13] (methods, text, p4) This is achieved by perfusing the culture with a biologically inactive ’caged’ dopamine compound; a focused pulse of light then cleaves the caging group, releasing active dopamine at a precise spatiotemporal location [Ellis-Davies, 2019].
+[p4.s14] (methods, text, p4) This directly activates the brain’s reward pathways, which are known to encode reward prediction errors [Schultz, 1998] and are crucial for inducing long-term potentiation [Schultz et al., 1997].
+[p4.s15] (methods, text, p4) Punishment (Model Violation).
+[p4.s16] (methods, text, p4) Conversely, a punishment signal, corresponding to an undesirable outcome (e.g., entering an aversive zone), is delivered as an unpredictable, high-entropy stimulus.
+[p4.s17] (methods, text, p4) This is implemented by applying a white-noise electrical signal, characterized by random amplitude and frequency, to a randomly selected subset of stimulation electrodes.
+[p4.s18] (methods, text, p4) This chaotic and surprising sensory input functions as a powerful error signal, indicating a violation of the agent’s predictive model.
+[p4.s19] (methods, text, p4) The objective is to drive the network to update its policy to avoid states and actions that lead to such high-surprise, model-violating outcomes, providing a direct test of computational theories like the Free Energy Principle [Mazzaglia et al., 2022].
+[p4.s20] (methods, text, p4) This bipolar feedback scheme directly translates the abstract principles of reinforcement learning into tangible biophysical drivers of change.
+[p4.s21] (methods, text, p4) By selectively confirming successful policies with predictable rewards and signaling model failures with unpredictable punishments, the framework compels the biological neural network to iteratively build and refine an internal model that can better predict and control its virtual environment.
+[p4.s22] (methods, text, p4) Encoding State. To enable the formation of a world model, the agent must receive information about the state of its environment.
+[p4.s23] (methods, text, p4) The agent’s location, or the location of objects in the virtual world, is encoded through patterned electrical stimulation.
+[p4.s24] (methods, text, p4) For a discrete state space with 8 locations, each location can be mapped to a specific stimulation electrode within a sensory group.
+[p4.s25] (methods, text, p4) For continuous or higher-dimensional states, information can be rate-coded, where the frequency of stimulation on a given electrode corresponds to a variable like distance or position along an axis.
+[p4.s26] (methods, text, p4) This provides the raw sensory data from which the agent must construct its model.
+[p4.s27] (methods, text, p4) 3.4 Evaluating the embodied world model: From task performance to synaptic correlates
+[p4.s28] (methods, text, p4) A profound advantage of employing a biological agent is the ability to move beyond simplistic behavioral metrics and directly measure learning as the physical reorganization of the agent’s underlying neural substrate.
+[p4.s29] (methods, text, p4) Our framework proposes a multi-scale evaluation strategy to quantify this plasticity, allowing us to correlate improvements in decision-making with the specific biological changes that constitute the learned world model.
+[p5.s1] (methods, text, p5) At the functional network level, we can probe synaptic efficacy by measuring field excitatory postsynaptic potentials (fEPSPs) before and after training epochs.
+[p5.s2] (methods, text, p5) By delivering a controlled test pulse to a stimulation electrode and recording the evoked potential in a downstream population, the slope of the fEPSP serves as a robust proxy for synaptic strength.
+[p5.s3] (methods, text, p5) A sustained increase in this slope post-training is the canonical electrophysiological signature of long-term potentiation (LTP), while a decrease signifies long-term depression (LTD).
+[p5.s4] (methods, text, p5) This plasticity can be actively probed by applying specific induction protocols, such as high-frequency tetanic stimulation (e.g., 100 Hz) to induce LTP or prolonged low-frequency stimulation (e.g., 1 Hz) to induce LTD [Nabavi et al., 2014].
+[p5.s5] (methods, text, p5) This provides a direct, quantifiable link between the agent’s interactive experience and the Hebbian plasticity mechanisms thought to underlie learning and memory [Bliss and Lomo, 1973, Malenka and Bear, 2004].
+[p5.s6] (methods, text, p5) To resolve how neural populations encode task variables and represent the world model at a finer scale, we can employ optical imaging.
+[p5.s7] (methods, text, p5) In organoids engineered to express Genetically Encoded Calcium Indicators (GECIs) like GCaMP [Chen et al., 2013], often delivered via AAV transduction [Giandomenico et al., 2021], two-photon microscopy enables longitudinal tracking of the activity of hundreds of individual neurons.
+[p5.s8] (methods, text, p5) This approach is ideally performed simultaneously with MEA recording to correlate cellular-level calcium transients with network-level electrical events [Irwin and Allen, 2013].
+[p5.s9] (methods, text, p5) This technique allows us to observe the evolution of network dynamics as learning progresses, potentially identifying the emergence of stable neural ensembles that represent specific states, actions, or environmental features.
+[p5.s10] (methods, text, p5) Changes in the synchrony, firing rate, and spatial organization of these calcium transients can elucidate how the agent’s internal model is formed, stored, and refined through goal-directed interaction.
+[p5.s11] (methods, text, p5) Finally, at the conclusion of an experiment, post-hoc molecular analyses can reveal the structural correlates of the observed functional changes.
+[p5.s12] (methods, text, p5) Immunohistochemistry can be used to visualize the molecular machinery of plasticity.
+[p5.s13] (methods, text, p5) For example, staining for the differential trafficking of AMPA and NMDA receptor subunits can expose changes in synaptic receptor density, a key mechanism underlying the expression of LTP and LTD [Malenka and Bear, 2004].
+[p5.s14] (methods, text, p5) This can be complemented by staining for presynaptic (e.g., Synapsin-1) and postsynaptic (e.g., PSD-95) markers to quantify changes in synapse density [Yakoub and Sadek, 2019], general cell-type markers (e.g., MAP2 for neurons, GFAP for astrocytes) to assess culture health, and activity-dependent immediate early genes like c-Fos to identify the specific neuronal ensembles that were recently active [Heo et al., 2023].
+[p5.s15] (methods, text, p5) By integrating these electrophysiological, optical, and molecular benchmarks, we can construct a comprehensive portrait of learning that bridges behavioral performance with the fundamental principles of neural adaptation, offering a ground-truth look into the learned world model.
+[p5.s16] (methods, heading, p5) Environments
+[p5.s17] (methods, text, p5) We propose a curriculum of three virtual environments, each designed to incrementally increase the demands on the agent’s world modeling and decision-making capabilities.
+[p5.s18] (methods, fragment, p5) 4.1 Environment 1: Conditional avoidance
+[p5.s19] (methods, text, p5) This foundational experiment implements a classic aversive conditioning task, designed to test the agent’s ability to build a simple world model that associates a specific region of its state space with negative outcomes and to develop a policy to actively avoid it.
+[p5.s20] (methods, text, p5) This environment, inspired by foundational experiments in learning theory [Miller, 1948], probes the most basic form of goaldirected behavior: avoidance of harm.
+[p5.s21] (methods, text, p5) A schematic is shown in Figure 1.
+[p5.s22] (methods, caption, p5) Figure 1: Diagram of the Conditional Avoidance environment. The agent, a neural organoid, is embodied in a 1D world. Its decision to move left or right is decoded from neural activity. Entering the aversive zone triggers unpredictable punishment, driving the agent to learn a world model where that region is associated with negative outcomes.
+[p6.s1] (methods, fragment, p6) 4.1.1 Protocol description
+[p6.s2] (methods, text, p6) 1. State Representation and Sensory Encoding: The agent is embodied as a point in a onedimensional grid of 8 positions.
+[p6.s3] (methods, text, p6) Its current location is continuously conveyed via a unique spatiotemporal electrical stimulation pattern delivered across sensory electrode groups C and D. This provides the organoid with proprioceptive information about its virtual location.
+[p6.s4] (methods, text, p6) The state space is partitioned into a safe zone (positions 1-5) and an aversive zone (positions 6-8).
+[p6.s5] (methods, text, p6) 2. Action Decoding and Execution: The agent’s intended movement is decoded by comparing the aggregate spike counts recorded from motor output groups A and B over a discrete time window T. If the integrated activity from group A exceeds that of group B, the agent’s virtual position is decremented (action: move left).
+[p6.s6] (methods, text, p6) Conversely, if group B’s activity is dominant, the position is incremented (action: move right).
+[p6.s7] (methods, text, p6) This establishes a simple, differential mapping from network activity to a binary action space.
+[p6.s8] (methods, text, p6) 3. Feedback and State Transition: The environment delivers feedback contingent on the agent’s state.
+[p6.s9] (methods, text, p6) Upon entering the aversive zone, the agent receives an unpredictable, high-entropy electrical stimulus (punishment).
+[p6.s10] (methods, text, p6) The intensity of this stimulus is scaled with the depth of incursion (e.g., amplitude at position 8 > 7 > 6), providing a gradient that can accelerate learning.
+[p6.s11] (methods, text, p6) Conversely, successfully remaining in the safe zone for a sustained duration of Z timesteps triggers a predictable, low-entropy stimulus (reward).
+[p6.s12] (methods, fragment, p6) Initialize environment and agent interface initialize_platform (groups_A , B, C, D) agent_position = random.choice( columns_1_to_5 ) safe_zone_timer = 0
+[p6.s13] (methods, fragment, p6) Main experimental loop while experiment_running : # 1. State representation (sensory input) encode_position_as_stimulus (groups_C_D , agent_position )
+[p6.s14] (methods, text, p6) # 2. Action decoding (motor output) spikes_A = record_spikes(group_A , window=T_ms) spikes_B = record_spikes(group_B , window=T_ms)
+[p6.s15] (methods, text, p6) if spikes_A > spikes_B:
+[p6.s16] (methods, text, p6) agent_position = max(1, agent_position - 1) # Move left elif spikes_B > spikes_A: agent_position = min(8, agent_position + 1) # Move right
+[p6.s17] (methods, fragment, p6) # 3. Feedback and state transition if agent_position in columns_1_to_5 : # In safe zone
+[p6.s18] (methods, text, p6) safe_zone_timer += 1 if safe_zone_timer >= Z: deliver_reward (groups_C_D) # Predictable stimulus safe_zone_timer = 0 else: # In aversive zone safe_zone_timer = 0 punishment_amplitude = calculate_amplitude ( agent_position ) deliver_punishment (groups_C_D , amplitude= punishment_amplitude )
+[p6.s19] (methods, heading, p6) Listing 1: Pseudocode for conditional avoidance task
+[p6.s20] (methods, fragment, p6) 4.1.2 Environmental scaling and long-horizon planning
+[p6.s21] (methods, text, p6) • Dimensionality: The task’s complexity can be significantly increased by scaling the world from a 1D line to a 2D grid or a 3D volume.
+[p6.s22] (methods, text, p6) A 2D environment requires a more sophisticated world model representing an (x, y) state, which could be encoded using separate electrode groups or frequency channels for each axis.
+[p6.s23] (methods, text, p6) The action space must expand to four cardinal directions, demanding a more complex motor decoding scheme, such as using four distinct recording sites or interpreting more complex spatio-temporal firing patterns.
+[p6.s24] (methods, text, p6) A pseudocode implementation is provided in Listing 2.
+[p7.s1] (methods, text, p7) Initialize a 10x10 grid environment GRID_SIZE = 10 agent_pos = (random.randint (0, GRID_SIZE -1), random.randint (0,
+[p7.s2] (methods, text, p7) 4)) # Start in safe half aversive_zone_x = range(GRID_SIZE // 2, GRID_SIZE) # Right half is aversive
+[p7.s3] (methods, text, p7) Assume 4 recording sites (A_up , A_down , B_left , B_right) initialize_platform (groups_A_up , A_down , B_left , B_right , C, D)
+[p7.s4] (methods, text, p7) while experiment_running : # 1.
+[p7.s5] (methods, text, p7) State representation (2D) encode_position_stimulus (group_C , axis=’x’, value=agent_pos [0]) encode_position_stimulus (group_D , axis=’y’, value=agent_pos [1])
+[p7.s6] (methods, text, p7) # 2. Action decoding (4-way movement) spikes_up = record_spikes (group_A_up , window=T_ms) spikes_down = record_spikes (group_A_down , window=T_ms) spikes_left = record_spikes (group_B_left , window=T_ms) spikes_right = record_spikes (group_B_right , window=T_ms)
+[p7.s7] (methods, fragment, p7) action = determine_dominant_action (spikes_up , spikes_down ,
+[p7.s8] (methods, fragment, p7) spikes_left , spikes_right)
+[p7.s9] (methods, fragment, p7) # Update position based on decoded action x, y = agent_pos if action == ’UP’: y = min(GRID_SIZE - 1, y + 1) if action == ’DOWN ’: y = max(0, y - 1) if action == ’LEFT ’: x = max(0, x - 1) if action == ’RIGHT ’: x = min(GRID_SIZE - 1, x + 1) agent_pos = (x, y)
+[p7.s10] (methods, text, p7) # 3. Feedback based on 2D zone if agent_pos [0] in aversive_zone_x :
+[p7.s11] (methods, text, p7) punishment_amplitude = calculate_amplitude (agent_pos [0]) deliver_punishment (groups_C_D , amplitude=
+[p7.s12] (methods, text, p7) punishment_amplitude ) else:
+[p7.s13] (methods, fragment, p7) deliver_reward (groups_C_D) # Simplified: reward for being
+[p7.s14] (methods, fragment, p7) in safe zone
+[p7.s15] (methods, heading, p7) Listing 2: Pseudocode for 2D conditional avoidance
+[p7.s16] (methods, text, p7) • Zone Complexity and Planning: The simple binary safe/aversive partition can be replaced with more complex spatial arrangements that require rudimentary planning.
+[p7.s17] (methods, text, p7) For example, the agent could be rewarded for navigating a narrow, winding path or for solving a simple maze defined by aversive boundaries.
+[p7.s18] (methods, text, p7) This challenges the agent to build a world model that represents an extended spatial policy rather than a single boundary. See Listing 3.
+[p7.s19] (methods, fragment, p7) Define a maze as a grid where 1=path , 0= wall maze_layout = [ [1, 1, 1, 0, 1], [0, 1, 0, 0, 1], [1, 1, 1, 1, 1], [1, 0, 1, 0, 1], [1, 1, 1, 0, 1] ] start_pos , goal_pos = (0, 0), (4, 4) agent_pos = start_pos
+[p7.s20] (methods, text, p7) while experiment_running : # State and Action decoding remain similar to 2D avoidance encode_position_stimulus (group_C , axis=’x’, value=agent_pos [0]) encode_position_stimulus (group_D , axis=’y’, value=agent_pos [1])
+[p8.s1] (methods, text, p8) action = decode_4way_movement (groups_A_B) next_pos = calculate_next_pos (agent_pos , action)
+[p8.s2] (methods, fragment, p8) # 3. Feedback and state transition based on maze structure x, y = next_pos if maze_layout[y][x] == 1: # Valid path agent_pos = next_pos if agent_pos == goal_pos:
+[p8.s3] (methods, text, p8) deliver_reward (groups_C_D) agent_pos = start_pos # Reset to start else: # Hit a wall
+[p8.s4] (methods, text, p8) deliver_punishment (groups_C_D) # Agent does not move if it tries to enter a wall
+[p8.s5] (methods, heading, p8) Listing 3: Pseudocode for maze navigation task
+[p8.s6] (methods, text, p8) • Dynamic Environments and Adaptation: To probe the adaptability of the learned world model, the environment can be made non-stationary.
+[p8.s7] (methods, text, p8) The boundary of the safe zone could slowly shift over the course of an experiment, or the goal location in a maze could change after a block of successful trials.
+[p8.s8] (methods, text, p8) This forces the agent to extinguish a previously learned policy and acquire a new one, providing a direct assay for the flexibility and update speed of its internal model (see Listing 4).
+[p8.s9] (methods, fragment, p8) Initialize environment with a moving boundary agent_position = 4 safe_zone_boundary = 5 # Initially , positions 1-5 are safe boundary_shift_interval = 100 # Timesteps before boundary moves timestep = 0
+[p8.s10] (methods, text, p8) while experiment_running : # 1.
+[p8.s11] (methods, text, p8) State representation & 2.
+[p8.s12] (methods, text, p8) Action decoding (same as 1D) encode_position_as_stimulus (groups_C_D , agent_position ) agent_position = update_position_from_spikes (groups_A_B ,
+[p8.s13] (methods, fragment, p8) agent_position )
+[p8.s14] (methods, fragment, p8) # 3. Feedback based on the DYNAMIC boundary if agent_position <= safe_zone_boundary : deliver_reward (groups_C_D) else:
+[p8.s15] (methods, fragment, p8) deliver_punishment (groups_C_D)
+[p8.s16] (methods, fragment, p8) # 4. Update the environment itself timestep += 1 if timestep % boundary_shift_interval == 0: # Shift the boundary occasionally , forcing the agent ’s world model to adapt if random.choice ([True , False ]):
+[p8.s17] (methods, text, p8) safe_zone_boundary = max(1, safe_zone_boundary - 1) else:
+[p8.s18] (methods, fragment, p8) safe_zone_boundary = min( safe_zone_boundary + 1, 8)
+[p8.s19] (methods, heading, p8) Listing 4: Pseudocode for dynamic avoidance task
+[p8.s20] (methods, fragment, p8) 4.2 Environment 2: Goal-seeking in a predator-prey scenario
+[p8.s21] (methods, text, p8) This task elevates the cognitive demand by requiring the agent (predator) to actively seek a dynamic goal (prey) rather than merely avoiding a static negative state.
+[p8.s22] (methods, text, p8) This environment simulates the fundamental evolutionary pressures of foraging, which necessitates the development of efficient world models for locating and capturing resources under uncertainty [Stephens and Krebs, 1986].
+[p8.s23] (methods, text, p8) A diagram is shown in Figure 2.
+[p9.s1] (methods, caption, p9) Figure 2: Diagram of the 1D Predator-Prey environment. The agent (predator) must interpret sensory information about its own location and the prey’s location to decide on an action. A successful capture is rewarded, driving the agent to build a world model that supports goal-directed navigation.
+[p9.s2] (methods, fragment, p9) 4.2.1 Protocol description
+[p9.s3] (methods, text, p9) 1. State Representation and Sensory Encoding: The world state is defined by the positions of both the predator and the prey on separate 8-position grids.
+[p9.s4] (methods, text, p9) The agent receives this information via two distinct sensory channels: the prey’s location (exteroceptive information) is encoded by stimulating a specific electrode in group C, while the agent’s own location (proprioceptive information) is encoded via group D. This separation provides distinct data streams for building a model of itself in relation to the goal.
+[p9.s5] (methods, text, p9) 2. Action Decoding and Execution: The motor decoding mechanism remains identical to the avoidance task, where differential activity between recording groups A and B determines left or right movement for the predator.
+[p9.s6] (methods, text, p9) 3. Feedback and State Transition: A predictable reward is delivered when the predator’s position matches the prey’s position (a successful capture).
+[p9.s7] (methods, text, p9) Upon capture, the prey respawns at a new random location, initiating a new trial.
+[p9.s8] (methods, text, p9) Punishment, in the form of an unpredictable stimulus, is delivered if the agent fails to capture the prey within a time limit of Z timesteps, encouraging efficient policies.
+[p9.s9] (methods, text, p9) Initialize environment predator_pos = random.choice(A1_to_A8) prey_pos = random.choice(B1_to_B8) time_since_reward = 0
+[p9.s10] (methods, fragment, p9) Main experimental loop while experiment_running : # Optional: Update prey position for dynamic version # prey_pos = move_prey_procedurally (prey_pos)
+[p9.s11] (methods, text, p9) # 1. State representation encode_stimulus(group_C , position=prey_pos) encode_stimulus(group_D , position= predator_pos )
+[p9.s12] (methods, text, p9) # 2. Action decoding spikes_A = record_spikes(group_A , window=T_ms) spikes_B = record_spikes(group_B , window=T_ms)
+[p9.s13] (methods, text, p9) if spikes_A > spikes_B:
+[p9.s14] (methods, text, p9) predator_pos = max(1, predator_pos - 1) elif spikes_B > spikes_A: predator_pos = min(8, predator_pos + 1)
+[p9.s15] (methods, fragment, p9) # 3. Feedback and state transition if predator_pos == prey_pos:
+[p9.s16] (methods, fragment, p9) deliver_reward (groups_C_D) prey_pos = random.choice(B1_to_B8) # Respawn prey time_since_reward = 0 else:
+[p9.s17] (methods, fragment, p9) time_since_reward += 1
+[p9.s18] (methods, text, p9) if time_since_reward >= Z:
+[p10.s1] (methods, text, p10) deliver_punishment (groups_C_D) prey_pos = random.choice(B1_to_B8) # Respawn prey time_since_reward = 0
+[p10.s2] (methods, heading, p10) Listing 5: Pseudocode for predator-prey task
+[p10.s3] (methods, fragment, p10) 4.2.2 Environmental scaling and multi-agent systems
+[p10.s4] (methods, text, p10) • Dimensionality and Search Strategy: Scaling the world to 2D or 3D transforms the task from a simple directional problem into a genuine search problem.
+[p10.s5] (methods, text, p10) The agent must learn an efficient search strategy (e.g., patterned, memory-guided, or random) to locate the prey in a vastly larger state space.
+[p10.s6] (methods, text, p10) This places significant demands on the world model’s capacity to integrate sensory information over extended time horizons to infer the target’s location. See Listing 6.
+[p10.s7] (methods, text, p10) Initialize a 10x10 grid environment GRID_SIZE = 10 predator_pos = (random.randint (0, 9), random.randint (0, 9)) prey_pos = (random.randint (0, 9), random.randint (0, 9))
+[p10.s8] (methods, fragment, p10) while experiment_running : # 1. State representation (2D) # Encode prey position using spatial location on group C and frequency for y-axis encode_stimulus (group_C , axis=’x’, value=prey_pos [0]) encode_stimulus (group_C , axis=’y’, value=prey_pos [1],
+[p10.s9] (methods, text, p10) use_freq_mod=True) # Encode predator position similarly on group D encode_stimulus (group_D , axis=’x’, value=predator_pos [0]) encode_stimulus (group_D , axis=’y’, value=predator_pos [1],
+[p10.s10] (methods, fragment, p10) use_freq_mod=True)
+[p10.s11] (methods, text, p10) # 2. Action decoding (4-way movement) action = decode_4way_movement (groups_A_B) predator_pos = update_2d_position (predator_pos , action ,
+[p10.s12] (methods, heading, p10) GRID_SIZE)
+[p10.s13] (methods, fragment, p10) # 3. Feedback for 2D capture if predator_pos == prey_pos:
+[p10.s14] (methods, text, p10) deliver_reward (groups_C_D) prey_pos = (random.randint (0, 9), random.randint (0, 9))
+[p10.s15] (methods, heading, p10) Listing 6: Pseudocode for 2D predator-prey task
+[p10.s16] (methods, text, p10) • Introduction of an Adversary: A second mobile entity, an adversary, can be introduced, creating a multi-objective task: approach prey while avoiding the adversary.
+[p10.s17] (methods, text, p10) The adversary’s location would be encoded on a separate sensory channel (e.g., via a distinct stimulation frequency).
+[p10.s18] (methods, text, p10) Its behavior could range from a random walk to actively tracking the agent, requiring the agent’s world model to account for multiple dynamic entities with different behavioral characteristics. See Listing 7.
+[p10.s19] (methods, fragment, p10) Add a third entity , the adversary predator_pos = 5 prey_pos = 2 adversary_pos = 8 DANGER_RADIUS = 2
+[p10.s20] (methods, fragment, p10) while experiment_running : # Adversary moves with a simple policy (e.g., towards predator) adversary_pos = move_adversary (adversary_pos , predator_pos )
+[p10.s21] (methods, text, p10) # 1. State representation (includes adversary location) encode_stimulus (group_C , position=prey_pos , pattern=’prey ’) encode_stimulus (group_D , position=predator_pos , pattern=’self ’)
+[p11.s1] (methods, fragment, p11) # Use different frequency/amplitude to encode adversary on a sensory channel encode_stimulus (group_C , position=adversary_pos , pattern=’
+[p11.s2] (methods, fragment, p11) adversary ’)
+[p11.s3] (methods, text, p11) # 2. Action decoding (same as 1D) predator_pos = update_position_from_spikes (groups_A_B ,
+[p11.s4] (methods, fragment, p11) predator_pos)
+[p11.s5] (methods, fragment, p11) # 3. Feedback with dual objective if abs(predator_pos - adversary_pos) < DANGER_RADIUS:
+[p11.s6] (methods, text, p11) deliver_punishment (groups_C_D , amplitude=’high ’) predator_pos = random.choice(range (1 ,9)) # Reset on capture elif predator_pos == prey_pos: deliver_reward (groups_C_D) prey_pos = random.choice(range (1 ,9))
+[p11.s7] (methods, heading, p11) Listing 7: Pseudocode for predator-prey with an adversary
+[p11.s8] (methods, text, p11) • Multi-Organoid Systems: The framework can be extended to create a simple competitive ecosystem.
+[p11.s9] (methods, text, p11) One organoid could control the prey and a second could control the predator, allowing their policies to co-evolve.
+[p11.s10] (methods, text, p11) This can be further extended to a linear food chain (Organoid A is prey to B, B is prey to C) or a cyclical model, in providing a novel platform to study the emergence of complex, hierarchical strategies in a multi-agent biological system.
+[p11.s11] (methods, text, p11) A pseudocode implementation for a two-organoid system is available in Listing 8.
+[p11.s12] (methods, fragment, p11) Initialize two separate MEA platforms organoid_predator = MEA_Platform (id=1) organoid_prey = MEA_Platform(id=2)
+[p11.s13] (methods, fragment, p11) Initialize shared game state predator_pos = 5 prey_pos = 3
+[p11.s14] (methods, fragment, p11) while experiment_running : # PREDATOR ORGANOID ’S TURN # 1a. Send state to predator organoid organoid_predator .encode_state (predator_pos , prey_pos) # 2a. Get action from predator organoid predator_action = organoid_predator . decode_action () predator_pos = update_position (predator_pos , predator_action )
+[p11.s15] (methods, fragment, p11) # PREY ORGANOID ’S TURN # 1b. Send state to prey organoid organoid_prey.encode_state (prey_pos , predator_pos) # 2b. Get action from prey organoid prey_action = organoid_prey . decode_action () prey_pos = update_position (prey_pos , prey_action)
+[p11.s16] (methods, fragment, p11) # 3. Deliver feedback to both based on outcome if predator_pos == prey_pos:
+[p11.s17] (methods, text, p11) organoid_predator . deliver_reward () organoid_prey. deliver_punishment () # Reset positions predator_pos , prey_pos = 5, 3
+[p11.s18] (methods, heading, p11) Listing 8: Pseudocode for multi-organoid predator-prey
+[p11.s19] (methods, fragment, p11) 4.3 Environment 3: Dynamic interception task (Pong)
+[p11.s20] (methods, text, p11) This experiment, based on the task from [Kagan et al., 2022], serves as a benchmark for goal-directed behavior in a more complex, continuous-time state space.
+[p11.s21] (methods, text, p11) Success in Pong requires the agent to build a predictive world model of the ball’s trajectory and to generate precisely timed actions to intercept it.
+[p11.s22] (methods, text, p11) The experimental layout is depicted in Figure 3.
+[p12.s1] (methods, caption, p12) Figure 3: The Pong environment. The organoid receives complex, multi-modal sensory input about the ball’s position (rate-coded distance, spatially-coded location) and must learn a predictive world model of the ball’s trajectory to control its paddle and achieve a successful interception.
+[p12.s2] (methods, fragment, p12) 4.3.1 Protocol description
+[p12.s3] (methods, text, p12) 1. Game State Update: The simulation first updates the ball’s position based on its current velocity vector, modeling the basic physics of momentum and collision within the 2D game world.
+[p12.s4] (methods, text, p12) 2. State Representation and Sensory Encoding: The continuous 2D position of the ball is conveyed to the organoid through a rich, multi-modal encoding scheme.
+[p12.s5] (methods, text, p12) The ball’s horizontal location (Xposition) is spatially encoded, where discrete regions of the X-axis map to specific stimulation electrodes across groups C and D. Concurrently, the ball’s vertical distance from the paddle (Yposition) is rate-coded, with stimulation frequency being inversely proportional to distance (e.g., high frequency when close, low frequency when far).
+[p12.s6] (methods, text, p12) This complex sensory input challenges the agent’s world model to integrate and interpret two distinct, continuous data streams to infer the ball’s state vector.
+[p12.s7] (methods, text, p12) 3. Action Decoding and Execution: The agent controls the vertical movement of its paddle.
+[p12.s8] (methods, text, p12) Higher aggregate spike rates from recording group A over a short time window (e.g., 10 ms) move the paddle up, while higher rates from group B move it down.
+[p12.s9] (methods, text, p12) This provides a continuous-like control mechanism.
+[p12.s10] (methods, text, p12) 4. Feedback: A successful interception (paddle-ball collision) results in a predictable reward, reinforcing the predictive model and the action policy.
+[p12.s11] (methods, text, p12) A failure to intercept (a miss) triggers an unpredictable punishment, signaling a failure in the model’s prediction or the agent’s control.
+[p12.s12] (methods, fragment, p12) Initialize game state and MEA interface game = PongGame ()
+[p12.s13] (methods, fragment, p12) Main game loop while game.is_active: # 1. Update game state game. update_ball_position () ball_x , ball_y = game. get_ball_position ()
+[p12.s14] (methods, text, p12) # 2. State representation encode_y_pos_rate_coded (groups_C_D , ball_y) encode_x_pos_spatial (groups_C_D , ball_x)
+[p12.s15] (methods, text, p12) # 3. Action decoding spikes_A = record_spikes(group_A , window =10 _ms) spikes_B = record_spikes(group_B , window =10 _ms)
+[p12.s16] (methods, text, p12) if spikes_A > spikes_B:
+[p12.s17] (methods, fragment, p12) game. move_paddle_up () elif spikes_B > spikes_A:
+[p13.s1] (methods, fragment, p13) game. move_paddle_down ()
+[p13.s2] (methods, text, p13) # 4. Feedback if game. check_collision ():
+[p13.s3] (methods, text, p13) deliver_reward_predictable (groups_C_D) game.ball_bounce () elif game.check_miss ():
+[p13.s4] (methods, fragment, p13) deliver_punishment_unpredictable (groups_C_D) game.reset_ball ()
+[p13.s5] (methods, heading, p13) Listing 9: Pseudocode for pong task
+[p13.s6] (methods, fragment, p13) 4.3.2 Environmental scaling and generalization
+[p13.s7] (methods, text, p13) • Generalization to Other Games: The core paradigm of Pong can be adapted to other classic arcade games to probe different cognitive functions and world modeling capabilities.
+[p13.s8] (methods, text, p13) For instance, Breakout would require the agent’s world model to incorporate the same ball and paddle, as well as a static array of targets, demanding precise spatial targeting to aim the ball.
+[p13.s9] (methods, text, p13) Space Invaders would introduce the complexities of dodging projectiles while timing offensive actions, requiring the world model to track multiple independent agents.
+[p13.s10] (methods, text, p13) A pseudocode implementation for Breakout is provided in Listing 10.
+[p13.s11] (methods, fragment, p13) Initialize Breakout game state game = BreakoutGame () # Includes paddle , ball , and bricks
+[p13.s12] (methods, fragment, p13) while game.is_active: # 1. Update game state (ball movement , etc.) game. update_ball_position ()
+[p13.s13] (methods, fragment, p13) # 2. State representation # Same as Pong: encode ball x (spatial) and y (rate -coded) encode_ball_state (groups_C_D , game. get_ball_position ()) # Could add info about brick layout (e.g., density in ball ’s path)
+[p13.s14] (methods, text, p13) # 3. Action decoding (paddle movement , now horizontal) spikes_A = record_spikes (group_A , window =10 _ms) spikes_B = record_spikes (group_B , window =10 _ms) if spikes_A > spikes_B:
+[p13.s15] (methods, fragment, p13) game. move_paddle_left () elif spikes_B > spikes_A: game. move_paddle_right ()
+[p13.s16] (methods, text, p13) # 4. Feedback collision_type = game. check_collisions () if collision_type == ’BRICK ’:
+[p13.s17] (methods, fragment, p13) deliver_reward_predictable (groups_C_D) game.remove_brick () game.ball_bounce () elif collision_type == ’PADDLE ’: # Neutral or small reward for just keeping ball in play game.ball_bounce () elif collision_type == ’MISS ’: deliver_punishment_unpredictable (groups_C_D) game.reset_ball ()
+[p13.s18] (methods, heading, p13) Listing 10: Pseudocode for breakout task
+[p13.s19] (methods, text, p13) • Competitive Multi-Organoid Systems: Pong provides an ideal testbed for multi-agent competition.
+[p13.s20] (methods, text, p13) Two distinct organoid-MEA systems can be linked to the same game instance, each controlling one of the paddles.
+[p13.s21] (methods, text, p13) This setup facilitates the direct study of competitive co-adaptation, where each biological agent must build a world model that includes the policy of its opponent.
+[p13.s22] (methods, text, p13) The evolution of rally lengths, shot patterns, and win/loss rates would serve as powerful metrics for inter-agent learning and strategic model formation (see Listing 11).
+[p14.s1] (methods, fragment, p14) Initialize two organoid interfaces and one shared game organoid_1 = MEA_Platform(id=1) organoid_2 = MEA_Platform(id=2) game = PongGame(two_player=True)
+[p14.s2] (methods, fragment, p14) while game.is_active: # 1. Update game state game. update_ball_position () ball_pos = game. get_ball_position ()
+[p14.s3] (methods, fragment, p14) # 2. Send state to both organoids # Each organoid receives the same world state information organoid_1. encode_ball_state (ball_pos) organoid_2. encode_ball_state (ball_pos)
+[p14.s4] (methods, text, p14) # 3. Decode actions from both organoids simultaneously action_1 = organoid_1. decode_paddle_movement () action_2 = organoid_2. decode_paddle_movement () game.move_paddle(player =1, action=action_1) game.move_paddle(player =2, action=action_2)
+[p14.s5] (methods, fragment, p14) # 4. Check for outcomes and deliver feedback independently if game. check_paddle1_miss ():
+[p14.s6] (methods, text, p14) organoid_1. deliver_punishment () organoid_2.deliver_reward () # Reward for opponent ’s miss game.reset_ball(server =2) elif game. check_paddle2_miss ():
+[p14.s7] (methods, text, p14) organoid_2. deliver_punishment () organoid_1.deliver_reward () game.reset_ball(server =1) elif game. check_paddle_hit ():
+[p14.s8] (methods, fragment, p14) game.ball_bounce () # Optional: deliver small reward to hitting player to encourage long rallies
+[p14.s9] (methods, heading, p14) Listing 11: Pseudocode for two-organoid competitive pong
+[p14.s10] (methods, text, p14) 4.4 Generative models for world generation: LLM-driven automated curriculum design
+[p14.s11] (methods, text, p14) To overcome the limitations of manual experimental design and to systematically explore the vast parameter space of environments and training protocols, we propose an automated framework where an LLM functions as a meta-controller or AI Dungeon Master.
+[p14.s12] (methods, text, p14) This approach directly aligns with the theme of leveraging generative models and LLMs, applying the LLM as a tool to orchestrate the generation of the agent’s training world and curriculum.
+[p14.s13] (methods, text, p14) This creates a high-throughput system for discovering optimal training strategies and environmental configurations that might be non-obvious to human researchers.
+[p14.s14] (methods, text, p14) A pseudocode implementation of this meta-learning loop is provided in Listing 12.
+[p14.s15] (methods, fragment, p14) 4.4.1 Framework description
+[p14.s16] (methods, text, p14) The system operates in a closed loop, iteratively generating, executing, and refining experimental protocols.
+[p14.s17] (methods, text, p14) A central dataset logs all information from each iteration, including the LLM-generated scripts, execution outputs, agent performance metrics (e.g., capture rate, rally length), neurophysiological responses, and any errors encountered.
+[p14.s18] (methods, text, p14) 1. Prompt Formulation: At the start of each iteration, a detailed prompt is programmatically constructed.
+[p14.s19] (methods, text, p14) This prompt provides the LLM with all necessary context, including: (1) the high-level scientific objective (e.g., "Design a protocol to increase the agent’s adaptability to a moving prey"); (2) a comprehensive API specification of available commands and their valid parameter ranges, covering electrical stimulation, microfluidics, and optogenetics; (3) the current physiological state of the organoid (e.g., baseline firing rates, plasticity measurements); and (4) a summary of the historical dataset, providing examples of past protocols that succeeded or failed.
+[p15.s1] (methods, text, p15) 2. Protocol Generation: The LLM processes the prompt and generates a novel experimental protocol.
+[p15.s2] (methods, text, p15) This can be done in two primary modes: generating a structured JSON object with specific experimental variables to be plugged into a template script, or generating an entire Python script from scratch that defines novel experimental logic and curriculum stages.
+[p15.s3] (methods, text, p15) This generative capacity allows the LLM to move beyond simple parameter tuning to design entirely new tasks.
+[p15.s4] (methods, text, p15) Detailed examples are provided in Section 4.4.2.
+[p15.s5] (methods, text, p15) 3. Validation and Execution: The generated protocol undergoes automated validation.
+[p15.s6] (methods, text, p15) A parser checks for syntactic correctness and ensures that all specified parameters fall within predefined safety boundaries.
+[p15.s7] (methods, text, p15) Invalid protocols are logged as failures, and the loop continues.
+[p15.s8] (methods, text, p15) Valid protocols are executed on the MEA platform, controlling the closed-loop interaction with the organoid.
+[p15.s9] (methods, text, p15) 4. Data Logging and Analysis: All data from the experimental run, the generated algorithm, the organoid’s neural response, task performance metrics, and the resulting change in physiological state, are logged to the central dataset.
+[p15.s10] (methods, text, p15) This creates a rich, longitudinal record of the agent’s learning journey.
+[p15.s11] (methods, text, p15) 5. Iterative Refinement of the Generative Model: The process repeats.
+[p15.s12] (methods, text, p15) Periodically, the collected dataset is used to refine the LLM’s protocol generation strategy.
+[p15.s13] (methods, text, p15) This can be achieved through:
+[p15.s14] (methods, text, p15) • Prompt Engineering: The base prompt is updated with successful examples from the dataset for few-shot learning, or with explicit instructions derived from common failure modes, improving the LLM’s performance in subsequent iterations. • Fine-tuning: With a sufficiently large dataset, the model can be fine-tuned on successful promptprotocol pairs.
+[p15.s15] (methods, text, p15) This process trains the LLM to internalize the features of effective experimental design, creating a powerful feedback loop where the LLM becomes an increasingly sophisticated and specialized scientific discovery tool.
+[p15.s16] (methods, fragment, p15) Initialize dataset and load base prompt template dataset = initialize_database () prompt_template = load_base_prompt ("config/llm_prompt.txt")
+[p15.s17] (methods, fragment, p15) Main automation loop for iteration in range( NUM_ITERATIONS ): # 1. Formulate prompt with historical data current_organoid_state = get_organoid_baseline () prompt = formulate_prompt (prompt_template , dataset ,
+[p15.s18] (methods, fragment, p15) current_organoid_state )
+[p15.s19] (methods, fragment, p15) # 2. LLM generates a new experimental script generated_script = call_llm_api(prompt)
+[p15.s20] (methods, text, p15) # 3. Validate the generated script for safety and syntax is_valid , error_msg = validate_protocol_script ( generated_script )
+[p15.s21] (methods, text, p15) # 4. Execute or log error if is_valid:
+[p15.s22] (methods, text, p15) # Run the experiment on the MEA platform results = execute_script_on_platform ( generated_script )
+[p15.s23] (methods, text, p15) # Store the script and its outcomes in the dataset store_results(dataset , script=generated_script , results=results) else:
+[p15.s24] (methods, text, p15) # Log the invalid script and the reason for failure store_error(dataset , script=generated_script , error=error_msg)
+[p15.s25] (methods, text, p15) # 5. Periodically refine the LLM’s instructions if (iteration + 1) % BATCH_SIZE == 0:
+[p15.s26] (methods, text, p15) prompt_template = refine_prompt_based_on_results (dataset) # Optional: Trigger fine -tuning if sufficient data is collected # if len(dataset) > FINETUNE_THRESHOLD : launch_finetuning_job (dataset)
+[p15.s27] (methods, heading, p15) Listing 12: Pseudocode for LLM-driven experiment automation
+[p16.s1] (methods, fragment, p16) 4.4.2 LLM prompting examples
+[p16.s2] (methods, text, p16) This section provides detailed examples of the two primary modes for using an LLM to generate experimental protocols: structured JSON output for parameter tuning and full Python script generation for implementing novel logic and curriculum design.
+[p16.s3] (methods, text, p16) Example 1: JSON-based parameter optimization This approach is ideal for systematic exploration of a known parameter space.
+[p16.s4] (methods, text, p16) Constraining the LLM to output a JSON object ensures the protocol is syntactically correct and can be easily parsed and validated.
+[p16.s5] (methods, text, p16) This method is useful for optimizing feedback mechanisms by exploring different stimulation modalities and their parameters.
+[p16.s6] (methods, text, p16) The prompt (Listing 13) asks the LLM to propose new parameters for the predator-prey task, taking into account historical data and a new hypothesis.
+[p16.s7] (methods, text, p16) Listing 13: Prompt for LLM to generate JSON parameters, including reward modality.
+[p16.s8] (methods, fragment, p16) You are an AI assistant optimizing a neuroscience experiment. Goal: Increase the prey capture rate for a biological agent. Current rate is 25%.
+[p16.s9] (methods, fragment, p16) Historical Data: - Run 1: Electrical reward (20Hz , 2uA) -> 22% capture rate. - Run 2: Electrical reward (40Hz , 2uA) -> 24% capture rate. - Run 3: Dopamine uncaging reward (500 ms duration) -> 25% capture rate , but learning is slow.
+[p16.s10] (methods, fragment, p16) Hypothesis: A stronger , more salient electrical reward might be more effective. Let ’s try a tri -phasic pulse to ensure charge balance and a higher amplitude.
+[p16.s11] (methods, text, p16) Propose a new set of parameters.
+[p16.s12] (methods, text, p16) Your output must be a valid JSON object.
+[p16.s13] (methods, text, p16) Parameter constraints: - reward_modality : one of [" electrical", " dopamine_uncaging "] - electrical_params .shape: one of ["bi -phasic", "tri -phasic "] - electrical_params .amplitude_uA : float , range [0.1 , 20.0] - electrical_params . pulse_duration_us : int , range [50, 500] - dopamine_params . uncaging_duration_ms : int , range [100 , 1000]
+[p16.s14] (methods, text, p16) An example of an LLM response is shown in Listing 14.
+[p16.s15] (methods, text, p16) The model correctly interprets the hypothesis, selects the electrical modality, and populates the nested parameters accordingly, including the requested tri-phasic shape and a significantly higher amplitude.
+[p16.s16] (methods, text, p16) This structured output can be directly loaded by the experimental control software.
+[p16.s17] (methods, text, p16) Listing 14: Example of a JSON output from the LLM with nested parameters.
+[p16.s18] (methods, fragment, p16) {
+[p16.s19] (methods, fragment, p16) " reward_modality ": "electrical", " electrical_params ": {
+[p16.s20] (methods, fragment, p16) "shape ": "tri -phasic", "amplitude_uA ": 8.5, " pulse_duration_us ": 150, "frequency_hz ": 30 }, " dopamine_params ": null , " punishment_params ": {
+[p16.s21] (methods, fragment, p16) "shape ": "bi -phasic", "amplitude_uA ": 10.0, " pulse_duration_us ": 200 } }
+[p16.s22] (methods, text, p16) Example 2: Full script generation for curriculum design This approach grants the LLM maximum flexibility to design novel experimental logic, suitable for tasks like curriculum design where the
+[p17.s1] (methods, text, p17) protocol itself must change based on agent performance.
+[p17.s2] (methods, text, p17) By providing the LLM with a detailed API specification, it can compose complex sequences of operations.
+[p17.s3] (methods, text, p17) The prompt in Listing 15 asks the LLM to write a complete Python script for a block of trials for a hypothetical platform.
+[p17.s4] (methods, text, p17) This includes defining the logic for state encoding, action decoding, feedback delivery, and a terminal condition with a suggestion for the next curriculum step.
+[p17.s5] (methods, text, p17) This example uses FinalSpark’s Neuroplatform [Jordan et al., 2024].
+[p17.s6] (methods, text, p17) Listing 15: Prompt for LLM to generate a full Python script with a detailed API.
+[p17.s7] (methods, text, p17) You are an AI assistant designing a Python script for the Neuroplatform.
+[p17.s8] (methods, text, p17) Task: Write a script for one block of the predator -prey experiment.
+[p17.s9] (methods, text, p17) Goal: Teach the agent to capture a stationary prey.
+[p17.s10] (methods, fragment, p17) Use the provided NeuroplatformAPI . Key functions: - api. encode_spatial(electrode_num ): Stimulate one electrode for location. - api. get_spike_counts (electrodes_A , electrodes_B ): Returns (count_A ,
+[p17.s11] (methods, text, p17) count_B). - api. fire_pulse_train (electrodes , shape , amplitude_uA , pulse_us ,
+[p17.s12] (methods, fragment, p17) freq_hz , duration_ms): Delivers electrical feedback. - api. uncage_dopamine (duration_ms): Delivers chemical reward.
+[p17.s13] (methods, fragment, p17) Write a Python script for a 10- trial block. - Prey is stationary at position 6 (encoded on electrode 14). - Predator starts at position 2 (encoded on electrode 2). - Reward: A 500ms pulse train at 40Hz on all sensory electrodes. - Punishment: A high -amplitude (15uA) single bi -phasic pulse. At the end , print the capture rate and suggest a curriculum step. If capture rate > 70%, suggest making the prey move. Otherwise , suggest repeating.
+[p17.s14] (methods, text, p17) The resulting script (Listing 16) demonstrates the LLM’s ability to correctly use the specified API.
+[p17.s15] (methods, text, p17) It structures the trial loop, implements the state encoding and action decoding logic, calls the ‘fire_pulse_train‘ function with correct parameters for reward and punishment, and prints a context-aware suggestion, effectively automating a step in curriculum design.
+[p17.s16] (methods, text, p17) Listing 16: Example of a Python script generated by the LLM using a detailed API.
+[p17.s17] (methods, fragment, p17) from neuroplatform_api import NeuroplatformAPI import time import random
+[p17.s18] (methods, fragment, p17) def run_predator_prey_block (api): num_trials = 10 captures = 0
+[p17.s19] (methods, fragment, p17) # Define sensory and motor electrodes SENSORY_ELECTRODES = [10, 11, 12, 13, 14, 15, 16, 17] MOTOR_A_ELECTRODES = [0, 1] MOTOR_B_ELECTRODES = [8, 9]
+[p17.s20] (methods, text, p17) for trial in range(num_trials):
+[p17.s21] (methods, fragment, p17) predator_pos = 2 prey_pos = 6
+[p17.s22] (methods, text, p17) for timestep in range (15): # Max 15 steps per trial api.encode_spatial ( electrode_num =prey_pos + 8) # Prey on
+[p17.s23] (methods, text, p17) group D api.encode_spatial ( electrode_num = predator_pos ) # Predator
+[p17.s24] (methods, fragment, p17) on group C time.sleep (0.1)
+[p17.s25] (methods, fragment, p17) spikes_A , spikes_B = api. get_spike_counts (
+[p17.s26] (methods, heading, p17) MOTOR_A_ELECTRODES , MOTOR_B_ELECTRODES )
+[p18.s1] (methods, text, p18) if spikes_A > spikes_B:
+[p18.s2] (methods, text, p18) predator_pos = max(1, predator_pos - 1) elif spikes_B > spikes_A: predator_pos = min(8, predator_pos + 1)
+[p18.s3] (methods, text, p18) if predator_pos == prey_pos:
+[p18.s4] (methods, fragment, p18) # Deliver complex electrical reward api. fire_pulse_train (
+[p18.s5] (methods, text, p18) electrodes=SENSORY_ELECTRODES , shape=’bi -phasic ’, amplitude_uA =5.0 , pulse_us =200 , freq_hz =40, duration_ms =500 ) captures += 1 break
+[p18.s6] (methods, fragment, p18) if predator_pos != prey_pos: # Punishment if not captured in time
+[p18.s7] (methods, fragment, p18) api. fire_pulse_train (
+[p18.s8] (methods, fragment, p18) electrodes=random.sample(SENSORY_ELECTRODES , 4), shape
+[p18.s9] (methods, fragment, p18) =’bi -phasic ’, amplitude_uA =15.0 , pulse_us =200, freq_hz =0, duration_ms =1 # Single pulse )
+[p18.s10] (methods, text, p18) capture_rate = captures / num_trials print(f"Block␣finished.␣Capture␣rate:␣{ capture_rate :.2f}") if capture_rate > 0.7:
+[p18.s11] (methods, fragment, p18) print("Suggestion␣for␣next␣block:␣Success.␣Make␣prey␣move␣
+[p18.s12] (methods, text, p18) predictably.") else:
+[p18.s13] (methods, fragment, p18) print("Suggestion␣for␣next␣block:␣Low␣performance.␣Repeat␣
+[p18.s14] (methods, fragment, p18) block␣with␣increased␣reward␣saliency.")
+[p18.s15] (methods, fragment, p18) if __name__ == ’__main__ ’:
+[p18.s16] (methods, fragment, p18) platform_api = NeuroplatformAPI () run_predator_prey_block (platform_api)
+[p18.s17] (discussion, heading, p18) Discussion
+[p18.s18] (discussion, text, p18) The framework presented in this paper resides at the confluence of embodied AI, model-based reinforcement learning, and computational neuroscience.
+[p18.s19] (discussion, text, p18) By treating a neural organoid as an embodied agent that must learn an internal world model, we open up new avenues for both fundamental scientific inquiry and AI research.
+[p18.s20] (discussion, fragment, p18) 5.1 Broader implications and future work
+[p18.s21] (discussion, text, p18) This work represents a paradigm shift from viewing organoids as passive models of neural circuitry to active agents engaged in goal-directed decision-making.
+[p18.s22] (discussion, text, p18) This reframes core questions from "What does this neural activity represent?" to "What predictive model is this agent using to achieve its goals?"
+[p18.s23] (discussion, text, p18) This perspective aligns seamlessly with reinforcement learning and predictive coding theories like the Free Energy Principle, suggesting a shared computational language for biological and artificial intelligence.
+[p18.s24] (discussion, text, p18) The ability to directly measure the physical implementation of the world model via synaptic plasticity provides a ground truth for learning that is unavailable in purely in silico systems.
+[p18.s25] (discussion, text, p18) The logical progression of this research involves scaling the complexity of both the agent’s embodiment and its environment:
+[p18.s26] (discussion, text, p18) • Environment Scaling: Moving beyond the simple 2D tasks presented here to more complex, physics-based simulations, partially observable environments, or multi-agent scenarios where organoids can cooperate or compete with each other or with traditional AI agents.
+[p19.s1] (discussion, text, p19) • Interface Scaling: Increasing the communication bandwidth between the agent and its world through high-density MEAs or integrating optogenetics for cell-type-specific stimulation and recording.
+[p19.s2] (discussion, text, p19) A richer I/O channel would enable the agent to form a more detailed world model and execute a more expressive range of actions. • Sim-to-Bio-to-Real Embodiment: A crucial future direction is to bridge the in vitro-tophysical gap.
+[p19.s3] (discussion, text, p19) By connecting these biological agents to simple robotic actuators (e.g., a wheeled robot) and sensors (e.g., a camera), we could create truly embodied agents that must learn a world model of physical reality.
+[p19.s4] (discussion, text, p19) This provides a powerful new platform for studying grounded cognition and tackling sim-to-real challenges from a novel biological perspective, directly addressing aligning simulation with real-world physics.
+[p19.s5] (discussion, fragment, p19) 5.2 Limitations and challenges
+[p19.s6] (discussion, text, p19) Despite its significant promise, this approach has its challenges.
+[p19.s7] (discussion, text, p19) The biological substrate introduces inherent variability, limited lifespans, and developmental stochasticity, making reproducibility a central concern that must be addressed with robust experimental design and statistical analysis.
+[p19.s8] (discussion, text, p19) This variability arises from multiple sources, including genetic and epigenetic differences between iPSC lines [Mancinelli et al., 2025] and the stochastic nature of self-organization, particularly in unguided protocols [Lancaster and Knoblich, 2014].
+[p19.s9] (discussion, text, p19) The limited lifespans and long-term health of large organoids are also a practical constraint, as the tissue’s non-vascularized core is susceptible to hypoxia and necrosis, which can introduce experimental artifacts [Zhang et al., 2022].
+[p19.s10] (discussion, text, p19) The organoid itself remains a profound black box; while we can measure network-level plasticity, deciphering the specific computational algorithms it implements to learn and represent its world model is a formidable open problem.
+[p19.s11] (discussion, text, p19) Furthermore, the information bandwidth of current MEA technology, while improving, is still orders of magnitude lower than that of biological nervous systems, potentially constraining the complexity of the world models that can be learned.
+[p19.s12] (conclusion, heading, p19) Conclusion
+[p19.s13] (conclusion, text, p19) This paper has introduced a comprehensive framework for the design, scaling, and evaluation of virtual environments for a new class of embodied agent: the human neural organoid.
+[p19.s14] (conclusion, text, p19) By structuring tasks as a coherent curriculum of increasing complexity, from conditional avoidance to goal-seeking and dynamic interception, we can systematically probe and induce the formation of internal world models.
+[p19.s15] (conclusion, text, p19) Our proposed methods for sensory encoding, motor decoding, and feedback are deeply grounded in the principles of computational neuroscience and model-based reinforcement learning.
+[p19.s16] (conclusion, text, p19) Our key contributions are threefold, each directly relevant to the study of embodied world models.
+[p19.s17] (conclusion, text, p19) First, we provide a concrete set of scalable environment designs tailored to induce and examine learning in biological neural networks.
+[p19.s18] (conclusion, text, p19) Second, we introduce a novel evaluation paradigm that links an agent’s behavioral performance directly to the physical measurement of synaptic plasticity, offering an unprecedented view into the material basis of a learned world model.
+[p19.s19] (conclusion, text, p19) Third, we propose a forward-looking, LLM-driven generative methodology for automating and scaling the design of training curricula, which holds broad implications for both Organoid Intelligence and the future of AI-driven scientific discovery.
+[p19.s20] (conclusion, text, p19) This work represents a critical step toward creating more sophisticated and adaptive biological agents, offering a unique and powerful platform to explore the fundamental connections between environment, embodiment, and intelligence.
+[p19.s21] (acknowledgments, heading, p19) Acknowledgments and Disclosure of Funding
+[p19.s22] (acknowledgments, text, p19) We thank FinalSpark for suggesting the investigation of LLM based automated research.
+[p19.s23] (references, heading, p19) References

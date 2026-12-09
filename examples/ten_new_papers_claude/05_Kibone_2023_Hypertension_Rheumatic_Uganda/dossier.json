@@ -1,0 +1,948 @@
+{
+  "paper_id": "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+  "title": "High blood pressure prevalence, awareness, treatment, and blood pressure control among Ugandans with rheumatic and musculoskeletal disorders",
+  "key_findings": [
+    {
+      "text": "Claim 1 is contradicted by the paper's own evidence.",
+      "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]"
+    },
+    {
+      "text": "Claim 8 is contradicted by the paper's own evidence.",
+      "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]"
+    },
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: There was a high burden of HBP among people with RMDs in Uganda with poor blood pressure control.",
+      "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 2 · conclusion · sentence p2.s5]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "This cross-sectional study at the Rheumatology Clinic of Mulago National Referral Hospital in Kampala, Uganda, aimed to determine the prevalence of high blood pressure, its awareness, treatment, and control among patients with rheumatic and musculoskeletal disorders, which are associated with cardiovascular diseases. Socio-demographic, clinical, and anthropometric data were collected, and multivariable logistic regression in STATA 16 was used to identify factors associated with high blood pressure. A total of 100 participants were enrolled; most were female (84%), with a mean age of 52.1 years (SD 13.8) and a median body mass index of 28 kg/m2.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "Multivariable logistic regression was performed using STATA 16 to determine factors associated with HBP in patients with RMDs.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 1 · abstract · sentence p1.s17]"
+      ],
+      "verdict": "Not supported",
+      "rationale": "The methods state that modified Poisson regression with prevalence ratios was used to identify factors associated with HBP, rather than logistic regression. The Table 2 caption does say \"logistic regression\", so the paper is internally inconsistent. No passage mentions STATA 16. The paper's own evidence contradicts the claim.",
+      "evidence": [
+        {
+          "quote": "Modified Poisson regression was used to determine the factors associated with HBP and association was measured using the prevalence ratio",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "Table 2. Multivariable logistic regression analysis of predictors of hypertension among the study participants.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s24]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The methods name modified Poisson regression, not the logistic regression the claim states; the Table 2 caption says logistic, so the paper conflicts with itself"
+      ],
+      "raw_verdict": "contradicted",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim describes a method (multivariable logistic regression in STATA 16 for factors associated with hypertension in RMD patients) but reports no numeric value to reproduce. The table has no specified outcome/predictor set, and no odds ratios or p-values are given in the claim to match against."
+      },
+      "status": "CONTRADICTED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 2,
+      "claim": "A total of 100 participants were enrolled.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 1 · abstract · sentence p1.s22]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text states that 100 participants met eligibility criteria and were enrolled, and the Table 1 rows consistently use All (n = 100), matching the claim. The cited passages state the result and the data reproduce its numbers.",
+      "evidence": [
+        {
+          "quote": "only 100 participants met the eligibility criteria and were enrolled,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s23]",
+          "role": "supports"
+        },
+        {
+          "quote": "All (n = 100)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s3]",
+          "role": "supports"
+        }
+      ],
+      "data": [
+        {
+          "number": "100",
+          "how": "recomputed",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: total number of participants enrolled (rows in the dataset) = 100 (recomputed)]"
+        }
+      ],
+      "issues": [
+        "Passages come from the results and table; no contradictory enrollment count was found."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "reproduced",
+        "value": 100.0,
+        "reported": "100",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "total number of participants enrolled (rows in the dataset)",
+        "code": "RESULT = len(TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"])"
+      },
+      "status": "VERIFIED",
+      "basis": "recomputed from data",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 3,
+      "claim": "Of these, majority were female (84%, n = 84) with mean age of 52.1 (standard deviation: 13.8) years and median body mass index of 28 kg/m2",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 1 · abstract · sentence p1.s23]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results text reports the same female proportion (84%, n = 84), mean age 52.1 (SD 13.8), and median BMI 28 kg/m2, and Table 1 gives the matching BMI median for all participants. The claim is a direct restatement of these reported values. The cited passages state the result and the data reproduce its numbers.",
+      "evidence": [
+        {
+          "quote": "The majority of participants were female (84%, n = 84), with mean age of 52.1(SD: 13.8) years and median BMI of 28 kg/m2 (IQR: 24.8 kg/m2-32.9 kg/m2).",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s25]",
+          "role": "supports"
+        },
+        {
+          "quote": "Body mass index, kg/m2, median (IQR)* | All (n = 100) n(%): 28(24.8–32.9)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+          "role": "supports"
+        }
+      ],
+      "data": [
+        {
+          "number": "84%",
+          "how": "recomputed",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: percentage of participants coded female (Gender = F) among all rows with a recorded gender = 84 (recomputed)]"
+        }
+      ],
+      "issues": [
+        "Table 1 places 52.1 (13.8) in an 'Age category' row alongside the female count, so the table layout is ambiguous; the values match the text but the table structure is confusing."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "reproduced",
+        "value": 84.0,
+        "reported": "84%",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "percentage of participants coded female (Gender = F) among all rows with a recorded gender",
+        "code": "h = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"]\nrows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\nidx = h.index('Gender')\nvals = [str(r[idx]).strip().upper() for r in rows if r[idx] is not None and str(r[idx]).strip() != '']\nf = sum(1 for v in vals if v == 'F')\nRESULT = 100.0 * f / len(vals)"
+      },
+      "status": "VERIFIED",
+      "basis": "recomputed from data",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 4,
+      "claim": "There was a high burden of HBP among people with RMDs in Uganda with poor blood pressure control.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 2 · conclusion · sentence p2.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages report a 47% prevalence of hypertension with none controlled, and HBP was associated with older age and higher BMI. This backs the claim that HBP burden was high and control poor, with those associations. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+          "role": "supports"
+        },
+        {
+          "quote": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "'High burden' has no external benchmark in the passages, though 47% prevalence is plainly high.",
+        "The associations come from bivariate group comparisons, not adjusted models, but the claim says only 'associated', so this is not an overstatement."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 5,
+      "claim": "The high burden of HBP was associated with high BMI and increasing age in this population.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · conclusion · sentence p8.s28]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages report higher age and BMI among participants with HBP, an independent obesity association, and a significant age association, which together back the claim that high HBP burden associates with high BMI and increasing age. The claim's 'high burden' framing is a slight paraphrase of the presence of HBP, and the association is cross-sectional, so causal-sounding language should be avoided. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "obesity was independently associated with HBP,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s1]",
+          "role": "supports"
+        },
+        {
+          "quote": "Our study revealed a significant association between increasing age from 36 years and HBP among participants.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "our study underscores the role of age as a contributing factor to the development of HBP.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s14]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Passages address presence of HBP rather than a 'high burden' measure specifically; minor reframing.",
+        "Cross-sectional associations; no causal inference should be drawn from the claim."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 6,
+      "claim": "Among patients with RMDs in this study, the prevalence of high blood pressure (HBP) was 61%.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The study sample is 100 patients, and Table 1 gives 61 with HBP, which is 61%. The count is consistent across the table and results text. The claim's 61% matches the discussion statement. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "HBP: Yes (n = 61) n(%) | No (n = 39) n(%)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s2]",
+          "role": "supports"
+        },
+        {
+          "quote": "Out of the 61 participants with HBP,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s32]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 61% figure is derived from counts (61 of 100) rather than a separately reported percentage, and no confidence interval for the overall prevalence is given in these passages.",
+        "The 47% HTN prevalence in p4.s33 is a different quantity (a subset of HBP/HTN defined differently), so it does not contradict the 61% HBP prevalence."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The HTN table has 100 patients, all with rheumatic diagnoses, and 'Current hypertension' is Yes for 47 of them (47%). That does not reproduce 61%. No other column or table in the catalogue gives a 61% figure, so the claimed value cannot be derived from the supplied data."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).; No analysis code is available. The supplied data do not hold what it needs: The HTN table has 100 patients, all with rheumatic diagnoses, and 'Current hypertension' is Yes for 47 of them (47%). That does not reproduce 61%. No other column or table in the catalogue gives a 61% figure, so the claimed value cannot be derived from the sup…."
+    },
+    {
+      "n": 7,
+      "claim": "Among participants with HBP, 77% (n = 47, 95% CI: 66.5–87.6) were aware they had hypertension.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s32]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results passage reports the claimed figure directly, and the discussion repeats the 77% awareness figure. The arithmetic is consistent (47/61 ≈ 77%), and the CI is close to a Wald interval for that proportion. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Out of the 61 participants with HBP, the majority (77%, n = 47, 95% CI: 66.5–87.6) were aware they had HTN.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s32]",
+          "role": "reports"
+        },
+        {
+          "quote": "with the majority (77%) of those aware that they had HTN,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim's CI is reported without stating the method (e.g., Wald vs. exact), so it cannot be independently verified exactly.",
+        "Related reporting elsewhere is inconsistent: p4.s33 says 'none had it under control' while p5.s9 reports 44.7% under control. This concerns control rather than awareness, so it does not contradict the claim, but it weakens the paper's internal consistency."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "failed",
+        "detail": "recomputed 36.17 for 77%: too far apart to be the same quantity",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "percentage of participants with current hypertension who have a recorded HTN diagnosis duration (proxy for awareness), as a percentage",
+        "code": "hdr = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"]\nrows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\ni_cur = hdr.index(\"Current hypertension\")\ni_dur = hdr.index(\"Duration of HTN diagnosis (months)\")\nhtn = [r for r in rows if str(r[i_cur]).strip() == \"Yes\"]\naware = [r for r in htn if num(r[i_dur]) is not None]\nRESULT = 100.0 * len(aware) / len(htn)"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).; No analysis code is available. None of the 1 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them."
+    },
+    {
+      "n": 8,
+      "claim": "The prevalence of hypertension was 47% (n = 47, 95% CI: 37.2–56.8), and none of these participants had hypertension under control.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]"
+      ],
+      "verdict": "Not supported",
+      "rationale": "The claim's own sentence reports a 47% prevalence with none under control. The discussion instead reports a 61% prevalence of HBP, 77% (n = 47) aware, and 44.7% under control. The control figure, none versus 44.7%, conflicts directly. The paper's own evidence contradicts the claim.",
+      "evidence": [
+        {
+          "quote": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+          "role": "reports"
+        },
+        {
+          "quote": "only 44.7% of participants had it under control.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "the majority (77%, n = 47, 95% CI: 66.5–87.6) were aware they had HTN.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s32]",
+          "role": "context"
+        }
+      ],
+      "data": [
+        {
+          "number": "47%",
+          "how": "recomputed",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: prevalence of current hypertension (%) among all 100 participants = 47 (recomputed)]"
+        }
+      ],
+      "issues": [
+        "Control: the claim says none under control, while the discussion says 44.7% had it under control.",
+        "Prevalence: the claim gives 47%, while the discussion gives 61% for HBP. n = 47 is the number aware (77% of 61), which suggests the claim mislabels awareness as prevalence."
+      ],
+      "raw_verdict": "contradicted",
+      "recomputed": {
+        "status": "reproduced",
+        "value": 47.0,
+        "reported": "47%",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "prevalence of current hypertension (%) among all 100 participants",
+        "code": "rows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\nidx = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"].index(\"Current hypertension\")\nn_total = len(rows)\nn_htn = sum(1 for r in rows if str(r[idx]).strip() == \"Yes\")\nRESULT = 100.0 * n_htn / n_total"
+      },
+      "status": "CONTRADICTED",
+      "basis": "recomputed from data",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 9,
+      "claim": "Only 44.7% of participants had blood pressure under control.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "No results passage reports a 44.7% control rate or its denominator; the only control figure given (none controlled among the 47 with HTN) is a different or unreconciled quantity. No passage matching this claim was found by the tool in the paper or its data.",
+      "evidence": [
+        {
+          "quote": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+          "role": "context"
+        },
+        {
+          "quote": "The limited BP control observed in our study",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · sentence p7.s22]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "44.7% appears only in the discussion sentence",
+        "denominator undefined",
+        "p4.s33 reports none controlled among HTN participants, unreconciled with 44.7% (possibly a different subgroup)"
+      ],
+      "raw_verdict": "unsupported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The HTN table has no blood pressure measurements or control status. It only records 'Current hypertension' (Yes 47, No 53), which indicates diagnosis, not whether BP is controlled. No column can yield a BP-control percentage, and 44.7% does not correspond to any count derivable from these columns."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).; No analysis code is available. The supplied data do not hold what it needs: The HTN table has no blood pressure measurements or control status. It only records 'Current hypertension' (Yes 47, No 53), which indicates diagnosis, not whether BP is controlled. No column can yield a BP-control percentage, and 44.7% does not correspond to a…."
+    },
+    {
+      "n": 10,
+      "claim": "Individuals with HBP were older, had higher BMI, and had higher median waist-to-hip ratio (0.86 vs 0.8) than those without HBP.",
+      "type": "comparison",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Table 1 values match the claim: median WHR 0.86 (HBP) vs 0.80 (without), p = 0.009; BMI 30.9 vs 24.9, p<0.001; and mean age 55.7 vs 46.0 with p = 0.001 for age. The direction and numbers agree across passages. The cited passages state the result and the data reproduce its numbers.",
+      "evidence": [
+        {
+          "quote": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001) and median waist-to-hip ratio (0.86 vs 0.8, p = 0.009) compared to those without Table 1.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+          "role": "reports"
+        },
+        {
+          "quote": "Waist-Hip ratio* | All (n = 100) n(%): 0.90(0.8–0.9) | HBP: 0.86(0.8–0.9) | 0.80(0.8–0.9) | p-value: 0.009",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "Body mass index, kg/m2, median (IQR)* | All (n = 100) n(%): 28(24.8–32.9) | HBP: 30.9(27.2–35.3) | 24.9(22.5–27.9) | p-value: <0.001",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "Age category, years: 18–25 | 52.1 (13.8): 4(4.0) | 55.7(1.6): 1(1.6) | 46.0(2.3): 3(7.7) | 0.001: 0.015",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 6 · discussion · Table 1 · sentence p6.s10]",
+          "role": "supports"
+        }
+      ],
+      "data": [
+        {
+          "number": "0.86",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 50 (>=53), column 'Waist-Hip ratio']",
+          "how": "cell"
+        },
+        {
+          "number": "0.8",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 8 (>53), column 'Waist-Hip ratio']",
+          "how": "cell"
+        }
+      ],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "data cell",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 11,
+      "claim": "Obesity was independently associated with HBP among patients with RMDs.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s1]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The discussion reports that obesity was associated with HBP, and the methods describe a multivariable Modified Poisson model for factors associated with HBP, which is the basis for 'independent'. However, the adjusted prevalence ratio for obesity is not quoted in the passages, so the independence claim rests on the reported finding rather than a visible adjusted estimate. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Notably, we found that obesity exhibited a 1.5 times stronger association with HBP compared to overweight participants.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s2]",
+          "role": "supports"
+        },
+        {
+          "quote": "The strong association between obesity and HBP underscores the importance of lifestyle modifications,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s3]",
+          "role": "supports"
+        },
+        {
+          "quote": "Modified Poisson regression was used to determine the factors associated with HBP and association was measured using the prevalence ratio",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]",
+          "role": "context"
+        },
+        {
+          "quote": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 1.5-times comparison is versus overweight participants, not versus non-obese patients, so it does not directly quantify the obesity effect."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 12,
+      "claim": "Obesity exhibited a 1.5 times stronger association with HBP compared to overweight participants.",
+      "type": "comparison",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s2]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "The adjusted prevalence ratio for overweight is given (2.7), but none for obesity appears in the passages, so the 1.5-fold comparison cannot be verified. No passage matching this claim was found by the tool in the paper or its data.",
+      "evidence": [
+        {
+          "quote": "Adjusted prevalence ratio (95% Confidence Interval): 2.7 (1.29–5.77)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s35]",
+          "role": "context"
+        },
+        {
+          "quote": "obesity was independently associated with HBP,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s1]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No formal comparison of the obesity and overweight estimates",
+        "Crude Table 1 data do not directly give a 1.5 ratio"
+      ],
+      "raw_verdict": "unsupported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The only table provided (S1_Dataset [HTN]) has no BMI, weight-status, or obesity/overweight column. Its columns cover demographics, smoking, alcohol, family history, diabetes, rheumatic diagnosis, corticosteroid use and exercise, so the obesity-versus-overweight association cannot be computed from t"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).; No analysis code is available. The supplied data do not hold what it needs: The only table provided (S1_Dataset [HTN]) has no BMI, weight-status, or obesity/overweight column. Its columns cover demographics, smoking, alcohol, family history, diabetes, rheumatic diagnosis, corticosteroid use and exercise, so the obesity-versus-overweig…."
+    },
+    {
+      "n": 13,
+      "claim": "Increasing age from 36 years was significantly associated with HBP among participants.",
+      "type": "result",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s6]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Table 2 shows 36–45 as the reference and a significant PR only for 46–55 (CI excludes 1). The passages show no estimates for older groups, so a graded trend beyond that is not established. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "46–55 | Adjusted prevalence ratio (95% Confidence Interval): 2.5 (1.06–5.95)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "36–45 | Adjusted prevalence ratio (95% Confidence Interval): Reference",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s28]",
+          "role": "context"
+        },
+        {
+          "quote": "26–35 | Adjusted prevalence ratio (95% Confidence Interval): 1.4(0.45–4.33)",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s27]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 36-year point is only the reference category, not a tested threshold.",
+        "The 26–35 group is not significant, which is consistent with the claim but gives no trend test.",
+        "Only the 46–55 group is shown as significant.",
+        "Numbers not found in the cited evidence: 36"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim is about an age threshold of 36 years and its statistical significance with hypertension, which would need a continuous age variable and a regression or test output. The HTN table only has coarse categories (Age_cat: '>=53' vs '>53') and no numeric age, so the 36-year threshold cannot be r"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [
+        "36"
+      ],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).; No analysis code is available. The supplied data do not hold what it needs: The claim is about an age threshold of 36 years and its statistical significance with hypertension, which would need a continuous age variable and a regression or test output. The HTN table only has coarse categories (Age_cat: '>=53' vs '>53') and no numeric a…."
+    },
+    {
+      "n": 14,
+      "claim": "Inflammation is a major driver of hypertension in patients with RMDs.",
+      "type": "interpretation",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s11]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "The paper did not measure inflammation and states it could not investigate the inflammation-hypertension link. The claim rests only on cited literature and introductory assertion, so the paper's own data do not back it. No passage matching this claim was found by the tool in the paper or its data.",
+      "evidence": [
+        {
+          "quote": "not measuring CRP levels among patients with RMDs limited our ability to directly investigate the potential link between inflammation in RMDs and HTN.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s22]",
+          "role": "contradicts"
+        },
+        {
+          "quote": "we did not assess the causality of the associations observed because of cross-sectional study design.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s24]",
+          "role": "context"
+        },
+        {
+          "quote": "with chronic inflammation as the main driver [4– 6].",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 2 · introduction · sentence p2.s14]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No inflammatory marker was measured, so the study provides no data on inflammation as a driver.",
+        "The claim is backed only by external citations [5, 6], which fits 'cited_external' better than first reviewer's 'partially_supported'.",
+        "The cross-sectional design rules out any causal claim, and 'major driver' is stronger than the data allow."
+      ],
+      "raw_verdict": "unsupported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 15,
+      "claim": "The study's findings are not generalizable to the Ugandan population.",
+      "type": "interpretation",
+      "stated_at": [
+        "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s20]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The passages show a study of RMD patients at one national referral clinic, so the findings cannot be extended to the general Ugandan population. They do not establish that the findings are not generalizable even to Ugandan RMD patients, and the national-referral status of the clinic argues partly the other way. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "The clinic is the largest in the country and serves as the national referral center for patients with RMDs across the country.",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s5]",
+          "role": "supports"
+        },
+        {
+          "quote": "We included patients of Ugandan nationality aged 18 years and above, with a confirmed diagnosis of RMD,",
+          "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s6]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim is categorical and does not specify which population: the general Ugandan population or Ugandan RMD patients.",
+        "The passages give no direct evidence of non-representativeness, such as a comparison with national data.",
+        "Single-site, referral-clinic sampling is the only implied reason, and the clinic's national role may support some generalizability to RMD patients."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 4,
+    "CONTRADICTED": 2,
+    "CANNOT BE ASSESSED": 9
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [
+      {
+        "claim": 2,
+        "number": "100",
+        "how": "recomputed",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: total number of participants enrolled (rows in the dataset) = 100 (recomputed)]"
+      },
+      {
+        "claim": 3,
+        "number": "84%",
+        "how": "recomputed",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: percentage of participants coded female (Gender = F) among all rows with a recorded gender = 84 (recomputed)]"
+      },
+      {
+        "claim": 8,
+        "number": "47%",
+        "how": "recomputed",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: prevalence of current hypertension (%) among all 100 participants = 47 (recomputed)]"
+      },
+      {
+        "claim": 10,
+        "number": "0.86",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 50 (>=53), column 'Waist-Hip ratio']",
+        "how": "cell"
+      },
+      {
+        "claim": 10,
+        "number": "0.8",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 8 (>53), column 'Waist-Hip ratio']",
+        "how": "cell"
+      }
+    ],
+    "conflicts": [],
+    "recomputations": [
+      {
+        "claim": 1,
+        "status": "not computable",
+        "detail": "The claim describes a method (multivariable logistic regression in STATA 16 for factors associated with hypertension in RMD patients) but reports no numeric value to reproduce. The table has no specified outcome/predictor set, and no odds ratios or p-values are given in the claim to match against."
+      },
+      {
+        "claim": 2,
+        "status": "reproduced",
+        "value": 100.0,
+        "reported": "100",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "total number of participants enrolled (rows in the dataset)",
+        "code": "RESULT = len(TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"])"
+      },
+      {
+        "claim": 3,
+        "status": "reproduced",
+        "value": 84.0,
+        "reported": "84%",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "percentage of participants coded female (Gender = F) among all rows with a recorded gender",
+        "code": "h = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"]\nrows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\nidx = h.index('Gender')\nvals = [str(r[idx]).strip().upper() for r in rows if r[idx] is not None and str(r[idx]).strip() != '']\nf = sum(1 for v in vals if v == 'F')\nRESULT = 100.0 * f / len(vals)"
+      },
+      {
+        "claim": 6,
+        "status": "not computable",
+        "detail": "The HTN table has 100 patients, all with rheumatic diagnoses, and 'Current hypertension' is Yes for 47 of them (47%). That does not reproduce 61%. No other column or table in the catalogue gives a 61% figure, so the claimed value cannot be derived from the supplied data."
+      },
+      {
+        "claim": 7,
+        "status": "failed",
+        "detail": "recomputed 36.17 for 77%: too far apart to be the same quantity",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "percentage of participants with current hypertension who have a recorded HTN diagnosis duration (proxy for awareness), as a percentage",
+        "code": "hdr = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"]\nrows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\ni_cur = hdr.index(\"Current hypertension\")\ni_dur = hdr.index(\"Duration of HTN diagnosis (months)\")\nhtn = [r for r in rows if str(r[i_cur]).strip() == \"Yes\"]\naware = [r for r in htn if num(r[i_dur]) is not None]\nRESULT = 100.0 * len(aware) / len(htn)"
+      },
+      {
+        "claim": 8,
+        "status": "reproduced",
+        "value": 47.0,
+        "reported": "47%",
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "quantity": "prevalence of current hypertension (%) among all 100 participants",
+        "code": "rows = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"rows\"]\nidx = TABLES[\"data/S1_Dataset.xlsx [HTN]\"][\"header\"].index(\"Current hypertension\")\nn_total = len(rows)\nn_htn = sum(1 for r in rows if str(r[idx]).strip() == \"Yes\")\nRESULT = 100.0 * n_htn / n_total"
+      },
+      {
+        "claim": 9,
+        "status": "not computable",
+        "detail": "The HTN table has no blood pressure measurements or control status. It only records 'Current hypertension' (Yes 47, No 53), which indicates diagnosis, not whether BP is controlled. No column can yield a BP-control percentage, and 44.7% does not correspond to any count derivable from these columns."
+      },
+      {
+        "claim": 12,
+        "status": "not computable",
+        "detail": "The only table provided (S1_Dataset [HTN]) has no BMI, weight-status, or obesity/overweight column. Its columns cover demographics, smoking, alcohol, family history, diabetes, rheumatic diagnosis, corticosteroid use and exercise, so the obesity-versus-overweight association cannot be computed from t"
+      },
+      {
+        "claim": 13,
+        "status": "not computable",
+        "detail": "The claim is about an age threshold of 36 years and its statistical significance with hypertension, which would need a continuous age variable and a regression or test output. The HTN table only has coarse categories (Age_cat: '>=53' vs '>53') and no numeric age, so the 36-year threshold cannot be r"
+      }
+    ],
+    "statistics": [],
+    "could_not_run": [],
+    "fetched": [],
+    "code": [],
+    "files_read": [
+      "data/S1_Dataset.xlsx"
+    ],
+    "file_sources": {
+      "data/S1_Dataset.xlsx": "Author data table (XLSX)"
+    },
+    "tables_read": [
+      {
+        "table": "data/S1_Dataset.xlsx [HTN]",
+        "rows": 100,
+        "columns": 70
+      }
+    ],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "text": "Claim 1 is contradicted by the evidence: Multivariable logistic regression was performed using STATA 16 to determine factors associated with HBP in patients with RMDs.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]"
+      },
+      {
+        "text": "Claim 8 is contradicted by the evidence: The prevalence of hypertension was 47% (n = 47, 95% CI: 37.2–56.8), and none of these participants had hypertension under control.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]"
+      }
+    ],
+    "missing_information": [
+      {
+        "text": "Claim 9 cannot be checked against the material provided: Only 44.7% of participants had blood pressure under control.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]"
+      },
+      {
+        "text": "Claim 12 cannot be checked against the material provided: Obesity exhibited a 1.5 times stronger association with HBP compared to overweight participants.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s2]"
+      },
+      {
+        "text": "Claim 14 cannot be checked against the material provided: Inflammation is a major driver of hypertension in patients with RMDs.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s11]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): `data/` contains 1 data file(s): `S1_Dataset.xlsx` (Participant-level dataset).",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · README.md, line 9]",
+        "kind": "availability"
+      },
+      {
+        "text": "Not in the supplied folder (its README): Not available: No analysis code is available.",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · README.md, line 10]",
+        "kind": "availability"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "Claim 1: Which regression model was actually used to identify factors associated with HBP, given that the Methods describe modified Poisson regression while the Table 2 caption refers to logistic regression, and how will the paper be made consistent?",
+    "Claims 8 and 9: What is the hypertension prevalence and the number of participants with hypertension under control, and does the 47% (n = 47) figure refer to prevalence or to the number aware of their hypertension?",
+    "Claim 9: What is the denominator for the 44.7% blood pressure control figure, and how does it reconcile with the statement that none of the hypertensive participants had their blood pressure under control?",
+    "Claims 11 and 12: What are the adjusted odds (or prevalence) ratios for obesity and for overweight versus normal weight separately, and was a formal test used to compare the obesity and overweight estimates behind the claimed 1.5-times difference?",
+    "Claim 6: What is the 95% confidence interval for the overall HBP prevalence of 61% (61/100), and which blood pressure thresholds and definitions were used?",
+    "Claim 13: Was a formal trend test for age performed, and what are the adjusted estimates for each age category, including the 26–35 group that was not significant?",
+    "Claim 14: Since no inflammatory markers were measured, what data support the statement that inflammation is a major driver of hypertension, or should this be reframed as a hypothesis drawn from external literature?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "low",
+    "reason": "Claim 1 is contradicted by the paper's own evidence. 4 of 15 main claims VERIFIED, 2 CONTRADICTED, 9 CANNOT BE ASSESSED; 2 documented problem(s). Most claims (9 of 15) could not be checked by the tool: a limit of the check, not a fault found in the paper."
+  },
+  "stats": {
+    "seconds": 55.9,
+    "sentences": 261,
+    "pages": 9,
+    "verdicts": {
+      "Supported": 8,
+      "Partially supported": 2,
+      "Not supported": 2,
+      "Cannot be assessed": 3
+    },
+    "statuses": {
+      "VERIFIED": 4,
+      "CONTRADICTED": 2,
+      "CANNOT BE ASSESSED": 9
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "This single-centre cross-sectional study of 100 patients attending the Mulago rheumatology clinic, most with rheumatoid arthritis, reports a 61% prevalence of measured high blood pressure (HBP) and associations with older age and higher BMI. The age and BMI associations are plausible and in the expected direction, though the sample is small. The awareness, treatment and control estimates, which are central to the paper's aims, are not interpretable: the definitions overlap, treatment is never reported, and the control figures contradict each other. The multivariable model is also inconsistently described and reported.",
+    "conclusion": {
+      "text": "The high measured HBP prevalence and its association with age and BMI are reasonably supported. The claims about awareness and poor control are not, and the lifestyle and weight-management recommendations go beyond what cross-sectional associations can show.",
+      "quote": "with a considerable number being aware of their condition but experiencing poor BP control",
+      "sid": "p8.s27",
+      "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · conclusion · sentence p8.s27]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The awareness, hypertension and control estimates cannot be interpreted as defined. HBP is defined by measured BP on the study day (p4.s11), so treated patients whose BP is controlled are by construction outside the 61 with HBP. Awareness is nevertheless computed within that HBP group. The results say no one was controlled, while the discussion says 44.7% were; the checks flagged the claim of no control as contradicted. The proportion on treatment, a stated aim, is never reported. Awareness, treatment and control should be computed among everyone with hypertension (measured or known), using one consistent denominator.",
+        "quote": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control.",
+        "sid": "p4.s33",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]"
+      },
+      {
+        "text": "The multivariable analysis is inconsistently described and reported. The methods describe modified Poisson regression, but the abstract and the Table 2 title say logistic regression, and the checks flagged the claim of logistic regression as contradicted. Corticosteroid use stays in the final model with aPR 2.1, yet it is never mentioned in the results text or abstract. Crude data show steroid use was less common in the HBP group (41.0% vs 59.0%), so this apparent reversal after adjustment needs explanation and checking, since it bears on the age and BMI estimates as well.",
+        "quote": "Table 2 row — Variable: Corticosteroid use | Adjusted prevalence ratio (95% Confidence Interval): 2.1 (1.02–7.12)",
+        "sid": "p7.s36",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 2 · sentence p7.s36]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "HBP is diagnosed from measurements on a single day in a clinic setting, which tends to overestimate sustained hypertension. It is also unclear how 'three readings' were averaged when measurements were taken on two occasions and on both arms.",
+        "quote": "Three BP measurements were taken on the same day on two occasions, four hours apart, on both arms using a manual sphygmomanometer",
+        "sid": "p3.s12",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s12]"
+      },
+      {
+        "text": "The sample size calculation is inconsistent (194 with N=200, then N=150 giving 130), and only 100 participants were enrolled. Precision is limited, with some age strata of very few people (e.g., 4 aged 18–25). Precision for subgroup estimates should be acknowledged.",
+        "quote": "where N = 150, and e is 5%, a final sample size of 130 participants was obtained [29].",
+        "sid": "p3.s19",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s19]"
+      },
+      {
+        "text": "The claim that obesity shows a '1.5 times stronger' association than overweight is not supported: 3.7 vs 2.7 with widely overlapping CIs gives no evidence of a difference. Explaining the age association by the 'higher proportion of older participants' is also not a valid explanation of an association.",
+        "quote": "Notably, we found that obesity exhibited a 1.5 times stronger association with HBP compared to overweight participants.",
+        "sid": "p8.s2",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s2]"
+      },
+      {
+        "text": "Recommendations that lifestyle and weight modification are 'crucial' rest on cross-sectional associations with no comparison group of patients without RMDs. The statement that participants and non-participants did not differ in 'disease severity' refers to a measure that is never described.",
+        "quote": "Thus, lifestyle modifications including weight management are crucial in preventing and managing HBP and its complications",
+        "sid": "p8.s28",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · conclusion · sentence p8.s28]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "Prevalence ratios estimated by modified Poisson regression are an appropriate choice for a common outcome, where odds ratios would exaggerate associations.",
+        "quote": "association was measured using the prevalence ratio because the prevalence of HBP is high, which may bias odds ratio values",
+        "sid": "p4.s3",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]"
+      },
+      {
+        "text": "Standardised BP measurement procedures were used: a rest period, seated position, and measurement by routine care nurses to limit white-coat effects.",
+        "quote": "it was done by routine care nurses to reduce the likelihood of white coat hypertension",
+        "sid": "p3.s14",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s14]"
+      },
+      {
+        "text": "It provides first data on HBP in an RMD clinic population in sub-Saharan Africa, and the individual-level dataset is shared.",
+        "quote": "This was also the first study to assess the prevalence and factors associated with HBP in patients with RMDs in Uganda.",
+        "sid": "p8.s25",
+        "cite": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s25]"
+      }
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 66,
+    "confirmed": 66,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

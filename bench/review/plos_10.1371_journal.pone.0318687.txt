@@ -1,0 +1,516 @@
+[p1.s1] (front matter, text, p1) RESEARCH ARTICLE Understanding how intermediaries connect adults to community-based physical activity: A qualitative study
+[p1.s2] (front matter, fragment, p1) Megan O’GradyID1☯*, Emer BarrettID1☯, Deirdre Connolly2☯
+[p1.s3] (front matter, text, p1) 1 Discipline of Physiotherapy, School of Medicine, Trinity College Dublin, Dublin, Ireland, 2 Discipline of Occupational Therapy, School of Medicine, Trinity College Dublin, Dublin, Ireland
+[p1.s4] (front matter, text, p1) ☯These authors contributed equally to this work. * ogradyme@tcd.ie
+[p1.s5] (front matter, fragment, p1) a1111111111 a1111111111 a1111111111 a1111111111 a1111111111
+[p1.s6] (abstract, heading, p1) Abstract
+[p1.s7] (abstract, text, p1) Intermediaries facilitate connections to community-based services and supports, including physical activity and exercise groups, and are an emerging method to promote physical activity participation.
+[p1.s8] (abstract, text, p1) However, their processes when establishing connections to community-based physical activities are unclear.
+[p1.s9] (abstract, text, p1) The aim of this study was to explore the processes, practices, and procedures of Irish intermediaries when connecting people to community-based physical activity.
+[p1.s10] (abstract, text, p1) This was a qualitative descriptive design study.
+[p1.s11] (abstract, text, p1) Semistructured interviews were carried out with n = 27 intermediaries from a variety of sectors— Health Promotion and Improvement [HPO], Local Sports Partnerships [LSO] and Social Prescribing [SP].
+[p1.s12] (abstract, text, p1) Four themes were identified using qualitative content analysis; 1) the processes of connecting to an intermediary, 2) connecting individuals to physical activity, 3) exiting from the intermediary service and 4) working in the local context.
+[p1.s13] (abstract, text, p1) Intermediaries reported that they received referrals for individuals with physical, mental, and social health needs, but that referrals to improve physical activity specifically were low.
+[p1.s14] (abstract, text, p1) They used a person-centred approach throughout their process, often addressing barriers to physical activity.
+[p1.s15] (abstract, text, p1) However, only LSO and SP facilitated connections to physical activity, as HPO mainly focused on delivering smoking cessation support and services.
+[p1.s16] (abstract, text, p1) Levels of support given and length of follow-up varied between LSO and SP, with the latter providing more intensive support.
+[p1.s17] (abstract, text, p1) To facilitate their work, they developed extensive local knowledge and networks of partners, which enabled connections to a variety of community-based physical activities.
+[p1.s18] (abstract, text, p1) Intermediaries may be an under-utilized resource to promote physical activity.
+[p1.s19] (abstract, text, p1) Understanding the processes used in their interventions can inform future research, which is needed to investigate the effectiveness of intermediaries in improving physical activity levels and to inform future referral pathways.
+[p1.s20] (abstract, fragment, p1) OPEN ACCESS
+[p1.s21] (abstract, fragment, p1) Citation: O’Grady M, Barrett E, Connolly D (2025) Understanding how intermediaries connect adults to community-based physical activity: A qualitative study. PLoS ONE 20(1): e0318687. https://doi.org/ 10.1371/journal.pone.0318687
+[p1.s22] (abstract, fragment, p1) Editor: James Mockridge, PLOS: Public Library of Science, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND
+[p1.s23] (abstract, fragment, p1) Received: June 20, 2024
+[p1.s24] (abstract, fragment, p1) Accepted: January 17, 2025
+[p1.s25] (abstract, fragment, p1) Published: January 31, 2025
+[p1.s26] (abstract, fragment, p1) Copyright: © 2025 O’Grady et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+[p1.s27] (abstract, fragment, p1) Data Availability Statement: The data underlying this study contain potentially identifiable personal information, and therefore, cannot be shared publicly. Public availability would compromise participant privacy and is not in compliance with the protocol approved by the Trinity College Dublin School of Medicine Research Ethics Committee. For further inquiries, the Research Ethics Committee can be contacted at SOMREC@tcd.ie.
+[p1.s28] (introduction, heading, p1) Introduction
+[p1.s29] (introduction, text, p1) Physical inactivity is defined as insufficient physical activity to meet current physical activity recommendations, i.e., at least 2 hours and 30 minutes per week of moderate intensity activity
+[p1.s30] (introduction, fragment, p1) Funding: The authors received no specific funding for this work. Advisory panel engagement was
+[p2.s1] (introduction, text, p2) [1, 2]. Over a quarter of adults globally are failing to meet physical activity recommendations, and in Ireland this figure is as high as 54–61% [3–5].
+[p2.s2] (introduction, text, p2) To address the issue of physical inactivity, a comprehensive approach requiring multiple concurrent strategies is recommended, such as healthcare systems promoting physical activity, and community-based approaches like individually adapted health behaviour change interventions, social support interventions, and the creation of places for physical activity [6–10].
+[p2.s3] (introduction, text, p2) However, supporting physically inactive individuals to ‘bridge the gap’ between healthcare services and community-based physical activity services remains challenging.
+[p2.s4] (introduction, text, p2) supported through the Glennon Bursary, awarded by the Irish Society of Chartered Physiotherapists for the period January 2023 – January 2024.
+[p2.s5] (introduction, text, p2) The Irish Society of Chartered Physiotherapists had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p2.s6] (introduction, fragment, p2) Competing interests: The authors have declared that no competing interests exist.
+[p2.s7] (introduction, text, p2) Ireland’s publicly funded healthcare system is currently undergoing significant reorientation towards primary and community care settings, and towards chronic disease prevention and management in the community [11–13].
+[p2.s8] (introduction, text, p2) Examples of new services and programmes include primary healthcare community healthcare networks delivering services across populations of 50,000 people, chronic disease hubs providing specialist care services for individuals living with more complex chronic disease and multi-morbidity, and the Healthy Communities programme in areas across Ireland where health inequalities are most evident [12–14].
+[p2.s9] (introduction, text, p2) Engaging in physical activity is an essential component of chronic disease prevention and management, and community-based physical activity services align with the goal to ‘shift’ away from medical to community services.
+[p2.s10] (introduction, text, p2) Healthcare professionals have a responsibility to support their patients to be physically active, but health behaviour change can take time, ongoing follow-up, and appropriate resources.
+[p2.s11] (introduction, text, p2) Healthcare professionals often report a lack of time to engage in meaningful and constructive dialogue around physical activity during appointments [15–17].
+[p2.s12] (introduction, text, p2) They can often work in less-than-favourable conditions, experiencing high work pressures, stress, and staff shortages [18–20], which may limit their capacity to offer ongoing follow-up and support [21].
+[p2.s13] (introduction, text, p2) In addition, healthcare professionals often perceive a lack of local physical activity services, opportunities or places to which individuals could be referred [20, 22, 23] or, they are unaware of existing community resources and services [24–26].
+[p2.s14] (introduction, text, p2) A 2013 survey of Irish healthcare professionals’ physical activity promotion practices found this was mainly performed on ad hoc basis, with a perceived lack of local services [21].
+[p2.s15] (introduction, text, p2) Almost ten years later in 2021, lack of time and awareness of local services remain key barriers to physical activity promotion in the Irish context [27].
+[p2.s16] (introduction, text, p2) An intermediary is considered an emerging method to address these gaps.
+[p2.s17] (introduction, text, p2) An intermediary’s role is to act as a link person, or connector, to community-based physical activity, or other community resources, services and supports while offering increased time, follow-up, and personalised solutions to the needs of individuals referred to their services [28–33].
+[p2.s18] (introduction, text, p2) These are complex interventions, consisting of pathways with interacting elements and relationships between referring agents (often healthcare professionals), service users, intermediaries, and community-based physical activity, all of which take place within the local context and the context of the health needs of service users [28, 29, 31, 34].
+[p2.s19] (introduction, text, p2) Therefore, it is perhaps unsurprising that a scoping review carried out as part of this research identified significant gaps and heterogeneity in the descriptions of the processes undertaken by intermediaries when facilitating connections to community-based physical activity [35].
+[p2.s20] (introduction, text, p2) Many included studies did not report on ‘real-world’ intermediary services, and instead described a service that was designed and implemented specifically for a research trial.
+[p2.s21] (introduction, text, p2) Therefore, information reported in these studies regarding referral, assessment and follow-up processes when connecting individuals to community-based physical activity, are unclear and may not reflect current practice.
+[p2.s22] (introduction, text, p2) Intervention identification and refinement are key phases of complex intervention development and evaluation [34].
+[p2.s23] (introduction, text, p2) Intermediaries could be a promising method to help address the problem of physical inactivity, particularly in Ireland where healthcare professionals find
+[p3.s1] (introduction, text, p3) physical activity promotion challenging in practice.
+[p3.s2] (introduction, text, p3) If the processes involved in the intermediary intervention were better understood across multiple contexts, future evaluation studies could then explore potential mechanisms of impact and outcomes [34, 36].
+[p3.s3] (introduction, text, p3) Therefore, the aim of this study was to explore the role of intermediaries in Ireland, in connecting adults to community-based physical activity, and to further define the processes, practices and procedures in the Irish context.
+[p3.s4] (introduction, text, p3) This paper will discuss the findings in relation to each of the study objectives, which were:
+[p3.s5] (introduction, text, p3) i. To describe the pathways of connections from the referring agent to the intermediary;
+[p3.s6] (introduction, text, p3) ii. To explore the profile of people referred to an intermediary who are then connected to com-
+[p3.s7] (introduction, text, p3) munity-based physical activity services;
+[p3.s8] (introduction, text, p3) iii. To explore how intermediaries choose a suitable and appropriate community-based physi-
+[p3.s9] (introduction, text, p3) cal activity service for the person referred, and pathways of connections onwards from the intermediary to these services;
+[p3.s10] (introduction, text, p3) iv. To identify how intermediary services are established and embedded within the
+[p3.s11] (introduction, text, p3) community.
+[p3.s12] (methods, heading, p3) Methods
+[p3.s13] (methods, heading, p3) Study design
+[p3.s14] (methods, text, p3) This study used a qualitative descriptive design, to provide a rich, straight description of the experiences of study participants close to their own language [37].
+[p3.s15] (methods, text, p3) Qualitative descriptive designs have been identified as a useful approach when research questions are focused on discovering the who, what, and where of events or experiences and gaining insights from informants regarding a poorly understood phenomenon [37–39].
+[p3.s16] (methods, text, p3) Ethical approval for this study was granted from the Trinity College Dublin School of Medicine Research Ethics Committee (Application Number: 20220601) in July 2022.
+[p3.s17] (methods, heading, p3) Participants
+[p3.s18] (methods, text, p3) Based on discussions between the research team, literature review and consultations with the project advisory panel, three types of intermediaries were identified in Ireland—Health Promotion and Improvement Officers [HPO], Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP].
+[p3.s19] (methods, text, p3) A brief description of each intermediary is provided, with detailed descriptions of these roles available in the supplementary material (S1 File).
+[p3.s20] (methods, text, p3) Participants were intermediaries aged >18 years old, employed in their role for 6 months and able to give informed consent.
+[p3.s21] (methods, text, p3) Exclusion criteria were retired workers or those on extended or maternity leave.
+[p3.s22] (methods, text, p3) Health Promotion and Improvement Officers [HPO].
+[p3.s23] (methods, text, p3) HPO act as advocates, both to build capacity within the Irish healthcare system and to ensure that available resources are used optimally to improve the health and wellbeing of the population.
+[p3.s24] (methods, text, p3) HPO work to target modifiable lifestyle risk factors such as smoking, alcohol consumption, obesity, and physical inactivity.
+[p3.s25] (methods, text, p3) Local Sports Partnership Officers [LSO].
+[p3.s26] (methods, text, p3) LSO support the development of opportunities to increase sport participation, and work to address barriers to physical activity participation.
+[p3.s27] (methods, text, p3) They also work to develop sustainable local leadership for sport within communities.
+[p4.s1] (methods, text, p4) Social Prescribing Link Workers [SP].
+[p4.s2] (methods, text, p4) SP design and co-produce personalised solutions so that people with social, emotional, or practical needs are empowered to find solutions which will improve their health and wellbeing, often using services provided by the community and voluntary sector.
+[p4.s3] (methods, heading, p4) Participant selection
+[p4.s4] (methods, text, p4) Recruitment for this study took place from the 7th of September 2022 until the 13th of December 2022.
+[p4.s5] (methods, text, p4) Gatekeepers and professional organizations (Health Service Executive Health and Wellbeing, Association for Health Promotion Ireland, Irish Social Prescribing Peer Network and Sport Ireland) were identified by the research team or by members of the project advisory panel, through either personal/professional networks, or publicly available information such as websites.
+[p4.s6] (methods, text, p4) Where contact details or a suitable person could not be found using publicly available information, the organizations were contacted for the details of a suitable person.
+[p4.s7] (methods, text, p4) Participants were invited to take part in the study via an invitation circulated through gatekeepers in the relevant professional organisations and via the research team’s social media accounts to maximise reach.
+[p4.s8] (methods, text, p4) Three rounds of invitations were sent over the recruitment period.
+[p4.s9] (methods, text, p4) Purposeful sampling was employed to include ‘typical cases’ and ensure representation from all three types of intermediaries, wide geographical spread, and different levels of professional experience [40].
+[p4.s10] (methods, text, p4) The research team planned to continue recruitment until ten of each intermediary type were recruited, or until no new analytical insights were emerging from interviews, whichever came first.
+[p4.s11] (methods, text, p4) This was determined by discussion between the research team.
+[p4.s12] (methods, text, p4) Intermediaries were recruited from a variety of sectors, and those recruited to this study were based in primary care, community healthcare networks, local health offices (where community health and personal social services are delivered), general practitioner offices, health promotion settings, community centres, local development companies (multi-sectoral partnerships that deliver community and rural development, social inclusion, and social enterprise services) local authorities and local councils (local authorities operate within specific geographic areas called local government areas, each of which has a council, and are responsible for the provision of public services).
+[p4.s13] (methods, text, p4) Participants gave written informed consent to participate.
+[p4.s14] (methods, heading, p4) Data collection
+[p4.s15] (methods, text, p4) Interviews took place from September 2022 to January 2023.
+[p4.s16] (methods, text, p4) Semi-structured interviews were conducted according to the participant’s personal preference–in-person, online (hosted via Zoom) or via telephone.
+[p4.s17] (methods, text, p4) All interviews were conducted using an interview schedule designed by the research team, which was informed by previous qualitative studies carried out with intermediaries [41–43], and the findings of the scoping review carried out as part of the research [35].
+[p4.s18] (methods, text, p4) The schedule was also reviewed by the project advisory panel to establish credibility, with no changes suggested.
+[p4.s19] (methods, text, p4) Topics included the professional background of the intermediary, the profile of individuals referred to the intermediary, the processes of referral and assessment, the characteristics of onward connections to community-based physical activity, and how these services were monitored.
+[p4.s20] (methods, text, p4) This guide was designed to be iterative, with additional questions added as necessary in response to earlier interviews.
+[p4.s21] (methods, heading, p4) Data analysis
+[p4.s22] (methods, text, p4) Interviews were recorded and transcribed verbatim by a professional stenographer, or by using the auto-transcription feature on Zoom.
+[p4.s23] (methods, text, p4) Pseudonymized transcripts were analysed using an inductive qualitative content analysis approach [44], from January 2023 to August 2023.
+[p4.s24] (methods, text, p4) This methodology was chosen as it is a flexible but systematic coding and categorizing
+[p5.s1] (methods, text, p5) approach suitable for exploring large amounts of textual information [45–47].
+[p5.s2] (methods, text, p5) In addition, it is well-suited for qualitative health-based research, analysing complex interventions, and for exploratory work in areas where not much is known about a topic [44, 45, 48].
+[p5.s3] (methods, text, p5) This approach broadly involves three steps: 1) preparation, 2) organising, and 3) reporting [44].
+[p5.s4] (methods, text, p5) Themes are developed by coding, development of preliminary themes or ‘categories’, relating categories/ themes to published research and production of the written report [45].
+[p5.s5] (methods, text, p5) Preparation. All interviews were conducted by the lead author, who is a female Ph.D. candidate, and this study formed part of her Ph.D. research.
+[p5.s6] (methods, text, p5) Field notes were taken during the interviews and formed the basis of ‘initial impressions’ which were used during update meetings between the research team.
+[p5.s7] (methods, text, p5) Additional preparation and familiarisation also occurred while listening to the audio recordings, transcribing interviews, and cleaning the transcripts.
+[p5.s8] (methods, text, p5) A personal research diary was kept by the lead author throughout the process of analysis.
+[p5.s9] (methods, text, p5) The purpose of this diary was to record any shifts in perspectives, establish credibility, record reflections on subjectivity and reflexivity, and to improve rigour.
+[p5.s10] (methods, text, p5) Organising. Transcripts were read several times by the lead author to ensure familiarisation.
+[p5.s11] (methods, text, p5) Three rounds of coding were completed by the lead author.
+[p5.s12] (methods, text, p5) Analytical notes and open codes were made on the transcripts to describe all aspects of the content [49].
+[p5.s13] (methods, text, p5) Over 650 codes were identified and coded using NVivo 12 and organised into clusters (groups of codes that share similarities [46]) using Microsoft Excel.
+[p5.s14] (methods, text, p5) Clusters were then grouped under generic categories, such as ‘promotion of the role’, ‘assessment’ and ‘local physical activity’.
+[p5.s15] (methods, text, p5) Categories in qualitative content analysis describe the manifest content of the data and are used at the beginning of the data analysis process to enter the abstraction process [46].
+[p5.s16] (methods, text, p5) Categories relevant to the research objectives and the ‘steps’ of the process of the intermediary were selected and organised into themes by the research team.
+[p5.s17] (methods, text, p5) Reporting. The findings of this study were generated by describing contents of the clusters within the identified themes [44].
+[p5.s18] (methods, text, p5) Audit trails were kept ensuring dependability, and a sample audit trail for a cluster is included in the supplementary material (S2 File).
+[p5.s19] (methods, text, p5) An advisory panel, consisting of professionals from health promotion, local sports partnerships, and social prescribing services, were involved throughout the study.
+[p5.s20] (methods, text, p5) The panel advised on the study population, reviewed and gave feedback on study materials, and assisted with recruitment.
+[p5.s21] (methods, text, p5) A summarised version of the study findings was also reviewed by the panel to ensure credibility and confirmability.
+[p5.s22] (methods, text, p5) This study was reported using the COnsolidated criteria for REporting Qualitative research (COREQ) checklist [50].
+[p5.s23] (results, heading, p5) Findings
+[p5.s24] (results, text, p5) Interviews were carried out with n = 29 intermediaries (n = 11 SP, n = 10 HPO, n = 8 LSO).
+[p5.s25] (results, text, p5) Interviews lasted 37 minutes on average (range 24–57 minutes).
+[p5.s26] (results, text, p5) Fifteen interviews were conducted over Zoom, twelve over telephone, and two were conducted face-to-face at the intermediary’s place of work.
+[p5.s27] (results, text, p5) Demographic information of participants is shown in Table 1.
+[p5.s28] (results, text, p5) Two participants were excluded at the analysis stage, as it transpired during their interviews that they were working as volunteers in their current role.
+[p5.s29] (results, text, p5) The decision was made to exclude these participants, as they would not be considered professionals and may lack the skills and resources required to deliver complex intermediary interventions [51, 52].
+[p5.s30] (results, text, p5) This resulted in 27 interviews included in the final analysis.
+[p5.s31] (results, text, p5) Four themes were identified: the processes of connecting to an intermediary, connecting individuals to physical activity, exiting from the intermediary service, and working in the local context.
+[p5.s32] (results, text, p5) Together, these themes discuss the processes of referral, assessment, and follow-up when intermediaries connected individuals to community-based physical activity. They
+[p6.s1] (results, caption, p6) Table 1. Demographic information of participants (n = 27).
+[p6.s2] (results, table, p6) Table 1 row — Type: HPO (n = 9) | Demographic: Gender | Result: Female | 6 (67%)
+[p6.s3] (results, table, p6) Table 1 row — Result: Male | 3 (33%)
+[p6.s4] (results, table, p6) Table 1 row — Demographic: Urban or rural | Result: Urban | 4 (44%)
+[p6.s5] (results, table, p6) Table 1 row — Result: Rural | 2 (22%)
+[p6.s6] (results, table, p6) Table 1 row — Result: Urban/rural | 2 (22%)
+[p6.s7] (results, table, p6) Table 1 row — Result: Rural/urban | 1 (11%)
+[p6.s8] (results, table, p6) Table 1 row — Demographic: Setting of intermediary servicea | Result: Primary care | 5
+[p6.s9] (results, table, p6) Table 1 row — Result: Health promotion office | 2
+[p6.s10] (results, table, p6) Table 1 row — Result: HSE local health office | 2
+[p6.s11] (results, table, p6) Table 1 row — Result: Community healthcare network | 1
+[p6.s12] (results, table, p6) Table 1 row — Result: Freelance work in the community | 1
+[p6.s13] (results, table, p6) Table 1 row — Result: Local authority | 1
+[p6.s14] (results, table, p6) Table 1 row — Demographic: Professional backgrounda | Result: Health and social care | 6
+[p6.s15] (results, table, p6) Table 1 row — Result: Physical activity and exercise | 4
+[p6.s16] (results, table, p6) Table 1 row — Result: Education | 1
+[p6.s17] (results, table, p6) Table 1 row — Demographic: Time in role (years) | Result: Range | 1–18
+[p6.s18] (results, table, p6) Table 1 row — Type: LSO (n = 8) | Demographic: Gender | Result: Female | 6 (75%)
+[p6.s19] (results, table, p6) Table 1 row — Result: Male | 2 (25%)
+[p6.s20] (results, table, p6) Table 1 row — Demographic: Urban or rural | Result: Rural/urban | 3 (37.5%)
+[p6.s21] (results, table, p6) Table 1 row — Result: Urban | 2 (25%)
+[p6.s22] (results, table, p6) Table 1 row — Result: Urban/rural | 2 (25%)
+[p6.s23] (results, table, p6) Table 1 row — Result: Rural | 1 (13%)
+[p6.s24] (results, table, p6) Table 1 row — Demographic: Setting of intermediary servicea | Result: County council offices | 3
+[p6.s25] (results, table, p6) Table 1 row — Result: Community centre | 2
+[p6.s26] (results, table, p6) Table 1 row — Result: Local authority | 2
+[p6.s27] (results, table, p6) Table 1 row — Result: Sports partnership offices | 1
+[p6.s28] (results, table, p6) Table 1 row — Demographic: Professional backgrounda | Result: Physical activity and exercise | 8
+[p6.s29] (results, table, p6) Table 1 row — Result: Education | 1
+[p6.s30] (results, table, p6) Table 1 row — Demographic: Time in role (years) | Result: Range | 1–15
+[p6.s31] (results, table, p6) Table 1 row — Type: SP (n = 10) | Demographic: Gender | Result: Female | 10 (100%)
+[p6.s32] (results, table, p6) Table 1 row — Demographic: Urban or rural | Result: Urban | 6 | 60%
+[p6.s33] (results, table, p6) Table 1 row — Result: Urban/rural | 2 | 20%
+[p6.s34] (results, table, p6) Table 1 row — Result: Rural | 1 | 10%
+[p6.s35] (results, table, p6) Table 1 row — Result: Rural/urban | 1 | 10%
+[p6.s36] (results, table, p6) Table 1 row — Demographic: Setting of intermediary servicea | Result: Local development company | 6
+[p6.s37] (results, table, p6) Table 1 row — Result: Family resource centre | 2
+[p6.s38] (results, table, p6) Table 1 row — Result: Community centre | 1
+[p6.s39] (results, table, p6) Table 1 row — Result: GP practice | 1
+[p6.s40] (results, table, p6) Table 1 row — Result: Primary care | 1
+[p6.s41] (results, table, p6) Table 1 row — Result: Resource centre | 1
+[p6.s42] (results, table, p6) Table 1 row — Demographic: Professional backgrounda | Result: Health and social care | 8
+[p6.s43] (results, table, p6) Table 1 row — Result: Education | 3
+[p6.s44] (results, table, p6) Table 1 row — Result: Private sector | 1
+[p6.s45] (results, table, p6) Table 1 row — Demographic: Time in role (years) | Result: Range | <1–15
+[p6.s46] (results, text, p6) aSome intermediaries were based in more than one setting, or had backgrounds in multiple sectors.
+[p6.s47] (results, text, p6) Urban/rural indicates the intermediary worked in a mostly urban
+[p6.s48] (results, text, p6) setting. Rural/urban indicates the intermediary worked in a mostly rural setting.
+[p6.s49] (results, text, p6) Physical activity and exercise professional background includes any work in the physical activity sector, including sport and private fitness sectors.
+[p6.s50] (results, text, p6) Health and social care professional background includes healthcare, social care, youth work, mental
+[p6.s51] (results, text, p6) health, community development, health promotion and disability/inclusion roles.
+[p6.s52] (results, text, p6) Education professional background includes any teaching, coaching or guidance role.
+[p6.s53] (results, text, p6) Abbreviations: GP–general practitioner, HPO–health promotion and improvement officer, HSE–Health Service Executive, LSO–local sports partnership community
+[p6.s54] (results, text, p6) development officer, SP–social prescribing link worker.
+[p6.s55] (results, fragment, p6) https://doi.org/10.1371/journal.pone.0318687.t001
+[p7.s1] (results, caption, p7) Fig 1. Themes and sub-themes.
+[p7.s2] (results, fragment, p7) https://doi.org/10.1371/journal.pone.0318687.g001
+[p7.s3] (results, text, p7) describe how intermediaries selected appropriate community-based physical activities based on the referred individual’s needs, as well as how individuals left the intermediary service after being connecting to an activity.
+[p7.s4] (results, text, p7) Finally, the broader contextual factors that influenced the work of intermediaries are presented.
+[p7.s5] (results, text, p7) A detailed description of each theme and sub-theme is given under each theme heading, and themes and sub-themes are shown in Fig 1.
+[p7.s6] (results, heading, p7) The processes of connecting to an intermediary
+[p7.s7] (results, text, p7) This theme describes how and why individuals were referred to an intermediary, as well as the demographic and health characteristics of these individuals.
+[p7.s8] (results, text, p7) This theme also describes the initial meeting between intermediaries and service users.
+[p7.s9] (results, text, p7) Three sub-themes were identified: ‘referral processes’, ‘profile of individuals referred to an intermediary’ and ‘initial meeting’.
+[p7.s10] (results, text, p7) Sub-theme: Referral processes.
+[p7.s11] (results, text, p7) Referring agents varied widely both within and between the three intermediary types.
+[p7.s12] (results, text, p7) All types of intermediaries worked closely with healthcare services who were identified as a major source of referrals to HPO, SP and to a lesser extent LSO.
+[p7.s13] (results, text, p7) In addition, referrals would often come directly from the community itself, through local community, voluntary and charitable sectors or through friends and family members of the person referred.
+[p7.s14] (results, text, p7) “Individuals can self-refer, it could be a GP, it could be community mental health, it could be private counsellors, physios, OTs [occupational therapists], public health nurses. . .
+[p7.s15] (results, text, p7) I would get friends referred to me or you know a Granny might refer her grandson you know just word of mouth as well.”
+[p7.s16] (results, fragment, p7) P23, SP
+[p7.s17] (results, text, p7) Reasons for referral could be categorized broadly as after a change in life circumstances or to address a pre-existing health issue.
+[p7.s18] (results, text, p7) “It would be people with loneliness, isolation, physical problems, mental health problems, emotional needs, practical needs. . . there’s no one type of person that gets referred into us all the time because it just changes.”
+[p7.s19] (results, fragment, p7) P27, SP
+[p7.s20] (results, text, p7) “Those who are excluded or marginalized. . . either by socioeconomic status, either by location of where they live.”
+[p7.s21] (results, fragment, p7) P10, HPO
+[p8.s1] (results, text, p8) Self-referrals were also reported by all intermediary types, and this was the most common route of referral to LSO.
+[p8.s2] (results, text, p8) A minority of intermediaries across the three types reported that individuals were referred by a referring agent specifically to improve fitness, physical activity levels or to connect to a community-based physical activity service.
+[p8.s3] (results, text, p8) “I’ve never actually had a referral where someone has outlined a person’s physical inactivity.”
+[p8.s4] (results, fragment, p8) P27, SP
+[p8.s5] (results, text, p8) Sub-theme: Profile of individuals referred to an intermediary.
+[p8.s6] (results, text, p8) Referred individuals (service users) tended to be mid- to older-aged adults.
+[p8.s7] (results, text, p8) According to intermediaries, less men accessed their services or engaged in physical activity groups.
+[p8.s8] (results, text, p8) “Now I’d say off hand the majority of those would be female, I’d say if you had 50 males [out of >500 participants] out of that you’d be doing well.”
+[p8.s9] (results, fragment, p8) P08, LSO
+[p8.s10] (results, text, p8) Intermediaries reported that service users commonly presented with co-morbidities, such as cardiovascular, respiratory, neurological, and musculoskeletal disease.
+[p8.s11] (results, text, p8) “I’d be getting general referrals from adults. . . they’d have a wide range of health conditions. . . diabetes, obesity, osteoporosis, osteopenia, people with high blood pressure, high cholesterol.”
+[p8.s12] (results, fragment, p8) P11, LSO
+[p8.s13] (results, text, p8) Mental health issues were also frequently reported, alongside social isolation.
+[p8.s14] (results, text, p8) These issues may have been reported at the time of referral but were often observed by intermediaries during the assessment or follow-up periods.
+[p8.s15] (results, text, p8) “Typically people who I see are vulnerable.
+[p8.s16] (results, text, p8) They are isolated in the community.
+[p8.s17] (results, text, p8) They mightn’t be leaving their house very often.
+[p8.s18] (results, text, p8) They don’t have many connections in the community.”
+[p8.s19] (results, fragment, p8) P18, SP
+[p8.s20] (results, text, p8) Intermediaries also reported that service users frequently had difficulty with mobility, impaired balance, and falls.
+[p8.s21] (results, text, p8) “People who are mobility challenged. . .
+[p8.s22] (results, text, p8) You’ve older people who reach the stage where they can no longer drive, or they’re physically not strong enough to take public transport.”
+[p8.s23] (results, fragment, p8) P16, SP
+[p8.s24] (results, text, p8) Sub-theme: Initial meeting.
+[p8.s25] (results, text, p8) For LSOs, the initial contact with service users took place over phone, email, or at the first session of a community-based physical activity.
+[p8.s26] (results, text, p8) This was an opportunity to give them information about other physical activity services that were currently available, and to develop a rapport.
+[p8.s27] (results, text, p8) “They get to know you, you know, so you strike up a relationship with them and stuff like that.
+[p8.s28] (results, text, p8) So you know the trust is there.”
+[p8.s29] (results, fragment, p8) P22, LSO
+[p9.s1] (results, text, p9) No explicit assessments were carried out by LSO.
+[p9.s2] (results, text, p9) A longer, more in-depth assessment was carried out by HPO and SP.
+[p9.s3] (results, text, p9) Intermediaries started by introducing or explaining the service and their role.
+[p9.s4] (results, text, p9) The discussion would then shift to the service user, to discuss lifestyle behaviours including physical activity, smoking, diet, sleep, and other physical health issues.
+[p9.s5] (results, text, p9) “I’ll talk about any issue and guide people to any service [physical activity, weight management, bereavement support] and I’d have no problem about that.”
+[p9.s6] (results, fragment, p9) P25, HPO
+[p9.s7] (results, text, p9) General wellbeing, including mental health, social and community connectedness, and other psychosocial needs were also discussed, but only by SP.
+[p9.s8] (results, text, p9) The ethos of this first meeting was person-centred and holistic, even if processes varied from one SP to the next.
+[p9.s9] (results, text, p9) “Even the fact they’ve come, and you’ve listened to them.
+[p9.s10] (results, text, p9) One of the best things we can do is sit, and we can give them time. . . a minimum of 45 minutes, mostly maybe the hour, or an hour and 15 minutes.
+[p9.s11] (results, text, p9) And so that it’s very powerful.”
+[p9.s12] (results, fragment, p9) P28, SP
+[p9.s13] (results, text, p9) Some services aimed to complete standardised outcome measures during the initial meeting and again at the time of exit from the service.
+[p9.s14] (results, text, p9) “At that initial meeting we would run some basic outcome measures to establish a baseline.
+[p9.s15] (results, text, p9) We’d use the Warwick [Edinburgh Mental Wellbeing Scale], and we’d use the WHO-5. . . just to get a sense of the person, what their hobbies have been in the past, what’s brought them to this point, and to establish that rapport.”
+[p9.s16] (results, fragment, p9) P09, SP
+[p9.s17] (results, heading, p9) Connecting individuals to physical activity
+[p9.s18] (results, text, p9) This theme describes the processes undertaken by intermediaries following the initial meeting with a service user.
+[p9.s19] (results, text, p9) It describes how intermediaries identified physical activity as a need, and how a community-based physical activity was selected based on the service user’s needs.
+[p9.s20] (results, text, p9) This theme also describes the practices of intermediaries during the ‘follow-up’ period after the initial meeting, when establishing and maintaining connections to community-based physical activity services.
+[p9.s21] (results, text, p9) Three sub-themes were identified: ‘identifying a need for physical activity’, ‘choosing an appropriate physical activity’ and ‘accommodating complex needs’.
+[p9.s22] (results, text, p9) Sub-theme: Identifying a need for physical activity.
+[p9.s23] (results, text, p9) While physical inactivity was often not the primary reason why they were referred, during the assessment service users could reveal physical inactivity as an issue that they wished to address.
+[p9.s24] (results, text, p9) The assessment could then also be used to identify barriers to physical activity and set goals in relation to engaging in physical activity.
+[p9.s25] (results, text, p9) “If they highlight it as a goal. . .
+[p9.s26] (results, text, p9) But for a lot of people it would be that they highlight physical activity. . . “Oh, I want to lose some weight”, or “I want to do some exercise to feel better”, or “my doctor told me because of my condition I need to do exercise and I’ve never gone to a gym, and I don’t know what to do”.
+[p9.s27] (results, fragment, p9) P09, SP
+[p10.s1] (results, text, p10) All intermediaries identified that physical and mental co-morbidities often negatively impacted on service users’ ability, readiness, or interest in engaging in physical activity.
+[p10.s2] (results, text, p10) Intermediaries reported other barriers to engaging in both physical activity and the intermediary service generally, such as mobility and physical limitations, social isolation, family and employment commitments, socio-economic circumstances, and gender.
+[p10.s3] (results, text, p10) “Say you had somebody with diabetes or some chronic health condition, they are so focused on their day to day and managing it from a very I suppose basic level that they don’t maybe see themselves as somebody that would benefit from movement.”
+[p10.s4] (results, fragment, p10) P03, SP
+[p10.s5] (results, text, p10) Despite these barriers, all intermediaries recognised the potential benefits of physical activity for health, and that some service users needed additional supports to become more physically active.
+[p10.s6] (results, text, p10) “Other ones that I know will have something to do with exercise could be. . .
+[p10.s7] (results, text, p10) Any of the chronic health stuff.
+[p10.s8] (results, text, p10) Then I’d kind of be like, okay.
+[p10.s9] (results, text, p10) Exercise. Like in the back of my head.”
+[p10.s10] (results, fragment, p10) P18, SP
+[p10.s11] (results, text, p10) As such, intermediaries would provide behavioural support, such as reassurance and motivational support.
+[p10.s12] (results, text, p10) “So the odd time I would still get a phone call or an email, “am I suitable for this programme?” you know, “would I be able for it?”. . .
+[p10.s13] (results, text, p10) More often than not once they know that they are physically well then you’d encourage them to sign up and to get involved. . .
+[p10.s14] (results, text, p10) The reassurance piece I suppose is a big thing in our space here, I think.”
+[p10.s15] (results, fragment, p10) P24, LSO
+[p10.s16] (results, text, p10) This could be in combination with practical support, like attending the first session of the group (LSO and SP) or being available as needed throughout the process of connection (SP only).
+[p10.s17] (results, text, p10) “Other people they’re like, ’no, can you just meet me for a coffee before I go the next time, because it was really scary’. . . so they might need some continued support.”
+[p10.s18] (results, fragment, p10) P18, SP
+[p10.s19] (results, text, p10) In terms of length of follow-up, for LSO contact generally ceased once service users had attended a community-based physical activity.
+[p10.s20] (results, text, p10) “You know generally 99% of people that contact us will generally turn up to our programmes and they generally will partake.”
+[p10.s21] (results, fragment, p10) P22, LSO
+[p10.s22] (results, text, p10) HPO did not actively connect service users onwards to physical activity.
+[p10.s23] (results, text, p10) They explained that they mainly received referrals related to their primary role as smoking cessation officers.
+[p10.s24] (results, text, p10) These officers were often located in primary care services related to chronic disease management.
+[p11.s1] (results, text, p11) “In terms of me meeting the public the closest access I would have is in our stop smoking clinic. . . that’s the closest and most tangible time I’ll meet people.”
+[p11.s2] (results, fragment, p11) P4, HPO
+[p11.s3] (results, text, p11) For SP it depended on the service user and their needs and ranged from one session to multiple sessions over a longer period of time.
+[p11.s4] (results, text, p11) “Some people who want to work on their physical health are just looking for information on what’s available to them and that’s a simple case of signposting and maybe a bit of motivational support in our chat.”
+[p11.s5] (results, fragment, p11) P19, SP
+[p11.s6] (results, text, p11) Sub-theme: Choosing an appropriate physical activity.
+[p11.s7] (results, text, p11) All intermediaries discussed how service users’ preferences and interests were used to guide selection of a suitable community-based physical activity service.
+[p11.s8] (results, text, p11) “I’m not sure if I agree with that question about me deciding on a group, because again it very much depends on the person themselves.”
+[p11.s9] (results, fragment, p11) P19, SP
+[p11.s10] (results, text, p11) Service users were connected to physical activities that would be enjoyable and suited to their needs, such as their physical health, physical fitness, or psychosocial needs.
+[p11.s11] (results, text, p11) “It would be kind of thinking about what’s on, thinking about the person’s ability, and what they’re going to get the most enjoyment at, because it’ll suit them.”
+[p11.s12] (results, fragment, p11) P18, SP
+[p11.s13] (results, text, p11) Only one LSO intermediary explicitly said that they would choose a community-based physical activity service based on the quality of the service.
+[p11.s14] (results, text, p11) The physical activity instructor was considered by intermediaries as an important feature in the process of encouraging service users to take part in a group, especially as the intermediary began to step back and the frequency of contact began to decrease.
+[p11.s15] (results, text, p11) “The social prescriber cannot become a befriending service to the point where we are accompanying somebody consistently, it would be too much.
+[p11.s16] (results, text, p11) So I have to trust. . . the facilitator of that programme, is able to take up that hand-holding to a degree.”
+[p11.s17] (results, fragment, p11) P27, SP
+[p11.s18] (results, text, p11) LSO and SP believed that physical activity instructors should be knowledgeable about physical activity and exercise and be skilled in adapting and delivering exercise suitable to the service user’s needs.
+[p11.s19] (results, text, p11) “There’s a health screen where we find out any information in advance.
+[p11.s20] (results, text, p11) So the instructor’s prepared and know[s] about the person coming in and can prepare. . . the class that they need.”
+[p11.s21] (results, fragment, p11) P08, LSO
+[p12.s1] (results, text, p12) Sub-theme: Accommodating complex needs.
+[p12.s2] (results, text, p12) To accommodate physical health needs, all intermediaries highlighted the importance of seeking medical clearance before the service user engaged in physical activity.
+[p12.s3] (results, text, p12) SP reported they often sought medical clearance for service users with more complex health needs or suggested medically supervised or condition-specific physical activity groups.
+[p12.s4] (results, text, p12) “I just had a lady in recently who had fibromyalgia and she. . . had about 12 different things and she was referred by a physio.
+[p12.s5] (results, text, p12) And what I would. . . tell her what’s available but I will be saying to her you need to check back in with the physio before you would participate with any of these activities.”
+[p12.s6] (results, fragment, p12) P23, SP
+[p12.s7] (results, text, p12) To support older adults to engage in physical activity, intermediaries recommended groups specifically designed for older adults or focused on falls prevention and balance.
+[p12.s8] (results, text, p12) “So we do chair-based exercise classes, but it’s very functional. . . it’s focused on falls prevention, a lot as well.”
+[p12.s9] (results, fragment, p12) P29, LSO
+[p12.s10] (results, text, p12) All intermediaries recognised the potential digital literacy needs of older adults, and offered support to those that were less computer-literate.
+[p12.s11] (results, text, p12) “But still a lot of older people are struggling with the online [registration] so we still facilitate that in terms of the walk-ins or posting out the registration forms as well.”
+[p12.s12] (results, fragment, p12) P08, LSO
+[p12.s13] (results, text, p12) Community-based physical activity services offered socially isolated service users the opportunity to connect and build wider peer support and community networks.
+[p12.s14] (results, text, p12) “I kind of approach it with a person like. . . a balanced body, a balanced mind. . .
+[p12.s15] (results, text, p12) I try and suggest something physical. . .
+[p12.s16] (results, text, p12) Usually the physical thing is part of a group. . . it gives them that regularity of contact with a bunch of people.”
+[p12.s17] (results, fragment, p12) P07, SP
+[p12.s18] (results, text, p12) For service users of SP that were not ready or interested in engaging in physical activity, intermediaries recognised this had the potential to change over time.
+[p12.s19] (results, text, p12) “But I suppose it’s having an awareness that sometimes people aren’t at the place to engage, and sometimes it is planting that seed.”
+[p12.s20] (results, fragment, p12) P09, SP
+[p12.s21] (results, text, p12) To assist service users in making this change, SP intermediaries reported several strategies.
+[p12.s22] (results, text, p12) They may have suggested an alternative community service to address barriers to being physically active (for example, a service user with weight management difficulties attending a healthy eating programme), incorporated physical activity into other activities (for example, through volunteering) or adjusted their level of support accordingly.
+[p13.s1] (results, text, p13) “I think a lot of the time when people are reluctant, when there is something that they want to engage with but there’s this bit of a barrier there, that offer of that support can be really, really helpful for people to actually take that first step and become more engaged.”
+[p13.s2] (results, fragment, p13) P19, SP
+[p13.s3] (results, heading, p13) Exiting from the intermediary service
+[p13.s4] (results, text, p13) This theme describes how service users were ‘discharged’ or exited from intermediary services, as well as processes used by intermediaries to communicate back to referring agents.
+[p13.s5] (results, text, p13) Two subthemes were identified: ‘discharge processes’ and ‘communication with referring agents’.
+[p13.s6] (results, text, p13) Sub-theme: Discharge processes.
+[p13.s7] (results, text, p13) Both LSO and SP spoke about service users continuing to engage in community-based physical activity services after the connection was made, which was taken by many intermediaries as a proxy measure of improved physical activity.
+[p13.s8] (results, text, p13) However, this was rarely formally measured.
+[p13.s9] (results, text, p13) “So we’re always trying to find a way for them to access physical activity. . . whether they stay with us or not. . .
+[p13.s10] (results, text, p13) We don’t evaluate everything, because one, we wouldn’t have time otherwise, we’d spend most of our time evaluating.”
+[p13.s11] (results, fragment, p13) P01, LSO
+[p13.s12] (results, text, p13) The ’discharge’ process varied from service to service and across intermediary types, but the person-led ethos to assessment and follow-up carried through to the exit process.
+[p13.s13] (results, text, p13) Generally, the exit process began once service users had been connected successfully to a group or were deemed to be more socially connected.
+[p13.s14] (results, text, p13) “Typically, when that happens you’ll see other things in their life start going.
+[p13.s15] (results, text, p13) So when you ring them for the follow up after they’ve been engaged in something, they’ll be like, yeah, I’ve been going to that course.
+[p13.s16] (results, text, p13) Yeah, I also went out to meet my sister for lunch, and I haven’t seen her in 6 months.”
+[p13.s17] (results, fragment, p13) P18, SP
+[p13.s18] (results, text, p13) Several SP had no formal ‘discharge’ or exit process, with some intermediaries reporting that they had service users who had never stopped engaging with the service.
+[p13.s19] (results, text, p13) “I’m six and a half years now in this post and there are some people that I am seeing, maybe every couple of months from the beginning.”
+[p13.s20] (results, fragment, p13) P21, SP
+[p13.s21] (results, text, p13) LSO similarly spoke about service users returning to their service and participating in the same groups.
+[p13.s22] (results, text, p13) This idea of ‘repeat attenders’ was identified by both SP and LSO.
+[p13.s23] (results, text, p13) “If they just feel comfortable at that level, and you know, they don’t want to go on to anything else. . . they want to stay in that safety net of the Men on the Move group, and it’s a social element for them. . .
+[p13.s24] (results, text, p13) I think that’s totally up to them.”
+[p13.s25] (results, fragment, p13) P02, LSO
+[p14.s1] (results, text, p14) Sub-theme: Communication with referring agents.
+[p14.s2] (results, text, p14) The final step in the process was feeding back to the original referring agent, if any.
+[p14.s3] (results, text, p14) Only some referring agents requested feedback on service users’ progress, but in other services providing feedback was not common practice.
+[p14.s4] (results, text, p14) “What I usually generally do is I don’t divulge details but I just inform the referral agent of the person’s engagement.
+[p14.s5] (results, text, p14) So, a general email then to follow up and say that your referral engaged in the programme and they are engaging well or they’re not.”
+[p14.s6] (results, fragment, p14) P03, SP
+[p14.s7] (results, heading, p14) Working in the local context
+[p14.s8] (results, text, p14) This theme describes the availability and types of community-based physical activity services within the intermediaries’ local community, and the contextual factors that facilitated their knowledge of these services.
+[p14.s9] (results, text, p14) Two sub-themes were identified: ‘local knowledge as an asset’ and ‘partnerships and collaborations’.
+[p14.s10] (results, text, p14) Sub-theme: Local knowledge as an asset.
+[p14.s11] (results, text, p14) Having a knowledge of currently available, local, community-based resources, services, and groups (local knowledge) was of significant benefit and a key component of the intermediary process.
+[p14.s12] (results, text, p14) Intermediaries spoke about both service users and referring agents valuing the intermediary’s local knowledge.
+[p14.s13] (results, text, p14) “Especially because it’s local, they know that you are working in that area, they know that it’s local to them, it’s not somebody ringing from [areas] or outside. . . they’re ringing because they’re looking for a local programme. . . they’re happy about that you know.”
+[p14.s14] (results, fragment, p14) P22, LSO
+[p14.s15] (results, text, p14) However, building this local knowledge was often labour intensive.
+[p14.s16] (results, text, p14) It was conducted and driven by the intermediaries themselves, and many spoke of the difficulties and challenges of keeping this up to date.
+[p14.s17] (results, text, p14) “I would say the most up to date resource is in my own head [laughing] because. . . if I was to have an up-to-date resource at my fingertips it would just be a 24–7 job.”
+[p14.s18] (results, fragment, p14) P19, SP
+[p14.s19] (results, text, p14) There was a large variety of community-based physical activity services available in the intermediaries’ local communities.
+[p14.s20] (results, text, p14) “But I have to say, when I look at [city] compared to other cities, I do think we are very well resourced in terms of options for physical exercise, especially for people who would be intimidated by the idea of exercise, and would never consider themselves athletes, there are so many non-intimidating beginner options, and welcoming options that people can access.”
+[p14.s21] (results, fragment, p14) P09, SP
+[p14.s22] (results, text, p14) Some of the more popular choices were dancing, chair-based exercise, local gyms and leisure centres, yoga and tai chi in addition to sports, gardening and water-based activities.
+[p15.s1] (results, text, p15) Walking groups were by far the most reported activity by intermediaries and were a popular activity amongst service users.
+[p15.s2] (results, text, p15) “People love walking. A lot of people want to do walking, walking groups. . .
+[p15.s3] (results, text, p15) There’s a very well-established walking group in one of the [GP] practices, and lots of people from that practice want to join the walking group, so I get referrals to see them, and then part of that referral would be to introduce them to the walking group.”
+[p15.s4] (results, fragment, p15) P18, SP
+[p15.s5] (results, text, p15) Sub-theme: Partnerships and collaborations.
+[p15.s6] (results, text, p15) In addition to developing local knowledge, intermediaries spoke of an ongoing process of utilising and building networks of partnerships and collaborations within their community and local context.
+[p15.s7] (results, text, p15) These partnerships often developed naturally over time and constituted a ‘coming together’ of partners working in the same area.
+[p15.s8] (results, text, p15) “There’s no specific area where you say, oh, yeah, we have partnership, and this is where it started.
+[p15.s9] (results, text, p15) It’s built up over time. . . they know this local sports partnership is there, and we know that they’re there in a sense.”
+[p15.s10] (results, fragment, p15) P29, LSO
+[p15.s11] (results, text, p15) Intermediaries described partners becoming aware of the others’ presence and specific attributes of the service, and learning how each partner could help to implement health and physical activity policy and strategy within the local context.
+[p15.s12] (results, text, p15) “So you are now linking in with the HSE [Health Service Executive], Sláintecare, [local council], other departments so we’re all kind of starting to work together or meet or share details or network or things like that.
+[p15.s13] (results, text, p15) It’s kind of growing. . . it kinda wasn’t there in the past.
+[p15.s14] (results, text, p15) You may have felt you worked on your own.”
+[p15.s15] (results, fragment, p15) P22, LSO
+[p15.s16] (results, text, p15) Intermediaries explained how partners brought specific skills and knowledge to the partnership, enabled cross-referrals where appropriate, and provided important resources such as equipment, funding and venues for community-based physical activity services.
+[p15.s17] (results, text, p15) “It’s really about linking in with the likes of the development companies. . . family resource centres. . . local GAA [Gaelic Athletic Association] clubs, your community groups, your over 55s groups, because these people, they have people on the ground they linked in with. . . we might find it hard to infiltrate these rural settings, a little hamlet, or whatever, so it’s important to build on what’s already there.”
+[p15.s18] (results, fragment, p15) P20, HPO
+[p15.s19] (results, text, p15) Intermediaries working in rural areas reported significant, unique challenges, with scattered hubs of community resources and services and service users often presenting with rural isolation.
+[p15.s20] (results, text, p15) Issues that likely were contributing factors to rural isolation also made it difficult to access physical activity services, such as lack of transport.
+[p16.s1] (results, text, p16) “Travel is a big issue in the rural areas and we would see that in [county]. . . so it’s great if you can go into the community whereas if you’re doing a [exercise group in a] town over approach you’re cutting off a lot of people that really need to be active.”
+[p16.s2] (results, fragment, p16) P08, LSO
+[p16.s3] (discussion, heading, p16) Discussion
+[p16.s4] (discussion, text, p16) This study aimed to gain insight into the processes, practices, and procedures of intermediaries in Ireland, in connecting people to community-based physical activity.
+[p16.s5] (discussion, text, p16) This study described the steps of these processes of three types of intermediaries: Health Promotion and Improvement Officers [HPO], Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP].
+[p16.s6] (discussion, text, p16) While a number of commonalities were identified across the three types of intermediaries, processes were varied and heterogeneous.
+[p16.s7] (discussion, text, p16) Processes and patterns of referrals were heterogeneous between types of intermediaries, as may be expected based on the differences in job remit.
+[p16.s8] (discussion, text, p16) Our scoping review found the most common sources of referral were from primary care staff, general practitioners or as part of a research study [35].
+[p16.s9] (discussion, text, p16) However, intermediaries in this study reported that referrals were accepted from almost every source in the community, with few restrictions on who could refer and how.
+[p16.s10] (discussion, text, p16) This highlights the accessible and open nature of these services, especially the acceptance of self-referrals, and means that their services are available to individuals who may not present to healthcare services or settings.
+[p16.s11] (discussion, text, p16) The fact that many intermediaries were based in non-healthcare settings may have also contributed to the accessibility of their services.
+[p16.s12] (discussion, text, p16) Intermediaries who participated in this study were based in community centres, local development companies, local governments and councils.
+[p16.s13] (discussion, text, p16) Intermediaries therefore have the potential to reach many population groups living within the community to help improve their physical activity levels, including those who may experience increased barriers and inequalities in accessing healthcare services.
+[p16.s14] (discussion, text, p16) A major finding was that while HPO received referrals for community-dwelling adults, they did not typically refer these service users onwards to community-based physical activity.
+[p16.s15] (discussion, text, p16) However, the remit of a HPO in Ireland is very broad.
+[p16.s16] (discussion, text, p16) They are expected to deliver health and wellbeing training programmes to health service staff, provide knowledge and expertise, and support different models of care within the health service to deliver health and wellbeing gains for the population [53].
+[p16.s17] (discussion, text, p16) This is in addition to their work providing one-to-one smoking cessation services.
+[p16.s18] (discussion, text, p16) The current focus of the role on smoking cessation may reflect a key implementation or policy area at the time of this study [54].
+[p16.s19] (discussion, text, p16) While physical activity promotion may simply not be a priority at present, priorities could shift and change over the coming years.
+[p16.s20] (discussion, text, p16) Both SP and LSO reported receiving low numbers of referrals specifically to increase or improve physical activity.
+[p16.s21] (discussion, text, p16) SP in this study tended to receive referrals for social reasons, similar to many social prescribing services across the world [55, 56].
+[p16.s22] (discussion, text, p16) Conversely, while individuals were referred or attended LSO exclusively to participate in their physical activity groups, this was mainly through self-referral.
+[p16.s23] (discussion, text, p16) Despite low numbers of formal physical activity referrals to both SP and LSO, many intermediaries spoke about assessing the service user’s physical activity levels, their interest in physical activity, and then connecting service users to and having them engage in community-based physical activity.
+[p16.s24] (discussion, text, p16) This appears to represent a disconnect between the reason for referral and what the service user reports they want to address [57].
+[p16.s25] (discussion, text, p16) It also highlights intermediaries’ awareness of the potential benefits of physical activity in addressing and improving multiple aspects of health.
+[p16.s26] (discussion, text, p16) Overall, this study suggests that formal referrals to both LSO and SP to engage in physical activity could potentially be improved.
+[p17.s1] (discussion, text, p17) This study found that individuals accessing intermediary services appear to be experiencing poorer physical, mental, and social health and that intermediaries tried to accommodate these needs when connecting service users to suitable community-based physical activity.
+[p17.s2] (discussion, text, p17) This is an important finding given the context of this study.
+[p17.s3] (discussion, text, p17) Data collection for this study was carried out in 2022, when many intermediary and community-based physical activity services were resuming or reopening after periods of Covid-19 associated lockdowns.
+[p17.s4] (discussion, text, p17) Lockdowns had detrimental effects on the ability and opportunity for individuals to engage socially, with many experiencing social isolation [58–60].
+[p17.s5] (discussion, text, p17) Greater social isolation in older men and women is related to reduced objective and subjective physical activity and greater sedentary behaviour [60–62].
+[p17.s6] (discussion, text, p17) A person-led approach was evident across all intermediary types in terms of assessment, follow-up and in choosing a community-based physical activity service for the service user, regardless of the length of their intervention.
+[p17.s7] (discussion, text, p17) This was true even for LSO who reported more limited time with the service user, in contrast to SP who may remain in contact with a service user over a period of months or even years.
+[p17.s8] (discussion, text, p17) In the Let’s Get Moving physical activity pathway, designed for the UK national health service, follow-up is recommended at three and six months after a physical activity intervention [63].
+[p17.s9] (discussion, text, p17) Longer periods of follow-up or more intensive follow-up have been identified as potentially successful components of physical activity interventions [64, 65].
+[p17.s10] (discussion, text, p17) However, it is unclear whether different referral patterns, assessment and follow-up practices influenced the intervention.
+[p17.s11] (discussion, text, p17) For example, the optimum number and duration of contacts to initiate and maintain participation in physical activity remains unclear [15], particularly for service users with low agency or more complex health needs or issues.
+[p17.s12] (discussion, text, p17) These service users may require more support and more intense interventions [51, 66–68].
+[p17.s13] (discussion, text, p17) This study identified that SP not only work with service users with complex needs but provide ongoing support to service users who were not ready to change their PA behaviour.
+[p17.s14] (discussion, text, p17) Unfortunately, the interview schedule was not designed to explore how intermediaries may have handled resistance or built motivation over time.
+[p17.s15] (discussion, text, p17) Future studies could take into consideration the findings of this study regarding the length of follow-up provided by each type of intermediary, as this may be an area of further research i.e., does more support throughout this process, over a longer time, equal more successful connections to community-based physical activity, and who would benefit from this more intensive support?
+[p17.s16] (discussion, text, p17) This study identified that intermediaries initiated and maintained participation in physical activity for service users with poorer health.
+[p17.s17] (discussion, text, p17) This finding is of note, given the recent move to enhance community-based chronic disease prevention services within the Irish healthcare system.
+[p17.s18] (discussion, text, p17) The need for enhanced supports to improve self-management skills for people living with chronic disease had also been recognised at a national level, with roll-out in 2021 of integrated care teams, chronic disease hubs and chronic disease models of care [13, 69].
+[p17.s19] (discussion, text, p17) Self-management involves the individual being an active participant and decision-maker regarding their health e.g., eating a healthy diet, medication compliance and participating in physical activity [70, 71].
+[p17.s20] (discussion, text, p17) The Irish healthcare system was and is undergoing major reform as part of the Sla´intecare initiative, involving significant development and expansion of primary and community care services [11].
+[p17.s21] (discussion, text, p17) This echoes the call for community-based approaches to improving physical activity, where physical activity initiatives and programmes are offered where people live, work and engage in recreation [6].
+[p17.s22] (discussion, text, p17) This supports the need for community-based services, such as those provided by intermediaries, to support those living with social isolation, poor physical health, and the negative sequalae of these.
+[p17.s23] (discussion, text, p17) By facilitating and encouraging service users to participate in physical activity, there is potential for two distinct roles for intermediaries: one of primary prevention of ill-health, and
+[p18.s1] (discussion, text, p18) one for secondary prevention of complications resulting from ill-health.
+[p18.s2] (discussion, text, p18) However, while some intermediaries who took part in this study had previous experience or further training to support them working with people with complex needs (Table 1) this was not the case for every participant.
+[p18.s3] (discussion, text, p18) The interview schedule was not designed to explore intermediaries’ perceptions of working with service users with more or less complex needs, so it is unclear whether all intermediaries felt comfortable and competent delivering interventions for these service users.
+[p18.s4] (discussion, text, p18) Healthcare professionals often report a need for appropriate education and continuous training when promoting physical activity [17, 23, 27].
+[p18.s5] (discussion, text, p18) Intermediaries could perhaps therefore benefit from additional training to provide the optimal support to facilitate behaviour change for these service users, and to ensure selection of suitable physical activity services for these service users.
+[p18.s6] (discussion, text, p18) This study also explored how intermediaries chose a suitable and appropriate communitybased physical activity service for service users.
+[p18.s7] (discussion, text, p18) While this process was practical (e.g. medical pre-clearance, difficulties using online registration systems) and person-led (based on the individual’s abilities and interests), local knowledge was a key factor in this decision.
+[p18.s8] (discussion, text, p18) However, the time-consuming nature of maintaining this knowledge was highlighted by many intermediaries in this study.
+[p18.s9] (discussion, text, p18) Bar one participant, no intermediary interviewed for this study mentioned quality of the physical activity service as a factor in their decision to recommend a service.
+[p18.s10] (discussion, text, p18) This may be in part due to an already demanding schedule keeping up to date with local community resources and working with pre-existing service users (for long periods of time, as evidenced by the lack of formal exit processes), but also the fact that outcomes in relation to onward connections to community-based physical activity were poorly captured.
+[p18.s11] (discussion, text, p18) Evaluating outcomes using appropriate measures would allow intermediaries to appraise the success of their onward referrals, and/or quality of the physical activity service.
+[p18.s12] (discussion, text, p18) It may be unreasonable to expect evaluation at that level without further support and resources and highlights a potential area for further evaluation and research collaboration.
+[p18.s13] (discussion, text, p18) For example, community-based physical activity providers could evaluate and feedback to intermediaries.
+[p18.s14] (discussion, text, p18) Having more robust pathways and procedures in place for the evaluation of physical activity outcomes and of the physical activity groups being accessed by service users, may help to improve service user outcomes as well as help to reassure potential referring agents as to the safety and quality of the physical activity being delivered, helping to improve formal referrals.
+[p18.s15] (discussion, text, p18) Several important contextual factors were identified which influenced the processes of intermediaries.
+[p18.s16] (discussion, text, p18) A commonality across all categories of intermediaries was building knowledge of local physical activity services, which was found to be a key input in the intermediary intervention.
+[p18.s17] (discussion, text, p18) Other studies have also noted the importance of this local knowledge, and the importance of the intermediary’s own personal skills in developing and maintaining this knowledge [56, 72–74].
+[p18.s18] (discussion, text, p18) Intermediaries in this study were based in a variety of central community locations and this, alongside dedicated time and resources to build their local knowledge, means they are likely best placed to recommend individualised physical activity and wider health and wellbeing resources specific to their local context.
+[p18.s19] (discussion, text, p18) However, one limitation of the reliance on intermediaries to gather and update this information individually is inconsistent or outdated resources, or services being missed due to limitations of their awareness [75].
+[p18.s20] (discussion, text, p18) Another commonality for all intermediary types was their commitment to building and maintaining partnerships and networks of collaborators.
+[p18.s21] (discussion, text, p18) Intermediaries reported that partnerships allowed them to connect service users to appropriate and properly resourced physical activity services.
+[p18.s22] (discussion, text, p18) Development of effective partnerships and referral pathways relies on careful selection of partners who will complement each other, who will strengthen the partnership’s goals and provide effective and efficient services to meet the needs of service users [76–78].
+[p18.s23] (discussion, text, p18) This study found intermediaries used a ‘bottom up’ approach to building partnerships and
+[p19.s1] (discussion, text, p19) collaborations, with active ‘seeking out’ of local community partners.
+[p19.s2] (discussion, text, p19) This is particularly relevant in the context of the Sla´intecare roll-out, as a key focus is partnering with local agencies in order to target specific health and wellbeing needs in the local community [11, 12].
+[p19.s3] (discussion, heading, p19) Limitations
+[p19.s4] (discussion, text, p19) This study has a number of limitations.
+[p19.s5] (discussion, text, p19) The sample was self-selected, and intermediaries who participated in this study tended to have professional backgrounds in health and social care and/or physical activity.
+[p19.s6] (discussion, text, p19) Our sample could therefore represent those with a professional interest in physical activity promotion and not be representative of the processes of intermediaries generally.
+[p19.s7] (discussion, text, p19) We aimed to recruit participants from the entire Republic of Ireland, but certain areas of the country were underrepresented, for example, counties in the midlands and south of the country where intermediaries may report different processes for connecting individuals to physical activity services.
+[p19.s8] (discussion, text, p19) SP and HPO participants tended to have limited experience in their role, with the modal length of time in the role being one year.
+[p19.s9] (discussion, text, p19) However, this is likely a reflection of new investment by the national health service in intermediary services, with many of these roles being created within the last few years.
+[p19.s10] (discussion, text, p19) As many of these new roles are still in development, their full scope and remit will continue to evolve over time.
+[p19.s11] (discussion, text, p19) Therefore, this study represents an overview of the processes and procedures relevant to the intermediaries who participated in this study which is likely to grow and progress over time in response to local needs, funding, and policy directives.
+[p19.s12] (discussion, text, p19) A further limitation was not including referring agents and/or service users which limits insights into their experiences of engaging with this intervention.
+[p19.s13] (conclusion, heading, p19) Conclusions
+[p19.s14] (conclusion, text, p19) Local Sports Partnership Officers [LSO] and Social Prescribing Link Workers [SP] are two types of intermediaries in Ireland that facilitate connections to community-based physical activity, by providing different levels of support, whereas Health Promotion and Improvement Officers [HPO] did not actively connect service users onwards to physical activity.
+[p19.s15] (conclusion, text, p19) Despite this, referrals from healthcare and other professionals to LSO and SP to specifically improve physical activity are low.
+[p19.s16] (conclusion, text, p19) Considering the high levels of physical inactivity in Ireland, and the challenges associated with connecting physically inactive people to community-based physical activity, intermediaries may be an under-utilized resource to increase physical activity.
+[p19.s17] (conclusion, text, p19) This study identified and described the steps involved in the processes of establishing and embedding intermediary services within the context of their local community, and pathways of connecting individuals to intermediaries and onwards to community-based physical activity.
+[p19.s18] (conclusion, text, p19) This is an important step to improve evaluation efforts, synthesis of evidence and the planning of future trials.
+[p19.s19] (conclusion, text, p19) Further studies are needed to investigate the impact of interventions provided by intermediaries, across the continuum of support provided, and using appropriate outcome measures, to capture physical activity levels of service users.
+[p19.s20] (conclusion, text, p19) Future trials can now focus on other key phases of complex intervention evaluation, such as feasibility and evaluation [34], and a pilot feasibility trial is currently underway [79].
+[p19.s21] (conclusion, heading, p19) Supporting information
+[p19.s22] (conclusion, text, p19) S1 File. Detailed descriptions of intermediary roles.
+[p19.s23] (conclusion, text, p19) A detailed description of the health promotion and improvement officer, local sports partnership officers and social prescribing link worker roles in Ireland. (DOCX)
+[p20.s1] (conclusion, text, p20) S2 File. Sample audit trail.
+[p20.s2] (conclusion, text, p20) A sample audit trail for the cluster ‘mental health issues negatively impact engagement’, part of the theme ‘connecting individuals to physical activity’. (DOCX)
+[p20.s3] (acknowledgments, heading, p20) Acknowledgments
+[p20.s4] (acknowledgments, text, p20) The authors wish to thank the members of the intermediary advisory panel who offered their time and expertise to this project, and those who participated in interviews.
+[p20.s5] (acknowledgments, heading, p20) Author Contributions
+[p20.s6] (acknowledgments, text, p20) Conceptualization: Megan O’Grady, Emer Barrett, Deirdre Connolly.
+[p20.s7] (acknowledgments, text, p20) Data curation: Megan O’Grady.
+[p20.s8] (acknowledgments, text, p20) Formal analysis: Megan O’Grady, Emer Barrett, Deirdre Connolly.
+[p20.s9] (acknowledgments, fragment, p20) Funding acquisition: Emer Barrett, Deirdre Connolly.
+[p20.s10] (acknowledgments, text, p20) Investigation: Megan O’Grady.
+[p20.s11] (acknowledgments, text, p20) Methodology: Megan O’Grady, Emer Barrett, Deirdre Connolly.
+[p20.s12] (acknowledgments, text, p20) Project administration: Emer Barrett, Deirdre Connolly.
+[p20.s13] (acknowledgments, text, p20) Resources: Emer Barrett, Deirdre Connolly.
+[p20.s14] (acknowledgments, text, p20) Supervision: Emer Barrett, Deirdre Connolly.
+[p20.s15] (acknowledgments, text, p20) Validation: Megan O’Grady, Emer Barrett, Deirdre Connolly.
+[p20.s16] (acknowledgments, text, p20) Visualization: Megan O’Grady.
+[p20.s17] (acknowledgments, text, p20) Writing – original draft: Megan O’Grady.
+[p20.s18] (acknowledgments, text, p20) Writing – review & editing: Megan O’Grady, Emer Barrett, Deirdre Connolly.
+[p20.s19] (references, heading, p20) References

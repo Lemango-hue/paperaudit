@@ -1,0 +1,165 @@
+{
+  "started_at": "2026-12-08T22:52:34-04:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "cpu_count": 12,
+  "backend": "anthropic:claude-haiku-5-5",
+  "backend_note": "anthropic:claude-haiku-5-5 (referee anthropic:claude-opus-5-5)",
+  "model_switched_off": "",
+  "papers": 5,
+  "total_seconds": 346.8,
+  "per_paper": [
+    {
+      "paper": "01_Meigs_2008_Type_2_Diabetes",
+      "seconds": 97.1,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "02_Cohen_2018_CancerSEEK",
+      "seconds": 100.5,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 9
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+      "seconds": 76.6,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 1,
+        "CANNOT BE ASSESSED": 8
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "04_Parsons_2008_Glioblastoma",
+      "seconds": 91.5,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 6,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 9
+      },
+      "recommendation": "Minor revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    },
+    {
+      "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+      "seconds": 139.2,
+      "claims": 15,
+      "claim_status": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "recommendation": "Major revision",
+      "judged_by": "anthropic:claude-haiku-5-5"
+    }
+  ],
+  "llm_usage": {
+    "calls": 137,
+    "input_tokens": 444732,
+    "output_tokens": 77229
+  },
+  "usage_by_step": {
+    "other": {
+      "calls": 1,
+      "input_tokens": 21,
+      "output_tokens": 4
+    },
+    "claims": {
+      "calls": 11,
+      "input_tokens": 54048,
+      "output_tokens": 14510
+    },
+    "verdicts": {
+      "calls": 75,
+      "input_tokens": 244368,
+      "output_tokens": 39913
+    },
+    "recompute": {
+      "calls": 38,
+      "input_tokens": 130921,
+      "output_tokens": 18543
+    },
+    "questions": {
+      "calls": 5,
+      "input_tokens": 11996,
+      "output_tokens": 2646
+    },
+    "summary": {
+      "calls": 5,
+      "input_tokens": 2645,
+      "output_tokens": 1371
+    },
+    "conflicts": {
+      "calls": 2,
+      "input_tokens": 733,
+      "output_tokens": 242
+    }
+  },
+  "referee_usage": {
+    "model": "anthropic:claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 135194,
+    "output_tokens": 14410,
+    "by_step": {
+      "expert": {
+        "calls": 5,
+        "input_tokens": 127935,
+        "output_tokens": 13530
+      },
+      "figures": {
+        "calls": 3,
+        "input_tokens": 7259,
+        "output_tokens": 880
+      }
+    }
+  },
+  "second_opinion_usage": {
+    "model": "anthropic:claude-sonnet-5-5",
+    "calls": 33,
+    "input_tokens": 146737,
+    "output_tokens": 15382
+  },
+  "expert_fallback_usage": {
+    "model": "anthropic:claude-sonnet-5-5",
+    "calls": 1,
+    "input_tokens": 17034,
+    "output_tokens": 2029
+  },
+  "citations": {
+    "checked": 405,
+    "confirmed": 405
+  },
+  "estimated_cost_usd": 1.4137,
+  "status": "complete",
+  "kept_rule_dossier": [],
+  "pass_seconds": {
+    "fetch": 33.5,
+    "run_code": 0.0,
+    "rules": 65.7,
+    "model": 247.4
+  },
+  "claim_status": {
+    "VERIFIED": 31,
+    "CONTRADICTED": 1,
+    "CANNOT BE ASSESSED": 43
+  },
+  "papers_without_readable_file": []
+}

@@ -1,0 +1,185 @@
+{
+  "papers": [
+    "01_Meigs_2008_Type_2_Diabetes",
+    "02_Cohen_2018_CancerSEEK",
+    "03_Strittmatter_1993_APOE_Alzheimers",
+    "04_Parsons_2008_Glioblastoma",
+    "05_Mathys_2019_Alzheimers_Single_Cell"
+  ],
+  "shared_data": [],
+  "not_independent": [],
+  "shared_authors": [
+    {
+      "papers": [
+        "02_Cohen_2018_CancerSEEK",
+        "04_Parsons_2008_Glioblastoma"
+      ],
+      "authors": [
+        "Bert Vogelstein",
+        "Kenneth W. Kinzler",
+        "Luis A. Diaz"
+      ]
+    }
+  ],
+  "findings_compared": [
+    {
+      "topic": "APOE",
+      "relation": "same topic, not compared",
+      "why": "",
+      "a": {
+        "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+        "finding": "APOE mRNA is increased severalfold in the brain of patients with Alzheimer disease and in the brain of animals with scrapie (10), a transmissible disease in animals that is similar to Creutzfeld- Jakob disease in humans and also exhibits prion protein plaques (9).",
+        "cite": "[03_Strittmatter_1993_APOE_Alzheimers · p. 1 · introduction · sentence p1.s26]"
+      },
+      "b": {
+        "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+        "finding": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregulated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon ranksum test) (Fig. 1g), which is consistent with studies of AD in human induced pluripotent stem cells22 and in mouse models23–25.",
+        "cite": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s144]"
+      }
+    },
+    {
+      "topic": "KRAS",
+      "relation": "same topic, not compared",
+      "why": "",
+      "a": {
+        "paper": "02_Cohen_2018_CancerSEEK",
+        "finding": "A subsequent study suggested that the combination of four protein biomarkers with one genetic marker (KRAS) could enhance sensitivity for the detection of pancreatic cancers (20).",
+        "cite": "[02_Cohen_2018_CancerSEEK · p. 1 · introduction · sentence p1.s30]"
+      },
+      "b": {
+        "paper": "04_Parsons_2008_Glioblastoma",
+        "finding": "The recurrent nature of the mutations is reminiscent of activating alterations in oncogenes such as BRAF, KRAS, and PIK3CA.",
+        "cite": "[04_Parsons_2008_Glioblastoma · p. 5 · body · sentence p5.s17]"
+      }
+    }
+  ],
+  "further_evidence_needed": [
+    {
+      "paper": "01_Meigs_2008_Type_2_Diabetes",
+      "contradicted": 0,
+      "cannot_assess": 4,
+      "partially_supported": 3,
+      "items": [
+        "claim 9 CANNOT BE ASSESSED: The genotype score resulted in the appropriate risk reclassification of, at most, 4% of the…",
+        "claim 11 CANNOT BE ASSESSED: The risk alleles were common (with a risk-allele frequency of >10%), genotype frequencies were…",
+        "claim 13 CANNOT BE ASSESSED: Of 2377 subjects, 2.7% were homozygous for any risk allele, 16.2% were heterozygous for the risk…",
+        "claim 14 CANNOT BE ASSESSED: Genotype Score and Risk of Diabetes Three regression models for predicting diabetes are shown in…"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): The journal supplementary appendix is linked here (PubMed Central appendix).",
+        "Not in the supplied folder (its README): Participant-level Framingham genetic and clinical data are managed under controlled access."
+      ]
+    },
+    {
+      "paper": "02_Cohen_2018_CancerSEEK",
+      "contradicted": 0,
+      "cannot_assess": 7,
+      "partially_supported": 1,
+      "items": [
+        "claim 7 CANNOT BE ASSESSED: The most common stage at presentation was American Joint Commission on Cancer (AJCC) stage II…",
+        "claim 8 CANNOT BE ASSESSED: We searched this literature to find proteins that had previously been shown to detect at least one…",
+        "claim 9 CANNOT BE ASSESSED: We identified 41 potential protein biomarkers (table S3) and evaluated them in preliminary studies…",
+        "claim 11 CANNOT BE ASSESSED: Eight of the 39 proteins proved to be particularly useful for discriminating cancer patients from…",
+        "… and 3 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): The supplementary methods and figures PDF is linked here (PubMed Central supplement)."
+      ]
+    },
+    {
+      "paper": "03_Strittmatter_1993_APOE_Alzheimers",
+      "contradicted": 2,
+      "cannot_assess": 4,
+      "partially_supported": 1,
+      "items": [
+        "claim 4 CONTRADICTED (internal statistics do not add up — see reproduction/reproduce_02.py): The alele frequency of the APOE-e4 in 30 random affected patients, each from a different Azheimer… [03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 1 · abstract · sentence p1.s13]",
+        "claim 13 CONTRADICTED (internal statistics do not add up — see reproduction/reproduce_02.py): Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer… [03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s60]",
+        "claim 6 CANNOT BE ASSESSED: Among these retained proteins is ApoE (Fig. 1 Lower, lanes 1).",
+        "claim 12 CANNOT BE ASSESSED: Formic acid pretreatment increased ApoE immunoreactivity of amyloid plaques, similar to the effect…",
+        "claim 14 CANNOT BE ASSESSED: Our combined peptide binding data, immunochemistry, and allele association analyses suggest a more…",
+        "claim 15 CANNOT BE ASSESSED: However, it could not be determined at that time whether the significant results indicated…"
+      ],
+      "unavailable": [],
+      "access": []
+    },
+    {
+      "paper": "04_Parsons_2008_Glioblastoma",
+      "contradicted": 0,
+      "cannot_assess": 8,
+      "partially_supported": 2,
+      "items": [
+        "claim 6 CANNOT BE ASSESSED: In addition, we redesigned PCR primers for regions of the genome that (i) were difficult to PCR…",
+        "claim 9 CANNOT BE ASSESSED: The vast majority of these alterations were single-base substitutions (94%), while the others were…",
+        "claim 10 CANNOT BE ASSESSED: The most likely explanation for this difference is the reduced number of cell generations in glial…",
+        "claim 11 CANNOT BE ASSESSED: The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of…",
+        "… and 4 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [
+        "data/ParsonsGBM08.rda"
+      ],
+      "access": [
+        "Not in the supplied folder (its README): The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page."
+      ]
+    },
+    {
+      "paper": "05_Mathys_2019_Alzheimers_Single_Cell",
+      "contradicted": 0,
+      "cannot_assess": 5,
+      "partially_supported": 2,
+      "items": [
+        "claim 5 CANNOT BE ASSESSED: Neurons showed a strong signature of repression—75% of DEGs in excitatory and 95% in inhibitory…",
+        "claim 6 CANNOT BE ASSESSED: The numbers of DEGs for non-neuronal populations were substantially smaller, probably owing to…",
+        "claim 8 CANNOT BE ASSESSED: Quantitative PCR with reverse transcription (RT–qPCR) in nuclei staining positive for the neuronal…",
+        "claim 11 CANNOT BE ASSESSED: The vast majority of DEGs (95%) were perturbed only in neurons or in a single glial cell type…",
+        "… and 1 more CANNOT BE ASSESSED"
+      ],
+      "unavailable": [],
+      "access": [
+        "Not in the supplied folder (its README): The single-nucleus RNA sequencing and ROSMAP donor metadata are available through Synapse under the access terms…"
+      ]
+    }
+  ],
+  "status_counts": {
+    "total": {
+      "VERIFIED": 36,
+      "CONTRADICTED": 2,
+      "CANNOT BE ASSESSED": 37
+    },
+    "by_paper": {
+      "01_Meigs_2008_Type_2_Diabetes": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      },
+      "02_Cohen_2018_CancerSEEK": {
+        "VERIFIED": 7,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 8
+      },
+      "03_Strittmatter_1993_APOE_Alzheimers": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 2,
+        "CANNOT BE ASSESSED": 5
+      },
+      "04_Parsons_2008_Glioblastoma": {
+        "VERIFIED": 5,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 10
+      },
+      "05_Mathys_2019_Alzheimers_Single_Cell": {
+        "VERIFIED": 8,
+        "CONTRADICTED": 0,
+        "CANNOT BE ASSESSED": 7
+      }
+    }
+  },
+  "recommendations": {
+    "01_Meigs_2008_Type_2_Diabetes": "Minor revision",
+    "02_Cohen_2018_CancerSEEK": "Minor revision",
+    "03_Strittmatter_1993_APOE_Alzheimers": "Minor revision",
+    "04_Parsons_2008_Glioblastoma": "Minor revision",
+    "05_Mathys_2019_Alzheimers_Single_Cell": "Minor revision"
+  }
+}

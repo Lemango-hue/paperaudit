@@ -1,0 +1,453 @@
+[p1.s1] (front matter, text, p1) RESEARCH ARTICLE Investigating amygdala nuclei volumes in military personnel with post-traumatic stress disorder, major depressive disorder, and adjustment disorder: A retrospective crosssectional study using clinical routine data
+[p1.s2] (front matter, text, p1) Thiemo KnaustID1☯*, Dagmar Tarnogorski1☯, Matthias B. D. Siebler2, Philipp Skiberowski1, Christian Moritz2, Helge Ho¨llmerID1, Holger Schulz3
+[p1.s3] (front matter, fragment, p1) a1111111111 a1111111111 a1111111111 a1111111111 a1111111111
+[p1.s4] (front matter, text, p1) 1 Center for Mental Health, Bundeswehr Hospital Hamburg, Hamburg, Germany, 2 Department of Radiology, Bundeswehr Hospital Hamburg, Hamburg, Germany, 3 Department of Medical Psychology, University Medical Center Hamburg-Eppendorf, Hamburg, Germany
+[p1.s5] (front matter, text, p1) ☯These authors contributed equally to this work. * thiemo1knaust@bundeswehr.org
+[p1.s6] (abstract, heading, p1) Abstract
+[p1.s7] (abstract, fragment, p1) OPEN ACCESS
+[p1.s8] (abstract, fragment, p1) Citation: Knaust T, Tarnogorski D, Siebler MBD, Skiberowski P, Moritz C, Ho¨llmer H, et al. (2025) Investigating amygdala nuclei volumes in military personnel with post-traumatic stress disorder, major depressive disorder, and adjustment disorder: A retrospective cross-sectional study using clinical routine data. PLoS ONE 20(1): e0317573. https://doi.org/10.1371/journal. pone.0317573
+[p1.s9] (abstract, heading, p1) Background
+[p1.s10] (abstract, text, p1) Post-traumatic Stress Disorder (PTSD), Major Depressive Disorder (MDD), and Adjustment Disorder (AdjD) are highly prevalent among military personnel, often presenting diagnostic challenges due to overlapping symptoms and reliance on self-reporting.
+[p1.s11] (abstract, text, p1) The amygdala, particularly the basolateral complex involved in fear-related memory formation and extinction recall, plays a crucial role in emotional processing.
+[p1.s12] (abstract, text, p1) Abnormalities in these amygdala nuclei are implicated in PTSD and may distinguish it from other disorders like MDD and AdjD, where these mechanisms are less central.
+[p1.s13] (abstract, text, p1) Investigating structural differences in specific amygdala nuclei could enhance diagnostic precision and inform targeted interventions.
+[p1.s14] (abstract, fragment, p1) Editor: Gustavo Gonzalez-Cuevas, Idaho State University, UNITED STATES OF AMERICA
+[p1.s15] (abstract, fragment, p1) Received: February 28, 2024
+[p1.s16] (abstract, fragment, p1) Accepted: December 18, 2024
+[p1.s17] (abstract, heading, p1) Goal
+[p1.s18] (abstract, fragment, p1) Published: January 16, 2025
+[p1.s19] (abstract, text, p1) This study aimed to explore volumetric differences in amygdala nuclei among patients with PTSD, MDD, comorbid PTSD and MDD (PTSD+MDD), and AdjD using routine clinical MRI data.
+[p1.s20] (abstract, text, p1) We hypothesized that patients with PTSD would exhibit distinct amygdala nuclei volumes compared to those with MDD or AdjD.
+[p1.s21] (abstract, text, p1) Additionally, we examined the influence of symptom duration, prior medication, and psychotherapeutic experience on amygdala volumes.
+[p1.s22] (abstract, fragment, p1) Copyright: © 2025 Knaust et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+[p1.s23] (abstract, fragment, p1) Data Availability Statement: Data cannot be shared publicly as they are owned by the Bundeswehr. They are available through the Bundeswehr Hospital Hamburg Research Management (contact via [BwKrhsHamburgForschung@bundeswehr.org]) for researchers who meet the criteria for accessing confidential data.
+[p1.s24] (abstract, heading, p1) Methods
+[p1.s25] (abstract, text, p1) We conducted a retrospective cross-sectional study with 185 military personnel (162 men, 23 women) diagnosed with PTSD (n = 50), MDD (n = 70), PTSD+MDD (n = 38), and AdjD (n = 27).
+[p1.s26] (abstract, text, p1) High-resolution T1-weighted MRI scans were obtained using a 3T Siemens Skyra scanner.
+[p1.s27] (abstract, text, p1) Amygdala subfields were automatically segmented and volumetrized using
+[p2.s1] (abstract, text, p2) FreeSurfer software. Analysis of covariance (ANCOVA) models compared amygdala nuclei volumes across diagnostic groups, controlling for estimated total intracranial volume (eTIV), age, and gender.
+[p2.s2] (abstract, text, p2) Exploratory analyses included symptom duration, medication use, and prior psychotherapy as additional covariates.
+[p2.s3] (abstract, text, p2) Sensitivity analyses further examined the impact of depressive episode type (first vs. recurrent), severity (mild, moderate, severe), and AdjD symptom duration.
+[p2.s4] (abstract, fragment, p2) Funding: This study was funded by the German Ministry of Defense; Bundeswehr Medical Academy Munich, Germany (44 K2-S-32 2224).
+[p2.s5] (abstract, fragment, p2) Competing interests: The authors have declared that no competing interests exist.
+[p2.s6] (abstract, heading, p2) Results
+[p2.s7] (abstract, text, p2) The main analyses revealed no significant differences in the volumes of the basolateral and medial amygdala nuclei among the PTSD, MDD, PTSD+MDD, and AdjD groups.
+[p2.s8] (abstract, text, p2) Exploratory analyses did not identify significant associations between amygdala volumes and symptom duration, medication use, or prior psychotherapy.
+[p2.s9] (abstract, text, p2) Sensitivity analyses also showed no significant volumetric differences related to depressive episode type, severity, or AdjD symptom duration.
+[p2.s10] (abstract, heading, p2) Conclusion
+[p2.s11] (abstract, text, p2) Our findings suggest that, within this military population, amygdala nuclei volumes measured using routine clinical MRI data do not significantly differ among patients with PTSD, MDD, PTSD+MDD, and AdjD.
+[p2.s12] (abstract, text, p2) This indicates that structural amygdala volumetry alone may not suffice to distinguish between these stress-related disorders in clinical settings.
+[p2.s13] (abstract, text, p2) The study highlights the complexity of diagnosing overlapping mental health conditions and underscores the need for comprehensive approaches that integrate neuroimaging with clinical assessments.
+[p2.s14] (abstract, text, p2) Future research should include healthy control groups, consider additional brain regions and functional connectivity, and employ longitudinal designs to better understand the temporal dynamics of amygdala changes and their relation to symptomatology.
+[p2.s15] (introduction, heading, p2) 1. Introduction
+[p2.s16] (introduction, text, p2) Mental health disorders such as, Post-traumatic Stress Disorder (PTSD), Major Depressive Disorder (MDD), and Adjustment Disorders (AdjD) are highly prevalent in military populations, posing significant challenges to personal well-being and operational readiness [1].
+[p2.s17] (introduction, text, p2) Traditionally, diagnosing these conditions relies heavily on patients’ introspective abilities and their capacity to verbalize their experiences, which can be challenging due to the nature of these disorders [2].
+[p2.s18] (introduction, text, p2) Such reliance may hinder accurate diagnosis and effective treatment planning.
+[p2.s19] (introduction, text, p2) To address this limitation, incorporating additional medical data, such as magnetic resonance rmaging (MRI) scans, holds promise for enhancing diagnostic accuracy.
+[p2.s20] (introduction, text, p2) By leveraging routinely collected clinical data, we can improve the differentiation between these disorders, aligning with the principles of precision psychiatry—a field focused on tailoring diagnosis and treatment to individual biological characteristics [3].
+[p2.s21] (introduction, text, p2) While several brain regions are implicated in PTSD and MDD, the amygdala has received specific attention due to its role in emotion regulation, fear conditioning, and memory processing [4,5].
+[p2.s22] (introduction, text, p2) Shalev et al. [6] highlight that abnormalities in the basolateral complex of the amygdala—which is crucial for fear-related memory formation and extinction recall—are particularly associated with PTSD, contributing to persistent fear responses and impaired safety
+[p3.s1] (introduction, text, p3) learning [6]. These mechanisms may differentiate PTSD from other disorders like MDD or AdjD, where these processes are less central.
+[p3.s2] (introduction, text, p3) Studies comparing amygdala volumes in PTSD [7,8] and MDD [9,10] patients to healthy controls (HCs) have yielded variable results.
+[p3.s3] (introduction, text, p3) Some studies suggest a trend towards smaller amygdala volumes, but this is not consistently supported, especially when different comparison groups and methodologies are considered.
+[p3.s4] (introduction, text, p3) Specific amygdala nuclei, such as the basolateral nuclei, have been proposed to be associated with distinct symptom clusters in PTSD, but evidence remains mixed.
+[p3.s5] (introduction, heading, p3) 2. Background
+[p3.s6] (introduction, heading, p3) 2.1. PTSD and volumetry of amygdala
+[p3.s7] (introduction, text, p3) PTSD, a severe condition triggered by traumatic events, involves intrusive experiences, hyperarousal, and avoidance behaviors [11].
+[p3.s8] (introduction, text, p3) Research on amygdala volumes in PTSD shows mixed results.
+[p3.s9] (introduction, text, p3) For example, O’Doherty et al. [8] reported smaller amygdala volumes in PTSD patients compared to HCs (Hedge’s g = -0.50, p < .05) but found no significant differences when considering the left (Hedge’s g = -0.60, p = .101) and right hemispheres separately (Hedge’s g = -0.41, p = .228), or when comparing PTSD to trauma-exposed healthy controls (TEHC) (Hedge’s gtotal = -0.04, p = .673; Hedge’s gleft = -0.07, p = .596; Hedge’s gright = -0.05, p = .734) [8].
+[p3.s10] (introduction, text, p3) This raises questions about whether these reductions are specific to PTSD or indicative of general stress exposure.
+[p3.s11] (introduction, text, p3) Logue et al. [7] attempted to reduce inconsistencies by using standardized protocols and incorporating unpublished data, but found that the slight reduction in amygdala volume in PTSD patients (effect size d = −0.11, p = 0.025) compared to a control group consists of HC and TEHC was not significant after correcting for multiple comparisons [7].
+[p3.s12] (introduction, text, p3) This emphasizes the variability of findings based on control group selection [7,8].
+[p3.s13] (introduction, text, p3) 2.1.1. Volumetry of the amygdala nuclei in PTSD.
+[p3.s14] (introduction, text, p3) The amygdala is composed of nine nuclei, grouped into three primary subregions: basolateral (BLA), centromedial (CMA), and superficial (SFA) [12,13].
+[p3.s15] (introduction, text, p3) The basolateral complex, the largest, includes nuclei crucial for fearrelated memory formation, integral to PTSD pathology [6].
+[p3.s16] (introduction, text, p3) The CMA are involved in behavioral responses to emotional stimuli, while the SFA are associated with social and affective processing [12].
+[p3.s17] (introduction, text, p3) More refined insights into PTSD may come from examining individual amygdala nuclei.
+[p3.s18] (introduction, fragment, p3) Morey et al. [14] found that, compared to TEHC, PTSD patients had smaller volumes in the lateral nucleus (Cohen’s d = 0.11 to 0.16, p = .007 to p = .016) and paralaminar nucleus (Cohen’s d = 0.25, p = .016 to p = .006), and larger volumes in the central (Cohen’s d = -0.18 to -0.23, p = .001 to p = .009), medial (Cohen’s d = -0.20 to -0.31, p = .001 to p = .015), and cortical nuclei (Cohen’s d = -0.20 to -0.21, p = .001 to p = .015) [14].
+[p3.s19] (introduction, text, p3) Similarly, Zhang et al. [15] studied earthquake survivors and found significant volume reductions in both PTSD patients and TEHC compared to HCs, with η2 ranging from .007 to .191 and p-values ranging from .049 to < .001.
+[p3.s20] (introduction, text, p3) Specifically, they reported significant reductions in the right amygdala (η2 = .051, p = .006) in both PTSD and TEHC groups compared to HCs.
+[p3.s21] (introduction, text, p3) Notably, the left medial nucleus (Me) of the amygdala was significantly larger in PTSD patients than in TEHC (η2 = .191, p = .027), suggesting that specific nuclei could differentiate PTSD from general stress exposure [15].
+[p3.s22] (introduction, text, p3) These findings suggest that structural differences in specific amygdala nuclei may be associated with PTSD.
+[p3.s23] (introduction, text, p3) While Morey et al. [14] observed reductions in the lateral nucleus—which is part of the basolateral complex—in PTSD patients, supporting the model by Shalev et al. [6] that emphasizes the role of the basolateral complex in fear conditioning and extinction processes, the observed enlargements in the medial nucleus reported by both Morey et al. [14] and
+[p4.s1] (introduction, text, p4) Zhang et al. [15] may indicate the involvement of additional amygdala regions.
+[p4.s2] (introduction, text, p4) This implies that, beyond the basolateral complex, the medial nucleus could also play a significant role in the pathophysiology of PTSD.
+[p4.s3] (introduction, text, p4) Based on these findings, although the evidence is still preliminary and more indicative than conclusive, it can be considered that structural differences in amygdala nuclei might also be found in other mental disorders that are less directly involved with fear conditioning and extinction processes [6,14,15].
+[p4.s4] (introduction, heading, p4) 2.2. MDD and volumetry of amygdala
+[p4.s5] (introduction, text, p4) MDD is marked by persistent sadness, hopelessness, and lack of interest, affecting daily functioning and relationships [10,16].
+[p4.s6] (introduction, text, p4) Neuroimaging studies link MDD to differences in brain regions, notably the amygdala [17], but findings are inconsistent.
+[p4.s7] (introduction, text, p4) Meta-analyses and reviews suggest a correlation between MDD and reduced amygdala volumes compared to HCs [18], but results vary.
+[p4.s8] (introduction, text, p4) Nolan et al. [10] found smaller volumes in some studies (mean Cohen’s d: -0.7), while others reported no significant differences [10,19].
+[p4.s9] (introduction, text, p4) Only a few studies examined amygdala nuclei specifically, indicating a need for focused research on potential volumetric differences in MDD.
+[p4.s10] (introduction, text, p4) 2.2.1. Volumetry of the amygdala nuclei in MDD.
+[p4.s11] (introduction, text, p4) Research on amygdala nuclei volumes in MDD has yielded mixed results.
+[p4.s12] (introduction, text, p4) Roddy et al. [20] compared 80 MDD patients to 83 HCs and found that MDD patients had a significantly larger right medial nucleus volume (p = 0.002) and increased right-to-left volume ratios in the whole amygdala (p = 0.004) and specific nuclei, including the laterobasal composite (p = 0.009), central nucleus (p = 0.003), and medial nucleus (p = 0.014) [20].
+[p4.s13] (introduction, text, p4) Conversely, Kim et al. [21] studied 147 MDD patients and 144 HCs and reported that MDD patients had significantly reduced volumes in the right whole amygdala (p < .001), right lateral nucleus (p < .001), and right anterior amygdaloid area (p < .001) compared to HCs [21].
+[p4.s14] (introduction, text, p4) Other studies, such as those by Brown et al. [16] (n = 24 MDD, n = 20 HCs), Tesen et al. [22] (n = 76 MDD, n = 77 HCs), and Chen et al. [23] (n = 27 MDD, n = 27 HCs), reported no significant differences in amygdala nuclei volumes between MDD patients and HCs [16,22,23].
+[p4.s15] (introduction, text, p4) For instance, Brown et al. [16] found no evidence supporting differences in nuclei volumes after adjusting for age and gender.
+[p4.s16] (introduction, text, p4) Tesen et al. [22] observed no volumetric differences but noted inverse associations between depression severity and volumes of the right lateral nucleus and anterior-amygdaloid regions (p-values not significant after correction).
+[p4.s17] (introduction, text, p4) Similarly, Chen et al. [23] reported no significant volumetric differences.
+[p4.s18] (introduction, text, p4) These inconsistencies across studies may be attributed to factors such as sample size, demographic differences, illness duration, first-episode versus recurrent episodes, symptom severity, medication use, and comorbidities.
+[p4.s19] (introduction, heading, p4) 2.3. Volumetry of the amygdala in PTSD with comorbid MDD
+[p4.s20] (introduction, text, p4) MDD frequently occurs alongside PTSD, with a meta-analysis showing that about 52% of individuals with PTSD also have MDD, particularly in military settings [24,25].
+[p4.s21] (introduction, text, p4) Patients with comorbid PTSD and MDD (PTSD+MDD) may show more pronounced volumetric differences in brain structures than those with either condition alone.
+[p4.s22] (introduction, text, p4) Yuan et al. [26] found distinct connectivity patterns in PTSD+MDD patients using resting-state functional Magnetic Resonance Imaging (rs-fMRI), indicating that the neural pathophysiology may differ from PTSD or TEHC [26].
+[p4.s23] (introduction, text, p4) While these connectivity patterns provide insight, their relevance to volumetric differences in cardiac magnetic resonance imaging (cMRI) is debated, necessitating caution when translating these findings into structural contexts.
+[p5.s1] (introduction, heading, p5) 2.4. Volumetry of the amygdala in adjustment disorders
+[p5.s2] (introduction, text, p5) AdjD involves an excessive or maladaptive response to stressors, with symptoms typically less severe than those of PTSD or MDD [27,28].
+[p5.s3] (introduction, text, p5) Given its lower severity and shorter stress exposure, AdjD may show fewer alterations in amygdala nuclei.
+[p5.s4] (introduction, text, p5) Shalev et al. [6] noted the role of the basolateral complex in fear-related memory formation, suggesting that AdjD may exhibit less impact on these circuits compared to PTSD.
+[p5.s5] (introduction, text, p5) However, this remains speculative, as there are currently no studies examining amygdala nuclei in AdjD.
+[p5.s6] (conclusion, heading, p5) 2.5. Summary and derivation of the research questions
+[p5.s7] (conclusion, text, p5) Mental health disorders such as PTSD, MDD, and AdjD are prevalent in military populations [1], but diagnosis is challenging due to reliance on patients’ self-reporting.
+[p5.s8] (conclusion, text, p5) Incorporating MRI data may enhance diagnostic accuracy.
+[p5.s9] (conclusion, text, p5) The amygdala, crucial for emotion regulation and fear processing [6], shows inconsistent volumetric findings in PTSD and MDD compared to HC and TEHC.
+[p5.s10] (conclusion, text, p5) This study explores volumetric differences in specific amygdala nuclei among PTSD, MDD, PTSD+MDD, and AdjD patients, hypothesizing larger volumes in AdjD due to lower stress severity.
+[p5.s11] (conclusion, text, p5) Exploratory analyses will examine the influence of factors such as symptom duration, medication, and psychotherapeutic experience on these volumetric differences.
+[p5.s12] (methods, heading, p5) 3. Materials & methods
+[p5.s13] (methods, text, p5) The study design received approval from the ethical review board at the Chamber of Physicians in Hamburg, Germany (Reference No.: PV7098), the Administrative Data Protection Officer of the Bundeswehr Hospital Hamburg, and the research conference of the Bundeswehr Medical Academy Munich, Germany (44 K2-S-322224).
+[p5.s14] (methods, heading, p5) 3.1. Sample and clinical parameters
+[p5.s15] (methods, text, p5) The sample comprised N = 185 patients (162 men, 23 women) who underwent MRI examinations as part of inpatient psychiatric treatment at the Bundeswehr Hospital Hamburg from January 2014 to March 2019.
+[p5.s16] (methods, text, p5) The secondary processing of the cMRI scans, along with access to the corresponding medical reports, extended until December 1, 2019.
+[p5.s17] (methods, text, p5) During this period, the data were pseudonymized using patient case numbers.
+[p5.s18] (methods, text, p5) Following the data collection phase, all data were anonymized.
+[p5.s19] (methods, text, p5) Statistical analysis was then performed using the anonymized dataset, making individual participant identification unfeasible.
+[p5.s20] (methods, text, p5) Inclusion criteria for this retrospective cohort study categorized patients into four groups to test hypotheses: (i) MDD patients (individuals with a single or recurrent major depressive episode in mild, moderate, and severe severity according to ICD-10 criteria, n = 70, 38%), (ii) PTSD-D patients (individuals diagnosed with PTSD without a secondary diagnosis of MDD according to ICD-10, n = 50, 27%), (iii) PTSD+D (individuals diagnosed with PTSD and with a single or recurrent major depressive episode in mild, moderate, and severe severity according to ICD-10, n = 38, 21%), and (iv) AdjD (individuals diagnosed with adjustment disorders according to ICD-10, n = 27, 15%).
+[p5.s21] (methods, text, p5) Additionally, an MRI scan had to be ordered during the inpatient stay.
+[p5.s22] (methods, text, p5) Exclusion criteria included admission for previous intracranial injury; central nervous system disorders such as epilepsy, multiple sclerosis, or intracranial tumors; psychosis; alcohol or drug dependence; and contraindication to MRI.
+[p5.s23] (methods, text, p5) No other inclusion or exclusion criteria were applied.
+[p5.s24] (methods, fragment, p5) Patient ages ranged from 18 to 61 years (M = 31.96, SD = 8.96).
+[p5.s25] (methods, text, p5) Among the participants, 85 (45.9%) had psychopharmacological pretreatment, and 85 (45.9%) had psychotherapeutic pretreatment.
+[p5.s26] (methods, text, p5) A detailed list of the psychopharmaceuticals is provided in Table 1; however, due to the small sample sizes in each medication category, medications were considered
+[p6.s1] (methods, caption, p6) Table 1. Soziodemographics.
+[p6.s2] (methods, table, p6) Table 1 row — Variables | MDD: (n = 70) | PTSD-MDD: (n = 50) | PTSD+MDD: (n = 38) | AdjD: (n = 27) | Test statistics: Chi2 / F | (df) | p | ω / ηp 2
+[p6.s3] (methods, table, p6) Table 1 row — Age | Test statistics: 7.0 | (3, 181) | < .001 | .104
+[p6.s4] (methods, table, p6) Table 1 row — M (SD) | MDD: 29.2 | (8.9) | PTSD-MDD: 34.3 | (8.2) | PTSD+MDD: 35.7 | (8.1) | AdjD: 29.3 | (8.7)
+[p6.s5] (methods, table, p6) Table 1 row — Gender (male) | Test statistics: 1.6 | (3) | .640 | .095
+[p6.s6] (methods, table, p6) Table 1 row — n (%) | MDD: 63 | (90%) | PTSD-MDD: 44 | (88%) | PTSD+MDD: 31 | (81%) | AdjD: 24 | (88%)
+[p6.s7] (methods, table, p6) Table 1 row — Education | Test statistics: 6.3 | (6) | .390 | .132
+[p6.s8] (methods, table, p6) Table 1 row — University | n (%) | MDD: 12 | (17%) | PTSD-MDD: 9 | (18%) | PTSD+MDD: 2 | (5%) | AdjD: 5 | (18%)
+[p6.s9] (methods, table, p6) Table 1 row — Highschool | n (%) | MDD: 15 | (21%) | PTSD-MDD: 6 | (12%) | PTSD+MDD: 8 | (21%) | AdjD: 7 | (25%)
+[p6.s10] (methods, table, p6) Table 1 row — Middleschool | n (%) | MDD: 42 | (60%) | PTSD-MDD: 33 | (68%) | PTSD+MDD: 28 | (73%) | AdjD: 15 | (55%)
+[p6.s11] (methods, table, p6) Table 1 row — Military rank | Test statistics: 7.6 | (6) | .261 | .144
+[p6.s12] (methods, table, p6) Table 1 row — OF | n (%) | MDD: 15 | (21%) | PTSD-MDD: 10 | (20%) | PTSD+MDD: 4 | (10%) | AdjD: 7 | (25%)
+[p6.s13] (methods, table, p6) Table 1 row — OR 5–9 | n (%) | MDD: 32 | (45%) | PTSD-MDD: 22 | (44%) | PTSD+MDD: 26 | (68%) | AdjD: 11 | (40%)
+[p6.s14] (methods, table, p6) Table 1 row — OR 1–4 | n (%) | MDD: 23 | (32%) | PTSD-MDD: 18 | (36%) | PTSD+MDD: 8 | (21%) | AdjD: 9 | (33%)
+[p6.s15] (methods, table, p6) Table 1 row — Medication | Test statistics: 26.0 | (3) | < .001 | .324
+[p6.s16] (methods, table, p6) Table 1 row — Yes | n (%) | MDD: 37 | (52%) | PTSD-MDD: 21 | (42%) | PTSD+MDD: 24 | (63%) | AdjD: 3 | (11%)
+[p6.s17] (methods, table, p6) Table 1 row — SSRIs | n | MDD: 14 | (52%) | PTSD-MDD: 6 | (28%) | PTSD+MDD: 11 | (45%) | AdjD: 1 | (33%)
+[p6.s18] (methods, table, p6) Table 1 row — TZA | n | MDD: 1 | (1%) | PTSD-MDD: 3 | (14%) | PTSD+MDD: 1 | (4%) | AdjD: 0 | (0%)
+[p6.s19] (methods, table, p6) Table 1 row — Atypical antipsychotic SSNRI | n n | MDD: 2 4 | (3%) (6%) | PTSD-MDD: 0 2 | (0%) (9%) | PTSD+MDD: 2 2 | (8%) (8%) | AdjD: 0 0 | (0%) (0%)
+[p6.s20] (methods, table, p6) Table 1 row — NaSSA | n | MDD: 6 | (9%) | PTSD-MDD: 2 | (9%) | PTSD+MDD: 4 | (16%) | AdjD: 1 | (33%)
+[p6.s21] (methods, table, p6) Table 1 row — Other psycho. | MDD: 10 | (14%) | PTSD-MDD: 8 | (38%) | PTSD+MDD: 4 | (16%) | AdjD: 1 | (33%)
+[p6.s22] (methods, table, p6) Table 1 row — pre psychotherapy | Test statistics: 22.8 | (3) | < .001 | .351
+[p6.s23] (methods, table, p6) Table 1 row — Yes | n (%) | MDD: 25 | (35%) | PTSD-MDD: 28 | (56%) | PTSD+MDD: 27 | (71%) | AdjD: 5 | (5%)
+[p6.s24] (methods, table, p6) Table 1 row — Symptom duration | Test statistics: 12.2 | (3, 160) | < .001 | .191
+[p6.s25] (methods, table, p6) Table 1 row — M (SD) | MDD: 23.6 | (20.3) | PTSD-MDD: 61.5 | (58.9) | PTSD+MDD: 70.4 | (59.4) | AdjD: 23.8 | (31.7)
+[p6.s26] (methods, text, p6) Note. AdjD = Patients with adjustment disorders, MDD = Patients with major depressive disorder, M = Mean, NaSSA = Noradrenergic and Specific Serotonergic Antidepressant, OF = Officers, OR 1–4 = Enlisted ranks, OR 5–9 = Noncommissioned officers, PsyPharm pre-treat = Psychopharmacological pre-treatment, PsyT pre-
+[p6.s27] (methods, text, p6) treat = Psychotherapeutic pre-treatment, PTSD-MDD = Patients with posttraumatic stress disorder without comorbid MDD, PTSD+MDD = Patients with
+[p6.s28] (methods, text, p6) posttraumatic stress disorder with comorbid MDD, SD = Standard deviation, SSRI = Selective serotonin reuptake inhibitors, SSNRI = Selective Serotonin Noradrenalin Reuptake Inhibitors, TZA = tricyclic antidepressant.
+[p6.s29] (methods, fragment, p6) https://doi.org/10.1371/journal.pone.0317573.t001
+[p6.s30] (methods, text, p6) dichotomously in the analyses.
+[p6.s31] (methods, text, p6) The reported symptom duration was recorded (M = 42.68 months, SD = 48.1, range: 1–269 months).
+[p6.s32] (methods, text, p6) The extended durations may be due to patients noticing ’bridging symptoms,’ such as nightmares, early on, even before a full diagnosis of PTSD is established, which should be considered when interpreting the results.
+[p6.s33] (methods, text, p6) All information on the patients’ medical history, MRI data, and findings were obtained from the Center of Mental Health and the Department of Radiology of the Bundeswehr Hospital Hamburg.
+[p6.s34] (methods, text, p6) Psychiatric findings were assigned by a specialist in psychiatry following ICD-10 criteria, and a radiology specialist assessed the MRI data.
+[p6.s35] (methods, text, p6) Psychiatric diagnoses were determined through anamnesis and reevaluated during the inpatient stay.
+[p6.s36] (methods, text, p6) Although the patients generally underwent psychometric testing, it was not necessary for diagnosis assignment and was not accessible to us for data protection reasons.
+[p6.s37] (methods, heading, p6) 3.2. Analysis and MRI data processing
+[p6.s38] (methods, text, p6) MRI scans were conducted utilizing a 3T Siemens Skyra MRI scanner (Siemens AG Medical Solutions, Erlangen, Germany) at the Department of Radiology of the Bundeswehr Hospital
+[p7.s1] (methods, text, p7) Hamburg. A 20-channel head coil was employed for the imaging process.
+[p7.s2] (methods, text, p7) Structural images of the amygdala were captured through a sagittal three-dimensional T1-weighted gradient echo sequence known as MPRAGE (Magnetization Prepared Rapid Gradient Echo), with the following parameters: TR (Repetition Time) of 2300 ms, TE (Echo Time) of 2.3 ms, matrix size of 256 x 256, voxel size of 0.9 mm3, and 192 slices.
+[p7.s3] (methods, text, p7) For image reconstruction and automated delineation of amygdala subfields, FreeSurfer version 6.0.41 was employed.
+[p7.s4] (methods, text, p7) Grounded in a Bayesian model, FreeSurfer predicted the locations of neuroanatomical structures based on probabilistic atlases and localized manual amygdala segmentation from test participants [13].
+[p7.s5] (methods, text, p7) The software computed nine amygdala nuclei per hemisphere, and these automated segmentations underwent validation against manual morphometric measurements of ultra-high-resolution scans, showcasing improved comparability across different studies [13].
+[p7.s6] (methods, text, p7) The FreeSurfer software was utilized to calculate the estimated total intracranial volume (eTIV), providing a measure comparable to manually determined ICV [29].
+[p7.s7] (methods, text, p7) The inclusion of eTIV as a covariate [30] in our calculations was crucial, considering that certain structures, such as the amygdala, exhibit correlations with the overall head size [31].
+[p7.s8] (methods, heading, p7) 3.3. Statistical analyses
+[p7.s9] (methods, text, p7) Statistical analyses were executed using SPSS version 28 software, focusing on four amygdala subfields: Ba, La, AB, and Me, informed by prior research (PTSD: [14,15]; MDD: [20,21]).
+[p7.s10] (methods, text, p7) Due to the absence of hemisphere specificity for the basolateral and medial nucleus complex, left and right hemispheres were amalgamated to compute the total volume.
+[p7.s11] (methods, text, p7) Primary outcome variables comprised the total volume of Ba, La, AB, and Me subfields, with inferential statistics deployed to minimize false positives.
+[p7.s12] (methods, text, p7) A one-way analysis of covariance (ANCOVA) was conducted for each outcome variable, with the patient group as the independent variable and the target variables (Ba, La, AB, Me) as the dependent variables. eTIV was included as a covariate to account for individual differences in total intracranial volume.
+[p7.s13] (methods, text, p7) Additionally, sociodemographic factors such as age and gender were included as covariates to control for their potential influence on amygdala volumes.
+[p7.s14] (methods, text, p7) When a significant main effect of the patient group was found, a priori planned contrasts using independent sample t-tests were performed to explore volume differences among the PTSD-D, PTSD+D, and MDD groups relative to AdjD.
+[p7.s15] (methods, text, p7) Exploratory, undirected t-tests for independent samples were conducted to investigate potential differences between the PTSD-D, PTSD+D, and MDD groups.
+[p7.s16] (methods, text, p7) To address exploratory questions, we extended the one-way ANCOVA by including additional covariates: (i) symptom duration, (ii) medication, and (iii) prior psychotherapeutic experience, along with their interaction terms with the patient group factor.
+[p7.s17] (methods, text, p7) Inferential analyses focused on the Ba, La, AB, and Me nuclei, while descriptive statistics were computed for all amygdala nuclei to provide a comprehensive overview.
+[p7.s18] (methods, text, p7) Table 2 summarizes the eTIV-corrected means and 95% confidence intervals (CI) of the means.
+[p7.s19] (methods, text, p7) Additionally, eTIV-corrected effect sizes (Cohen’s d for unequal-sized samples; [32]) between stress-related mental disorders for each amygdala nucleus, categorized by hemisphere, are presented in Table 3.
+[p7.s20] (methods, text, p7) Assumptions of normal distribution were assessed using histograms for each patient group.
+[p7.s21] (methods, text, p7) Visual inspection indicated an unclear normal distribution in all cases.
+[p7.s22] (methods, text, p7) Consequently, we repeated the analysis using the bootstrapping procedure (bootstrap samples: k = 1,000 with bias-corrected confidence intervals; [33], reporting bootstrapped parameter estimates in S1 Table.
+[p7.s23] (methods, text, p7) No substantial differences were noted.
+[p7.s24] (methods, text, p7) Boxplots facilitated outlier analysis for each
+[p8.s1] (methods, caption, p8) Table 2. Descriptive statistics of the amygdala nuclei corrected according to eTIV (voxel size: 0.9 mm3).
+[p8.s2] (methods, table, p8) Table 2 row — variable | MDD without PTSD (n = 70): M | 95% CI | PTSD without MDD (n = 50): M | 95% CI | PTSD with MDD (n = 38): M | 95% CI | AdjD (n = 27): M | 95% CI
+[p8.s3] (methods, table, p8) Table 2 row — Left
+[p8.s4] (methods, table, p8) Table 2 row — AAA | MDD without PTSD (n = 70): 62.5 | [60.9, | 64.2] | PTSD without MDD (n = 50): 62.3 | [60.9, | 64.7] | PTSD with MDD (n = 38): 60.6 | [58.4, | 62.8] | AdjD (n = 27): 62.7 | [60.2, | 65.3]
+[p8.s5] (methods, table, p8) Table 2 row — CAT | MDD without PTSD (n = 70): 204.4 | [200.1, | 208.7] | PTSD without MDD (n = 50): 201.6 | [196.6, | 206.7] | PTSD with MDD (n = 38): 196.8 | [190.9, | 202.6] | AdjD (n = 27): 202.5 | [195.7, | 209.4]
+[p8.s6] (methods, table, p8) Table 2 row — La | MDD without PTSD (n = 70): 731.4 | [716.9, | 745.8] | PTSD without MDD (n = 50): 730.3 | [713.4, | 747.2] | PTSD with MDD (n = 38): 723.3 | [703.7, | 742.8] | AdjD (n = 27): 723.0 | [700.1, | 746.0]
+[p8.s7] (methods, table, p8) Table 2 row — Ba | MDD without PTSD (n = 70): 501.2 | [491.0, | 511.5] | PTSD without MDD (n = 50): 497.2 | [485.3, | 509.2] | PTSD with MDD (n = 38): 490.2 | [476.3, | 504.1] | AdjD (n = 27): 500.2 | [483.9, | 516.5]
+[p8.s8] (methods, table, p8) Table 2 row — PL | MDD without PTSD (n = 70): 56.3 | [55.2, | 57.5] | PTSD without MDD (n = 50): 55.8 | [54.4, | 57.2] | PTSD with MDD (n = 38): 55.3 | [53.7, | 56.9] | AdjD (n = 27): 55.4 | [53.5, | 57.3]
+[p8.s9] (methods, table, p8) Table 2 row — AB | MDD without PTSD (n = 70): 301.5 | [295.2, | 307.8] | PTSD without MDD (n = 50): 296.1 | [288.8, | 303.5] | PTSD with MDD (n = 38): 290.2 | [281.7, | 298.7] | AdjD (n = 27): 305.9 | [295.9, | 315.9]
+[p8.s10] (methods, table, p8) Table 2 row — Me | MDD without PTSD (n = 70): 24.4 | [23.2, | 25.6] | PTSD without MDD (n = 50): 23.7 | [22.2, | 25.1] | PTSD with MDD (n = 38): 23.5 | [21.9, | 25.2] | AdjD (n = 27): 25.5 | [23.6, | 27.5]
+[p8.s11] (methods, table, p8) Table 2 row — Ce | MDD without PTSD (n = 70): 50.6 | [49.4, | 52.3] | PTSD without MDD (n = 50): 48.4 | [46.4, | 50.3] | PTSD with MDD (n = 38): 49.4 | [47.2, | 51.6] | AdjD (n = 27): 53.9 | [51.3, | 56.5]
+[p8.s12] (methods, table, p8) Table 2 row — Co | MDD without PTSD (n = 70): 29.4 | [28.5, | 30.2] | PTSD without MDD (n = 50): 28.3 | [27.2, | 29.3] | PTSD with MDD (n = 38): 28.1 | [26.9, | 29.3] | AdjD (n = 27): 29.7 | [28.3, | 31.1]
+[p8.s13] (methods, table, p8) Table 2 row — Right
+[p8.s14] (methods, table, p8) Table 2 row — AAA | MDD without PTSD (n = 70): 66.7 | [64.9, | 68.5] | PTSD without MDD (n = 50): 67.2 | [65.1, | 69.3] | PTSD with MDD (n = 38): 66.1 | [63.6, | 68.5] | AdjD (n = 27): 66.6 | [63.8, | 69.5]
+[p8.s15] (methods, table, p8) Table 2 row — CAT | MDD without PTSD (n = 70): 209.1 | [204.4, | 213.8] | PTSD without MDD (n = 50): 206.2 | [200.7, | 211.7] | PTSD with MDD (n = 38): 202.6 | [196.3, | 209.0] | AdjD (n = 27): 209.4 | [202.0, | 216.9]
+[p8.s16] (methods, table, p8) Table 2 row — La | MDD without PTSD (n = 70): 738.5 | [725.0, | 752.1] | PTSD without MDD (n = 50): 744.1 | [728.2, | 759.9] | PTSD with MDD (n = 38): 737.2 | [718.8, | 755.6] | AdjD (n = 27): 732.6 | [711.0, | 754.2]
+[p8.s17] (methods, table, p8) Table 2 row — Ba | MDD without PTSD (n = 70): 510.8 | [500.8, | 520.8] | PTSD without MDD (n = 50): 508.6 | [496.9, | 520.2] | PTSD with MDD (n = 38): 500.7 | [487.2, | 514.3] | AdjD (n = 27): 509.0 | [493.2, | 524.9]
+[p8.s18] (methods, table, p8) Table 2 row — PL | MDD without PTSD (n = 70): 55.9 | [54.8, | 57.0] | PTSD without MDD (n = 50): 55.1 | [53.8, | 56.3] | PTSD with MDD (n = 38): 54.5 | [53.1, | 56.0] | AdjD (n = 27): 55.2 | [53.4, | 56.9]
+[p8.s19] (methods, table, p8) Table 2 row — AB | MDD without PTSD (n = 70): 312.1 | [305.5, | 318.7] | PTSD without MDD (n = 50): 312.1 | [304.4, | 319.8] | PTSD with MDD (n = 38): 305.9 | [297.0, | 314.9] | AdjD (n = 27): 315.6 | [305.1, | 326.1]
+[p8.s20] (methods, table, p8) Table 2 row — Me | MDD without PTSD (n = 70): 27.0 | [25.7, | 28.3] | PTSD without MDD (n = 50): 26.1 | [24.6, | 27.6] | PTSD with MDD (n = 38): 26.4 | [24.7, | 28.2] | AdjD (n = 27): 28.0 | [25.9, | 30.0]
+[p8.s21] (methods, table, p8) Table 2 row — Ce | MDD without PTSD (n = 70): 54.7 | [53.2, | 56.3] | PTSD without MDD (n = 50): 54.0 | [52.1, | 55.8] | PTSD with MDD (n = 38): 54.6 | [52.5, | 56.7] | AdjD (n = 27): 55.6 | [53.1, | 58.1]
+[p8.s22] (methods, table, p8) Table 2 row — Co | MDD without PTSD (n = 70): 31.2 | [30.3, | 32.1] | PTSD without MDD (n = 50): 31.2 | [30.2, | 32.3] | PTSD with MDD (n = 38): 30.7 | [29.4, | 31.9] | AdjD (n = 27): 32.5 | [31.1, | 34.0]
+[p8.s23] (methods, table, p8) Table 2 row — Left + Right
+[p8.s24] (methods, table, p8) Table 2 row — AAA | MDD without PTSD (n = 70): 129.3 | [126.2, | 132.4] | PTSD without MDD (n = 50): 130.0 | [126.4, | 133.7] | PTSD with MDD (n = 38): 130.0 | [126.4, | 133.7] | AdjD (n = 27): 129.4 | [124.5, | 134.3]
+[p8.s25] (methods, table, p8) Table 2 row — CAT | MDD without PTSD (n = 70): 413.5 | [405.4, | 421.7] | PTSD without MDD (n = 50): 407.8 | [398.3, | 417.3] | PTSD with MDD (n = 38): 407.8 | [398.3, | 417.3] | AdjD (n = 27): 412.0 | [399.1, | 424.9]
+[p8.s26] (methods, table, p8) Table 2 row — La | MDD without PTSD (n = 70): 1470.0 | [1443.4, | 1496.5] | PTSD without MDD (n = 50): 1474.4 | [1443.4, | 1505.5] | PTSD with MDD (n = 38): 1474.4 | [1443.4, | 1505.5] | AdjD (n = 27): 1455.6 | [1413.4, | 1497.9]
+[p8.s27] (methods, table, p8) Table 2 row — Ba | MDD without PTSD (n = 70): 1012.1 | [993.4, | 1030.8] | PTSD without MDD (n = 50): 1005.8 | [984.0, | 1027.7] | PTSD with MDD (n = 38): 1005.8 | [984.0, | 1027.7] | AdjD (n = 27): 1009.3 | [979.6, | 1039.0]
+[p8.s28] (methods, table, p8) Table 2 row — PL | MDD without PTSD (n = 70): 112.3 | [110.2, | 114.4] | PTSD without MDD (n = 50): 110.9 | [108.5, | 113.4] | PTSD with MDD (n = 38): 110.9 | [108.5, | 113.4] | AdjD (n = 27): 110.6 | [107.2, | 113.9]
+[p8.s29] (methods, table, p8) Table 2 row — AB | MDD without PTSD (n = 70): 613.7 | [602.0, | 625.4] | PTSD without MDD (n = 50): 608.3 | [594.6, | 621.9] | PTSD with MDD (n = 38): 608.3 | [594.6, | 621.9] | AdjD (n = 27): 621.6 | [603.0, | 640.1]
+[p8.s30] (methods, table, p8) Table 2 row — Me | MDD without PTSD (n = 70): 51.4 | [49.2, | 53.6] | PTSD without MDD (n = 50): 49.8 | [47.3, | 52.3] | PTSD with MDD (n = 38): 49.8 | [47.3, | 52.3] | AdjD (n = 27): 53.6 | [50.1, | 57.0]
+[p8.s31] (methods, table, p8) Table 2 row — Ce | MDD without PTSD (n = 70): 105.4 | [102.6, | 108.2] | PTSD without MDD (n = 50): 102.4 | [99.1, | 105.6] | PTSD with MDD (n = 38): 102.4 | [99.1, | 105.6] | AdjD (n = 27): 109.5 | [105.1, | 114.0]
+[p8.s32] (methods, table, p8) Table 2 row — Co | MDD without PTSD (n = 70): 60.6 | [59.0, | 62.1] | PTSD without MDD (n = 50): 59.5 | [57.7, | 61.4] | PTSD with MDD (n = 38): 59.5 | [57.7, | 61.4] | AdjD (n = 27): 129.4 | [124.5, | 134.3]
+[p8.s33] (methods, text, p8) Note. AAA = Anterior Amygdala Area, AB = Accessory Basal Nucleus, AdjD = Patients with adjustment disorders, Ba = Basal Nucleus, CAT = Cortico-Amygdaloid
+[p8.s34] (methods, text, p8) Transition Area, Ce = Central Nucleus, Co = Cortical Nucleus, Depr = Patients with depression, eTIV = estimated Total Intracranial Volume, La = Lateral Nucleus,
+[p8.s35] (methods, text, p8) M = Mean value, Me = Medial Nucleus, PL = Paralaminar Nucleus, SD = Standard deviation.
+[p8.s36] (methods, fragment, p8) https://doi.org/10.1371/journal.pone.0317573.t002
+[p8.s37] (methods, text, p8) target variable and patient group.
+[p8.s38] (methods, text, p8) Analyses of covariance were conducted with and without identified outliers [34].
+[p8.s39] (methods, text, p8) Importantly, results with and without outliers exhibited no significant differences.
+[p8.s40] (methods, text, p8) S2 Table presents results with and without outliers, while the manuscript conveys findings with outliers.
+[p8.s41] (methods, text, p8) In addition to the primary analyses, we conducted sensitivity analyses to examine whether the type of depressive episode (first episode vs. recurrent episodes), the severity of depressive episodes (mild, moderate, severe), and the duration of symptoms in AdjD (<6 months vs. >6 months) explained additional variance in amygdala nuclei volumes.
+[p8.s42] (methods, text, p8) To achieve this, we expanded the original ANCOVA models by subdividing the patient groups, transforming the initial four-level factor into a six-level factor for each analysis.
+[p8.s43] (methods, text, p8) The first expanded analysis
+[p9.s1] (methods, caption, p9) Table 3. eTIV corrected between-subjects effect sizes.
+[p9.s2] (methods, table, p9) Table 3 row — Variables | MDD vs. PTSD-MDD: Mdiff | Cohen’s d | MDD vs. PTSD+MDD: Mdiff | Cohen’s d | MDD vs. AdjD: Mdiff | Cohen’s d | PTSD-MDD vs. PTSD +MDD: Mdiff | Cohen’s d | PTSD-MDD vs. AdjD: Mdiff | Cohen’s d | PTSD+MDD vs. AdjD: Mdiff | Cohen’s d
+[p9.s3] (methods, table, p9) Table 3 row — Left
+[p9.s4] (methods, table, p9) Table 3 row — AAA | MDD vs. PTSD-MDD: -0.25 | 0.03 | MDD vs. PTSD+MDD: 1.89 | -0.27 | MDD vs. AdjD: -0.19 | 0.02 | PTSD-MDD vs. PTSD +MDD: 2.15 | -0.31 | PTSD-MDD vs. AdjD: 0.05 | -0.00 | PTSD+MDD vs. AdjD: -2.09 | 0.30
+[p9.s5] (methods, table, p9) Table 3 row — CAT | MDD vs. PTSD-MDD: 2.78 | -0.15 | MDD vs. PTSD+MDD: 7.65 | -0.42 | MDD vs. AdjD: 1.88 | -0.10 | PTSD-MDD vs. PTSD +MDD: 4.86 | -0.26 | PTSD-MDD vs. AdjD: -0.89 | 0.05 | PTSD+MDD vs. AdjD: -5.76 | 0.31
+[p9.s6] (methods, table, p9) Table 3 row — La | MDD vs. PTSD-MDD: 1.08 | -0.01 | MDD vs. PTSD+MDD: 8.09 | -0.13 | MDD vs. AdjD: 8.36 | -0.13 | PTSD-MDD vs. PTSD +MDD: 7.01 | -0.11 | PTSD-MDD vs. AdjD: 7.27 | -0.12 | PTSD+MDD vs. AdjD: 0.26 | -0.00
+[p9.s7] (methods, table, p9) Table 3 row — Ba | MDD vs. PTSD-MDD: 3.99 | -0.09 | MDD vs. PTSD+MDD: 11.0 | -0.25 | MDD vs. AdjD: 1.00 | -0.02 | PTSD-MDD vs. PTSD +MDD: 7.04 | -0.16 | PTSD-MDD vs. AdjD: -2.98 | 0.07 | PTSD+MDD vs. AdjD: -10.01 | 0.23
+[p9.s8] (methods, table, p9) Table 3 row — PL | MDD vs. PTSD-MDD: 0.52 | -0.10 | MDD vs. PTSD+MDD: 1.00 | -0.20 | MDD vs. AdjD: 0.94 | -0.19 | PTSD-MDD vs. PTSD +MDD: 0.47 | -0.09 | PTSD-MDD vs. AdjD: 0.42 | -0.08 | PTSD+MDD vs. AdjD: -0.05 | 0.01
+[p9.s9] (methods, table, p9) Table 3 row — AB | MDD vs. PTSD-MDD: 5.36 | -0.20 | MDD vs. PTSD+MDD: 11.3 | -0.42 | MDD vs. AdjD: -4.37 | 0.16 | PTSD-MDD vs. PTSD +MDD: 5.94 | -0.22 | PTSD-MDD vs. AdjD: -9.74 | 0.37 | PTSD+MDD vs. AdjD: -15.69 | 0.59
+[p9.s10] (methods, table, p9) Table 3 row — Me | MDD vs. PTSD-MDD: 0.71 | -0.13 | MDD vs. PTSD+MDD: 0.84 | -0.16 | MDD vs. AdjD: -1.15 | 0.22 | PTSD-MDD vs. PTSD +MDD: 0.13 | -0.02 | PTSD-MDD vs. AdjD: -1.87 | 0.36 | PTSD+MDD vs. AdjD: -2.00 | 0.38
+[p9.s11] (methods, table, p9) Table 3 row — Ce | MDD vs. PTSD-MDD: 2.28 | -0.32 | MDD vs. PTSD+MDD: 1.25 | -0.18 | MDD vs. AdjD: -3.23 | 0.46 | PTSD-MDD vs. PTSD +MDD: -1.02 | 0.14 | PTSD-MDD vs. AdjD: -5.51 | 0.71 | PTSD+MDD vs. AdjD: -4.49 | 0.64
+[p9.s12] (methods, table, p9) Table 3 row — Co | MDD vs. PTSD-MDD: 1.08 | -0.29 | MDD vs. PTSD+MDD: 1.25 | -0.33 | MDD vs. AdjD: -0.32 | 0.08 | PTSD-MDD vs. PTSD +MDD: 0.16 | -0.04 | PTSD-MDD vs. AdjD: -1.41 | 0.37 | PTSD+MDD vs. AdjD: -1.57 | 0.42
+[p9.s13] (methods, table, p9) Table 3 row — Right
+[p9.s14] (methods, table, p9) Table 3 row — AAA | MDD vs. PTSD-MDD: -0.48 | 0.06 | MDD vs. PTSD+MDD: 0.66 | -0.08 | MDD vs. AdjD: 0.11 | -0.01 | PTSD-MDD vs. PTSD +MDD: 1.14 | -0.15 | PTSD-MDD vs. AdjD: 0.59 | -0.07 | PTSD+MDD vs. AdjD: -0.55 | 0.07
+[p9.s15] (methods, table, p9) Table 3 row — CAT | MDD vs. PTSD-MDD: 2.92 | -0.14 | MDD vs. PTSD+MDD: 6.43 | -0.32 | MDD vs. AdjD: -0.36 | 0.01 | PTSD-MDD vs. PTSD +MDD: 3.51 | -0.17 | PTSD-MDD vs. AdjD: -3.28 | 0.16 | PTSD+MDD vs. AdjD: -6.79 | 0.34
+[p9.s16] (methods, table, p9) Table 3 row — La | MDD vs. PTSD-MDD: -5.52 | 0.09 | MDD vs. PTSD+MDD: 1.33 | -0.02 | MDD vs. AdjD: 5.95 | -0.10 | PTSD-MDD vs. PTSD +MDD: 6.85 | -0.12 | PTSD-MDD vs. AdjD: 11.47 | -0.20 | PTSD+MDD vs. AdjD: 4.62 | -0.08
+[p9.s17] (methods, table, p9) Table 3 row — Ba | MDD vs. PTSD-MDD: 2.21 | -0.05 | MDD vs. PTSD+MDD: 10.04 | -0.23 | MDD vs. AdjD: 1.76 | -0.04 | PTSD-MDD vs. PTSD +MDD: 7.83 | -0.18 | PTSD-MDD vs. AdjD: -0.45 | 0.01 | PTSD+MDD vs. AdjD: -8.28 | 0.19
+[p9.s18] (methods, table, p9) Table 3 row — PL | MDD vs. PTSD-MDD: 0.83 | -0.18 | MDD vs. PTSD+MDD: 1.40 | -0.30 | MDD vs. AdjD: 0.77 | -0.16 | PTSD-MDD vs. PTSD +MDD: 0.56 | -0.12 | PTSD-MDD vs. AdjD: -0.06 | 0.01 | PTSD+MDD vs. AdjD: -0.62 | 0.13
+[p9.s19] (methods, table, p9) Table 3 row — AB | MDD vs. PTSD-MDD: 0.02 | -0.00 | MDD vs. PTSD+MDD: 6.16 | -0.22 | MDD vs. AdjD: -3.49 | 0.12 | PTSD-MDD vs. PTSD +MDD: 6.13 | -0.22 | PTSD-MDD vs. AdjD: -3.52 | 0.12 | PTSD+MDD vs. AdjD: -9.66 | 0.34
+[p9.s20] (methods, table, p9) Table 3 row — Me | MDD vs. PTSD-MDD: 0.89 | -0.16 | MDD vs. PTSD+MDD: 0.55 | -0.10 | MDD vs. AdjD: -1.02 | 0.18 | PTSD-MDD vs. PTSD +MDD: -0.34 | 0.06 | PTSD-MDD vs. AdjD: -1.91 | 0.35 | PTSD+MDD vs. AdjD: -1.57 | 0.28
+[p9.s21] (methods, table, p9) Table 3 row — Ce | MDD vs. PTSD-MDD: 0.76 | -0.11 | MDD vs. PTSD+MDD: 0.14 | -0.02 | MDD vs. AdjD: -0.88 | 0.13 | PTSD-MDD vs. PTSD +MDD: -0.62 | 0.09 | PTSD-MDD vs. AdjD: -1.65 | 0.25 | PTSD+MDD vs. AdjD: -1.03 | 0.15
+[p9.s22] (methods, table, p9) Table 3 row — Co | MDD vs. PTSD-MDD: -0.06 | 0.01 | MDD vs. PTSD+MDD: 0.49 | -0.13 | MDD vs. AdjD: -1.35 | 0.35 | PTSD-MDD vs. PTSD +MDD: 0.56 | -0.14 | PTSD-MDD vs. AdjD: -1.29 | 0.33 | PTSD+MDD vs. AdjD: -1.85 | 0.47
+[p9.s23] (methods, table, p9) Table 3 row — Total
+[p9.s24] (methods, table, p9) Table 3 row — AAA | MDD vs. PTSD-MDD: -0.73 | 0.05 | MDD vs. PTSD+MDD: 2.56 | -0.19 | MDD vs. AdjD: -0.08 | 0.00 | PTSD-MDD vs. PTSD +MDD: 3.29 | -0.25 | PTSD-MDD vs. AdjD: 0.65 | -0.05 | PTSD+MDD vs. AdjD: -2.64 | 0.20
+[p9.s25] (methods, table, p9) Table 3 row — CAT | MDD vs. PTSD-MDD: 5.70 | -0.16 | MDD vs. PTSD+MDD: 14.09 | -0.40 | MDD vs. AdjD: 1.52 | -0.04 | PTSD-MDD vs. PTSD +MDD: 8.38 | -0.24 | PTSD-MDD vs. AdjD: -4.18 | 0.12 | PTSD+MDD vs. AdjD: -12.56 | 0.36
+[p9.s26] (methods, table, p9) Table 3 row — La | MDD vs. PTSD-MDD: -4.43 | 0.04 | MDD vs. PTSD+MDD: 9.42 | -0.08 | MDD vs. AdjD: 14.31 | -0.12 | PTSD-MDD vs. PTSD +MDD: 13.86 | -0.12 | PTSD-MDD vs. AdjD: 18.75 | -0.16 | PTSD+MDD vs. AdjD: 4.89 | -0.04
+[p9.s27] (methods, table, p9) Table 3 row — Ba | MDD vs. PTSD-MDD: 6.21 | -0.07 | MDD vs. PTSD+MDD: 21.08 | -0.26 | MDD vs. AdjD: 2.77 | -0.03 | PTSD-MDD vs. PTSD +MDD: 14.87 | -0.18 | PTSD-MDD vs. AdjD: -3.43 | 0.04 | PTSD+MDD vs. AdjD: -18.31 | 0.23
+[p9.s28] (methods, table, p9) Table 3 row — PL | MDD vs. PTSD-MDD: 1.36 | -0.15 | MDD vs. PTSD+MDD: 2.40 | -0.27 | MDD vs. AdjD: 1.72 | -0.19 | PTSD-MDD vs. PTSD +MDD: 1.04 | -0.11 | PTSD-MDD vs. AdjD: 0.35 | -0.04 | PTSD+MDD vs. AdjD: -0.68 | 0.07
+[p9.s29] (methods, table, p9) Table 3 row — AB | MDD vs. PTSD-MDD: 5.39 | -0.11 | MDD vs. PTSD+MDD: 17.47 | -0.35 | MDD vs. AdjD: -7.87 | 0.15 | PTSD-MDD vs. PTSD +MDD: 12.08 | -0.24 | PTSD-MDD vs. AdjD: -13.26 | 0.27 | PTSD+MDD vs. AdjD: -25.35 | 0.51
+[p9.s30] (methods, table, p9) Table 3 row — Me | MDD vs. PTSD-MDD: 1.60 | -0.17 | MDD vs. PTSD+MDD: 1.39 | -0.15 | MDD vs. AdjD: -2.17 | 0.23 | PTSD-MDD vs. PTSD +MDD: -0.20 | 0.02 | PTSD-MDD vs. AdjD: -3.78 | 0.41 | PTSD+MDD vs. AdjD: -3.57 | 0.39
+[p9.s31] (methods, table, p9) Table 3 row — Ce | MDD vs. PTSD-MDD: 3.04 | -0.26 | MDD vs. PTSD+MDD: 1.40 | -0.11 | MDD vs. AdjD: -4.12 | 0.35 | PTSD-MDD vs. PTSD +MDD: -1.64 | 0.14 | PTSD-MDD vs. AdjD: -7.17 | 0.61 | PTSD+MDD vs. AdjD: -5.55 | 0.47
+[p9.s32] (methods, table, p9) Table 3 row — Co | MDD vs. PTSD-MDD: 1.02 | -0.18 | MDD vs. PTSD+MDD: 1.75 | -0.29 | MDD vs. AdjD: -1.67 | 0.26 | PTSD-MDD vs. PTSD +MDD: 0.72 | -0.11 | PTSD-MDD vs. AdjD: -2.70 | 0.39 | PTSD+MDD vs. AdjD: -3.42 | 0.44
+[p9.s33] (methods, text, p9) Note. AAA = Anterior Amygdala Area, AB = Accessory Basal Nucleus, AdjD = Patients with adjustment disorders, Ba = Basal Nucleus, CAT = Cortico-Amygdaloid
+[p9.s34] (methods, text, p9) Transition Area, Ce = Central Nucleus, Co = Cortical Nucleus, Depr = Patients with depression, eTIV = estimated Total Intracranial Volume, La = Lateral Nucleus, M = Mean value, Me = Medial Nucleus, PL = Paralaminar Nucleus, SD = Standard deviation.
+[p9.s35] (methods, fragment, p9) https://doi.org/10.1371/journal.pone.0317573.t003
+[p9.s36] (methods, text, p9) provided a more nuanced understanding of how episode type in depression and symptom duration in AdjD might affect amygdala nuclei volumes, acknowledging the variability that exists even within single disorder categories.
+[p9.s37] (methods, text, p9) The second sensitivity analysis focused on the severity levels of depressive episodes, categorizing patients according to ICD-10 criteria into mild, moderate, and severe depressive episodes.
+[p9.s38] (methods, text, p9) This allowed us to assess whether the severity of depression had an impact on amygdala nuclei volumes.
+[p9.s39] (methods, text, p9) 3.3.1. Power analysis. A post-hoc power analysis was executed with an adjusted alpha level of 0.0125 and 80% power, involving N = 185 participants, three covariates (eTIV), and a single independent variable (patient groups: MDD, PTSD, PTSD + MDD, and AdjD) for each ANCOVA.
+[p9.s40] (methods, text, p9) The results suggested the ability to detect differences at an effect size of f  0.28
+[p10.s1] (methods, caption, p10) Table 4. Overview of the ANCOVA results.
+[p10.s2] (methods, table, p10) Table 4 row — variables | Basal nucleus: F | (df) | p | ηp 2 | Lateral nucleus: F | (df) | p | ηp 2 | Accessory basal nucleus: F | (df) | p | ηp 2 | Medial nucleus: F | (df) | p | ηp 2
+[p10.s3] (methods, table, p10) Table 4 row — Main analyses
+[p10.s4] (methods, table, p10) Table 4 row — patient group | Basal nucleus: 0.2 | (3, 178) | .872 | .004 | Lateral nucleus: 0.2 | (2, 178) | .837 | .005 | Accessory basal nucleus: 0.7 | (3, 178) | .544 | 0.12 | Medial nucleus: 0.7 | (3, 178) | .518 | .013
+[p10.s5] (methods, table, p10) Table 4 row — Explorative analyses
+[p10.s6] (methods, table, p10) Table 4 row — symptom duration | Basal nucleus: 1.0 | (1, 141) | .310 | .007 | Lateral nucleus: 0.6 | (1, 141) | .414 | .005 | Accessory basal nucleus: 1.7 | (1, 141) | .183 | .013 | Medial nucleus: 0.3 | (1, 141) | .556 | .002
+[p10.s7] (methods, table, p10) Table 4 row — symptom duration*patient group | Basal nucleus: 0.9 | (3, 141) | .403 | .020 | Lateral nucleus: 1.9 | (3, 141) | .132 | .039 | Accessory basal nucleus: 0.6 | (3, 141) | .607 | .013 | Medial nucleus: 0.4 | (3, 141) | .706 | .010
+[p10.s8] (methods, table, p10) Table 4 row — medication | Basal nucleus: 0.3 | (1, 141) | .543 | .003 | Lateral nucleus: 0.1 | (1, 141) | .788 | .001 | Accessory basal nucleus: 0.2 | (1, 141) | .596 | .002 | Medial nucleus: 0.1 | (1, 141) | .772 | .001
+[p10.s9] (methods, table, p10) Table 4 row — medication*patient group | Basal nucleus: 0.9 | (3, 141) | .426 | .020 | Lateral nucleus: 0.1 | (3, 141) | .930 | .003 | Accessory basal nucleus: 1.0 | (3, 141) | .352 | .023 | Medial nucleus: 0.9 | (3, 141) | .416 | .020
+[p10.s10] (methods, table, p10) Table 4 row — pre psychotherapy | Basal nucleus: 0.6 | (1, 141) | .420 | .005 | Lateral nucleus: 0.1 | (1, 141) | .671 | .001 | Accessory basal nucleus: 1.2 | (1, 141) | .257 | .009 | Medial nucleus: 3.7 | (1, 141) | .055 | .026
+[p10.s11] (methods, table, p10) Table 4 row — pre psychotherapy*patient group | Basal nucleus: 0.1 | (3, 141) | .924 | .003 | Lateral nucleus: 0.4 | (3, 141) | .726 | .009 | Accessory basal nucleus: 0.6 | (3, 141) | .615 | .013 | Medial nucleus: 0.5 | (3, 141) | .665 | .011
+[p10.s12] (methods, table, p10) Table 4 row — Controlling for
+[p10.s13] (methods, table, p10) Table 4 row — eTIV | Basal nucleus: 69.0 | (1, 178) | < .001 | .280 | Lateral nucleus: 75.0 | (1, 178) | < .001 | .297 | Accessory basal nucleus: 76.0 | (1, 178) | < .001 | .299 | Medial nucleus: 41.4 | (1, 178) | < .001 | .189
+[p10.s14] (methods, table, p10) Table 4 row — Age | Basal nucleus: 2.9 | (1, 178) | .090 | .016 | Lateral nucleus: 0.1 | (1, 178) | .745 | .001 | Accessory basal nucleus: 4.9 | (1, 178) | .027 | .027 | Medial nucleus: 1.7 | (1, 178) | .185 | .010
+[p10.s15] (methods, table, p10) Table 4 row — Gender | Basal nucleus: 13.6 | (1, 178) | < .001 | .071 | Lateral nucleus: 19.4 | (1, 178) | < .001 | .099 | Accessory basal nucleus: 8.4 | (1, 178) | .004 | .045 | Medial nucleus: 0.1 | (1, 178) | .795 | .001
+[p10.s16] (methods, text, p10) Note. eTIV = estimated intracranial volume, pre psychotherapy = pretreatment psychotherapeutic.
+[p10.s17] (methods, fragment, p10) https://doi.org/10.1371/journal.pone.0317573.t004
+[p10.s18] (methods, text, p10) (with effect sizes characterized as 0.10 = small, 0.25 = medium, and 0.40 = large; [35]).
+[p10.s19] (methods, text, p10) The power analysis utilized G*Power software [36].
+[p10.s20] (methods, text, p10) Given the four ANCOVAs conducted, we applied the Bonferroni correction, adjusting the alpha level to α = 0.0125 [33].
+[p10.s21] (results, heading, p10) 4. Results
+[p10.s22] (results, text, p10) The outcomes of the ANCOVAs, encompassing both primary and exploratory analyses, are synthesized in Table 4.
+[p10.s23] (results, text, p10) Additionally, Fig 1 illustrates a raincloud plot supplemented with
+[p10.s24] (results, caption, p10) Fig 1. Raincloudplots with boxplots for each independent variable. La = Lateral, Ba = Basal, AB = accessory basal, Me = Medial (voxel size: 0.9 mm3).
+[p10.s25] (results, fragment, p10) https://doi.org/10.1371/journal.pone.0317573.g001
+[p11.s1] (results, text, p11) boxplots, offering a succinct visual representation of the principal findings.
+[p11.s2] (results, text, p11) The results of these sensitivity analyses are presented in S3–S5 Tables.
+[p11.s3] (results, text, p11) In summary, no significant differences were detected among patient groups for the basal, lateral, accessory basal, or medial nuclei.
+[p11.s4] (results, text, p11) Furthermore, no significant correlations were observed regarding symptom duration, medication usage, or psychotherapeutic interventions, along with their corresponding interaction effects.
+[p11.s5] (results, text, p11) Additionally, sensitivity analyses using the six-level ANCOVA, as well as the inclusion of age and gender as covariates, did not significantly alter the results.
+[p11.s6] (discussion, heading, p11) 5. Discussion
+[p11.s7] (discussion, text, p11) We observed no significant differences in the volumes of the basolateral and medial nuclei complexes among patients with MDD, PTSD-MDD, PTSD+MDD, and AdjD.
+[p11.s8] (discussion, text, p11) One plausible interpretation of these findings is that the use of routine clinical data for examining amygdala nuclei may not be sufficiently sensitive to differentiate between those disorders.
+[p11.s9] (discussion, text, p11) This limitation may stem from challenges in translating research findings into clinical applications, the robustness of previous findings, or constraints inherent in our study methodology.
+[p11.s10] (discussion, text, p11) Some studies have found evidence of smaller amygdala volumes in patients with PTSD and MDD compared to HCs.
+[p11.s11] (discussion, text, p11) However, these results remain inconclusive due to considerable heterogeneity and inconsistency in the literature [7,8,14,15,20,21].
+[p11.s12] (discussion, text, p11) Despite these inconclusive findings, various molecular mechanisms have been proposed to explain potential differences, including neuroendocrine, glutamatergic, and inflammatory models [4].
+[p11.s13] (discussion, text, p11) These explanatory frameworks align with findings from rodent studies, which suggest that stress-induced neurotoxicity can result in amygdala atrophy in rats [37,38].
+[p11.s14] (discussion, text, p11) However, it remains uncertain whether this phenomenon is stress-related or disorderrelated [4].
+[p11.s15] (discussion, text, p11) The latter would be particularly pertinent in clinical contexts where access to HCs is typically limited.
+[p11.s16] (discussion, text, p11) A morphological disease-specific differentiation between PTSD, MDD and AdjD would be especially beneficial within military settings, where those disorders are the most prevalent mental health disorders.
+[p11.s17] (discussion, text, p11) In this context, it is valuable to revisit the findings of two previous meta-analyses on PTSD.
+[p11.s18] (discussion, text, p11) O’Doherty et al. [8] found a significantly lower amygdala volume only when comparing PTSD patients to HCs, but not when comparing to TEHCs, while Logue et al. [7] reported no significant volume differences at all.
+[p11.s19] (discussion, text, p11) These mixed findings underscore the inconclusiveness of the current meta-analytic evidence, particularly given the varying comparison groups used in studies—some involving trauma-exposed and others trauma-non-exposed controls.
+[p11.s20] (discussion, text, p11) This variability makes it unclear whether smaller amygdala volumes observed in PTSD and MDD are truly present compared to HCs and, if so, whether they are associated with general stress-related factors or specific to particular disorders.
+[p11.s21] (discussion, text, p11) Some researchers suggest that focusing on the amygdala nuclei could offer a more detailed understanding of its functionality, potentially revealing distinct effects across different mental disorders [4].
+[p11.s22] (discussion, text, p11) Shalev et al. [6] propose a model that highlights the basolateral complex of the amygdala as central to fear learning and extinction recall—key processes involved in PTSD.
+[p11.s23] (discussion, text, p11) According to this model, abnormalities in these nuclei could underlie the persistent fear responses and impaired safety learning typical of PTSD.
+[p11.s24] (discussion, text, p11) However, the reliance on HCs and cross-sectional study designs in most research limits the interpretation of these findings.
+[p11.s25] (discussion, text, p11) It remains uncertain whether volume differences in the basolateral nuclei are specific to PTSD or reflect a more generalized response to stress.
+[p11.s26] (discussion, text, p11) Early findings on specific nuclei, such as the basolateral and medial nuclei (PTSD: [14,15]; MDD: [20,21], indicate that their involvement might be related to general stress exposure rather than a disorder-specific mechanism.
+[p11.s27] (discussion, text, p11) In our analysis, we found no significant volume differences in the basolateral nuclei among PTSD, MDD,
+[p12.s1] (discussion, text, p12) and AdjD groups, further questioning whether the basolateral nuclei can be used as a specific distinguishing feature between these disorders.
+[p12.s2] (discussion, text, p12) This underscores the need for more careful selection of comparison groups to better determine whether examining amygdala nuclei can effectively distinguish between different stress-related mental disorders.
+[p12.s3] (discussion, text, p12) Our non-significant findings suggest that reduced amygdala volumes, whether at the total volume or nuclei level, may reflect a generalized response to stress.
+[p12.s4] (discussion, text, p12) Under this premise, any distinctions among stress-related mental disorders are anticipated to yield relatively small effect sizes.
+[p12.s5] (discussion, text, p12) Thus, it is conceivable that our study may have been underpowered, although our sample size is comparable to previous studies [14,15,20,21].
+[p12.s6] (discussion, text, p12) Despite this, we deliberately incorporated AdjD into our study design, hypothesizing that its typically shorter duration and lower stress exposure severity [27,28], and less pronounced involvement of fear learning and extinction recall processes—mechanisms particularly associated with the basolateral nucleus—compared to PTSD and MDD might result in less pronounced alterations in the basolateral and medial nuclei.
+[p12.s7] (discussion, text, p12) Contrary to our expectations, however, we did not observe any significant differences.
+[p12.s8] (discussion, text, p12) This lack of distinction could be interpreted as further evidence of an association between reduced amygdala nuclei volumes and a generalized stress response.
+[p12.s9] (discussion, text, p12) Nonetheless, it is worth noting that this interpretation remains speculative given the absence of HCs in our study.
+[p12.s10] (discussion, text, p12) In our sensitivity analyses, we explored whether distinctions within diagnostic categories— specifically, between first-episode and recurrent MDD (S3 Table), between mild, moderate, and severe depressive episodes (S4 Table), and between AdjD patients with symptoms lasting less than six months versus more than six months (S3 Table)—would reveal differences in amygdala nuclei volumes.
+[p12.s11] (discussion, text, p12) Consistent with our primary findings, these analyses did not demonstrate significant volumetric differences among these subgroups.
+[p12.s12] (discussion, text, p12) This lack of differentiation aligns with the inconsistencies reported in the existing literature regarding amygdala volumes in stress-related mental disorders [14,15,20,21].
+[p12.s13] (discussion, text, p12) Our findings also underscore the complexities involved in translating neuroimaging research into practical diagnostic applications.
+[p12.s14] (discussion, text, p12) In real-world clinical settings, patients present with a wide array of symptoms, varying durations of illness, and diverse treatment histories.
+[p12.s15] (discussion, text, p12) Such heterogeneity makes it challenging to identify consistent neurobiological markers that are robust enough to differentiate between disorders like PTSD, MDD, and AdjD.
+[p12.s16] (discussion, text, p12) Even if subtle volumetric differences in the basolateral amygdala exist, they may not be detectable across heterogeneous samples or may not be sufficiently specific to guide diagnostic decisions.
+[p12.s17] (discussion, text, p12) Furthermore, it remains unclear when potential volumetric differences in the amygdala emerge, how they evolve over the course of the illness, or how they respond to treatment [5,17].
+[p12.s18] (discussion, text, p12) The dynamic nature of neurobiological changes necessitates longitudinal studies to elucidate these patterns.
+[p12.s19] (discussion, text, p12) In the absence of such data, cross-sectional studies like ours can only provide limited insights.
+[p12.s20] (discussion, text, p12) Given these considerations, our results suggest caution in relying on routine clinical MRI data for the volumetric assessment of the amygdala as a means to differentiate between stressrelated mental disorders.
+[p12.s21] (discussion, text, p12) The quest for reliable biomarkers must account for the multifaceted and overlapping features of these conditions, as well as the practical realities of clinical populations.
+[p12.s22] (discussion, text, p12) Future research should aim for more stringent study designs, including longitudinal assessments, incorporation of multiple control groups (e.g., trauma-exposed and traumaunexposed healthy controls), and comprehensive evaluations of symptom severity, trauma history, and treatment variables.
+[p12.s23] (discussion, text, p12) Various factors may have influenced morphological differences, including symptom duration [16,21], medication treatment [18], and psychotherapeutic experiences [39].
+[p12.s24] (discussion, text, p12) Consequently, we perform exploratory analyses to examine the relationship between these variables
+[p13.s1] (discussion, text, p13) and the volumes of the Ba, La, AB, and Me nuclei, as well as to explore their potential impact on differences observed between stress-related mental disorders.
+[p13.s2] (discussion, text, p13) Prolonged symptom duration may lead to a chronic stress response, potentially reducing amygdala volume [4].
+[p13.s3] (discussion, text, p13) However, findings remain inconclusive, with many studies showing no significant impact of symptom duration.
+[p13.s4] (discussion, text, p13) For instance, Ben-Zion et al. [40] conducted a longitudinal study with 100 trauma survivors, where only 29 met PTSD criteria 14 months posttrauma.
+[p13.s5] (discussion, text, p13) Their Bayesian analysis found no evidence of time-dependent changes in amygdala nuclei, supporting the vulnerability trait hypothesis and suggesting that significant volume reductions may require longer periods.
+[p13.s6] (discussion, text, p13) While some earlier longitudinal studies in MDD observed greater decline in amygdala volume over time compared to controls–specifically in the left amygdala [41]–other studies did not find significant correlations between amygdala volumes and illness duration [42].
+[p13.s7] (discussion, text, p13) In Frodl et al. [41], patients with MDD showed significantly greater gray matter density decline in the left amygdala over a three-year follow-up period compared to healthy controls, whereas the right amygdala did not show such differences.
+[p13.s8] (discussion, text, p13) Conversely, in Lange et al. [42] reported no significant correlations between amygdala volumes (left or right) and clinical variables such as illness duration in depressive subjects.
+[p13.s9] (discussion, text, p13) Similarly, more recent research at the nuclei level, including our exploratory analysis, found no significant associations between illness duration and amygdala nuclei volumes [16,21].
+[p13.s10] (discussion, text, p13) While earlier studies in MDD indicated correlations between illness duration and amygdala atrophy [41,42], more recent research at the nuclei level, including our exploratory analysis, found no such associations.
+[p13.s11] (discussion, text, p13) Future longitudinal studies should explore whether symptom duration correlates with changes in amygdala nuclei and determine any dose-response relationship.
+[p13.s12] (discussion, text, p13) However, establishing such a relationship is particularly challenging due to high interindividual variability in symptom progression and neurobiological responses; there is no universal threshold or specific time point after which structural changes become detectable in all patients.
+[p13.s13] (discussion, text, p13) The onset and extent of amygdala volume changes may differ greatly among individuals, influenced by factors such as genetic predispositions, environmental stressors, and resilience mechanisms.
+[p13.s14] (discussion, text, p13) Therefore, larger, well-controlled longitudinal studies are needed to account for this variability and to better understand the temporal dynamics of amygdala alterations in relation to symptom duration.
+[p13.s15] (discussion, text, p13) Moreover, a meta-analysis examining differences in amygdala volume based on medication status revealed that the volume of the amygdala was smaller in unmedicated patients with MDD compared to HCs, whereas medicated participants exhibited increased amygdala volume compared to HCs [43].
+[p13.s16] (discussion, text, p13) Antidepressant treatment is believed to ameliorate brain functional abnormalities by promoting the production of neurotrophic factors and preventing glucocorticoid levels from reaching toxic levels.
+[p13.s17] (discussion, text, p13) However, recent studies have not reported specific differences in amygdala nuclei volumes between individuals with MDD with or without antidepressant treatment [22,23].
+[p13.s18] (discussion, text, p13) Our analysis found no significant impact of prior medication on amygdala subfield volumes.
+[p13.s19] (discussion, text, p13) However, variations in medication type, dosage, and duration across studies may have influenced our results.
+[p13.s20] (discussion, text, p13) Without systematically recording the timing of medication in our study, it is possible that our patients did not receive antidepressants for a sufficient duration or dosage to affect brain structure, especially considering they underwent cMRI shortly after prescription.
+[p13.s21] (discussion, text, p13) Further studies are needed to clarify the effects of antidepressant use on amygdala structure.
+[p13.s22] (discussion, text, p13) Research suggests that psychotherapeutic interventions may influence amygdala activation [39].
+[p13.s23] (discussion, text, p13) Manthey et al. [39], in their systematic review of 12 PTSD studies, found mixed results regarding changes in amygdala activation following psychotherapy: some studies reported decreased activation (n = 3), one showed increased activation (n = 1), and most found no significant change (n = 8).
+[p13.s24] (discussion, text, p13) These mixed findings indicate that psychotherapy can have variable
+[p14.s1] (discussion, text, p14) effects on amygdala function in PTSD patients.
+[p14.s2] (discussion, text, p14) In our study, although we did not directly measure pre- and post-psychotherapy changes in amygdala activation or volume, we included prior psychotherapeutic experience as a covariate in our analyses.
+[p14.s3] (discussion, text, p14) This decision was informed by Manthey et al.’s findings, as prior psychotherapy could potentially affect amygdala nuclei volumes and thus influence our results.
+[p14.s4] (discussion, text, p14) By accounting for previous psychotherapeutic interventions, we aimed to control for their potential impact on amygdala structure.
+[p14.s5] (discussion, text, p14) Our exploratory analyses did not reveal significant associations between prior psychotherapy and amygdala nuclei volumes.
+[p14.s6] (discussion, text, p14) However, it’s important to note that we operationalized prior psychotherapy as a binary variable (yes/no), which may not capture the complexity of psychotherapeutic interventions, such as differences in therapy type, duration, or intensity.
+[p14.s7] (discussion, text, p14) Therefore, while we attempted to model the potential influence of psychotherapy based on Manthey et al.’s review, the lack of significant findings suggests that more detailed assessments are necessary.
+[p14.s8] (discussion, text, p14) Future studies should empirically investigate how specific aspects of psychotherapy impact amygdala nuclei volumes to better understand this relationship.
+[p14.s9] (discussion, heading, p14) 5.1. Limitations
+[p14.s10] (discussion, text, p14) Our findings should be interpreted in light of several limitations.
+[p14.s11] (discussion, text, p14) A key limitation is the absence of a HC group.
+[p14.s12] (discussion, text, p14) Our study represents an initial step toward precision psychiatry, aiming to determine whether different stress-related mental disorders—such as PTSD and MDD —exhibit significant differences in amygdala nuclei volumes using routine clinical cMRI data.
+[p14.s13] (discussion, text, p14) However, without an HC group, it remains uncertain whether the observed amygdala nuclei volumes truly reflect atrophy or a lack of enlargement typically seen in HCs.
+[p14.s14] (discussion, text, p14) Typically, multiple HC groups (including trauma-exposed and trauma-unexposed individuals) are crucial for establishing causality in cross-sectional studies [39,40].
+[p14.s15] (discussion, text, p14) The lack of an HC group in our study reflects common clinical practice, where such controls are not readily available.
+[p14.s16] (discussion, text, p14) We included patients with AdjD, hypothesizing that their typically shorter duration and lower stress exposure might lead to less pronounced volume differences in the basolateral and medial nuclei compared to PTSD and MDD.
+[p14.s17] (discussion, text, p14) However, given the absence of significant differences, it is unclear whether this indicates genuinely smaller amygdala volumes or simply a lack of atrophy.
+[p14.s18] (discussion, text, p14) Future research should replicate our findings with multiple HC groups to clarify this issue.
+[p14.s19] (discussion, text, p14) Due to data privacy regulations, we did not systematically assess stress levels, trauma severity, or childhood trauma experiences—factors that could have provided valuable insights into the relationship between stress exposure and amygdala nuclei volumes [39,44].
+[p14.s20] (discussion, text, p14) Meta-analyses have shown differences in amygdala volumes between individuals with childhood trauma and those experiencing trauma for the first time in adulthood, suggesting that future studies should incorporate these assessments to better understand their impact on amygdala nuclei [45].
+[p14.s21] (discussion, text, p14) Additionally, the absence of standardized measures for self-reported symptom severity in our study limits our ability to explore its potential correlations with amygdala volumes.
+[p14.s22] (discussion, text, p14) Although findings in the literature are mixed—with some studies indicating small effect sizes (0.02 to 0.15) and others showing no significant associations (PTSD: [15]; MDD: [20,21])—the lack of such data in our sample restricts a more nuanced interpretation of our results, warranting further investigation in future research.
+[p14.s23] (discussion, text, p14) An important aspect of our study was the inclusion of age and gender as covariates, given their known influence on amygdala volumes.
+[p14.s24] (discussion, text, p14) By controlling for these factors in our analyses, we aimed to isolate the effects of the psychiatric conditions.
+[p14.s25] (discussion, text, p14) Our adjusted results continued to show no significant differences in amygdala nuclei volumes among the diagnostic groups when accounting for age and gender.
+[p14.s26] (discussion, text, p14) This suggests that demographic variations did not
+[p15.s1] (discussion, text, p15) confound our findings. Future research with larger samples may further investigate subtle effects of age and gender on amygdala structure.
+[p15.s2] (discussion, text, p15) Another limitation is that comorbid personality disorders were not excluded from our study.
+[p15.s3] (discussion, text, p15) Personality disorders, such as Borderline Personality Disorder (BPD), have been associated with structural brain volume differences in the amygdala.
+[p15.s4] (discussion, text, p15) In our sample, two participants had a secondary diagnosis of BPD—one with PTSD without MDD and one with MDD.
+[p15.s5] (discussion, text, p15) To assess the potential impact, we repeated our analyses excluding these participants and found no significant differences in the results.
+[p15.s6] (discussion, text, p15) This suggests that their inclusion did not substantially affect our findings.
+[p15.s7] (discussion, text, p15) However, future studies should consider excluding or separately analyzing participants with personality disorders to better understand their specific impact on amygdala nuclei volumes.
+[p15.s8] (discussion, text, p15) Moreover, we did not systematically document the specific types of trauma experienced by our participants.
+[p15.s9] (discussion, text, p15) Although it is likely that most PTSD patients in our sample experienced military-related trauma, as our sample consisted solely of soldiers, this remains speculative without empirical verification.
+[p15.s10] (discussion, text, p15) Given that different types of trauma may differentially affect amygdala nuclei, future studies should incorporate detailed trauma history assessments.
+[p15.s11] (discussion, text, p15) Moreover, our study focused solely on the amygdala and did not examine other brain regions implicated in PTSD, MDD, and AdjD, such as the insula, anterior cingulate cortex (ACC), and hippocampus.
+[p15.s12] (discussion, text, p15) Additionally, we did not assess the connectivity between these regions, which is crucial for understanding the neural networks underlying these disorders.
+[p15.s13] (discussion, text, p15) Functional connectivity analyses, particularly using functional MRI (fMRI), can provide valuable insights into how these regions interact and contribute to symptomatology [12].
+[p15.s14] (discussion, text, p15) Future research should adopt a more comprehensive approach by including these regions and examining their connectivity, as fMRI studies may offer more detailed information than structural cMRI scans in elucidating the complex neural mechanisms underlying these disorders.
+[p15.s15] (discussion, text, p15) Furthermore, certain confounding factors were not fully controlled for in our study.
+[p15.s16] (discussion, text, p15) Specifically, some participants had comorbid personality disorders, and although excluding them did not alter our results (see S5 Table), their presence may still influence brain structure.
+[p15.s17] (discussion, text, p15) Additionally, we did not systematically differentiate between Type 1 and Type 2 trauma or assess whiplash injuries, both of which are common in military populations and may affect brain structure.
+[p15.s18] (discussion, text, p15) These limitations may have introduced bias into our results, potentially affecting their validity.
+[p15.s19] (discussion, text, p15) The interpretation of symptom duration in this study may be limited due to the absence of a more detailed investigation into symptom onset.
+[p15.s20] (discussion, text, p15) Specifically, standardized assessment tools such as the Clinician-Administered PTSD Scale (CAPS) were not utilized, which could have facilitated a more comprehensive evaluation and analysis of symptomatology.
+[p15.s21] (discussion, text, p15) Without these tools, the ability to precisely determine the onset and progression of symptoms is constrained.
+[p15.s22] (discussion, text, p15) Consequently, the findings regarding symptom duration should be interpreted with caution, and future research should consider incorporating standardized assessments to enhance the accuracy and depth of symptom analysis.
+[p15.s23] (discussion, text, p15) Lastly, our sample had significantly fewer women than men, which is typical in military samples but may have influenced our results.
+[p15.s24] (discussion, text, p15) Future research should consider more balanced gender representation to enhance generalizability.
+[p15.s25] (conclusion, heading, p15) 6. Conclusion
+[p15.s26] (conclusion, text, p15) In summary, our study examined amygdala nuclei volumes among patients with various mental disorders, including MDD, PTSD without MDD (PTSD-MDD), comorbid PTSD with MDD (PTSD+MDD), and AdjD.
+[p15.s27] (conclusion, text, p15) While we did not find significant differences in amygdala
+[p16.s1] (conclusion, text, p16) nuclei volumes among these groups, the study addresses an important issue by focusing on a rarely studied subset of patient groups.
+[p16.s2] (conclusion, text, p16) This research contributes to the literature by highlighting the complexities and nuances involved in understanding structural brain differences in these mental health conditions.
+[p16.s3] (conclusion, text, p16) Although models like that of Shalev et al. [6] suggest that the basolateral complex of the amygdala may be associated with specific PTSD symptoms, such as fear conditioning and extinction reconsolidation, our study did not find any significant volumetric differences in the basolateral complex between PTSD, MDD, and AdjD.
+[p16.s4] (conclusion, text, p16) This lack of differentiation in amygdala subfield volumes raises questions about the applicability of structural neuroimaging as a standalone tool for distinguishing between these disorders in clinical settings.
+[p16.s5] (conclusion, text, p16) It may indicate that while the basolateral amygdala is functionally involved in PTSD symptomatology, structural differences alone may not sufficiently capture the nuanced neurobiological distinctions between PTSD, MDD, and AdjD.
+[p16.s6] (conclusion, text, p16) This underscores the importance of including multiple control groups, such as trauma-exposed and trauma-unexposed healthy controls, in future research to better determine whether volume differences in amygdala nuclei are disorder-specific or reflect broader stress-related mechanisms.
+[p16.s7] (conclusion, heading, p16) Supporting information
+[p16.s8] (conclusion, text, p16) S1 Table. Results of ANCOVA parameters with and without bootstrapping. (DOCX)
+[p16.s9] (conclusion, text, p16) S2 Table. Results of ANCOVA with and without outliers. (DOCX)
+[p16.s10] (conclusion, text, p16) S3 Table. Overview of ANCOVA results comparing recurrent vs. first-onset depressive episodes and adjustment disorder duration less than 6 months vs. greater than 6 months. (DOCX)
+[p16.s11] (conclusion, text, p16) S4 Table. Overview of ANCOVA results comparing mild, moderate and serve depressive episodes. (DOCX)
+[p16.s12] (conclusion, text, p16) S5 Table. Overview of ANCOVA results excluding participants with comorbid personality disorders. (DOCX)
+[p16.s13] (acknowledgments, heading, p16) Acknowledgments
+[p16.s14] (acknowledgments, text, p16) The authors express their thanks to Robert Gorzka for the initial idea and the active support of the authors at the beginning of research process, Julian Lange and the S6 who supported the research by providing the hardware and solving software challenges, and finally, Bundeswehr Hospital Hamburg that enabled this research to be possible.
+[p16.s15] (acknowledgments, heading, p16) Author Contributions
+[p16.s16] (acknowledgments, text, p16) Conceptualization: Thiemo Knaust, Dagmar Tarnogorski, Matthias B. D. Siebler, Holger
+[p16.s17] (acknowledgments, text, p16) Schulz.
+[p16.s18] (acknowledgments, text, p16) Data curation: Thiemo Knaust, Matthias B. D. Siebler, Philipp Skiberowski.
+[p16.s19] (acknowledgments, text, p16) Formal analysis: Thiemo Knaust.
+[p16.s20] (acknowledgments, fragment, p16) Funding acquisition: Thiemo Knaust, Helge Ho¨llmer.
+[p17.s1] (acknowledgments, text, p17) Investigation: Thiemo Knaust, Dagmar Tarnogorski.
+[p17.s2] (acknowledgments, text, p17) Methodology: Thiemo Knaust, Dagmar Tarnogorski, Matthias B. D. Siebler, Philipp
+[p17.s3] (acknowledgments, text, p17) Skiberowski.
+[p17.s4] (acknowledgments, text, p17) Project administration: Christian Moritz, Helge Ho¨llmer, Holger Schulz.
+[p17.s5] (acknowledgments, text, p17) Resources: Christian Moritz, Helge Ho¨llmer, Holger Schulz.
+[p17.s6] (acknowledgments, text, p17) Software: Philipp Skiberowski.
+[p17.s7] (acknowledgments, text, p17) Supervision: Christian Moritz, Helge Ho¨llmer, Holger Schulz.
+[p17.s8] (acknowledgments, text, p17) Validation: Helge Ho¨llmer.
+[p17.s9] (acknowledgments, text, p17) Visualization: Thiemo Knaust.
+[p17.s10] (acknowledgments, text, p17) Writing – original draft: Thiemo Knaust, Dagmar Tarnogorski, Matthias B. D. Siebler, Hol-
+[p17.s11] (acknowledgments, text, p17) ger Schulz.
+[p17.s12] (acknowledgments, text, p17) Writing – review & editing: Thiemo Knaust, Dagmar Tarnogorski, Matthias B. D. Siebler,
+[p17.s13] (acknowledgments, text, p17) Philipp Skiberowski, Christian Moritz, Helge Ho¨llmer, Holger Schulz.
+[p17.s14] (references, heading, p17) References

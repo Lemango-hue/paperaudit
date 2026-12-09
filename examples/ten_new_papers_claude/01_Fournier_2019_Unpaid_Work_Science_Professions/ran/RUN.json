@@ -1,0 +1,26 @@
+[
+  {
+    "file": "code/S1_Fig_figure_1_script.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 1.1,
+    "detail": "stopped: it reads figure_1_data.csv, which the folder does not contain",
+    "output": ""
+  },
+  {
+    "file": "code/S2_Fig_figure_2_script.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 1.4,
+    "detail": "stopped with an error: 9.   \\-vroom:::check_path(path) / 10.     \\-cli::cli_abort(msg, call = call) / 11.       \\-rlang::abort(...) / Execution halted",
+    "output": ""
+  },
+  {
+    "file": "code/S3_Fig_figure_3_script.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 1.0,
+    "detail": "stopped with an error: 6.   \\-ggplot2:::validate_path(path, filename, create.dir) / 7.     \\-cli::cli_abort(...) / 8.       \\-rlang::abort(...) / Execution halted",
+    "output": ""
+  }
+]

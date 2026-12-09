@@ -1,0 +1,953 @@
+{
+  "paper_id": "04_Parsons_2008_Glioblastoma",
+  "title": "An Integrated Genomic Analysis of Human Glioblastoma Multiforme",
+  "key_findings": [
+    {
+      "text": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: Recurrent mutations were found in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients.",
+      "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s19]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper reports an integrated genomic analysis of glioblastoma multiforme in 22 human tumor samples. The authors sequenced 20,661 protein-coding genes, assessed amplifications and deletions with high-density oligonucleotide arrays, and performed next-generation sequencing-based gene expression analyses. The study reports discovery of genes not previously known to be altered in GBM. Its main finding is recurrent mutations in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients, which occurred in many young patients and most patients with secondary GBMs, and were associated with increased overall survival. The authors argue that unbiased genomic analysis is valuable and that IDH1 alterations may be useful for classification and targeted therapy.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages state that 20,661 genes were analyzed in 22 GBM samples, that copy number alterations were assessed with high-density oligonucleotide microarrays, and that expression was profiled by SAGE/next-generation sequencing on the same samples, matching the claim. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Here, we have analyzed 20,661 protein coding genes in 22 human GBM samples.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "we have also performed a genome-wide analysis of focal copy number alterations, including amplifications and homozygous deletions, using high-density oligonucleotide microarrays on the same GBM tumors.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "we have examined the expression profiles of these same samples using serial analysis of gene expression (SAGE) and next-generation sequencing technologies.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s8]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Passage p2.s8 describes expression profiling by SAGE together with next-generation sequencing, a minor technical detail the claim simplifies.",
+        "Claim says 'sequenced 20,661 protein coding genes' while methods describe 23,219 transcripts from these genes; consistent with the paper but worth noting."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim's headline figure, 20,661 protein-coding genes sequenced, does not appear in any provided table. The tables give per-gene alteration counts for 22 samples (CNV denominators) and 105 samples (point mutations), and an IDH1 survival summary, but no gene-count or sequencing-coverage figure. Re"
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 2,
+      "claim": "The comprehensive analysis led to the discovery of a variety of genes not previously known to be altered in GBMs.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s18]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Multiple body passages state that the analysis identified a variety of genes not previously linked to GBMs, with IDH1 as the leading example; the claim matches this directly, though the evidence is qualitative and relies on supplementary tables. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "these results have identified a variety of new genes and signaling pathways not previously implicated in GBMs",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s12]",
+          "role": "supports"
+        },
+        {
+          "quote": "The CANgene list (table S7) included a number of individual genes that had not previously been linked to GBMs.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "the discovery of IDH1 and other genes previously not known to play a role in human tumors (table S7)",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s29]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Claim relies on supplementary table S7 for the list of novel genes; the main text names only IDH1 explicitly.",
+        "Novelty is asserted based on prior literature linkage, not a formal enrichment test."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 3,
+      "claim": "Recurrent mutations were found in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s19]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper reports 18/149 (12%) GBMs with IDH1 alterations, and R132 is in the substrate-binding (active) site. The 12/105 (11%) figure is a different subset (discovery/prevalence screen), not a conflicting value for the same quantity. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "is localized to the substrate binding site, where it forms hydrophilic interactions with the alpha-carboxylate of isocitrate",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s30]",
+          "role": "supports"
+        },
+        {
+          "quote": "Point mutations^: 12/105 | 11%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 9 · references · Table 2 · sentence p9.s9]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 12% counts all IDH1 alterations in 149 GBMs, which the paper reports as R132 mutations; the claim's 'recurrent mutations' wording is fine, but the 11% figure for the screen subset is a separate quantity.",
+        "'Active site' is a paraphrase of 'substrate binding site', which is not a meaningful overstatement."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "differs",
+        "value": 11.0,
+        "reported": "12%",
+        "table": "data/table_2_frequently_altered_genes.csv",
+        "quantity": "IDH1 point mutation percentage in tumors (from the frequently altered genes table)",
+        "code": "idx_gene = TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"header\"].index(\"gene\")\nidx_pct = TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"header\"].index(\"point_mutation_pct\")\nrow = [r for r in TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"rows\"] if r[idx_gene] == \"IDH1\"][0]\nRESULT = num(row[idx_pct])",
+        "detail": "recomputed 11, the paper reports 12%"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. None of the 2 supplied table(s) holds its figures, and no passage of the paper other than its own sentence gives them."
+    },
+    {
+      "n": 4,
+      "claim": "Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s20]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages report that 9 of 19 young patients (under 35, nearly 50%) and 5 of 6 secondary GBMs carried IDH1 mutations, which matches 'a large fraction of young patients' and 'most patients with secondary GBMs'. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "(mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs,",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s34]",
+          "role": "supports"
+        },
+        {
+          "quote": "In patients under 35 years of age, nearly 50% (9 of 19) had mutations in IDH1.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s33]",
+          "role": "supports"
+        },
+        {
+          "quote": "mutations in IDH1 preferentially occurred in younger GBM patients, with a mean age of 33 years for IDH1-mutated patients,",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s32]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "'Large fraction' for young patients is about half (9/19), and the secondary GBM group is only 6 patients, so the sample is small.",
+        "The abstract's 'associated with increased overall survival' is not part of this claim and is not assessed here."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 5,
+      "claim": "IDH1 mutations were associated with an increase in overall survival.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s20]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper reports a significantly longer median overall survival for IDH1-mutant patients (3.8 vs 1.1 years, P<0.001), which directly matches the claim that IDH1 mutations were associated with increased overall survival. The claim is correlational, but 'associated with' wording matches the paper's own framing. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s35]",
+          "role": "supports"
+        },
+        {
+          "quote": "this association between IDH1 mutation and improved survival was noted even in the subgroup of young patients with TP53 mutations (P < 0.02, log-rank test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s36]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Association only; the claim wording is appropriately associational, but the survival comparison comes from a small cohort (IDH1-mutant n=12 in Table 4), which limits precision.",
+        "The 1.1-year figure in the text is the wild-type group median; the Table 4 row for wild-type patients (n=93) is consistent with it."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 6,
+      "claim": "Unbiased genomic analyses are valuable for characterizing human brain cancer and IDH1 alteration is a potentially useful genetic alteration for classification and targeted therapy of GBMs.",
+      "type": "interpretation",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s21]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim is an interpretive, hedged statement ('potentially useful'). The paper supports the value of unbiased genomic analysis and IDH1 as a classification marker. The targeted-therapy part is only hedged and not tested, but the claim's wording is equally hedged. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "validates the utility of genome-wide genetic analysis of tumors in general and opens new avenues of basic and clinical brain tumor research.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "Our study revealed IDH1 mutation to be a novel and potentially more specific marker for secondary GBM.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s24]",
+          "role": "supports"
+        },
+        {
+          "quote": "detection of mutations in IDH1 is likely to be clinically useful.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s22]",
+          "role": "supports"
+        },
+        {
+          "quote": "The comprehensive nature of our study allowed us to identify IDH1 as an unexpected target of genetic alteration in patients with GBM.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s15]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Targeted therapy utility is not directly tested; the passages support only the classification/marker aspect and a general statement of clinical usefulness."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 7,
+      "claim": "After removing the hypermutated sample Br27P, 685 genes (3.3% of the 20,661 genes analyzed) contained at least one nonsilent somatic mutation.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s27]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim restates the paper's own reported result (685 genes, 3.3% of 20,661), and 685/20,661 is indeed about 3.3%. No other passage gives a different gene count. The table reports mutation counts rather than gene counts, so the 685 figure rests only on the results sentence itself. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "After removing Br27P from consideration, we found that 685 genes (3.3% of the 20,661 genes analyzed) contained at least one nonsilent somatic mutation.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s27]",
+          "role": "reports"
+        },
+        {
+          "quote": "Number of somatic mutations (excluding Br27P) | 20,661: 2,325 993",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s9]",
+          "role": "context"
+        },
+        {
+          "quote": "Missense | 20,661: 993 622",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s10]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 685 figure is not independently derivable from the table, which reports mutation counts (e.g., 993 excluding Br27P) rather than the number of mutated genes."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables cover only 10 frequently altered genes (Table 2) and IDH1 survival counts (Figure 2). There is no genome-wide per-gene mutation table across the 20,661 analyzed genes, so the count of 685 genes cannot be reproduced."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: The provided tables cover only 10 frequently altered genes (Table 2) and IDH1 survival counts (Figure 2). There is no genome-wide per-gene mutation table across the 20,661 analyzed genes, so the count of 685 genes cannot be reproduced."
+    },
+    {
+      "n": 8,
+      "claim": "The 993 somatic mutations were distributed relatively evenly among the 21 remaining tumors, with a mean of 47 mutations per tumor, representing 1.51 mutations per Mb of GBM tumor genome sequenced.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s29]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passage reports the same figures: 993 mutations excluding Br27P, which is consistent with Table 1, and 993/21 ≈ 47 per tumor. The 1.5 per Mb rate matches the Discovery Screen figure. The 'relatively evenly' description is qualitative, and the per-tumor counts in table S3 are not among the passages, so the evenness itself is not quantified here. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The 993 somatic mutations were observed to be distributed relatively evenly among the 21 remaining tumors (table S3), with a mean of 47 mutations per tumor, representing 1.51 mutations per Mb of GBM tumor genome sequenced.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s29]",
+          "role": "reports"
+        },
+        {
+          "quote": "Number of somatic mutations (excluding Br27P) | 20,661: 2,325 993",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "one tumor (Br27P), from a patient previously treated with radiation therapy and temozolomide, had 17-fold more alterations than any of the other 21 patients (table S3).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s25]",
+          "role": "context"
+        },
+        {
+          "quote": "the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "'Distributed relatively evenly' is an unquantified qualitative description; no variance or per-tumor range is given in the passages.",
+        "Per-tumor counts are deferred to table S3, which is not provided, so the evenness cannot be independently checked."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables contain only per-gene alteration frequencies (table 2) and IDH1 survival summaries (figure 2). Neither has per-tumor somatic mutation counts, the total of 993 mutations, the number of tumors (21) after exclusion, or the sequenced genome size needed for the per-Mb rate. The claim'"
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 9,
+      "claim": "Tumor Br27P had 17-fold more alterations than any of the other 21 patients and showed a hypermutation phenotype consistent with temozolomide treatment.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s25]",
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s26]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The 17-fold figure and the hypermutation-consistent-with-temozolomide interpretation are both stated directly in the results text, and the claim matches them in direction and scope. The temozolomide link is framed as consistency with prior observations, which the claim also reflects. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Analysis of the identified somatic mutations revealed that one tumor (Br27P), from a patient previously treated with radiation therapy and temozolomide, had 17-fold more alterations than any of the other 21 patients (table S3).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s25]",
+          "role": "reports"
+        },
+        {
+          "quote": "The mutation spectrum of this sample was also dramatically different from those of the other GBM patients (12) and was consistent with previous observations of a hypermutation phenotype in glioma samples of patients treated with temozolomide (13, 14).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s26]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 17-fold comparison is referenced to table S3, which is not among the passages, so the exact count could not be checked independently.",
+        "The temozolomide link is described as 'consistent with' prior reports rather than shown causally, and the claim's wording is similarly hedged."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables give cohort-level frequencies of alterations per gene (table_2) and IDH1 survival summaries (figure_2). Neither contains per-patient alteration counts for Br27P or the other patients, nor any mutational signature or temozolomide-related hypermutation data, so the 17-fold claim ca"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: The provided tables give cohort-level frequencies of alterations per gene (table_2) and IDH1 survival summaries (figure_2). Neither contains per-patient alteration counts for Br27P or the other patients, nor any mutational signature or temozolomide-related hyp…."
+    },
+    {
+      "n": 10,
+      "claim": "Both the total number and frequency of sequence alterations in GBMs were substantially smaller than in colorectal or breast cancers, and slightly less than in pancreatic cancers.",
+      "type": "comparison",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s32]"
+      ],
+      "verdict": "Cannot be assessed",
+      "rationale": "The only sentence stating the comparison is the claim's own sentence, and it attributes the cross-cancer numbers to refs 10, 11 and 17. The passages give the GBM figure (47.3 alterations per sample in Table 1) but no colorectal, breast or pancreatic values from this study, so the comparison rests on cited prior work rather than on data shown here. The claim rests on cited prior work that is not in this collection.",
+      "evidence": [
+        {
+          "quote": "Both the total number and frequency of sequence alterations in GBMs were substantially smaller than the number and frequency of such alterations observed in colorectal or breast cancers, and slightly less than in pancreatic cancers (10, 11, 17).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s32]",
+          "role": "reports"
+        },
+        {
+          "quote": "Average number of sequence alterations per sample | 20,661: 47.3",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s18]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No colorectal, breast or pancreatic counts or frequencies appear in the passages; the comparison depends entirely on cited studies (10, 11, 17).",
+        "'Substantially smaller' and 'slightly less' are not quantified or tested statistically in the passages.",
+        "Comparison compares sequencing approaches and sample sets across studies, which may not be directly comparable."
+      ],
+      "raw_verdict": "cited_external",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 11,
+      "claim": "The mutation frequency across analyzed genes in the Prevalence Screen was 24 mutations per Mb, markedly increased from 1.5 mutations per Mb in the Discovery Screen (P < 0.001, binomial test).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results sentence reports the same 24 vs 1.5 mutations per Mb values with the same P < 0.001 binomial test as the claim. A separate passage gives the Discovery Screen rate as 1.51 per Mb, consistent with the rounded 1.5. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "reports"
+        },
+        {
+          "quote": "representing 1.51 mutations per Mb of GBM tumor genome sequenced.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s29]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables contain per-gene point mutation, amplification and deletion counts for 10 frequently altered genes (table_2) and IDH1 survival summaries (figure_2). Neither reports mutations per Mb, nor any Discovery vs Prevalence screen comparison, nor the binomial test, so the 24 and 1.5 per-M"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: The provided tables contain per-gene point mutation, amplification and deletion counts for 10 frequently altered genes (table_2) and IDH1 survival summaries (figure_2). Neither reports mutations per Mb, nor any Discovery vs Prevalence screen comparison, nor th…."
+    },
+    {
+      "n": 12,
+      "claim": "The ratio of nonsilent to silent mutations in the Prevalence Screen was 14.8:1, higher than the 3.1:1 ratio in the Discovery Screen (P < 0.001, binomial test).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results passage p3.s5 directly reports the 14.8:1 ratio in the Prevalence Screen, the 3.1:1 Discovery Screen ratio, and the P < 0.001 binomial test, matching the claim exactly. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Additionally, the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio that was observed in the Discovery Screen (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim's wording matches the reported result; the only supporting passage is the claim's own sentence in the results, which reports the data directly."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables contain only per-gene point mutation, amplification and deletion counts (table_2_frequently_altered_genes) and IDH1 survival summaries (figure_2_idh1_survival_summary). Neither reports nonsilent or silent mutation counts, nor the Discovery vs. Prevalence screen breakdown needed f"
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: The provided tables contain only per-gene point mutation, amplification and deletion counts (table_2_frequently_altered_genes) and IDH1 survival summaries (figure_2_idh1_survival_summary). Neither reports nonsilent or silent mutation counts, nor the Discovery…."
+    },
+    {
+      "n": 13,
+      "claim": "Genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+      "type": "interpretation",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Higher mutation frequency and a much higher nonsilent to silent ratio, both with P<0.001, back the hedged inference of enrichment for genes contributing to tumorigenesis. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The increased mutation frequency and higher fraction of nonsilent mutations suggested that genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]",
+          "role": "reports"
+        },
+        {
+          "quote": "24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "supports"
+        },
+        {
+          "quote": "had mutation frequencies of >10 mutations per Mb of tumor DNA sequenced.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s2]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Inference is indirect, with no functional validation in these passages.",
+        "Genes were preselected for high frequency in the Discovery Screen, which may inflate the frequency comparison."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 14,
+      "claim": "Approximately 15% of the missense mutations evaluated were predicted to have a statistically significant effect on protein function.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Passage p3.s10 reports the same figure, about 15% of evaluated missense mutations predicted to have a significant functional effect, and it is the paper's own results statement rather than a restatement of an external claim. The claim omits the qualifier 'when assessed by this method', which is a minor generalization but does not change the reported result. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Approximately 15% of the missense mutations evaluated were predicted to have a statistically significant effect on protein function when assessed by this method (table S3).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s10]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim drops the qualifier that the prediction is specific to the LS-MUT method (the method-specific wording appears in p3.s10), so it reads slightly more generally than the source."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables cover IDH1 survival by mutation status and the frequency of point mutations, amplifications and deletions in frequently altered genes. None of them reports functional-impact predictions for missense mutations, so the 15% figure cannot be reproduced from them."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: The provided tables cover IDH1 survival by mutation status and the frequency of point mutations, amplifications and deletions in frequently altered genes. None of them reports functional-impact predictions for missense mutations, so the 15% figure cannot be re…."
+    },
+    {
+      "n": 15,
+      "claim": "35 of the structurally modeled missense mutations are located close to a domain interface or substrate-binding site and are likely to impact protein function.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The results sentence reports the count of 35 following structural modeling of 244 mutations, and it uses the same hedged 'likely' wording as the claim. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "This analysis showed that 35 of the missense mutations are located close to a domain interface or substrate-binding site and thus are likely to impact protein function [(links to structural models available in (12)].",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s13]",
+          "role": "reports"
+        },
+        {
+          "quote": "We also were able to make structural models of 244 of the 870 missense mutations identified in this study",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s11]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "None of the provided tables contain structural modeling results, mutation-level missense annotations, or distances to domain interfaces or substrate-binding sites. The available tables cover IDH1 survival summaries and frequency of gene alterations across tumors, which cannot yield this count."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verifie. The supplied data do not hold what it needs: None of the provided tables contain structural modeling results, mutation-level missense annotations, or distances to domain interfaces or substrate-binding sites. The available tables cover IDH1 survival summaries and frequency of gene alterations across tumo…."
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 6,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 9
+  },
+  "data_and_code_check": {
+    "verified": [
+      {
+        "what": "11/22 = 50.0% vs deletion_pct = 50",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 2 (CDKN2A), column 'deletion_pct']"
+      },
+      {
+        "what": "37/105 = 35.2% vs point_mutation_pct = 35",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 3 (TP53), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 3 (TP53), column 'deletion_pct']"
+      },
+      {
+        "what": "15/105 = 14.3% vs point_mutation_pct = 14",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 4 (EGFR), column 'point_mutation_pct']"
+      },
+      {
+        "what": "5/22 = 22.7% vs amplification_pct = 23",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 4 (EGFR), column 'amplification_pct']"
+      },
+      {
+        "what": "27/105 = 25.7% vs point_mutation_pct = 26",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 5 (PTEN), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 5 (PTEN), column 'deletion_pct']"
+      },
+      {
+        "what": "16/105 = 15.2% vs point_mutation_pct = 15",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 6 (NF1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "3/22 = 13.6% vs amplification_pct = 14",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 7 (CDK4), column 'amplification_pct']"
+      },
+      {
+        "what": "8/105 = 7.6% vs point_mutation_pct = 8",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 8 (RB1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 8 (RB1), column 'deletion_pct']"
+      },
+      {
+        "what": "12/105 = 11.4% vs point_mutation_pct = 11",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 9 (IDH1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "10/105 = 9.5% vs point_mutation_pct = 10",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 10 (PIK3CA), column 'point_mutation_pct']"
+      },
+      {
+        "what": "8/105 = 7.6% vs point_mutation_pct = 8",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 11 (PIK3R1), column 'point_mutation_pct']"
+      }
+    ],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [
+      {
+        "claim": 1,
+        "status": "not computable",
+        "detail": "The claim's headline figure, 20,661 protein-coding genes sequenced, does not appear in any provided table. The tables give per-gene alteration counts for 22 samples (CNV denominators) and 105 samples (point mutations), and an IDH1 survival summary, but no gene-count or sequencing-coverage figure. Re"
+      },
+      {
+        "claim": 3,
+        "status": "differs",
+        "value": 11.0,
+        "reported": "12%",
+        "table": "data/table_2_frequently_altered_genes.csv",
+        "quantity": "IDH1 point mutation percentage in tumors (from the frequently altered genes table)",
+        "code": "idx_gene = TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"header\"].index(\"gene\")\nidx_pct = TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"header\"].index(\"point_mutation_pct\")\nrow = [r for r in TABLES[\"data/table_2_frequently_altered_genes.csv\"][\"rows\"] if r[idx_gene] == \"IDH1\"][0]\nRESULT = num(row[idx_pct])",
+        "detail": "recomputed 11, the paper reports 12%"
+      },
+      {
+        "claim": 7,
+        "status": "not computable",
+        "detail": "The provided tables cover only 10 frequently altered genes (Table 2) and IDH1 survival counts (Figure 2). There is no genome-wide per-gene mutation table across the 20,661 analyzed genes, so the count of 685 genes cannot be reproduced."
+      },
+      {
+        "claim": 8,
+        "status": "not computable",
+        "detail": "The provided tables contain only per-gene alteration frequencies (table 2) and IDH1 survival summaries (figure 2). Neither has per-tumor somatic mutation counts, the total of 993 mutations, the number of tumors (21) after exclusion, or the sequenced genome size needed for the per-Mb rate. The claim'"
+      },
+      {
+        "claim": 9,
+        "status": "not computable",
+        "detail": "The provided tables give cohort-level frequencies of alterations per gene (table_2) and IDH1 survival summaries (figure_2). Neither contains per-patient alteration counts for Br27P or the other patients, nor any mutational signature or temozolomide-related hypermutation data, so the 17-fold claim ca"
+      },
+      {
+        "claim": 11,
+        "status": "not computable",
+        "detail": "The provided tables contain per-gene point mutation, amplification and deletion counts for 10 frequently altered genes (table_2) and IDH1 survival summaries (figure_2). Neither reports mutations per Mb, nor any Discovery vs Prevalence screen comparison, nor the binomial test, so the 24 and 1.5 per-M"
+      },
+      {
+        "claim": 12,
+        "status": "not computable",
+        "detail": "The provided tables contain only per-gene point mutation, amplification and deletion counts (table_2_frequently_altered_genes) and IDH1 survival summaries (figure_2_idh1_survival_summary). Neither reports nonsilent or silent mutation counts, nor the Discovery vs. Prevalence screen breakdown needed f"
+      },
+      {
+        "claim": 14,
+        "status": "not computable",
+        "detail": "The provided tables cover IDH1 survival by mutation status and the frequency of point mutations, amplifications and deletions in frequently altered genes. None of them reports functional-impact predictions for missense mutations, so the 15% figure cannot be reproduced from them."
+      },
+      {
+        "claim": 15,
+        "status": "not computable",
+        "detail": "None of the provided tables contain structural modeling results, mutation-level missense annotations, or distances to domain interfaces or substrate-binding sites. The available tables cover IDH1 survival summaries and frequency of gene alterations across tumors, which cannot yield this count."
+      }
+    ],
+    "statistics": [
+      {
+        "kind": "majority",
+        "what": "'a majority' is said of 64%, 68%, 50%; 50% is not more than half",
+        "consistent": false,
+        "severity": "minor",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]",
+        "script": "",
+        "reported": "a majority of tumors (64%, 68%, and 50%",
+        "recomputed": "",
+        "direction": "",
+        "new_computation": false,
+        "note": "",
+        "term": "",
+        "rough": "",
+        "claims": [],
+        "backs_claims": []
+      },
+      {
+        "kind": "k-of-n",
+        "what": "18/149 = 12.08% vs 12.0% written",
+        "consistent": true,
+        "severity": "",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s29]",
+        "script": "",
+        "reported": "18 of 149 GBMs (12%)",
+        "recomputed": "12.08%",
+        "direction": "",
+        "new_computation": false,
+        "note": "",
+        "term": "",
+        "rough": "",
+        "claims": [],
+        "backs_claims": []
+      }
+    ],
+    "could_not_run": [
+      {
+        "file": "data/ParsonsGBM08.rda",
+        "why": "binary .rda object; needs its native tool (not opened)"
+      }
+    ],
+    "fetched": [],
+    "code": [],
+    "files_read": [
+      "data/figure_2_idh1_survival_summary.csv",
+      "data/table_2_frequently_altered_genes.csv"
+    ],
+    "file_sources": {
+      "data/figure_2_idh1_survival_summary.csv": "Extract from publication",
+      "data/table_2_frequently_altered_genes.csv": "Extract from publication"
+    },
+    "tables_read": [
+      {
+        "table": "data/figure_2_idh1_survival_summary.csv",
+        "rows": 2,
+        "columns": 3
+      },
+      {
+        "table": "data/table_2_frequently_altered_genes.csv",
+        "rows": 10,
+        "columns": 9
+      }
+    ],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "text": "Wording: 'a majority' is said of 64%, 68%, 50%; 50% is not more than half.",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]"
+      }
+    ],
+    "missing_information": [
+      {
+        "text": "2 of 13 pages of paper.pdf are images without a text layer (figures or scanned pages); their content could not be read, and the review rests on the text pages.",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf]",
+        "kind": "context"
+      },
+      {
+        "text": "Claim 10 cannot be checked against the material provided: Both the total number and frequency of sequence alterations in GBMs were substantially smaller than in colorectal or breast cancers, and slightly less than in pancreatic cancers.",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s32]"
+      },
+      {
+        "text": "data/ParsonsGBM08.rda: binary .rda object; needs its native tool (not opened)",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/ParsonsGBM08.rda]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verified during assembly. Science supporting material",
+        "cite": "[04_Parsons_2008_Glioblastoma · README.md, line 9]",
+        "kind": "availability"
+      },
+      {
+        "text": "data/figure_2_idh1_survival_summary.csv was extracted from the paper itself (Sample sizes and median survival from the Figure 2 caption. Individual event times and censoring are unavailable in this extract.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[04_Parsons_2008_Glioblastoma · sources.csv · data/figure_2_idh1_survival_summary.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/table_2_frequently_altered_genes.csv was extracted from the paper itself (Published Table 2, including tumor counts and alteration frequencies. See the article for definitions and footnotes.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[04_Parsons_2008_Glioblastoma · sources.csv · data/table_2_frequently_altered_genes.csv]",
+        "kind": "context"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "'a majority' is said of 64%, 68%, 50%; 50% is not more than half: is \"a majority\" the intended word? [04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]",
+    "For Claim 7, can you provide the per-gene derivation of the 685 mutated genes (3.3% of 20,661) from the nonsilent mutation calls, since the reported mutation counts (e.g., 993 excluding Br27P) do not directly yield a gene count?",
+    "For Claim 8, can you report the per-tumor mutation counts with a range and variance so that the claim that mutations were 'distributed relatively evenly' among the 21 remaining tumors can be quantitatively evaluated?",
+    "For Claim 9, can you state the exact alteration count for Br27P and each of the other 21 tumors, so the 17-fold difference can be verified directly in the main text?",
+    "For Claim 10, can you provide the colorectal, breast, and pancreatic mutation totals and frequencies with their sources, along with a statistical test supporting 'substantially smaller' and 'slightly less', given that the sequencing approaches differ?",
+    "For Claim 13, can you address whether preselecting genes for high frequency in the Discovery Screen inflates the Prevalence Screen frequency comparison, for example by reporting results on an unselected gene set?",
+    "For Claim 14, can you confirm that the approximately 15% figure is specific to the LS-MUT method and report how it compares under other prediction methods?",
+    "For the wording issue in Claim 4 and the documented 'majority' problem, can you revise the description of the 50% IDH1 frequency and state the exact proportions and confidence intervals for the young and secondary GBM subgroups given their small sizes (n=19 and n=6)?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "low",
+    "reason": "Headline claim 3 is stated, but the tool found no independent passage or data cell that checks it: Recurrent mutations were found in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients. 6 of 15 main claims VERIFIED, 0 CONTRADICTED, 9 CANNOT BE ASSESSED; 1 documented problem(s). Most claims (9 of 15) could not be checked by the tool: a limit of the check, not a fault found in the paper."
+  },
+  "stats": {
+    "seconds": 57.5,
+    "sentences": 229,
+    "pages": 11,
+    "verdicts": {
+      "Supported": 14,
+      "Partially supported": 0,
+      "Not supported": 0,
+      "Cannot be assessed": 1
+    },
+    "statuses": {
+      "VERIFIED": 6,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 9
+    },
+    "scanned_pages": 2
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "This study sequenced 20,661 protein-coding genes in 22 GBMs, with focal copy-number and SAGE expression data on the same samples. It followed up selected genes in 83 further tumors and identified recurrent IDH1 R132 mutations in 18 of 149 GBMs. The mutation discovery and the recurrence of IDH1 R132 across independent sample sets are well supported, with every somatic call confirmed against matched normal DNA. The main reservation concerns the clinical interpretation of IDH1: the survival advantage and the 'secondary GBM marker' claim rest on 12 mutant patients and 6 secondary GBMs, and the survival comparison is unadjusted although mutant patients were about 20 years younger and enriched for TP53 mutation.",
+    "conclusion": {
+      "text": "The genomic findings and the recurrence of IDH1 mutations follow from the data. The claims that IDH1 marks improved prognosis and is a more specific secondary-GBM marker go beyond what an unadjusted comparison of 12 mutants and 6 secondary cases can establish.",
+      "quote": "Patients with mutated IDH1 also had distinct clinical characteristics, including younger age and a significantly improved clinical prognosis (Table 4).",
+      "sid": "p5.s27",
+      "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s27]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The survival comparison (median 3.8 vs 1.1 years) is confounded by age, secondary status and TP53 status. The authors acknowledge younger age and TP53 mutation as positive prognostic factors, yet mutant patients averaged 33 vs 53 years. No multivariable model is presented. The only adjustment is a subgroup log-rank test in 'young patients with TP53 mutations', a group necessarily very small with few wild-type comparators. Whether IDH1 carries prognostic information independent of age therefore remains open.",
+        "quote": "this association between IDH1 mutation and improved survival was noted even in the subgroup of young patients with TP53 mutations (P < 0.02, log-rank test)",
+        "sid": "p4.s36",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s36]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "The claim that IDH1 is 'nearly all' present in secondary GBMs and a 'more specific marker' rests on only 6 secondary cases. Meanwhile 7 of the 12 mutant patients were classified as primary GBM. A one-sample binomial test also does not fit this two-group comparison; an exact test of the 2x2 table would. Replication in a larger, clinically annotated secondary-GBM series is needed.",
+        "quote": "mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs, P < 0.001, binomial test",
+        "sid": "p4.s34",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s34]"
+      },
+      {
+        "text": "Fifteen of 22 discovery samples were nude-mouse xenografts, and mutation and deletion yields differed systematically by sample type. Passaging can select subclones or add mutations. Concordance with the original tumors is asserted by citation rather than tested on these samples.",
+        "quote": "It has previously been shown that cell lines and xenografts provide the optimal template DNA for cancer genome sequencing analyses (15)",
+        "sid": "p2.s31",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s31]"
+      },
+      {
+        "text": "Inferring functional equivalence from mutual exclusivity in 22 tumors is an interpretation, not a demonstration. Moreover, the PI3K pathway figure of 50% is not a majority, so the statement about 'each' pathway overstates the data.",
+        "quote": "A majority of the tumors analyzed had alterations in genes encoding components of each of the TP53, RB1, and PI3K pathways.",
+        "sid": "p5.s10",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s10]"
+      },
+      {
+        "text": "Differential expression was assessed against only two normal brain RNA controls. Normal brain differs from GBM in cell composition (neurons vs glia, reactive and vascular cells). The 143 overexpressed genes and the pathway-enrichment result may therefore partly reflect tissue composition rather than tumor-specific deregulation.",
+        "quote": "as well as on two independent normal brain RNA controls",
+        "sid": "p4.s8",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s8]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "The mutation-calling pipeline is rigorous. Every putative mutation was re-amplified and sequenced in both tumor and matched normal DNA, and checked for coamplification artifacts, which makes the somatic calls credible.",
+        "quote": "All exons containing putative mutations were then reamplified and sequenced in both the affected tumor and the matched normal DNA sample.",
+        "sid": "p2.s21",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s21]"
+      },
+      {
+        "text": "The IDH1 finding was replicated across three independent sets: the Discovery Screen, the Prevalence Screen and 44 additional GBMs. Every mutation hit the same residue, R132, which strongly argues against chance.",
+        "quote": "44 other GBMs were analyzed for IDH1 mutations , revealing six tumors with somatic mutations affecting R132",
+        "sid": "p4.s28",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s28]"
+      },
+      {
+        "text": "The authors appropriately label the 'activating' interpretation of IDH1 as speculation and state that biochemical studies are required.",
+        "quote": "Further biochemical and molecular analyses will be needed to determine the effect of alterations of IDH1 on enzymatic activity and cellular phenotype.",
+        "sid": "p5.s21",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s21]"
+      }
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 80,
+    "confirmed": 80,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

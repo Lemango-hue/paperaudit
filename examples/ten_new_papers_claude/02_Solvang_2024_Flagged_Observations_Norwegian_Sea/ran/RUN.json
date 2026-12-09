@@ -1,0 +1,18 @@
+[
+  {
+    "file": "code/S4_File_grid_search_Q.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 0.2,
+    "detail": "stopped: it reads AMOS_exampledata_SupplementaryFileS4.txt, which the folder does not contain",
+    "output": ""
+  },
+  {
+    "file": "code/S5_File_numerical_optimization_Q.R",
+    "lang": "R",
+    "status": "failed",
+    "seconds": 0.2,
+    "detail": "stopped: it reads AMO_exampledata_SupplementaryFileS4.txt, which the folder does not contain",
+    "output": ""
+  }
+]

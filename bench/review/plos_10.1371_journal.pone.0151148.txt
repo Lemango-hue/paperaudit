@@ -1,0 +1,342 @@
+[p1.s1] (front matter, text, p1) RESEARCH ARTICLE Epilepsy, Behavioral Abnormalities, and Physiological Comorbidities in Syntaxin- Binding Protein 1 (STXBP1) Mutant Zebrafish
+[p1.s2] (front matter, text, p1) Brian P. Grone1*, Maria Marchese2, Kyla R. Hamling1, Maneesh G. Kumar3, Christopher S. Krasniak1,4, Federico Sicca2, Filippo M. Santorelli2, Manisha Patel3, Scott C. Baraban1
+[p1.s3] (front matter, text, p1) 1 Department of Neurological Surgery, University of California San Francisco, San Francisco, California, United States of America, 2 Molecular Medicine & Clinical Neurophysiology Laboratories, IRCCS Stella Maris, Pisa, Italy, 3 Department of Pharmaceutical Sciences, University of Colorado Anschutz Medical Campus, Aurora, Colorado, United States of America, 4 Department of Biology, Colby College, Waterville, Maine, United States of America
+[p1.s4] (front matter, fragment, p1) * brian.grone@ucsf.edu
+[p1.s5] (abstract, heading, p1) Abstract
+[p1.s6] (abstract, fragment, p1) OPEN ACCESS
+[p1.s7] (abstract, text, p1) Mutations in the synaptic machinery gene syntaxin-binding protein 1, STXBP1 (also known as MUNC18-1), are linked to childhood epilepsies and other neurodevelopmental disorders.
+[p1.s8] (abstract, text, p1) Zebrafish STXBP1 homologs (stxbp1a and stxbp1b) have highly conserved sequence and are prominently expressed in the larval zebrafish brain.
+[p1.s9] (abstract, text, p1) To understand the functions of stxbp1a and stxbp1b, we generated loss-of-function mutations using CRISPR/Cas9 gene editing and studied brain electrical activity, behavior, development, heart physiology, metabolism, and survival in larval zebrafish.
+[p1.s10] (abstract, text, p1) Homozygous stxbp1a mutants exhibited a profound lack of movement, low electrical brain activity, low heart rate, decreased glucose and mitochondrial metabolism, and early fatality compared to controls.
+[p1.s11] (abstract, text, p1) On the other hand, homozygous stxbp1b mutants had spontaneous electrographic seizures, and reduced locomotor activity response to a movement-inducing “dark-flash” visual stimulus, despite showing normal metabolism, heart rate, survival, and baseline locomotor activity.
+[p1.s12] (abstract, text, p1) Our findings in these newly generated mutant lines of zebrafish suggest that zebrafish recapitulate clinical phenotypes associated with human syntaxin-binding protein 1 mutations.
+[p1.s13] (abstract, fragment, p1) Citation: Grone BP, Marchese M, Hamling KR, Kumar MG, Krasniak CS, Sicca F, et al. (2016) Epilepsy, Behavioral Abnormalities, and Physiological Comorbidities in Syntaxin-Binding Protein 1 (STXBP1) Mutant Zebrafish. PLoS ONE 11(3): e0151148. doi:10.1371/journal.pone.0151148
+[p1.s14] (abstract, fragment, p1) Editor: Harold A. Burgess, National Institutes of Health / NICHD, UNITED STATES
+[p1.s15] (abstract, fragment, p1) Received: November 16, 2015
+[p1.s16] (abstract, fragment, p1) Accepted: February 23, 2016
+[p1.s17] (abstract, fragment, p1) Published: March 10, 2016
+[p1.s18] (abstract, fragment, p1) Copyright: © 2016 Grone et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+[p1.s19] (abstract, fragment, p1) Data Availability Statement: All relevant data are within the paper.
+[p1.s20] (introduction, heading, p1) Introduction
+[p1.s21] (introduction, fragment, p1) Funding: This study was financially supported by grants from: National Institutes of Neurological Disorders and Stroke 5R01NS079214 (S.B.), R01NS039587 and R01NS086423 (M.P.); Telethon Italy (http://www.telethon.it/en; Grant GGP11188) and the Fondazione Cassa di Risparmio di Lucca (Grant 567-2014) (F.S. and F.M.S.); and the LGS Foundation (B.G.). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+[p1.s22] (introduction, text, p1) Mutations in the human syntaxin-binding protein 1 (STXBP1) gene are associated with a range of clinical outcomes.
+[p1.s23] (introduction, text, p1) STXBP1 mutations were first identified in children with early infantile epileptic encephalopathy with burst suppression (EIEE; also known as Ohtahara Syndrome) [1, 2] and subsequently found in patients diagnosed with other forms of epileptic encephalopathy including infantile spasms [3, 4], Lennox-Gastaut Syndrome [4], and Dravet Syndrome [5].
+[p1.s24] (introduction, text, p1) These epilepsies are primarily pediatric, catastrophic, pharmacoresistant, and associated with intellectual disability.
+[p1.s25] (introduction, text, p1) Additionally, STXBP1 mutations are sometimes associated with non-syndromic intellectual disability without epilepsy [6], or with ataxia or dyskinesia [7] that can
+[p2.s1] (introduction, fragment, p2) Competing Interests: The authors have declared that no competing interests exist.
+[p2.s2] (introduction, text, p2) persist even though EEG paroxysmal abnormalities and seizures resolve spontaneously [8].
+[p2.s3] (introduction, text, p2) Intriguingly, impaired mitochondrial respiratory chain function was noted in some patients [9, 10].
+[p2.s4] (introduction, text, p2) Although studies of STXBP1 function in animal models have revealed much of its biochemical mechanism, further insight is needed to understand how the full range of associated disease processes develop.
+[p2.s5] (introduction, text, p2) STXBP1 homologs are evolutionarily conserved and play an essential role in vesicle release in Drosophila melanogaster [11], Mus musculus [12], and Caenorhabditis elegans [13].
+[p2.s6] (introduction, text, p2) STXBP1 protein is primarily found in the brain and interacts with syntaxins 1, 2, and 3 [14–16].
+[p2.s7] (introduction, text, p2) STXBP1 gates a conformational switch in the core SNARE machinery that facilitates docking of vesicles with the cell membrane [17, 18].
+[p2.s8] (introduction, text, p2) Homozygous STXBP1 mutations in model organisms cause defects in synaptic vesicle docking and disrupt normal neural activity.
+[p2.s9] (introduction, text, p2) Seizure phenotypes were not reported in heterozygous Stxbp1+/-, but these animals did show increased fear responses as measured by heart rate [19].
+[p2.s10] (introduction, text, p2) STXBP1 mutations could also contribute to comorbidities associated with epileptic encephalopathies, which include disrupted sleep and metabolic circadian rhythms [20], neurodevelopmental delay [1–5], and decreased heart function [21].
+[p2.s11] (introduction, text, p2) Despite progress in understanding basic functions of STXBP1, exploring the consequences of STXBP1 mutations would benefit from well-characterized animal models.
+[p2.s12] (introduction, text, p2) Zebrafish are a leading organism with which to model human neurological disease [22–24], and epilepsy in particular [25–32].
+[p2.s13] (introduction, text, p2) Within three to five days of fertilization, zebrafish develop from fertilized eggs into freely swimming larvae with a complex nervous system capable of sophisticated behaviors and susceptible to seizures.
+[p2.s14] (introduction, text, p2) Mutant zebrafish lines from ethylnitrosourea (ENU) mutagenesis screens have allowed the study of genetic epilepsies, including Lowe’s syndrome (ocrl1) [33], and Dravet syndrome (scn1lab) [34].
+[p2.s15] (introduction, text, p2) To study the function of STXBP1 in zebrafish, we used CRISPR/Cas9 gene editing to generate stable mutant lines for stxbp1a and stxbp1b, the zebrafish STXBP1 homologues.
+[p2.s16] (introduction, text, p2) In these mutants, we found spontaneous recurring seizures (i.e. epilepsy) and significant defects in development, locomotor activity, and metabolic rate.
+[p2.s17] (introduction, text, p2) Overall, our results demonstrate that zebrafish stxbp1a and stxbp1b have conserved roles in epilepsy and metabolic, physiological, and behavioral development.
+[p2.s18] (methods, heading, p2) Materials and Methods
+[p2.s19] (methods, heading, p2) Zebrafish Maintenance
+[p2.s20] (methods, text, p2) Adult male and female wild-type zebrafish (TL and WIK strains) were obtained from the Zebrafish International Resource Center (Eugene, OR).
+[p2.s21] (methods, text, p2) Zebrafish were maintained according to standard procedures [35] and following guidelines approved for this study by the University of California, San Francisco Institutional Animal Care and Use Committee, Approval Number AN108659-01D.
+[p2.s22] (methods, text, p2) The zebrafish room was maintained on a 14hr light:10hr dark cycle, with lights-on at 9:00AM and lights-off at 11:00PM.
+[p2.s23] (methods, text, p2) Fish system water conditions were maintained in the following ranges by automated feedback controls: 29–30°C, pH 7.5–8.0, conductivity (EC) 690–710.
+[p2.s24] (methods, text, p2) Zebrafish embryos and larvae were raised in an incubator maintained at 28.5°C, on the same light-dark cycle as the fish facility.
+[p2.s25] (methods, text, p2) Water used for embryos and larvae was made by adding 0.03% Instant Ocean and 0.000002% methylene blue to reverse-osmosis distilled water.
+[p2.s26] (methods, text, p2) Embryos and larvae were raised in plastic petri dishes (90mm diameter, 20mm depth) and their housing density was limited to approximately 60 individuals per dish.
+[p2.s27] (methods, heading, p2) In Situ Hybridization
+[p2.s28] (methods, text, p2) Templates for riboprobes were generated by PCR amplification of zebrafish stxbp1a (ENSDARG00000001994) and stxbp1b (ENSDARG00000056036) from zebrafish cDNA.
+[p2.s29] (methods, text, p2) Probes were designed to be complementary to a 690-bp region spanning from exon 7 to exon
+[p3.s1] (methods, text, p3) 14 for stxbp1a, and a 800-bp region spanning from exon 13 to 3’UTR in exon 20 for stxbp1b.
+[p3.s2] (methods, text, p3) The T3 promoter sequence (aattaaccctcactaaaggg) was added to either the reverse primer (for the antisense probe) or the forward primer (for the sense control).
+[p3.s3] (methods, text, p3) Primer Sequences: stxbp1a- Fprobe: CTGACGCCTTCCAGAGTTTC, stxbp1a-Rprobe: CCTCAGCATCTGTTCCCATT; stxbp1b-Fprobe; AGTACCAGGGCACAGTGGAC, stxbp1b-Rprobe; AACAGTGAGGTGGGGCTAT G. Digoxigenin-labeled riboprobes for stxbp1a were transcribed in vitro using standard reagents including DIG RNA labeling mixes (Roche Molecular Biochemicals), Fermentas T3 RNA Polymerase, RNAse out, and were then treated with DNAse and purified using GE Healthcare illustra ProbeQuant G-50 Micro Columns.
+[p3.s4] (methods, text, p3) ISH was performed following standard protocols.
+[p3.s5] (methods, text, p3) Larvae were fixed in 4% paraformaldehyde (pH 7.0) in phosphate-buffered saline (PBS) at 4°C overnight.
+[p3.s6] (methods, text, p3) Following fixation, larvae were rinsed 4X for 5 minutes in PBS with 0.1% Tween 20 (PBSTw).
+[p3.s7] (methods, text, p3) Larvae were then rinsed with 100% methanol for 5 minutes, transferred to fresh methanol, and subsequently stored in 100% methanol at -20°C until needed.
+[p3.s8] (methods, text, p3) Before experimentation, brains and larvae were rehydrated in PBS, and brains were dissected using forceps.
+[p3.s9] (methods, text, p3) Brains were then processed and stained in wells of a 24-well plate in incubation baskets (Intavis AG).
+[p3.s10] (methods, text, p3) Brains were rehydrated through a series of 5-minute washes in 75%, 50%, 25% methanol in PBS with 0.1% Tween (PBS/Tw).
+[p3.s11] (methods, text, p3) Brains were then washed twice for 5 minutes in PBS/Tw, treated with proteinase K for 5 to 10 minutes, and rinsed 4 times with PBS/Tw.
+[p3.s12] (methods, text, p3) Brains were fixed again with 4% PFA for 10 minutes at room temperature, washes 4 X5 min in PBST.
+[p3.s13] (methods, text, p3) Prehybridization (1 hour) and hybridization (overnight) were carried out at 58°C, in a hybridization buffer containing 50% Formamide, 5X SSC buffer, 5mg/mL yeast torula RNA, and 0.1% Tween.
+[p3.s14] (methods, text, p3) Posthybridization washes were carried out at 58°C: twice for 30 minutes in 50% Formamide, 2X SSC w/Tw, once for 15 minutes in 2X SSC w/Tw, and twice for 30 minutes in 0.2X SSC w/Tw.
+[p3.s15] (methods, text, p3) Tissues were then blocked for 1 hr in blocking buffer containing 100mM maleic acid, pH 7.2, 150mM NaCl, bovine serum albumen (BSA), sheep serum, and 0.1% Tween 20.
+[p3.s16] (methods, text, p3) Alkaline-phosphatase-conjugated anti-DIG Fab fragments (Roche) were then added to the blocking solution to a final dilution of 1:4000.
+[p3.s17] (methods, text, p3) Brains were incubated overnight at 4°C, then washed 4 times for at least 10 minutes each in Maleate Buffer and signal was revealed with NBT/BCIP (Roche), kept in the dark, at room temperature or 37°C. To stop the staining reaction, tissue was washed 5 times for 5 minutes in PBS w/Tw.
+[p3.s18] (methods, text, p3) To identify the expression patterns of genes, embryos and 7 dpf larvae brains were visualized on a Nikon Eclipse Ni microscope and photographs taken with a color digital camera (Nikon DS-U3) controlled by Nikon NIS-Elements software (version 4.00.07).
+[p3.s19] (methods, text, p3) Stained sections were viewed in brightfield.
+[p3.s20] (methods, text, p3) For images of stained 7 dpf larvae brains, Nikon Elements software was used to create focused images from stacks of multiple images.
+[p3.s21] (methods, heading, p3) Quantitative real-time PCR (qPCR)
+[p3.s22] (methods, text, p3) Gene expression levels of stxbp1a and stxbp1b mRNA were examined using RNA pooled from 10 wild-type sibling larvae.
+[p3.s23] (methods, text, p3) Total RNA was extracted using Trizol1 Reagent (Invitrogen, Carlsbad, CA), treated with DNAse (Ambion/Applied Biosystems, Austin, TX) and quantified with NanoDrop™ND-1000 spectrophotometer (Thermo Scientific).
+[p3.s24] (methods, text, p3) Reverse-transcription reactions were performed using SuperScript™III First-Strand Synthesis System (Invitrogen) with a mix of oligo(dT)20 and random hexamers.
+[p3.s25] (methods, text, p3) The cDNA templates were diluted 1:2 with DEPC sterile water.
+[p3.s26] (methods, text, p3) The qPCR reactions were performed using SybrGreen1 fluorescent master mix on an ABI Prism1 7700 Sequence Detection System using ABI PRISM SDS v9.1 software (Applied Biosystems).
+[p3.s27] (methods, text, p3) Zebrafish stxbp1a cDNA was amplified using the following primers, which were designed using Primer Express v3.0 (Applied Biosystems): Stxbp1a_qF1: TTGCTGGATGCCAAT
+[p4.s1] (methods, text, p4) GTCA; Stxbp1a_qR1: TCCGTGATCCCGTTCTTGAG.
+[p4.s2] (methods, text, p4) The following primers were used to amplify β-actin cDNA (GenBank Accession # FJ915059) for data normalization: β-actin-F: CATCCATCGTTCACAGGAAGTG; β-actin-R: TGGTCGTTCGTTTGAATCTCAT.
+[p4.s3] (methods, text, p4) Samples were run in triplicate and reactions contained 1× SYBR green master mix, 10 μM of each primer, and RNAse free water for a final volume of 10 μl.
+[p4.s4] (methods, text, p4) Samples without reverse transcriptase were run for each reaction as negative controls.
+[p4.s5] (methods, text, p4) Cycling parameters were as follows: 50°C × 2min, 95°- C × 10min, then 40 cycles of the following 95°C × 15s, 60°C × 1min.
+[p4.s6] (methods, text, p4) For each sample a dissociation step was performed at 95°C × 15s, 60°C × 20s, and 95°C × 15s at the end of the amplification phase to check for the presence of primer dimers or non-specific products.
+[p4.s7] (methods, text, p4) For both genes, qPCR efficiencies were assessed by mean of 4-fold serial dilutions of pooled cDNA.
+[p4.s8] (methods, text, p4) Serially diluted cDNAs were used to construct standard curves and estimates of efficiencies, slope of the curves and the correlation coefficient.
+[p4.s9] (methods, text, p4) Triplicate quantification values (CT; cycle threshold) were analyzed using qCalculator software (programmed by Ralf Gilsbach) which estimates qPCR efficiency E = 10^(– 1/slope) and the relative gene expression between samples after normalization basing on both the Comparative ΔΔCT [36] and the Efficiency Based [37] methods.
+[p4.s10] (methods, heading, p4) Establishing mutant lines
+[p4.s11] (methods, text, p4) CRISPR/Cas9 mutations were generated in wild-type (TL strain) zebrafish using published techniques [38, 39].
+[p4.s12] (methods, text, p4) Sequence-specific sgRNA template plasmids were generated for each target site by modifying DR274 (Addgene Plasmid #42250).
+[p4.s13] (methods, text, p4) Plasmid Dr274 was modified to contain gene-specific sequences selected using ZiFit software [40].
+[p4.s14] (methods, text, p4) In order to avoid off-target genomic mutagenesis effects, which can occur at sites that closely resemble the target site, we selected target sites that have a minimum of three mismatches with every other site in the genome.
+[p4.s15] (methods, text, p4) The sequences of the modified plasmids were verified by Sanger sequencing (Quintarabio). sgRNAs were transcribed from linearized template plasmids (Ambion MEGAscript T7/SP6), and purified (Ambion MegaClear Kit).
+[p4.s16] (methods, text, p4) Cas9 mRNA was transcribed in vitro from linearized template plasmid MLM3613 (Addgene Plasmid #42251).
+[p4.s17] (methods, text, p4) Fertilized 1–2 cell stage zebrafish eggs were injected with an injection mix containing approximately 300ng/μl Cas9 mRNA and 15 ng/μl sgRNA.
+[p4.s18] (methods, text, p4) After injected eggs were incubated for one day, some were harvested to check for mutagenesis at the target site.
+[p4.s19] (methods, text, p4) DNA was extracted from pools of 10 injected embryos and uninjected controls, gDNA including the target site was amplified, and the target site was checked via Sanger sequencing.
+[p4.s20] (methods, text, p4) Multiple sequencing peaks were confirmed to be present at the sgRNA target site before proceeding.
+[p4.s21] (methods, text, p4) Other Cas9/sgRNA-injected embryos were raised to adulthood.
+[p4.s22] (methods, text, p4) These F0-generation potential mutants were crossed, and DNA was extracted from pooled F1 embryos for PCR and sequencing, as performed on the injected embryos.
+[p4.s23] (methods, text, p4) To obtain stable lines with known mutations, F1 embryos were raised to adulthood and outcrossed to wild-type (WIK strain) zebrafish.
+[p4.s24] (methods, text, p4) For adult fish of each line, genomic DNA was extracted from tail tissue, amplified by PCR, cloned into TOPO pcr2.1 vector, and sequenced.
+[p4.s25] (methods, text, p4) Mutations were identified and multiple individuals from each line were sequenced to confirm that each individual carried the same mutation.
+[p4.s26] (methods, text, p4) The newly generated mutant alleles are designated stxbp1as3000 and stxbp1bs3001 using the University of California San Francisco (UCSF) “s” designation in accordance with the Zebrafish Information Network (ZFIN) guidelines.
+[p4.s27] (methods, heading, p4) Genotyping
+[p4.s28] (methods, text, p4) For genotyping, we extracted genomic DNA from whole larvae using the Zebrafish Quick Genotyping DNA Preparation Kit (Bioland Scientific).
+[p4.s29] (methods, text, p4) We amplified stxbp1a gDNA using the
+[p5.s1] (methods, text, p5) following primers: stxbp1a-F: CACACACTTACAGCAGGAATGAGTGG, stxbp1a-R: ATTCAGAC TTCAACTGTACATGTATTGTG.
+[p5.s2] (methods, text, p5) These primers amplify a 275-bp region including the stxbp1a mutation site.
+[p5.s3] (methods, text, p5) The mutant allele was then detected by digesting the amplicon with BsaHI, for which the restriction site is absent in the mutant, and electrophoresis to separate the digested samples on a 1% agarose gel.
+[p5.s4] (methods, text, p5) We amplified stxbp1b gDNA using the following primers stxbp1b-F: ATCTGCGTAGAAAG CTGAGCTTCATAG, stxbp1b-R: GTCAATGAAAATGGCACTAACTCCACACG.
+[p5.s5] (methods, text, p5) The mutant allele was then detected by digesting the amplicon with BsiHKAI, for which the restriction site is absent in the mutant, and electrophoresis to separate the digested samples on a 1% agarose gel.
+[p5.s6] (methods, heading, p5) Morphological Phenotyping
+[p5.s7] (methods, text, p5) Larvae were photographed using a SteREO Discovery.V8 microscope (Zeiss).
+[p5.s8] (methods, text, p5) Standard lengths (distance from the anterior tip of head to the base of the caudal fin) were measured manually using DanioScope software (Noldus, version 1.0.109).
+[p5.s9] (methods, heading, p5) Behavioral Phenotyping
+[p5.s10] (methods, text, p5) For locomotion tracking, single zebrafish larvae were placed in individual wells of a 96-well flat-bottomed Falcon culture dish (BD Biosciences).
+[p5.s11] (methods, text, p5) Each well contained approximately 200 μl of embryo medium.
+[p5.s12] (methods, text, p5) Behavior was monitored at room temperature (21–22°C) using a DanioVision system and EthoVision XT 8.0 locomotion tracking software (Noldus Information).
+[p5.s13] (methods, text, p5) Prior to conducting experiments, larvae still in their chorions at day 3 (homozygous mutants) had their chorions removed using forceps.
+[p5.s14] (methods, text, p5) 5 dpf larvae were allowed to acclimate to the tracking arena for 3 to 4 hours, and then 24 hours of continuous behavioral data were recorded beginning at 4:00PM.
+[p5.s15] (methods, text, p5) The light:dark cycle continued as usual: lights-off occurred at 11:00PM and lights-on at 9:00AM.
+[p5.s16] (methods, text, p5) At 4:00PM, when 24 hour recordings completed, larvae responses to sudden changes in light intensity were tested.
+[p5.s17] (methods, text, p5) 6 dpf larvae were exposed to 10 seconds of darkness (0% intensity light) followed by 10 seconds of 100% intensity light.
+[p5.s18] (methods, text, p5) Using EthoVision XT 8.0 software, distance, movement, and velocity parameters were analyzed for individual locomotion plots.
+[p5.s19] (methods, text, p5) JASP software was used for ANOVA tests (https://jaspstats.org/).
+[p5.s20] (methods, heading, p5) Heart Rate Measurements
+[p5.s21] (methods, text, p5) Petri dishes containing 3 dpf larvae were removed from the incubator and allowed at least 10 minutes to acclimate to the light and temperature on the microscope stage.
+[p5.s22] (methods, text, p5) 30-second videos of individual unanesthetized fish were taken using 6.3x zoom magnification with a SteREO Discovery.V8 microscope (Zeiss) and an Axiocam ICm1 camera with ZEN 2012 software (Zeiss, version 1.1.2.0) at a frame rate of 26 fps.
+[p5.s23] (methods, text, p5) Videos were imported into DanioScope software (Noldus, version 1.0.109) as a compressed AVI file, where a subset of the beating heart was outlined and heart rate was calculated.
+[p5.s24] (methods, heading, p5) Metabolic Measurements
+[p5.s25] (methods, text, p5) Extracellular acidification rate and oxygen consumption rate, representing glycolysis and oxidative phosphorylation respectively, were measured simultaneously using an extracellular flux analyzer (XF24, Seahorse Biosciences).
+[p5.s26] (methods, text, p5) Prior to metabolic experiments, chorions were removed from homozygous mutant larvae using forceps.
+[p5.s27] (methods, text, p5) Single 5 dpf zebrafish larvae (n = 10 per group) were placed in individual wells of a 24-well islet plate and a fine screen mesh was placed to
+[p6.s1] (methods, text, p6) maintain the larvae in place.
+[p6.s2] (methods, text, p6) Rates were calculated as the mean of 3 measurements, each lasting 3 minutes, which were taken with 5 minutes between measurements.
+[p6.s3] (methods, heading, p6) Survival
+[p6.s4] (methods, text, p6) Larval zebrafish were maintained as described above and counted daily.
+[p6.s5] (methods, text, p6) After day 12 they were collected and genotyped.
+[p6.s6] (methods, text, p6) Data were plotted using Microsoft Excel.
+[p6.s7] (methods, heading, p6) Electrophysiology
+[p6.s8] (methods, text, p6) Electrophysiological recordings were carried out according to previously described methods [41, 42].
+[p6.s9] (methods, text, p6) To obtain stable physiological recordings, zebrafish larvae were briefly anesthetized in tricaine, paralyzed in α-bungarotoxin and immobilized in 1.2% low-melting temperature agarose in zebrafish egg water.
+[p6.s10] (methods, text, p6) Larvae were embedded so that the dorsal aspect of the brain was accessible for electrode placement.
+[p6.s11] (methods, text, p6) Embedded larvae were bathed in egg water and visualized using an Olympus BX50 microscope (Olympus America Inc., Center Valley, PA).
+[p6.s12] (methods, text, p6) Under direct visual guidance, a glass microelectrode (b1.2 mm tip diameter, 2–7 MO) was placed in the forebrain along the midline where most neuronal somas are located.
+[p6.s13] (methods, text, p6) Electrodes were filled with 2 M NaCl and electrical activity was recorded using a Patch Clamp PC-505B amplifier (Warner Instruments, Hamden, CT).
+[p6.s14] (methods, text, p6) Voltage records were low-pass filtered at 2 kHz (−3 dB, 8-pole Bessel), Notch filtered at 60 Hz, digitized at 10 kHz using a Digidata 1300 A/D interface, and stored on a PC computer running Axoscope software (Molecular Devices, Sunnyvale, CA).
+[p6.s15] (methods, text, p6) Electrophysiological recordings were coded and analyzed post hoc using Clampfit software (Molecular Devices).
+[p6.s16] (results, heading, p6) Results
+[p6.s17] (results, heading, p6) Gene Expression
+[p6.s18] (results, text, p6) We investigated the spatial expression of stxbp1a and stxbp1b in developing zebrafish using whole-mount colorimetric in situ hybridization (ISH).
+[p6.s19] (results, text, p6) At 2 and 3 days post-fertilization (dpf), stxbp1a expression was prominent throughout the anterior-posterior axis in all major central nervous system (CNS) structures including telencephalon, optic tectum (TeO), cerebellum (CeP), medulla oblongata (MO) and spinal cord (Fig 1A and 1B).
+[p6.s20] (results, text, p6) In contrast, the distribution of stxbp1b at 2 dpf and 3 dpf was more restricted with expression limited to the olfactory bulb (OB), the right habenula (Ha), and the outer regions of the retina (Fig 1F and 1G).
+[p6.s21] (results, text, p6) In isolated 7 dpf brain, both stxbp1a and stxbp1b were also prominent in telencephalon, TeO, CeP, and MO (Fig 1C and 1H); isolated 7 dpf whole brains probed with sense control probes showed no staining (Fig 1D and 1I).
+[p6.s22] (results, text, p6) The temporal expression of stxbp1a and stxbp1b were investigated in developing zebrafish using quantitative real-time PCR.
+[p6.s23] (results, text, p6) In RNA samples extracted from pooled wild-type larvae, both genes were expressed at 12 hours post-fertilization (hpf).
+[p6.s24] (results, text, p6) By 1 dpf, stxbp1a RNA levels relative to β-actin increased 5-fold and continued a steady increase through 7 dpf (Fig 1E).
+[p6.s25] (results, text, p6) In contrast, stxbp1b RNA levels increased less than 2-fold by 1 dpf but continued increasing rapidly until 2 dpf and beyond (Fig 1J).
+[p6.s26] (results, heading, p6) CRISPR/Cas9-Generated stxbp1a and stxbp1b Mutations
+[p6.s27] (results, text, p6) The zebrafish Stxbp1a amino acid sequence (including stop codon) shares 87.2% pairwise identity with human STXBP1 sequence (Fig 2).
+[p6.s28] (results, text, p6) Zebrafish Stxbp1b amino acid sequence is 78.5% identical to human STXBP1 (Fig 2).
+[p6.s29] (results, text, p6) The two zebrafish paralogs, Stxbp1a and Stxbp1b, share 74.9% pairwise amino acid sequence identity.
+[p7.s1] (results, caption, p7) Fig 1. Ontogeny of stxbp1a and stxbp1b expression in zebrafish larvae. Wild-type zebrafish were probed for expression of stxbp1a mRNA (A-E) or stxbp1b mRNA (F-J). Abbreviations: CeP: cerebellar plate, Ha: habenula, IR: inner retina, MO: medulla oblongata, OB: olfactory bulb, P: pallium, Ret: retina, SC: spinal cord, Tel: telencephalon, TeO: optic tectum, Scale bar = 100μm.
+[p7.s2] (results, fragment, p7) doi:10.1371/journal.pone.0151148.g001
+[p8.s1] (results, caption, p8) Fig 2. Zebrafish stxbp1a CRISPR/Cas9 mutant allele. (A) Sites of human and zebrafish mutations in highly conserved Stxbp1 sequence. Human STXBP1A protein sequence was aligned to zebrafish Stxbp1a and Stxbp1b. Black background indicates amino acid residues that are similar in all three proteins (BLOSUM 62). Grey background indicates amino acid residues that are similar between two of the three proteins. The salmon-colored background indicates the position of the deletion mutation in zebrafish mutant alleles. (B) Alignment of the mutant stxbp1as3000 allele sequence (top) with wild-type zebrafish stxbp1a sequence (bottom). The CRISPR/Cas9 target site is shown as a wide purple arrow below the plot. The site of the 4bp deletion stxbp1as3000
+[p8.s2] (results, text, p8) allele is highlighted in salmon, and corresponds to amino acids 211–212 highlighted in (A).
+[p8.s3] (results, text, p8) (C) Alignment of the mutant stxbp1bs3001 allele sequence with wild-type zebrafish stxbp1b sequence.
+[p8.s4] (results, fragment, p8) doi:10.1371/journal.pone.0151148.g002
+[p8.s5] (results, text, p8) By injecting fertilized wild-type zebrafish eggs with a mixture of Cas9 mRNA and gene-specific short guide RNA (sgRNA) we targeted germline mutations in both stxbp1a and stxbp1b.
+[p8.s6] (results, text, p8) We identified F1 zebrafish (offspring of the CRISPR/Cas9-injected fish) with mutations in stxbp1a (Fig 2B) and outcrossed offspring of one F1 fish to generate a stable line.
+[p8.s7] (results, text, p8) F2 offspring were sequenced to confirm that they shared an identical stxbp1a mutation.
+[p8.s8] (results, text, p8) Cloning and sequencing revealed that the mutant allele is a 4 base-pair deletion (Zv9 Chromosome 21: 12,099,014–12,099,017).
+[p8.s9] (results, text, p8) This deletion causes a frameshift in exon 8 of the primary stxbp1a
+[p9.s1] (results, text, p9) transcript (Ensembl: ENSDART00000015629; GenBank: NM_001025182), and is predicted to cause a premature stop codon.
+[p9.s2] (results, text, p9) This novel mutant was given the line designation stxbp1as3000.
+[p9.s3] (results, text, p9) Similarly, we identified F1 zebrafish (offspring of the CRISPR/Cas9-injected fish) with mutations in stxbp1b (Fig 2C) and outcrossed offspring of one F1 fish to generate a stable line.
+[p9.s4] (results, text, p9) F2 offspring were sequenced to confirm that they shared an identical stxbp1b mutation.
+[p9.s5] (results, text, p9) Cloning and sequencing revealed that the mutant allele is a 12 base-pair deletion (Zv9 Chromosome 5: 30,611,750–30,611,761).
+[p9.s6] (results, text, p9) This deletion causes a loss of the predicted start codon and second codon of the stxbp1b transcript (Ensembl: ENSDART00000005638; GenBank: NM_001089376), along with 6 upstream bases.
+[p9.s7] (results, text, p9) This novel mutant was given the line designation stxbp1bs3001.
+[p9.s8] (results, heading, p9) Morphology
+[p9.s9] (results, text, p9) Homozygous stxbp1as3000/s3000 mutant zebrafish have abnormal morphology (Fig 3).
+[p9.s10] (results, text, p9) They fail to hatch out of the chorion by 5 dpf, yielding a laterally curved body shape (Fig 3A).
+[p9.s11] (results, text, p9) When they are manually released from the chorion and allowed to develop, homozygous stxbp1as3000/s3000
+[p9.s12] (results, text, p9) mutant larvae (n = 10) are not significantly different in length from their control wild-type or heterozygous siblings (n = 30, p = 0.0592, two-tailed t-test; Fig 3B). The stxbp1as3000/s3000
+[p9.s13] (results, text, p9) mutant larvae are also darkly pigmented, with dispersed melanin on their heads and backs.
+[p9.s14] (results, text, p9) Furthermore, stxbp1as3000/s3000 mutants exhibit abnormal craniofacial development, with the anterior part of the head foreshortened (Fig 3C and 3D).
+[p9.s15] (results, text, p9) Conversely, homozygous stxbp1bs3001/s3001 mutant zebrafish have grossly normal morphology (Fig 4A).
+[p9.s16] (results, text, p9) Homozygous stxbp1bs3001/s3001 mutant larvae (n = 10) are not significantly different in length from their control siblings (n = 30, p = 0.0592, two-tailed t-test; Fig 4B).
+[p9.s17] (results, text, p9) Heterozygous mutant siblings and wild-type siblings were not significantly different from each other in length.
+[p9.s18] (results, text, p9) The stxbp1bs3001/s3001 mutant larvae are also darkly pigmented, with dispersed melanin on their heads and backs (Fig 4C and 4D).
+[p9.s19] (results, heading, p9) Behavior
+[p9.s20] (results, text, p9) To examine diurnal locomotor activity and responses to a known movement-inducing visual stimulus, we quantified movement of individual zebrafish larvae between 5 and 6 dpf.
+[p9.s21] (results, text, p9) Neither heterozygous nor homozygous stxbp1a mutants displayed overt behavioral hallmarks of seizures, such as hyperactivity or whole-body convulsions (n = 23 WT, 45 Het, 21 Homo; Fig 5A).
+[p9.s22] (results, text, p9) In normal embryo media, homozygous stxbp1as3000/s3000 5 dpf mutant zebrafish did not move during the initial 10-minute recording window (Fig 5A and 5C).
+[p9.s23] (results, text, p9) During the subsequent 24-hour light-dark period, several homozygous mutants moved small distances (Fig 5B), but at 6 dpf none moved in response to the sudden onset of darkness for 10 seconds (a “dark flash”) (Fig 5D).
+[p9.s24] (results, text, p9) To assess the ability of stxbp1as3000/s3000 mutants to respond to a seizure-inducing drug, we exposed mutants and siblings to 15 mM pentylenetetrazole (n = 12 mutants, n = 12 sibling).
+[p9.s25] (results, text, p9) Sibling controls exhibit seizure behavior and a significant increase in mean swim velocity with exposure to this convulsant (baseline: 1.41 ± 0.35 mm/sec; PTZ: 3.72 ± 0.56 mm/sec; p = 0.002 two-tailed t-test); stxbp1as3000/s3000 swim velocity did not change with PTZ exposure (baseline: 0 ± 0 mm/sec; PTZ: 0 ± 0 mm/sec).
+[p9.s26] (results, text, p9) Heterozygous stxbp1as3000/+ 5 dpf larvae movement was not different from wild-type siblings during the initial 10-minute recording window or during most of the subsequent 24-hour light-dark period (Fig 5A–5C).
+[p9.s27] (results, text, p9) In response to sudden darkness, however, heterozygous mutants exhibited significantly less movement than wild-type siblings (p = 0.042, two-tailed ttest; Fig 5D).
+[p10.s1] (results, caption, p10) Fig 3. Morphology of stxbp1as3000 mutant zebrafish. (A) Heterozygous stxbp1as3000/+ mutant larvae (5 dpf) are morphologically indistinguishable from wild-type siblings. Homozygous stxbp1as3000/s3000 mutant larvae are immobile and fail to hatch out of the chorion. Scale bar = 500 μm. (B) Homozygous stxbp1as3000/s3000 mutant larvae (n = 10) removed from their chorions are not significantly different in length from their siblings (n = 30; p = 0.0592, two-tailed t-test). (C-D) At 5 dpf, the dorsal surface of homozygous stxbp1as3000/s3000 mutant larvae that were removed from their chorions at 2 dpf (D) show dispersed melanin and foreshortened craniofacial structure compared to siblings (C). Scale bar = 300 μm.
+[p10.s2] (results, fragment, p10) doi:10.1371/journal.pone.0151148.g003
+[p10.s3] (results, text, p10) Like stxbp1as3000 mutants, neither heterozygous nor homozygous stxbp1bs3001 mutants displayed overt behavioral evidence of seizures (n = 13 WT, 23 Het, 12 Homo; Fig 6A).
+[p10.s4] (results, text, p10) In normal embryo media, heterozygous stxbp1bs3001/+ and homozygous stxbp1bs3001/s3001 5 dpf mutant zebrafish moved normally during a 10-minute recording window and subsequent 24-hour
+[p11.s1] (results, caption, p11) Fig 4. Morphology of stxbp1bs3001 mutant zebrafish. (A) Both heterozygous stxbp1bs3001/+ and homozygous stxbp1bs3001/s3001 mutant larvae (5 dpf) are morphologically similar to their wild-type siblings. Scale bar = 500 μm. (B) Homozygous stxbp1bs3001/s3001 mutant larvae (n = 8) are not significantly different in length from their siblings (n = 13) (p = 0.2297, two-tailed t-test). (C-D) The dorsal surface of homozygous stxbp1bs3001/s3001 mutant larvae (D) show dispersed melanin compared to siblings (C). Scale bar = 300 μm.
+[p11.s2] (results, fragment, p11) doi:10.1371/journal.pone.0151148.g004
+[p11.s3] (results, text, p11) recording period (Fig 6A–6C).
+[p11.s4] (results, text, p11) Homozygous stxbp1bs3001/s3001 did show significantly lower movement in response to sudden darkness, compared to either their wild-type siblings (twotailed t-test, p = 0.021) or their heterozygous siblings (two-tailed t-test, p = 0.00024) (n = 13 WT, 23 Het, 12 Homo; Fig 6D).
+[p12.s1] (results, caption, p12) Fig 5. Locomotor deficits in stxbp1a mutant zebrafish larvae. (A) Immobility in homozygous stxbp1a-/- mutant larval zebrafish. Cumulative plots of the position and velocity of 10 representative wild-type larvae, 10 representative stxbp1as3000/+ heterozygous mutants, and 10 stxbp1as3000/s3000 homozygous mutants during 10 minutes of behavioral recording. Larval zebrafish (5 dpf) were placed in individual wells of a flat-bottom 96-well plate and acclimated to the Daniovision recording chamber before tracking began. Yellow indicates low velocity movement; red indicates high velocity movement. No movements were detected in the homozygous mutants during this period. Scale bar = 1 cm. (B) Larval zebrafish (5 dpf) were placed in individual wells of a flat-bottom 96-well
+[p13.s1] (results, text, p13) plate and acclimated to the Daniovision recording chamber.
+[p13.s2] (results, text, p13) 24 hours of movement data were collected beginning at 4:00 PM.
+[p13.s3] (results, text, p13) Data shown are sums of 10-minute bins ± SD (n = 23 WT, 45 Het, 21 Mut).
+[p13.s4] (results, text, p13) (C) Homozygous stxbp1as3000/s3000 mutants did not exhibit baseline movement (velocity = 0).
+[p13.s5] (results, text, p13) There was no significant difference in movement (seconds spent moving) between heterozygous stxbp1as3000/+ and wild-type siblings (shown in Fig, mean ± SD, n = 23 WT, 45 Het, 21 Mut; two-tailed t-test, p = 0.131), or for velocity or distance traveled (not shown).
+[p13.s6] (results, text, p13) (D) In response to transition from 100% light intensity to darkness (0% light intensity), heterozygous larvae (6 dpf) responded with less movement than their wild-type siblings (mean ± SE, n = 23 WT, 45 Het, 21 Mut; two-tailed t-test, p = 0.042).
+[p13.s7] (results, text, p13) Only one mutant responded (and moved less than 1mm).
+[p13.s8] (results, fragment, p13) doi:10.1371/journal.pone.0151148.g005
+[p13.s9] (results, text, p13) Heterozygous stxbp1bs3001/+ 5 dpf larvae movement was not different from wild-type siblings during the initial 10-minute recording window, during the subsequent 24-hour light-dark period, or in response to sudden darkness (Fig 6A, 6B, 6C and 6D).
+[p13.s10] (results, text, p13) We compared locomotor activity in double mutant stxbp1as3000/+ stxbp1bs3001/+ zebrafish larvae (Fig 7).
+[p13.s11] (results, text, p13) ANOVA comparison of WT (n = 27), stxbp1a heterozygotes (n = 16), stxbp1b heterozygotes (n = 24), and double stxbp1a/stxbp1b heterozygotes (n = 24) revealed a significant effect of genotype (df = 3, F = 8.460, p<0.001) and a significant effect of time (df = 143, F = 15.611, p<0.001) on distance traveled (using type III Sum of Squares).
+[p13.s12] (results, text, p13) A post hoc Tukey test revealed significantly shorter distance traveled in stxbp1a/stxbp1b heterozygotes compared to WT (mean diff. = -33.834, SE = 6.866, p<0.001).
+[p13.s13] (results, heading, p13) Metabolism
+[p13.s14] (results, text, p13) To determine if metabolism was altered in mutant larvae, we assessed the two major energy pathways, i.e. glycolysis via extracellular acidification rates (ECAR) and mitochondrial oxidative phosphorylation via oxygen consumption rates (OCR).
+[p13.s15] (results, text, p13) Baseline glycolysis rate in homozygous stxbp1as3000/s3000 (n = 10) and age-matched sibling zebrafish (n = 10) were 9.54 ± 0.42 mpH/min (mean ± SD) and 14.66 ± 0.46 mpH/min respectively, indicating a 34.9% lower ECAR (p = 0.0001; Fig 8A).
+[p13.s16] (results, text, p13) Similarly, OCR values were significantly lower in stxbp1as3000/s3000
+[p13.s17] (results, fragment, p13) larvae (137.5 ± 9.53 pMoles/min) compared to age-matched siblings (317.9 ± 10.62 pMoles/ min) (p < 0.0001; Fig 8D).
+[p13.s18] (results, text, p13) Baseline ECAR in homozygous stxbp1bs3001/s3001 (n = 10) and age-matched sibling zebrafish (n = 10) were not significantly different (p > 0.05; Fig 9A).
+[p13.s19] (results, text, p13) Likewise, OCR was also not significantly different (p > 0.05; Fig 9B).
+[p13.s20] (results, heading, p13) Heart Rate
+[p13.s21] (results, text, p13) At 3 dpf, stxbp1as3000/s3000 mutant larvae (n = 15) showed a small but statistically significant decrease in mean heart rate compared to sibling controls (n = 33; p = 0.002, two-tailed t-test; Fig 8C).
+[p13.s22] (results, text, p13) At 3 dpf, stxbp1bs3001/s3001 mutant larvae (n = 16) showed no difference in mean heart rate compared to sibling controls (n = 34; p = 0.550, two-tailed t-test; Fig 9C).
+[p13.s23] (results, heading, p13) Survival
+[p13.s24] (results, text, p13) Homozygous stxbp1as3000/s3000 mutant larvae (n = 50) began dying at 6 dpf, four days before sibling controls (n = 50).
+[p13.s25] (results, text, p13) By 10 dpf, 98% of homozygous mutants died, while only 2% of siblings died by the same age (Fig 8D).
+[p13.s26] (results, text, p13) Homozygous stxbp1bs3001/s3001 mutant larvae (n = 8) all survived until 10 dpf, although 12.5% of sibling controls (n = 50) died by 10 dpf (Fig 9D).
+[p13.s27] (results, heading, p13) Electrophysiology
+[p13.s28] (results, text, p13) Forebrain field potential recordings from mutant larvae revealed severe and spontaneous epileptic seizure events in stxbp1bs3001/s3001 (n = 5) homozygous mutant larvae (Fig 10). In
+[p14.s1] (results, caption, p14) Fig 6. Dark-flash response deficit in stxbp1b mutant zebrafish larvae. (A) Normal mobility in homozygous stxbp1b-/- mutant larval zebrafish. Cumulative plots of the position and velocity of 10 representative wild-type larvae, 10 representative stxbp1bs3001/+ heterozygous mutants, and 10 stxbp1bs30010/s3001
+[p14.s2] (results, text, p14) homozygous mutants during 10 minutes of behavioral recording.
+[p14.s3] (results, text, p14) Larval zebrafish (5 dpf) were placed in individual wells of a flat-bottom 96-well plate and acclimated to the Daniovision recording chamber before tracking began.
+[p14.s4] (results, text, p14) Yellow indicates low velocity movement; red indicates high velocity movement.
+[p14.s5] (results, text, p14) Scale bar = 1 cm. (B) Larval zebrafish (5 dpf) were placed in individual wells of a flat-bottom 96-well plate and acclimated to the Daniovision recording
+[p15.s1] (results, text, p15) chamber. 24 hours of movement data were collected beginning at 4:00 PM.
+[p15.s2] (results, text, p15) Data shown are sums of 10-minute bins (mean ± SD; n = 13 WT, 23 Het, 12 Mut).
+[p15.s3] (results, text, p15) (C) Homozygous stxbp1bs3001/s3001 and heterozygous stxbp1bs3001/+ mutants’ baseline movement did not differ statistically from wild-type baseline movement.
+[p15.s4] (results, text, p15) There were no significant differences in movement (seconds spent moving) between heterozygous stxbp1bs3001/+ and wild-type siblings (twotailed t-tests, n = 13 WT, 23 Het, 12 Mut), or for velocity or distance traveled (not shown; mean ± SD).
+[p15.s5] (results, text, p15) (D) In response to transition from 100% light intensity to darkness (0% light intensity), homozygous stxbp1bs3001/s3001 larvae (6 dpf) responded with less movement than either their wild-type siblings (two-tailed ttest, p = 0.021) or their heterozygous siblings (two-tailed t-test, p = 0.00024) mean ± SE (n = 13 WT, 23 Het, 12 Mut).
+[p15.s6] (results, fragment, p15) doi:10.1371/journal.pone.0151148.g006
+[p15.s7] (results, text, p15) contrast, stxbp1as3000/s3000 mutant larvae (n = 7) electrical activity was generally similar to agematched WT controls (n = 5), with very few above-threshold events observed.
+[p15.s8] (results, text, p15) Recording from the agarose mounting medium (n = 6) revealed little baseline noise.
+[p15.s9] (discussion, heading, p15) Discussion
+[p15.s10] (discussion, text, p15) Here we report the generation of stxbp1a and stxbp1b mutant zebrafish to explore the effects of STXBP1 mutations in neurodevelopmental disorders including early infantile epileptic encephalopathy with burst suppression (EIEE).
+[p15.s11] (discussion, text, p15) Homozygous mutation of stxbp1a led to severe physiological and behavioral deficits including immobility, reduced heart rate and metabolism, hyperpigmentation, and early death, while heterozygous mutation of stxbp1a led to generally normal behavior with only a slight reduction in response to a startling visual stimulus.
+[p15.s12] (discussion, text, p15) Strikingly, homozygous stxbp1b mutants showed pronounced epileptic seizures along with mild hyperpigmentation, with normal mobility, heart rate, metabolism, and gross morphology.
+[p15.s13] (discussion, caption, p15) Fig 7. Behavior in double mutant stxbp1as3000/+ stxbp1bs3001/+ larvae. Graph of distance traveled per ten-minute interval by 5dpf wildtype (WT, n = 16) and stxbp1as3000/+ stxbp1bs3001/+ double mutant zebrafish (AB, n = 24) larvae over 24 hours. Mean distance per 10-min interval was 479.3 for WT larvae and 445.4 for AB larvae, significantly different by ANOVA and Tukey post hoc tests (p<0.001) as described in the main text.
+[p15.s14] (discussion, fragment, p15) doi:10.1371/journal.pone.0151148.g007
+[p16.s1] (discussion, caption, p16) Fig 8. Metabolic and survival deficits caused by stxbp1as3000 mutation. Homozygous stxbp1as3000/s3000 mutant larvae have lower metabolism than controls (siblings) and die prematurely. (A) 5 dpf stxbp1as3000/s3000 homozygous mutants (n = 10) had significantly lower extracellular acidification (ECAR) than siblings (n = 10; mean ± SD). * = p < 0.0001 (two-tailed t-test). (B) 5 dpf stxbp1as3000/s3000 homozygous mutants (n = 10) had significantly lower oxygen consumption (OCR) than siblings (n = 10; mean ± SD). * = p < 0.0001 (two-tailed t-test). (C) Heart rates of stxbp1as3000/s3000 mutant larvae (n = 15) at 3 dpf were significantly lower than heart rates of their siblings (n = 33). All measured values are plotted; mean values are indicated by horizontal lines. (D) Homozygous stxbp1as3000/s3000 mutants die as larvae. Homozygous mutants (n = 50) and siblings (n = 50) were maintained in petri dishes without food and counted each day from 2 dpf until 10dpf. The stxbp1as3000/s3000 mutants began dying at 6 dpf, and 98% (49) died by 10dpf. Only 2% (1) of siblings died at 10dpf.
+[p16.s2] (discussion, fragment, p16) doi:10.1371/journal.pone.0151148.g008
+[p16.s3] (discussion, heading, p16) Expression
+[p16.s4] (discussion, text, p16) The more severe neurodevelopmental phenotypes correlated with mutation of stxbp1a may be related to its higher conservation and broader early CNS expression compared to stxbp1b.
+[p16.s5] (discussion, text, p16) Due to an ancient whole-genome duplication in the ancestor of all teleost fishes, zebrafish have two copies of many single-copy human genes [43–46].
+[p16.s6] (discussion, text, p16) Following the teleost-specific genome duplication, the duplicated gene pairs (ohnologs) experienced a range of outcomes including nonfunctionalization, sub-functionalization, and neo-functionalization [47, 48].
+[p16.s7] (discussion, text, p16) Sub-functionalization may happen via protein changes [49] or via regulatory element loss [50] as described by the “duplication-degeneration-complementation” model, in which ancestral expression domains are differentially lost in different genes [51].
+[p16.s8] (discussion, text, p16) For example, recent evidence suggests that duplication of a broadly expressed corticotropin-releasing hormone (CRH) gene led to one onholog becoming restricted to only a sub-region of the zebrafish hypothalamus [52, 53].
+[p16.s9] (discussion, text, p16) On the other hand, some ohnologs retain similar expression domains and overlapping functions.
+[p16.s10] (discussion, text, p16) For example, zebrafish have two similar homologs of the human SCN1A gene, scn1laa and scn1lab; both genes are expressed in the brain and homozygous loss-of-function mutation
+[p17.s1] (discussion, caption, p17) Fig 9. Normal metabolic function in stxbp1bs3001 mutants. Homozygous stxbp1bs30010/s3001 mutant larvae have unaffected metabolism compared to controls (siblings). (A) 5 dpf stxbp1bs30010/s3001 homozygous mutants (n = 11) did not differ from siblings (n = 52) in extracellular acidification (ECAR) (twotailed t-test; mean ± SD). (B) 5 dpf stxbp1bs30010/s3001 homozygous mutants (n = 11) did not differ from siblings (n = 52) in oxygen consumption (OCR) (twotailed t-test; mean ± SD). (C) Heart rates of stxbp1bs30010/s3001 mutant larvae (n = 16) at 3 dpf were not significantly different from heart rates of their siblings (n = 34). All measured values are plotted; mean values are indicated by horizontal lines. (D) All stxbp1bs30010/s3001 mutant larvae tested (n = 8) survived until 10 dpf; 12.5% of their control siblings (n = 48) died by 10dpf.
+[p17.s2] (discussion, fragment, p17) doi:10.1371/journal.pone.0151148.g009
+[p17.s3] (discussion, text, p17) in scn1lab results in epilepsy and serves as a model for Dravet syndrome [34, 54, 55].
+[p17.s4] (discussion, text, p17) Understanding the parallel evolutionary histories of a given gene family in humans and zebrafish can facilitate the development of appropriate zebrafish models of human diseases.
+[p17.s5] (discussion, text, p17) In the case of STXBP1, early expression of stxbp1a and stxbp1b exhibit very different patterns, even though both are broadly expressed in the brain by 7 dpf.
+[p17.s6] (discussion, text, p17) There may also be important sub-functionalization later in development due to distinct expression patterns of stxbp1a and stxbp1b at the cellular level.
+[p17.s7] (discussion, text, p17) The restricted expression of stxbp1b in the olfactory bulb and habenula suggests important roles in the development of these regions or in early-developing behaviors that require the function of circuits that include these regions.
+[p17.s8] (discussion, text, p17) Interestingly, the right dorsal habenula is activated by olfactory stimuli, suggesting that expression of stxbp1b in both olfactory bulb and right habenula may delineate parts of a developing neural circuit [56].
+[p17.s9] (discussion, heading, p17) Morphology
+[p17.s10] (discussion, text, p17) Like Stxbp1 homozygous mutant mice, stxbp1as3000/s3000 and stxbp1bs3001/s3001 larvae are normal in size [12].
+[p17.s11] (discussion, text, p17) The dark pigmentation of both stxbp1as3000/s3000 larvae and stxbp1bs3001/s3001
+[p17.s12] (discussion, text, p17) larvae likely reflect defects in the pathway that controls pigment granule aggregation and allows adaptive matching of pigmented area to environmental light conditions. Zebrafish retina and
+[p18.s1] (discussion, caption, p18) Fig 10. Electrophysiological phenotypes of stxbp1a and stxbp1b homozygous mutant larvae. (A) Forebrain field potential recordings from homozygous stxbp1as3000/s3000 and stxbp1bs3001/s3001 mutant larvae compared to a control recording from an electrode in 1.2% low-melting point agarose or age-matched wild-type zebrafish; approximately 1 min of gap-free recordings are shown. (B) Magnified view of the yellow highlighted region in the above trace from a stxbp1bs3001/s3001 mutant larva. (C) Mean duration of all spontaneous events (greater than 50 msec in duration) was significantly greater in stxbp1bs3001/s3001 mutant larvae compared to stxbp1as3000/s3000 larvae, WT or agar; *p < 0.001 One-way ANOVA on ranks with a Dunn’s multiple comparison test. (D) Frequency of spontaneous events was also significantly greater in stxbp1bs3001/s3001 mutant larvae compared to WT or agarose; *p < 0.001 One-way ANOVA on ranks with a Dunn’s multiple comparison test.
+[p18.s2] (discussion, fragment, p18) doi:10.1371/journal.pone.0151148.g010
+[p18.s3] (discussion, text, p18) pineal gland relay information to the hypothalamus that causes release of hormones which then control dispersion or aggregation of skin melanosomes [57–60] Dispersion of melanosomes in both stxbp1as3000/s3000 larvae and stxbp1bs3001/s3001 larvae thus suggests that visual or neuroendocrine processes are disrupted even in the more behaviorally and metabolically normal stxbp1bs3001/s3001 mutants.
+[p18.s4] (discussion, text, p18) Dispersed melanin is also seen in other mutants with impaired visual functions [61, 62], and in the epileptic scn1labs552 homozygous mutant larvae [34, 55].
+[p18.s5] (discussion, text, p18) Although Stxbp1 is necessary for normal release of hormones from mouse neuroendocrine cells [63], specific neuroendocrine defects have not been documented in children harboring mutations in STXBP1.
+[p18.s6] (discussion, text, p18) During normal zebrafish postembryonic development, the head transitions from a more square shape with a ventrally located mouth to a more triangular shape with a more anterior and dorsally positioned mouth [64].
+[p18.s7] (discussion, text, p18) The shortened head phenotype of stxbp1as3000/s3000 larvae likely reflects a problem in early neurodevelopment and may be the result of loss of neurons or
+[p19.s1] (discussion, text, p19) a reduced progenitor pool.
+[p19.s2] (discussion, text, p19) Another possibility is that stxbp1a mutation could disrupt normal development of neural crest cells, which give rise to both melanophores and craniofacial structures [65].
+[p19.s3] (discussion, heading, p19) Behavior
+[p19.s4] (discussion, text, p19) The almost complete immobility of stxbp1a homozygous mutant larvae is similar to the complete immobility of Stxbp1 mutant mice [12].
+[p19.s5] (discussion, text, p19) We found that treatment of stxbp1as3000/s3000 larvae with pentylenetetrazole (PTZ), a GABA antagonist [66], fails to induce seizures.
+[p19.s6] (discussion, text, p19) PTZ is a potent convulsant in wild-type zebrafish, but our results suggest that it is not sufficient to generate coordinated neural activation when synaptic vesicle fusion is disrupted.
+[p19.s7] (discussion, text, p19) By 5 dpf, wild-type zebrafish reliably sleep during the dark phase [67, 68] and are more active during the light phase.
+[p19.s8] (discussion, text, p19) This diurnal rhythm in behavior was severely disrupted in stxbp1a mutants, but not in stxbp1b mutants.
+[p19.s9] (discussion, text, p19) In humans, sleep disruptions are associated with both epileptic encephalopathies (e.g. Lennox Gastaut syndrome) [69] and autism [70].
+[p19.s10] (discussion, text, p19) In our dark-induced movement assay, heterozygous 6 dpf stxbp1as3000/+ larvae also spent significantly less time moving compared to wild-type siblings.
+[p19.s11] (discussion, text, p19) A darkness-induced “O-bend” response is part of the normal larval zebrafish behavioral repertoire by 5 dpf [71], and can be reliably elicited by 10 s intervals of darkness [72].
+[p19.s12] (discussion, text, p19) Unlike the C-bend startle response induced by acoustic or mechanosensory startling stimuli, the O-bend is characterized by higher turn angle and longer latency, and does not require the Mauthner neurons [71].
+[p19.s13] (discussion, text, p19) The neural circuit underlying this behavioral response to a dark flash has not been characterized in detail, but is known to undergo protein-dependent habituation [73].
+[p19.s14] (discussion, text, p19) Heterozygous mutation of stxbp1a, while not significantly impairing the larvae’s ability or inclination to move in general, may disrupt their ability to respond normally to arousing stimuli.
+[p19.s15] (discussion, text, p19) Combined with the dispersed melanosomes that we found even in light conditions in homozygous stxbp1a and stxbp1b mutants, this decreased responsiveness to dark stimuli suggests the possibility that vision may be impaired in these mutants.
+[p19.s16] (discussion, heading, p19) Metabolism, heart rate, and survival
+[p19.s17] (discussion, text, p19) Human mutations in STXBP1 have been linked to deficits in mitochondrial respiratory chain complex IV deficits in liver [9] and impaired oxidative phosphorylation in skeletal muscle [10].
+[p19.s18] (discussion, text, p19) Yet cellular metabolism has not, to our knowledge, been previously investigated in animal models of STXBP1 deficiency.
+[p19.s19] (discussion, text, p19) The decreased mitochondrial respiration that we observed in stxbp1as3000/s3000 mutant zebrafish larvae could be due directly to decreased activity of respiratory chain enzymes in neurons.
+[p19.s20] (discussion, text, p19) Decreased glycolytic rates may be decreased to match the decreased energetic needs of the brain.
+[p19.s21] (discussion, text, p19) Because we measured glycolysis and mitochondrial respiration at the whole-organism level, there could also be indirect effects of impaired brain development on metabolism in other tissues, for example by neuroendocrine or autonomic signaling.
+[p19.s22] (discussion, text, p19) As would be expected, we did not observe any gross abnormalities in heart development.
+[p19.s23] (discussion, text, p19) We observed a small but significant decrease in mean heart rate of homozygous stxbp1a mutants, which could be potentially explained by several types of heart regulation, including intrinsic, neural, and hormonal effects [74, 75].
+[p19.s24] (discussion, text, p19) Lack of physical activity and reduced metabolism in homozygous stxbp1a mutants could contribute to this difference.
+[p19.s25] (discussion, text, p19) The early death we observed in stxbp1as3000/s3000 homozygous mutant zebrafish corresponds to the known phenotype of STXBP1 homozygous mutant mice [12].
+[p19.s26] (discussion, text, p19) The homozygous mutant mice die shortly after birth, likely due to paralysis and failure to breathe.
+[p19.s27] (discussion, text, p19) Larval zebrafish do not rely on circulating hemoglobin for oxygenation, as their tissues receive sufficient oxygen
+[p20.s1] (discussion, text, p20) via diffusion and their heart rates are not sensitive to hemoglobin function [76].
+[p20.s2] (discussion, text, p20) Therefore, the early death phenotype we observe is unlikely to be due to insufficient tissue oxygenation.
+[p20.s3] (discussion, text, p20) Because the stxbp1as3000/s3000 homozygous mutants die before their siblings, we can exclude the possibility that they simply die from starvation.
+[p20.s4] (discussion, text, p20) The early death phenotype can likely be explained by the increasing necessity of synaptic release for even basic autonomic survival functions during the first 10 days of life [61,62].
+[p20.s5] (discussion, heading, p20) Modeling human epilepsies in zebrafish
+[p20.s6] (discussion, text, p20) The diversity of consequences of STXBP1 deleterious mutations seen clinically is reflected by the different phenotypes we observed in our two zebrafish mutant lines.
+[p20.s7] (discussion, text, p20) Most remarkably, we found evidence during electrophysiology monitoring that homozygous stxbp1b mutant larvae are epileptic, with frequent spontaneous abnormal electrical events indicative of seizures.
+[p20.s8] (discussion, text, p20) Our results point to stxbp1b mutant zebrafish as a promising model for EIEE, also known as Ohtahara syndrome [77], and represent a novel CRISPR-Cas9 generated mutant zebrafish line modeling a human form of epilepsy.
+[p20.s9] (discussion, text, p20) The electrical phenotype we observe in stxbp1b mutant larvae resemble the “severe and continuous epileptic EEG abnormality” described by Ohtahara and colleagues in human patients, known as a suppression-burst pattern.
+[p20.s10] (discussion, text, p20) Previous efforts modeling epilepsy in zebrafish have largely relied on existing mutations generated randomly, which are not available for every gene, or on morpholino knockdown, which can generate transient effects that are often not replicable in mutant zebrafish [78].
+[p20.s11] (discussion, text, p20) Because we wanted to create stable and consistent loss of function, we chose instead to generate specific germline mutations in stxbp1a and stxbp1b.
+[p20.s12] (discussion, text, p20) The mutant phenotypes that we observe likely reflect near-total loss of function of the stxbp1a (frameshift and premature stop codon) and stxbp1b (loss of start codon), respectively.
+[p20.s13] (discussion, text, p20) Patients’ loss-of-function mutations in STXBP1 include nonsense, missensene, frameshift, and splicing site mutations, suggesting that loss of STXBP1 mutation is causal in EIEE [1, 4, 79]
+[p20.s14] (discussion, text, p20) Recent developments in CRISPR/Cas9 genome editing hold tremendous promise for replicating specific patient-derived mutations in zebrafish in this emerging era of precision medicine [80].
+[p20.s15] (discussion, text, p20) Given the conserved structure and function of many zebrafish homologs of human epilepsy genes, a personalized approach to editing genes in zebrafish could yield fundamental insights as well as new therapies.
+[p20.s16] (discussion, text, p20) Furthermore, many factors influencing disease development, including genetic interaction of STXBP1 with other loci, as well as epigenetic, developmental, and sex differences, can be mechanistically studied in model organisms including zebrafish.
+[p20.s17] (acknowledgments, heading, p20) Acknowledgments
+[p20.s18] (acknowledgments, text, p20) The authors thank Matthew Dinday for technical assistance and Aliesha Griffin and MacKenzie Howard for helpful comments on an earlier version of the manuscript.
+[p20.s19] (acknowledgments, text, p20) This study was supported by grants from NIH 5R01NS079214 (S.B.), R01NS039587 and R01NS086423 (M.P.), and from the LGS Foundation (B.G.).
+[p20.s20] (acknowledgments, text, p20) The financial support of Telethon Italy (http://www. telethon.it/en; Grant no. GGP11188), and the Fondazione Cassa di Risparmio di Lucca (Grant 567–2014) are gratefully acknowledged.
+[p20.s21] (acknowledgments, heading, p20) Author Contributions
+[p20.s22] (acknowledgments, text, p20) Conceived and designed the experiments: BPG FS FMS SCB.
+[p20.s23] (acknowledgments, text, p20) Performed the experiments: BPG MM KRH MGK FS CSK.
+[p20.s24] (acknowledgments, text, p20) Analyzed the data: BPG MM KRH MGK CSK FS FMS MP SCB.
+[p20.s25] (acknowledgments, text, p20) Wrote the paper: BPG MM KRH MGK CSK FS FMS MP SCB.
+[p21.s1] (references, heading, p21) References

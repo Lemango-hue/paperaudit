@@ -1,0 +1,926 @@
+{
+  "paper_id": "10_Riitters_2023_Landscape_Pattern_Mapping",
+  "title": "Mapping landscape ecological patterns using numeric and categorical maps",
+  "key_findings": [
+    {
+      "text": "Headline claim 6 is stated, but the tool found no independent passage or data cell that checks it: Comparisons of computational efficiency indicate a substantial GraySpatCon advantage over related software…",
+      "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+    },
+    {
+      "text": "Headline claim 7 is stated, but the tool found no independent passage or data cell that checks it: GraySpatCon showed a significant advantage in computational efficiency compared with alternate software.",
+      "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s22]"
+    },
+    {
+      "text": "Headline claim 8 is stated, but the tool found no independent passage or data cell that checks it: Through these efforts we hope to stimulate increased attention to application of numeric maps in ecology and…",
+      "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s26]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "anthropic:claude-haiku-5-5",
+  "summary": "The paper introduces GraySpatCon, an open-source tool for calculating and mapping 51 landscape pattern metrics from both the patch-corridor-matrix and landscape gradient conceptual models, using either categorical or numeric raster maps. Metrics are derived from pixel value frequencies and/or pixel adjacencies, and the tool supports moving window analysis producing continuous maps as well as global analysis yielding single values. The authors describe an implementation in the GuidosToolbox desktop application for interactive use and demonstrate several metrics in R using a percent tree cover map, including a multi-scale moving window analysis to identify scale domains. They report substantially better computational efficiency than related R software.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "Landscape ecologists traditionally use raster maps of classified features and metrics suggested by the patch-corridor-matrix model, with less attention given to the landscape gradient model and numeric raster maps.",
+      "type": "interpretation",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s7]",
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The abstract and introduction passages state that the patch-corridor-matrix model and categorical maps have dominated, with less attention to the gradient model and numeric maps, which matches the claim's interpretation. The passages are the paper's own framing rather than measured attention counts, so the 'traditionally' and 'less attention' characterization is asserted rather than quantified. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Despite the popularity of the patch-corridor-matrix conceptual model, its focus on metrics which describe discrete patches in fixed-area landscapes is inconsistent with the landscape gradient conceptual model,",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s8]",
+          "role": "supports"
+        },
+        {
+          "quote": "The advent of maps portraying numeric data (e.g., surface maps of greenness or percent vegetation cover) has contributed to the growing popularity of an alternate conceptual model known as the landscape gradient",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s2]",
+          "role": "context"
+        },
+        {
+          "quote": "patch-corridor-matrix conceptual model [18] and spawned a generation of software for analysis of categorical maps [4]",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s1]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim of relative attention is a qualitative assertion; no bibliometric or usage data are presented to quantify the imbalance."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 2,
+      "claim": "GraySpatCon calculates and maps a variety of landscape pattern metrics from both conceptual models using either categorical or numeric maps.",
+      "type": "method",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s9]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages state that GraySpatCon computes 51 metrics for both categorical and numeric inputs and produces maps via moving windows, matching the claim. Minor nuance: some metrics are not meaningful for all data types, and numeric data must be quantized to integers 0-100, which the claim does not mention. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "to support analysis of a wide range of landscape pattern metrics used by landscape ecologists, including metrics applicable to categorical or numeric raster input data.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "The 51 GraySpatCon metrics are calculated from frequencies of input pixel values and/or pixel value adjacencies,",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Because quantized numeric data are ordinal and therefore categorical, all the metrics can be calculated for a given input map.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s8]",
+          "role": "supports"
+        },
+        {
+          "quote": "in which landscape pattern is a spatially continuous property of a landscape.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s8]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Claim omits that numeric inputs must be quantized to integers in [0,100] and that some metrics are meaningless for certain data types (p3.s7, p3.s9)."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 3,
+      "claim": "The 51 GraySpatCon metrics are calculated from the frequencies of input pixel values and/or the pixel value adjacencies in an analysis region.",
+      "type": "method",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Methods passages state directly that the 51 metrics are computed from pixel value frequencies and/or adjacencies in the analysis window, matching the claim; the table entries confirm metrics fall into both categories (IT column O vs A). The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The 51 GraySpatCon metrics are calculated from frequencies of input pixel values and/or pixel value adjacencies,",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Depending on the metric, the moving window algorithm tracks the changing pixel values in a window (summarized in a frequency distribution) and/or the changing pixel value adjacencies in a window (summarized in an adjacency matrix, also known as a co-occurrence matrix).",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s19]",
+          "role": "supports"
+        },
+        {
+          "quote": "Notation for metrics based on the frequency of pixel values (gray levels)",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s3]",
+          "role": "context"
+        },
+        {
+          "quote": "Notation for metrics based on the frequency of pixel value (gray level) adjacencies",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s19]",
+          "role": "context"
+        },
+        {
+          "quote": "• M x = GraySpatCon metric: 1, 2, 3, …, 51 (see Section 4) • F x = output map precision: 1 = 8-bit, 2 = 32-bit float.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · supplements/S1_File_GuidosToolbox_guide.pdf · p. 6 · body · sentence p6.s3]",
+          "role": "supports (supplement)"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Claim is generic; passages describe 'analysis window' (moving window or global extent), which is consistent with 'analysis region'."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The claim is a descriptive statement about the GraySpatCon software's metric count, not a quantity derivable from the tables. The available tables are only printed R output (a TRUE/FALSE line, a binary-file error message, and a timing difference), none of which lists or counts the metrics."
+      },
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 4,
+      "claim": "GraySpatCon conducts either a moving window analysis producing a continuous map of a pattern metric, or a global analysis producing a single metric value.",
+      "type": "method",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s11]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Methods passages state GraySpatCon performs moving window analyses producing maps and optionally a global analysis over the whole extent; the single-value output is supported by the statement that global output is a text file rather than a map, with Table 4 showing global analysis runs. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "GraySpatCon is designed primarily for moving window analyses which produce continuous maps of pattern metrics.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "GraySpatCon optionally calculates metrics for a window defined as the entire map extent.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s17]",
+          "role": "supports"
+        },
+        {
+          "quote": "GraySpatCon optionally performs a global analysis using the entire extent of the input data area, in which case the output is a text file instead of a map.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s17]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Passages say global output is a text file rather than explicitly 'a single metric value'; the single-value wording is inferred rather than stated verbatim.",
+        "The 'either/or' framing is slightly stronger than 'designed primarily for moving window' with global as optional; the claim's exclusivity is reasonable but not explicitly stated."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "related verified claims",
+      "status_detail": "no passage matching this claim was found by the tool; supported by claims 2, 3 (VERIFIED), which share its key terms",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It describes what the method does; only running the method on the data would check it, and no output of it in the paper or the folder shows this.",
+      "supported_by": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "claim": "In the R desktop environment, we demonstrate several metrics using an example map of percent tree cover and illustrate a multi-scale moving window analysis to identify scale domains.",
+      "type": "result",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s13]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The passages show several metrics demonstrated on a percent tree cover map in R, and a multi-scale moving window scalogram (Fig 6) used to illustrate scale domains, matching the claim's content. The claim is descriptive and the illustration is what the paper does, though the phrase 'identify scale domains' is only illustrated, not analyzed, as the paper itself notes it is beyond scope. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "conducted all trials in the R desktop environment [64] using the map of percent tree cover described above",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "Fig 5 illustrates the effect of changing the window size on the Gini-Simpson diversity metric as applied to the map of percent tree cover.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "The plausible scale domain is a range of observation scales over which the maximum value is relatively stable.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · Figure 6 · sentence p10.s1]",
+          "role": "supports"
+        },
+        {
+          "quote": "The example in Fig 6 used the maximum metric value over all windows to illustrate a simple scalogram.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The paper explicitly states that identifying scale domains across locations is beyond the scope of the illustration; the claim's 'identify scale domains' slightly overstates a simple illustrative scalogram.",
+        "Some metric demonstrations are described as being in GuidosToolbox/GraySpatCon rather than R directly; the R-specific framing is supported mainly by the computational comparison passages."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [
+        {
+          "figure": "Figure 5",
+          "page": 9,
+          "verdict": "unclear",
+          "seen": "The figure shows one metric (Gini-Simpson diversity) on percent tree cover at three window sizes (3x3, 11x11, 31x31), with ranges [0,0.889], [0,0.979] and [0,0.975]; it does not show the R environment, several metrics, or a scale-domain analysis.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · Figure 5 (read from the image)]"
+        },
+        {
+          "figure": "Figure 6A",
+          "page": 10,
+          "verdict": "supports",
+          "seen": "The scalogram plots maximum Gini-Simpson diversity for percent tree cover across observation scales of about 5 to 45, with a labeled plausible scale domain of roughly 11 to 26 where values stay near 0.98; the R environment and the use of several metrics are not shown in the figure.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · Figure 6A (read from the image)]"
+        }
+      ],
+      "why_not_assessed": ""
+    },
+    {
+      "n": 6,
+      "claim": "Comparisons of computational efficiency indicate a substantial GraySpatCon advantage over related software in the R environment.",
+      "type": "comparison",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 1 · abstract · sentence p1.s14]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Moving window comparisons show a substantial advantage over all three alternatives. In the global analysis the advantage holds for only two of three metrics, and the comparisons are limited to a few metrics and packages. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "In the moving window comparisons GraySpatCon was substantially faster than all three alternatives.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s17]",
+          "role": "supports"
+        },
+        {
+          "quote": "In the global analysis comparisons, GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]",
+          "role": "supports"
+        },
+        {
+          "quote": "not possible because no other software implements all the GraySpatCon metrics.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s3]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Global analysis advantage found for only 2 of 3 metrics tested",
+        "Comparisons are limited to a few metrics and packages (glcm, fastGLCM, landscapemetrics); the authors call them 'limited comparisons'",
+        "The general wording 'over related software' goes beyond these limited tests"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 7,
+      "claim": "GraySpatCon showed a significant advantage in computational efficiency compared with alternate software.",
+      "type": "comparison",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s22]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The passages show GraySpatCon faster in some comparisons, but the advantage is not uniform and the comparisons are limited. The timing values themselves are absent from the passages. The claim's general wording overstates what is shown. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]",
+          "role": "supports"
+        },
+        {
+          "quote": "not possible because no other software implements all the GraySpatCon metrics.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s3]",
+          "role": "context"
+        },
+        {
+          "quote": "we believe these limited comparisons are a compelling argument to consider using GraySpatCon when there is a choice.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s19]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Global analysis: faster for only two of three metrics, so the advantage is not general.",
+        "Comparisons are limited in scope (a few software packages and metrics; a full comparison was not possible).",
+        "Table 3 and Table 4 timing values are not in the passages, so the size of the advantage cannot be checked.",
+        "'Significant' has no statistical test behind it; timings are means of three trials."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 8,
+      "claim": "Through these efforts we hope to stimulate increased attention to application of numeric maps in ecology and related fields, and consistent treatment of nominal and numeric data where appropriate.",
+      "type": "result",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s26]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "The claim is an aspiration. The passages show the project aims and a tool design consistent with it, but no evidence of any resulting increase in attention or uptake. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "The overall objective of our project is to stimulate and facilitate the application of landscape gradient data in ecological research.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "Because quantized numeric data are ordinal and therefore categorical, all the metrics can be calculated for a given input map.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s8]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Hoped-for outcome (increased attention) is not demonstrated",
+        "Only the intent and tool capability are documented"
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 9,
+      "claim": "In the moving window comparisons, GraySpatCon was substantially faster than all three alternatives (glcm, fastGLCM, and landscapemetrics).",
+      "type": "comparison",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s17]",
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s5]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Table 3 shows GraySpatCon much faster than glcm and fastGLCM (e.g., 17.2 s vs 3.7 min and 1.6 min on one core). The landscapemetrics moving-window timings are not in the passages, so that comparison is not verified here. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "In the moving window comparisons GraySpatCon was substantially faster than all three alternatives.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s17]",
+          "role": "reports"
+        },
+        {
+          "quote": "We compared Gray- SpatCon moving window analyses of four second-order Haralick [43] texture metrics with the R packages glcm [34] and fastGLCM [35] (Table 3).",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s5]",
+          "role": "reports"
+        },
+        {
+          "quote": "and moving window analyses of one second-order and two first-order metrics with the R package landscapemetrics [20] (Table 4).",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s16]",
+          "role": "reports"
+        },
+        {
+          "quote": "3.7 minutes | 1.6 minutes | 17.2 seconds",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · Table 3 · sentence p10.s10]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "No landscapemetrics moving-window timing values appear in the passages (Table 4 rows are headers only), so 'all three alternatives' is not directly verified.",
+        "The claim's 'substantially' is not quantified for landscapemetrics, and the sentence only restates the claim.",
+        "Only the Table 3 comparison against glcm and fastGLCM is supported by numbers; the 3x3 window size for landscapemetrics differs from the 31x31 window used in Table 3."
+      ],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 10,
+      "claim": "In the global analysis comparisons, GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+      "type": "comparison",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Table 4 global-analysis times show GraySpatCon roughly 2x faster for lsm_l_contag (0.36 s vs 0.17 s) and about 50x faster for lsm_l_siei (8.11 s vs 0.16 s), while the lsm_l_pr times are nearly equal (0.18 s vs 0.17 s), matching 'two of the three metrics'. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In the global analysis comparisons, GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]",
+          "role": "reports"
+        },
+        {
+          "quote": "Table 4 row — Metric | Moving window (3 x 3): lsm_l_contag | EvennessOrderedAdj | Global analysis: lsm_l_contag | EvennessOrderedAdj",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · Table 4 · sentence p11.s6]",
+          "role": "context"
+        },
+        {
+          "quote": "Global analysis: 0.36 seconds | 0.17 seconds",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · Table 4 · sentence p11.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "Global analysis: 8.11 seconds | 0.16 seconds",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · Table 4 · sentence p11.s9]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "Table column alignment is inferred from flattened table rows, so the mapping of times to software and metrics relies on reading the row order.",
+        "Timings are means of three trials with no variance reported, and the 'substantially' qualifier rests on a 2x and a ~50x difference."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "No result, table or data of the paper reports it apart from the sentence that states it."
+    },
+    {
+      "n": 11,
+      "claim": "The stability of the maximum Gini-Simpson metric value across window sizes from 11x11 to 25x25 pixels suggests a plausible scale domain.",
+      "type": "result",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s8]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim is hedged (\"suggests a plausible scale domain\"), and the caption defines the plausible scale domain as a range where the maximum is relatively stable. This matches the scalogram description, so the claim is a modest interpretation of the Fig 6 illustration. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The stability of the maximum metric value in window sizes from 11x11 to 25x25 suggests a plausible scale domain, which could be tested for significance and subsequently compared to an ecological process which was measured at the same 21 observation scales.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s8]",
+          "role": "reports"
+        },
+        {
+          "quote": "The plausible scale domain is a range of observation scales over which the maximum value is relatively stable.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · Figure 6 · sentence p10.s1]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The stability across 11-25 is read from Fig 6 only. No quantitative stability measure and no significance test are reported, but the claim does not assert either."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": {
+        "status": "not computable",
+        "detail": "The provided tables are R printed-output logs (e.g., a logical FALSE, an error message, and a time difference of 1.118834 minutes). None contains Gini-Simpson values per window size, so the stability claim cannot be reproduced from them."
+      },
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "What it rests on is not among the supplied files: The GraySpatCon source code and operating-system binaries named in the archive readme are not included (executables were deliberately left out). `data. The supplied data do not hold what it needs: The provided tables are R printed-output logs (e.g., a logical FALSE, an error message, and a time difference of 1.118834 minutes). None contains Gini-Simpson values per window size, so the stability claim cannot be reproduced from them. The authors' code could not reproduce it here: GraySpatCon_Linux.R stopped with an error: 2: In system(\"./grayspatcon_lin64\") : './grayspatcon_lin64' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout and read as evidence."
+    },
+    {
+      "n": 12,
+      "claim": "Perception of pattern depends on the observer, so the choice of metrics and resulting interpretations vary with study circumstances.",
+      "type": "interpretation",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 8 · results · sentence p8.s5]",
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 8 · results · sentence p8.s6]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states both parts of the claim and illustrates them with a species-specific habitat example. As an interpretive statement, it needs no further data. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "While a visual comparison of the output maps may suggest the five metrics capture different aspects of the pattern of percent tree cover, the choice of metrics in a specific study naturally depends on the circumstances and the results and interpretations will vary accordingly.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 8 · results · sentence p8.s5]",
+          "role": "reports"
+        },
+        {
+          "quote": "Ultimately the perception of pattern depends on the observer.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 8 · results · sentence p8.s6]",
+          "role": "reports"
+        },
+        {
+          "quote": "investigations of habitat patterns for different species should use appropriate habitat data and metrics",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 8 · results · sentence p8.s7]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The observer-dependence premise is asserted rather than empirically tested."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 13,
+      "claim": "Ecologists use scalograms to suggest scale domains over which pattern-process relationships may be stable.",
+      "type": "interpretation",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper's own sentence states that scalograms may suggest scale domains over which pattern-process relationships may be stable, and the figure caption and text explain how scalograms are used to identify such domains. The claim is a close paraphrase of this statement, with the hedged 'may' preserved. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In a broader view, ecologists are also interested in how pattern per se changes with observation scale in different landscapes; for example, “scalograms” [58] may suggest “scale domains” [59] over which pattern-process relationships may be stable.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s4]",
+          "role": "reports"
+        },
+        {
+          "quote": "The stability of the maximum metric value in window sizes from 11x11 to 25x25 suggests a plausible scale domain,",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s8]",
+          "role": "context"
+        },
+        {
+          "quote": "The plausible scale domain is a range of observation scales over which the maximum value is relatively stable.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · Figure 6 · sentence p10.s1]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The claim attributes the usage to 'ecologists' generally, while the paper frames it as ecologists' interest with hedged language ('may suggest'); the paper's own illustration is a demonstration, not an established finding."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    },
+    {
+      "n": 14,
+      "claim": "Alternate software may be required for metrics not implemented in GraySpatCon, but the limited comparisons are a compelling argument to consider GraySpatCon when there is a choice.",
+      "type": "interpretation",
+      "stated_at": [
+        "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s19]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The claim restates the paper's own conclusion that alternate software may be needed for unimplemented metrics, and the passages show limited comparisons (only a subset of metrics, with speed advantages reported) that the authors use to argue for GraySpatCon. The claim is an interpretive, authors'-opinion statement, which the passages directly reflect. The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "While alternate software may be required for metrics not implemented in GraySpatCon, we believe these limited comparisons are a compelling argument to consider using GraySpatCon when there is a choice.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s19]",
+          "role": "reports"
+        },
+        {
+          "quote": "not possible because no other software implements all the GraySpatCon metrics.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s3]",
+          "role": "supports"
+        },
+        {
+          "quote": "GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]",
+          "role": "context"
+        },
+        {
+          "quote": "In the moving window comparisons GraySpatCon was substantially faster than all three alternatives.",
+          "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s17]",
+          "role": "context"
+        }
+      ],
+      "data": [],
+      "issues": [
+        "The 'compelling argument' is the authors' judgment based on a limited set of metrics and timing comparisons; the passages do not establish broader superiority.",
+        "Comparisons were limited to speed on one map and a subset of metrics, not accuracy or full functionality."
+      ],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": [],
+      "why_not_assessed": "It is the authors' interpretation: no result, table or data of the paper tests it directly."
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 4,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 10
+  },
+  "data_and_code_check": {
+    "verified": [],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [
+      {
+        "claim": 3,
+        "status": "not computable",
+        "detail": "The claim is a descriptive statement about the GraySpatCon software's metric count, not a quantity derivable from the tables. The available tables are only printed R output (a TRUE/FALSE line, a binary-file error message, and a timing difference), none of which lists or counts the metrics."
+      },
+      {
+        "claim": 11,
+        "status": "not computable",
+        "detail": "The provided tables are R printed-output logs (e.g., a logical FALSE, an error message, and a time difference of 1.118834 minutes). None contains Gini-Simpson values per window size, so the stability claim cannot be reproduced from them."
+      }
+    ],
+    "statistics": [],
+    "could_not_run": [
+      {
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R",
+        "why": "stopped with an error: 2: In system(\"./grayspatcon_lin64\") : './grayspatcon_lin64' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout and read as evidence"
+      },
+      {
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "why": "stopped with an error: 2: In system(\"grayspatcon64.exe\") : 'grayspatcon64.exe' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout and read as evidence"
+      },
+      {
+        "file": "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+        "why": "did not finish within 90 s; what it printed before is kept; its output is kept in ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout and read as evidence"
+      }
+    ],
+    "fetched": [],
+    "code": [
+      {
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R",
+        "lines": 124,
+        "status": "failed",
+        "detail": "stopped with an error: 2: In system(\"./grayspatcon_lin64\") : './grayspatcon_lin64' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout and read as evidence",
+        "output": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout"
+      },
+      {
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "lines": 124,
+        "status": "failed",
+        "detail": "stopped with an error: 2: In system(\"grayspatcon64.exe\") : 'grayspatcon64.exe' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout and read as evidence",
+        "output": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout"
+      },
+      {
+        "file": "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+        "lines": 614,
+        "status": "failed",
+        "detail": "did not finish within 90 s; what it printed before is kept; its output is kept in ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout and read as evidence",
+        "output": "ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout"
+      }
+    ],
+    "files_read": [
+      "ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout",
+      "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout",
+      "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout"
+    ],
+    "file_sources": {
+      "ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout": "",
+      "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout": "",
+      "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout": ""
+    },
+    "tables_read": [
+      {
+        "table": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout [printed output]",
+        "rows": 2,
+        "columns": 2
+      },
+      {
+        "table": "ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout [printed output]",
+        "rows": 2,
+        "columns": 2
+      },
+      {
+        "table": "ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout [printed output]",
+        "rows": 1,
+        "columns": 2
+      }
+    ],
+    "supplements_read": [
+      "supplements/S1_File_GuidosToolbox_guide.pdf"
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      {
+        "text": "Not in the supplied folder (its README): Not available: The GraySpatCon source code and operating-system binaries named in the archive readme are not included (executables were deliberately left out). `data/S2_File_example_data_and_R_scripts/` holds the R scripts, two example GeoTIFF maps and the readme.",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · README.md, line 11]",
+        "kind": "availability"
+      },
+      {
+        "text": "Code data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R failed: stopped with an error: 2: In system(\"./grayspatcon_lin64\") : './grayspatcon_lin64' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Linux.R.Rout and read as evidence",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R]"
+      },
+      {
+        "text": "Code data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R failed: stopped with an error: 2: In system(\"grayspatcon64.exe\") : 'grayspatcon64.exe' not found / 3: In file.rename(old, new) : / cannot rename file 'gscoutput' to 'gscoutput.bsq', reason 'El sistema no puede encontrar el archivo especificado' / Execution halted; its output is kept in ran/data_S2_Example_Data_Rscripts_GraySpatCon_Windows.R.Rout and read as evidence",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R]"
+      },
+      {
+        "text": "Code data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R failed: did not finish within 90 s; what it printed before is kept; its output is kept in ran/data_S2_Example_Data_Rscripts_GSC_Comparisons_Windows.R.Rout and read as evidence",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R]"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "For Claim 6, 7, and 10: can the authors report the timing values from Tables 3 and 4 with variance (not just means of three trials) and state which metrics and software the global-analysis advantage does and does not hold for?",
+    "For Claim 9: can the authors provide the landscapemetrics moving-window timing values explicitly and quantify the speedup, so that 'substantially faster than all three alternatives' can be verified?",
+    "For Claims 6, 7 and 14: what statistical test, if any, supports the word 'significant', and would the authors either remove it or add a formal comparison across repeated runs and multiple maps?",
+    "For Claim 11: can the authors give a quantitative stability measure (e.g., coefficient of variation or change in the Gini-Simpson maximum) across window sizes 11 to 25 to support the scale-domain interpretation?",
+    "For Claim 2: can the authors specify which of the 51 metrics are invalid for categorical versus numeric inputs, and document the integer quantization step for numeric maps in [0,100]?",
+    "The supplementary R scripts for the GraySpatCon example (GraySpatCon_Linux.R and GraySpatCon_Windows.R) fail because the executable names (grayspatcon_lin64, grayspatcon64.exe) are not found and output renaming fails; can the authors correct the paths and executable names and confirm the scripts run end to end on both platforms?",
+    "The Windows comparison script (GSC_Comparisons_Windows.R) did not finish within the time limit; can the authors state expected run time and provide a reduced-size option so the reported comparisons can be reproduced?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "low",
+    "reason": "Headline claim 6 is stated, but the tool found no independent passage or data cell that checks it: Comparisons of computational efficiency indicate a substantial GraySpatCon advantage over related software… 4 of 14 main claims VERIFIED, 0 CONTRADICTED, 10 CANNOT BE ASSESSED; 0 documented problem(s). Most claims (10 of 14) could not be checked by the tool: a limit of the check, not a fault found in the paper."
+  },
+  "stats": {
+    "seconds": 39.1,
+    "sentences": 274,
+    "pages": 12,
+    "verdicts": {
+      "Supported": 10,
+      "Partially supported": 4,
+      "Not supported": 0,
+      "Cannot be assessed": 0
+    },
+    "statuses": {
+      "VERIFIED": 4,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 10
+    },
+    "scanned_pages": 0
+  },
+  "expert": {
+    "by": "claude-opus-5-5",
+    "overall": "The paper introduces GraySpatCon, an open-source program that computes 51 pixel-based pattern metrics for categorical or numeric rasters, either in moving windows or globally. It illustrates the program on a percent tree cover map and benchmarks it against glcm, fastGLCM and landscapemetrics. The software description is clear and reproducible. The efficiency claim and the scale-domain illustration are weaker: the benchmarks do not show that the competing packages compute equivalent quantities, and the plateau in the scalogram may come from the bounds of the metric rather than from landscape structure.",
+    "conclusion": {
+      "text": "Functionality and availability are well documented. The claimed 'significant advantage in computational efficiency' rests on a few timing trials whose computational equivalence across packages is not demonstrated, and no statistical test was done.",
+      "quote": "our comparisons with alternate software indicated a significant advantage in computational efficiency",
+      "sid": "p11.s22",
+      "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s22]",
+      "follows": "partly"
+    },
+    "major": [
+      {
+        "text": "The benchmarks compare execution time without showing that each package computes the same quantity with the same settings. Number of gray levels, quantization, neighbor or shift rule, and ordered versus symmetric co-occurrence matrices all matter. The landscapemetrics pairs also differ by name and likely by formula (e.g., lsm_l_contag vs EvennessOrderedAdj, lsm_l_siei vs GSEvenness). The speed differences may partly reflect different workloads. Output agreement between packages should be checked and settings reported.",
+        "quote": "We compared Gray- SpatCon moving window analyses of four second-order Haralick [43] texture metrics with the R packages glcm [34] and fastGLCM [35] (Table 3).",
+        "sid": "p10.s5",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s5]"
+      }
+    ],
+    "minor": [
+      {
+        "text": "Timings are the mean of three trials on one machine using Sys.time. For landscapemetrics lsm_l_siei, only one trial finished. No variability is reported, and it is unclear whether file input/output for the external executable is included. 'Significant' should be softened or supported with replicate variability.",
+        "quote": "1One trial completed in this time; two others were stopped after 3 hours.",
+        "sid": "p11.s10",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s10]"
+      },
+      {
+        "text": "The landscapemetrics moving-window comparison uses only a 3x3 window, while other analyses use 31x31. How relative performance scales with window size and map size is therefore untested.",
+        "quote": "for practical reasons the smallest possible window size was used",
+        "sid": "p11.s1",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · Table 4 · sentence p11.s1]"
+      },
+      {
+        "text": "Global-analysis differences are sub-second for two metrics (0.18 vs 0.17 s; 0.36 vs 0.17 s). At these times, fixed overheads likely dominate, so 'substantially faster' adds little practical information.",
+        "quote": "In the global analysis comparisons, GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
+        "sid": "p11.s18",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · results · sentence p11.s18]"
+      }
+    ],
+    "strengths": [
+      {
+        "text": "The metric definitions are explicit, including the ordered versus unordered adjacency construction. The paper also states which metrics are meaningless for nominal or numeric inputs.",
+        "quote": "for example, the correlation metric is meaningless when using nominal data, and the landscape mosaic metric is meaningless when using numeric data",
+        "sid": "p3.s9",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s9]"
+      },
+      {
+        "text": "Source code, executables, example data and R scripts are released under CC0, and the R scripts were reviewed by colleagues. This makes the examples and benchmarks reproducible.",
+        "quote": "the source code for GraySpatCon is distributed on GitHub under CC0 (CC0 1.0 Universal [CC0 1.0] Public Domain Dedication)",
+        "sid": "p11.s25",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 11 · conclusion · sentence p11.s25]"
+      },
+      {
+        "text": "The authors explicitly acknowledge redundancy among metrics and caution against indiscriminate use.",
+        "quote": "We recognize the algebraic and geometric correlations among many of the metrics, and we do not advocate mindless calculation or application of them.",
+        "sid": "p3.s12",
+        "cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s12]"
+      }
+    ],
+    "dropped": 2
+  },
+  "code_vs_methods": {
+    "by": "claude-sonnet-5-5",
+    "differ": [
+      {
+        "what": "GraySpatCon output precision: the paper says 32-bit float is the default, but the code sets B to 1 in the main scripts and 5 in the comparison script.",
+        "sid": "p3.s16",
+        "paper_quote": "The default output precision in GraySpatCon is 32-bit floating point, with optional conversion to 8-bit integer precision.",
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "line": 62,
+        "code_quote": "writeLines(c(\"F 2\", \"A 1\", \"B 1\"), fileConn)",
+        "paper_says": "default 32-bit floating point output",
+        "code_does": "B parameter set to 1 (8-bit)/5 with header edited",
+        "paper_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s16]",
+        "code_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R · line 62]"
+      }
+    ],
+    "agree": [
+      {
+        "what": "The scalogram window-size comparisons: the code uses 31x31 windows for the Haralick comparison with glcm.",
+        "sid": "p10.s5",
+        "paper_quote": "We compared Gray- SpatCon moving window analyses of four second-order Haralick [43] texture metrics with the R packages glcm [34] and fastGLCM [35]",
+        "file": "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+        "line": 25,
+        "code_quote": "glcm(R0, n_grey = 101, window = c(31, 31), shift = list(c(0,-1), c(1,0)),",
+        "paper_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s5]",
+        "code_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R · line 25]"
+      },
+      {
+        "what": "Global analysis option is G=1 versus moving window G=0.",
+        "sid": "p3.s17",
+        "paper_quote": "GraySpatCon optionally performs a global analysis using the entire extent of the input data area",
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "line": 33,
+        "code_quote": "Gpar <- 0  # G=0 for moving window, or G=1 for global extent",
+        "paper_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s17]",
+        "code_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R · line 33]"
+      },
+      {
+        "what": "Execution time is measured with Sys.time() before and after.",
+        "sid": "p10.s24",
+        "paper_quote": "Execution time was measured by the R function Sys.time() before and after the relevant function or program.",
+        "file": "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+        "line": 219,
+        "code_quote": "start_time <- Sys.time()",
+        "paper_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s24]",
+        "code_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R · line 219]"
+      },
+      {
+        "what": "Optional exclusion of zero-valued pixels is the P parameter.",
+        "sid": "p3.s14",
+        "paper_quote": "GraySpatCon optionally omits those pixels from calculations",
+        "file": "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R",
+        "line": 35,
+        "code_quote": "Ppar <- 0  # P parameter; 1 = exclude input zero values, 0 = do not exclude them",
+        "paper_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s14]",
+        "code_cite": "[10_Riitters_2023_Landscape_Pattern_Mapping · data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R · line 35]"
+      }
+    ],
+    "files": [
+      "data/S2_Example_Data_Rscripts/GSC_Comparisons_Windows.R",
+      "data/S2_Example_Data_Rscripts/GraySpatCon_Linux.R",
+      "data/S2_Example_Data_Rscripts/GraySpatCon_Windows.R"
+    ],
+    "dropped": 0
+  },
+  "citation_check": {
+    "checked": 85,
+    "confirmed": 85,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "anthropic:claude-haiku-5-5"
+}

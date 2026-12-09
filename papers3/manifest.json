@@ -1,0 +1,242 @@
+[
+ {
+  "id": "10.1371/journal.pone.0229261",
+  "title": "Combining ensemble models and connectivity analyses to predict wolf expected dispersal routes through a lowland corridor",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2020,
+  "file": "plos_10.1371_journal.pone.0229261.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pgph.0004775",
+  "title": "Evidence needs and community involvement in policy decisions for vaccine-preventable diarrhoeal infections among children under the age of five years: Stakeholder engagement in Ethiopia, Kenya, and Malawi",
+  "source": "plos",
+  "venue": "PLOS Global Public Health",
+  "year": 2025,
+  "file": "plos_10.1371_journal.pgph.0004775.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0232300",
+  "title": "A new linear regression-like residual for survival analysis, with application to genome wide association studies of time-to-event data",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2020,
+  "file": "plos_10.1371_journal.pone.0232300.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0191921",
+  "title": "Artificial neural network model for predicting the bioavailability of tacrolimus in patients with renal transplantation",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2018,
+  "file": "plos_10.1371_journal.pone.0191921.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pcbi.1005376",
+  "title": "Elucidation of molecular kinetic schemes from macroscopic traces using system identification",
+  "source": "plos",
+  "venue": "PLOS Computational Biology",
+  "year": 2017,
+  "file": "plos_10.1371_journal.pcbi.1005376.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0302109",
+  "title": "Propensity score matching as an effective strategy for biomarker cohort design and omics data analysis",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2024,
+  "file": "plos_10.1371_journal.pone.0302109.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0233165",
+  "title": "Environmental exposure to lead and cadmium and hearing loss in Chinese adults: A case-control study",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2020,
+  "file": "plos_10.1371_journal.pone.0233165.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0178489",
+  "title": "Identification of function-regulating antibodies targeting the receptor protein tyrosine phosphatase sigma ectodomain",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2017,
+  "file": "plos_10.1371_journal.pone.0178489.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0285804",
+  "title": "RETRACTED: Expression of microRNAs and their target genes in melanomas originating from gynecologic sites",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2023,
+  "file": "plos_10.1371_journal.pone.0285804.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0198215",
+  "title": "Investigating the association of ventral and dorsal striatal dysfunction during reward anticipation with negative symptoms in patients with schizophrenia and healthy individuals",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2018,
+  "file": "plos_10.1371_journal.pone.0198215.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0332697",
+  "title": "Investigating the mechanism of oridonin against triple-negative breast cancer based on network pharmacology and molecular docking",
+  "source": "plos",
+  "venue": "PLOS One",
+  "year": 2025,
+  "file": "plos_10.1371_journal.pone.0332697.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0254438",
+  "title": "Psychological functioning in survivors of COVID-19: Evidence from recognition of fearful facial expressions",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2021,
+  "file": "plos_10.1371_journal.pone.0254438.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0264925",
+  "title": "Quantitative evaluation of radiodermatitis following whole-breast radiotherapy with various color space models: A feasibility study",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2022,
+  "file": "plos_10.1371_journal.pone.0264925.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0194275",
+  "title": "Using systems thinking and the Intervention Level Framework to analyse public health planning for complex problems: Otitis media in Aboriginal and Torres Strait Islander children",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2018,
+  "file": "plos_10.1371_journal.pone.0194275.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.ppat.1006205",
+  "title": "Role of Arf GTPases in fungal morphogenesis and virulence",
+  "source": "plos",
+  "venue": "PLOS Pathogens",
+  "year": 2017,
+  "file": "plos_10.1371_journal.ppat.1006205.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "10.1371/journal.pone.0195680",
+  "title": "Hypocomplementemia is associated with worse renal survival in ANCA-positive granulomatosis with polyangiitis and microscopic polyangiitis",
+  "source": "plos",
+  "venue": "PLOS ONE",
+  "year": 2018,
+  "file": "plos_10.1371_journal.pone.0195680.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2611.31919v1",
+  "title": "DUALingo: A Dual-Hand Instruction-Guided Dataset for Affordance Grounding on 3D Objects",
+  "source": "arxiv",
+  "venue": "cs.CV",
+  "file": "arxiv_2611.31919v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2612.00918v1",
+  "title": "Sensitivity of Clinical Release Decisions to Scarce-Label Recalibration",
+  "source": "arxiv",
+  "venue": "cs.LG",
+  "file": "arxiv_2612.00918v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2612.07612v1",
+  "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+  "source": "arxiv",
+  "venue": "cs.CV",
+  "file": "arxiv_2612.07612v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2511.09765v1",
+  "title": "Brian Intensify: An Adaptive Machine Learning Framework for Auditory EEG Stimulation and Cognitive Enhancement in FXS",
+  "source": "arxiv",
+  "venue": "q-bio.NC",
+  "file": "arxiv_2511.09765v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2612.00939v1",
+  "title": "Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026",
+  "source": "arxiv",
+  "venue": "cs.LG",
+  "file": "arxiv_2612.00939v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2612.07627v1",
+  "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+  "source": "arxiv",
+  "venue": "cs.CV",
+  "file": "arxiv_2612.07627v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2607.26243v1",
+  "title": "ForMoSA: Forward Modeling tool for Spectral Analysis",
+  "source": "arxiv",
+  "venue": "astro-ph.EP",
+  "file": "arxiv_2607.26243v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2611.34818v1",
+  "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
+  "source": "arxiv",
+  "venue": "cs.LG",
+  "file": "arxiv_2611.34818v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2608.03033v1",
+  "title": "Interpolation of Non-Linear Functions for LLMs using Partial Reconfiguration in FPGAs",
+  "source": "arxiv",
+  "venue": "eess.SP",
+  "file": "arxiv_2608.03033v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2608.15070v2",
+  "title": "Flexible Deep Joint Source-Channel Coding: A Vibrotactile Example",
+  "source": "arxiv",
+  "venue": "eess.SP",
+  "file": "arxiv_2608.15070v2.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2607.13862v1",
+  "title": "Estimation and Inference for Latent Dual Networks Using High-Dimensional IV Screening",
+  "source": "arxiv",
+  "venue": "econ.EM",
+  "file": "arxiv_2607.13862v1.pdf",
+  "seed": 2027
+ },
+ {
+  "id": "2605.08379v1",
+  "title": "Transfer Learning for Dead Fuel Moisture Prediction Using Time-Warping Recurrent Neural Networks",
+  "source": "arxiv",
+  "venue": "stat.AP",
+  "file": "arxiv_2605.08379v1.pdf",
+  "seed": 2027
+ }
+]

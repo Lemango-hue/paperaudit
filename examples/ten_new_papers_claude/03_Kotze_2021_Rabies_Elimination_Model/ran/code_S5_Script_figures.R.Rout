@@ -1,0 +1,93 @@
+    X Population Fecundity Infectivity Exposure_survival Initial_immunity
+1 1.0        200      0.50         0.5                 0                0
+2 1.1        200      0.50         0.5                 0                0
+3 1.2        200      0.50         0.5                 0                0
+4 1.3        200      0.50         0.5                 0                0
+5 1.4        200      0.50         0.5                 0                0
+6 2.0        200      0.75         0.5                 0                0
+  In_migration   Incidence Observed Predicted
+1            0 0.003333333        1 0.9957324
+2            0 0.003333333        1 0.9957324
+3            0 0.003333333        1 0.9957324
+4            0 0.003333333        1 0.9957324
+5            0 0.003333333        1 0.9957324
+6            0 0.003333333        1 0.9960950
+'data.frame':	514742 obs. of  10 variables:
+ $ X                : num  1 1.1 1.2 1.3 1.4 2 2.1 2.2 2.3 2.4 ...
+ $ Population       : int  200 200 200 200 200 200 200 200 200 200 ...
+ $ Fecundity        : num  0.5 0.5 0.5 0.5 0.5 0.75 0.75 0.75 0.75 0.75 ...
+ $ Infectivity      : num  0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 ...
+ $ Exposure_survival: num  0 0 0 0 0 0 0 0 0 0 ...
+ $ Initial_immunity : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ In_migration     : num  0 0 0 0 0 0 0 0 0 0 ...
+ $ Incidence        : num  0.00333 0.00333 0.00333 0.00333 0.00333 ...
+ $ Observed         : int  1 1 1 1 1 1 1 1 1 1 ...
+ $ Predicted        : num  0.996 0.996 0.996 0.996 0.996 ...
+  Population Fecundity Infectivity Exposure_survival Initial_immunity
+1        200      0.50         0.5                 0                0
+2        200      0.50         0.5                 0                0
+3        200      0.50         0.5                 0                0
+4        200      0.50         0.5                 0                0
+5        200      0.50         0.5                 0                0
+6        200      0.75         0.5                 0                0
+  In_migration   Incidence Observed Predicted
+1            0 0.003333333        1 0.9957324
+2            0 0.003333333        1 0.9957324
+3            0 0.003333333        1 0.9957324
+4            0 0.003333333        1 0.9957324
+5            0 0.003333333        1 0.9957324
+6            0 0.003333333        1 0.9960950
+  Population Fecundity Infectivity Exposure_survival Initial_immunity
+1        200      0.50         0.5                 0                0
+2        200      0.50         0.5                 0                0
+3        200      0.50         0.5                 0                0
+4        200      0.50         0.5                 0                0
+5        200      0.50         0.5                 0                0
+6        200      0.75         0.5                 0                0
+  In_migration   Incidence Observed Predicted
+1            0 0.003333333        1 0.9957324
+2            0 0.003333333        1 0.9957324
+3            0 0.003333333        1 0.9957324
+4            0 0.003333333        1 0.9957324
+5            0 0.003333333        1 0.9957324
+6            0 0.003333333        1 0.9960950
+  Population Fecundity Infectivity Exposure_survival Initial_immunity
+1        200       0.5         0.5                 0                0
+2        200       0.5         0.5                 0                0
+3        200       0.5         0.5                 0                0
+4        200       0.5         0.5                 0                0
+5        200       0.5         0.5                 0                0
+6        200       0.5         0.5                 0                0
+  In_migration   Incidence Transmission Regression
+1        0.000 0.003333333            1  0.9957324
+2        0.000 0.010000000            1  0.9977250
+3        0.000 0.030000000            1  0.9983426
+4        0.025 0.003333333            1  0.9959761
+5        0.025 0.010000000            1  0.9977659
+6        0.025 0.030000000            1  0.9981862
+   Population      Fecundity     Infectivity   Exposure_survival
+ Min.   :  200   Min.   :0.50   Min.   :0.50   Min.   :0.00000  
+ 1st Qu.:  600   1st Qu.:0.75   1st Qu.:0.75   1st Qu.:0.00025  
+ Median : 1800   Median :1.00   Median :1.00   Median :0.00050  
+ Mean   : 4840   Mean   :1.00   Mean   :1.00   Mean   :0.00050  
+ 3rd Qu.: 5400   3rd Qu.:1.25   3rd Qu.:1.25   3rd Qu.:0.00075  
+ Max.   :16200   Max.   :1.50   Max.   :1.50   Max.   :0.00100  
+ Initial_immunity  In_migration     Incidence         Transmission   
+ Min.   :0.0      Min.   :0.000   Min.   :0.003333   Min.   :0.0000  
+ 1st Qu.:0.2      1st Qu.:0.025   1st Qu.:0.003333   1st Qu.:0.8000  
+ Median :0.5      Median :0.050   Median :0.010000   Median :1.0000  
+ Mean   :0.5      Mean   :0.050   Mean   :0.014444   Mean   :0.8267  
+ 3rd Qu.:0.8      3rd Qu.:0.075   3rd Qu.:0.030000   3rd Qu.:1.0000  
+ Max.   :1.0      Max.   :0.100   Max.   :0.030000   Max.   :1.0000  
+   Regression       
+ Min.   :0.0004071  
+ 1st Qu.:0.7960584  
+ Median :0.9961715  
+ Mean   :0.8267601  
+ 3rd Qu.:0.9998974  
+ Max.   :1.0000000  
+[1]   200   600  1800  5400 16200
+[1] 0.50 0.75 1.00 1.25 1.50
+ [1] 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0
+[1] 0.003333333 0.010000000 0.030000000
+[1] 0.000 0.025 0.050 0.075 0.100

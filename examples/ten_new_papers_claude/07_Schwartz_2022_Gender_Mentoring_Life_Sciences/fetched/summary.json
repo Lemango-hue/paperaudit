@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "zenodo",
+  "key": "4722020",
+  "url": "https://zenodo.org/records/4722020",
+  "cite": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences \u00b7 paper.pdf \u00b7 p. 1 \u00b7 introduction \u00b7 sentence p1.s29]",
+  "files": [
+   "fetched/zenodo_4722020/first_names.csv",
+   "fetched/zenodo_4722020/gender_photo_validation_data.csv",
+   "fetched/zenodo_4722020/make_figures.ipynb",
+   "fetched/zenodo_4722020/readme.md",
+   "fetched/zenodo_4722020/nsf_fields.py"
+  ],
+  "skipped": [
+   "data_v2_75.h5 (not a table, text or code file)"
+  ],
+  "error": ""
+ },
+ {
+  "kind": "request",
+  "key": "data",
+  "url": "",
+  "cite": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences \u00b7 paper.pdf \u00b7 p. 20 \u00b7 appendix \u00b7 sentence p20.s3]",
+  "files": [],
+  "skipped": [],
+  "error": "available only on request from the authors: nothing public to fetch"
+ }
+]

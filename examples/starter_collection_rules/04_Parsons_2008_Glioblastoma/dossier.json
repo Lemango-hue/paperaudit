@@ -1,0 +1,785 @@
+{
+  "paper_id": "04_Parsons_2008_Glioblastoma",
+  "title": "An Integrated Genomic Analysis of Human Glioblastoma Multiforme",
+  "key_findings": [
+    {
+      "text": "Headline claim 2 is stated, but the tool found no independent passage or data cell that checks it: This comprehensive analysis led to the discovery of a variety of genes that were not known to be altered in…",
+      "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s18]"
+    },
+    {
+      "text": "Headline claim 4 is stated, but the tool found no independent passage or data cell that checks it: Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs,…",
+      "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s20]"
+    }
+  ],
+  "paper_file": "paper.pdf",
+  "backend": "rules",
+  "summary": "Glioblastoma multiforme (GBM) is the most common and lethal type of brain cancer. To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples. This comprehensive analysis led to the discovery of a variety of genes that were not known to be altered in GBMs. Most notably, we found recurrent mutations in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients. Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs, and were associated with an increase in overall survival. These studies demonstrate the value of unbiased genomic analyses in the characterization of human brain cancer and identify a potentially useful genetic alteration for the classification and targeted therapy of GBMs.",
+  "claims": [
+    {
+      "n": 1,
+      "claim": "To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s17]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Here, we have analyzed 20,661 protein coding genes in 22 human GBM samples.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "To complement these sequencing data, we have also performed a genome-wide analysis of focal copy number alterations, including amplifications and homozygous deletions, using high-density oligonucleotide microarrays on the same GBM tumors.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s7]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Number of copy number alterations identified (n=22 samples) Amplifications | 20,661: 281 147",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s21]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 2,
+      "claim": "This comprehensive analysis led to the discovery of a variety of genes that were not known to be altered in GBMs.",
+      "type": "causal",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s18]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Related passages found, but they do not cover every part of the claim. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "First, it revealed that some of the pathways known to be altered in GBMs affect a larger fraction of genes and patients than previously anticipated.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "The comprehensive nature of our study allowed us to identify IDH1 as an unexpected target of genetic alteration in patients with GBM.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s15]",
+          "role": "supports"
+        },
+        {
+          "quote": "In summary, the discovery of IDH1 and other genes previously not known to play a role in human tumors (table S7) validates the utility of genome-wide genetic analysis of tumors in general and opens new avenues of basic and clinical brain tumor research.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "Second, these results have identified a variety of new genes and signaling pathways not previously implicated in GBMs (table S7 and S8).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s12]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 3,
+      "claim": "Most notably, we found recurrent mutations in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s19]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "Table 4 row — Patient ID: IDH1 mutant patients (n=12) | Patient age (years)*: 33.2 | Sex: 67% M | Recurrent GBM#: 25% | Secondary GBM^: 42% | Overall survival (years)&: 3.8 | Nucleotide Amino acid IDH1 Mutation: 100% 100% | Mutation of TP53: 83% | Mutation of PTEN, RB1, EGFR, or NF1: 0%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Notably, the gene sets in these pathways were more highly enriched for differentially expressed genes than the remaining sets (P < 0.001) (12).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s16]",
+          "role": "supports"
+        },
+        {
+          "quote": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "The CANgene list (table S7) included a number of individual genes that had not previously been linked to GBMs. The most frequently mutated of these genes, IDH1 on chromosome 2q33, encodes isocitrate dehydrogenase 1, which catalyzes the oxidative carboxylation of isocitrate to α-ketoglutarate, resulting in the production of NADPH.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s19]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 4,
+      "claim": "Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs, and were associated with an increase in overall survival.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 1 · abstract · sentence p1.s20]"
+      ],
+      "verdict": "Partially supported",
+      "rationale": "Related passages found, but they do not cover every part of the claim. Only part of the claim is backed by the cited evidence.",
+      "evidence": [
+        {
+          "quote": "Table 4 row — Patient ID: IDH1 wildtype patients (n=93) | Patient age (years)*: 53.3 | Sex: 65% M | Recurrent GBM#: 16% | Secondary GBM^: 1% | Overall survival (years)&: 1.1 | Nucleotide Amino acid IDH1 Mutation: 0% 0% | Mutation of TP53: 27% | Mutation of PTEN, RB1, EGFR, or NF1: 60%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s14]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 4 row — Patient ID: Br122X | Patient age (years)*: 53 | Sex: M | Recurrent GBM#: No | Secondary GBM^: No | Overall survival (years)&: 7.8 | Nucleotide Amino acid IDH1 Mutation: G395A R132H | Mutation of TP53: No | Mutation of PTEN, RB1, EGFR, or NF1: No",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 4 row — Patient ID: IDH1 mutant patients (n=12) | Patient age (years)*: 33.2 | Sex: 67% M | Recurrent GBM#: 25% | Secondary GBM^: 42% | Overall survival (years)&: 3.8 | Nucleotide Amino acid IDH1 Mutation: 100% 100% | Mutation of TP53: 83% | Mutation of PTEN, RB1, EGFR, or NF1: 0%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 4 row — Patient ID: Br10P | Patient age (years)*: 30 | Sex: F | Recurrent GBM#: No | Secondary GBM^: No | Overall survival (years)&: 2.2 | Nucleotide Amino acid IDH1 Mutation: G395A R132H | Mutation of TP53: Yes | Mutation of PTEN, RB1, EGFR, or NF1: No",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s1]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "partially_supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "verified in part: the evidence backs only part of the claim; the rest could not be checked",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 5,
+      "claim": "The determination of the human genome sequence and improvements in sequencing and bioinformatic technologies have recently permitted genomewide sequence analyses in human cancers.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The determination of the human genome sequence and improvements in sequencing and bioinformatic technologies have recently permitted genomewide sequence analyses in human cancers.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s4]",
+          "role": "reports"
+        },
+        {
+          "quote": "It has previously been shown that cell lines and xenografts provide the optimal template DNA for cancer genome sequencing analyses (15) and that they faithfully represent the alterations present in the original tumors (16).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s31]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 6,
+      "claim": "In addition, we redesigned PCR primers for regions of the genome that (i) were difficult to PCR amplify in prior studies; or (ii) were found to share significant identity with other human or mouse sequences.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s11]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "In addition, we redesigned PCR primers for regions of the genome that (i) were difficult to PCR amplify in prior studies; or (ii) were found to share significant identity with other human or mouse sequences.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s11]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 7,
+      "claim": "The data were assembled for each amplified region and evaluated using stringent quality criteria (12), resulting in successful amplification and sequencing of 95.0% of targeted amplicons and 93.0% of targeted bases in the 22 tumors (Table 1).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s15]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "The data were assembled for each amplified region and evaluated using stringent quality criteria (12), resulting in successful amplification and sequencing of 95.0% of targeted amplicons and 93.0% of targeted bases in the 22 tumors (Table 1).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s15]",
+          "role": "reports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Fraction of targeted bases successfully analyzed† Number of somatic mutations identified (n=22 samples) | 20,661: 93.0% 2,325",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s8]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Fraction of passing amplicons* Total number of nucleotides successfully sequenced | 20,661: 95.0%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s5]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 2 row — RB1 | Point mutations^: 8/105 | 8% | Amplifications&: 0/22 | 0% | Homozygous deletions&: 1/22 5% | 12% | 0.02",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 9 · references · Table 2 · sentence p9.s8]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 8,
+      "claim": "After removing Br27P from consideration, we found that 685 genes (3.3% of the 20,661 genes analyzed) contained at least one nonsilent somatic mutation.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s27]"
+      ],
+      "verdict": "Supported",
+      "rationale": "Key terms and figures of the claim reappear in the cited passages. The cited passages state the result.",
+      "evidence": [
+        {
+          "quote": "After removing Br27P from consideration, we found that 685 genes (3.3% of the 20,661 genes analyzed) contained at least one nonsilent somatic mutation.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s27]",
+          "role": "reports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Number of somatic mutations (excluding Br27P) Missense | 20,661: 993 622",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s10]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Number of somatic mutations identified (n=22 samples) Number of somatic mutations (excluding Br27P) | 20,661: 2,325 993",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s9]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 1 row — Sequencing analysis Number of genes successfully analyzed: Fraction of targeted bases successfully analyzed† Number of somatic mutations identified (n=22 samples) | 20,661: 93.0% 2,325",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s8]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "VERIFIED",
+      "basis": "text only",
+      "status_detail": "",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 9,
+      "claim": "The vast majority of these alterations were single-base substitutions (94%), while the others were small insertions, deletions, or duplications (Table 1).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s28]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The vast majority of these alterations were single-base substitutions (94%), while the others were small insertions, deletions, or duplications (Table 1).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s28]",
+          "role": "reports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 10,
+      "claim": "The most likely explanation for this difference is the reduced number of cell generations in glial cells prior to the onset of neoplasia (18).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s33]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The most likely explanation for this difference is the reduced number of cell generations in glial cells prior to the onset of neoplasia (18).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s33]",
+          "role": "reports"
+        },
+        {
+          "quote": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s29]",
+          "role": "supports"
+        },
+        {
+          "quote": "To analyze the transcriptome of GBMs, we performed SAGE (serial analysis of gene expression) (37, 38) on all GBM samples for which RNA was available (total of 18 samples) as well as on two independent normal brain RNA controls.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s8]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 11,
+      "claim": "The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb (P < 0.001, binomial test).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "reports"
+        },
+        {
+          "quote": "Additionally, the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio that was observed in the Discovery Screen (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "supports"
+        },
+        {
+          "quote": "The 21 genes selected were mutated in at least two Discovery Screen tumors and had mutation frequencies of >10 mutations per Mb of tumor DNA sequenced.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s2]",
+          "role": "supports"
+        },
+        {
+          "quote": "The increased mutation frequency and higher fraction of nonsilent mutations suggested that genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 12,
+      "claim": "Additionally, the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio that was observed in the Discovery Screen (P < 0.001, binomial test).",
+      "type": "comparison",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Additionally, the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio that was observed in the Discovery Screen (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "reports"
+        },
+        {
+          "quote": "The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "The increased mutation frequency and higher fraction of nonsilent mutations suggested that genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "In addition to the Discovery and Prevalence Screen samples, 44 other GBMs were analyzed for IDH1 mutations , revealing six tumors with somatic mutations affecting R132.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s28]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 13,
+      "claim": "The increased mutation frequency and higher fraction of nonsilent mutations suggested that genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "The increased mutation frequency and higher fraction of nonsilent mutations suggested that genes mutated in the Prevalence Screen were enriched for genes that actively contributed to tumorigenesis.",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s6]",
+          "role": "reports"
+        },
+        {
+          "quote": "The mutation frequency of all analyzed genes in the Prevalence Screen was 24 mutations per Mb of tumor DNA, markedly increased from the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+          "role": "supports"
+        },
+        {
+          "quote": "Additionally, the observed ratio of nonsilent to silent mutations among mutations in the Prevalence Screen was 14.8:1, substantially higher than the 3.1:1 ratio that was observed in the Discovery Screen (P < 0.001, binomial test).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s5]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 14,
+      "claim": "To evaluate missense mutations, we developed an algorithm (LS- MUT) that employs machine learning of 58 predictive features based on evolutionary conservation and the physicalchemical properties of amino acids involved in the alteration (12).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s9]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "To evaluate missense mutations, we developed an algorithm (LS- MUT) that employs machine learning of 58 predictive features based on evolutionary conservation and the physicalchemical properties of amino acids involved in the alteration (12).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s9]",
+          "role": "reports"
+        },
+        {
+          "quote": "Table 4 row — Patient ID: IDH1 mutant patients (n=12) | Patient age (years)*: 33.2 | Sex: 67% M | Recurrent GBM#: 25% | Secondary GBM^: 42% | Overall survival (years)&: 3.8 | Nucleotide Amino acid IDH1 Mutation: 100% 100% | Mutation of TP53: 83% | Mutation of PTEN, RB1, EGFR, or NF1: 0%",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 11 · references · Table 4 · sentence p11.s13]",
+          "role": "supports"
+        },
+        {
+          "quote": "This analysis showed that 35 of the missense mutations are located close to a domain interface or substrate-binding site and thus are likely to impact protein function [(links to structural models available in (12)].",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s13]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    },
+    {
+      "n": 15,
+      "claim": "Approximately 15% of the missense mutations evaluated were predicted to have a statistically significant effect on protein function when assessed by this method (table S3).",
+      "type": "result",
+      "stated_at": [
+        "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s10]"
+      ],
+      "verdict": "Supported",
+      "rationale": "The paper states this; the tool found nothing independent to check it against.",
+      "evidence": [
+        {
+          "quote": "Approximately 15% of the missense mutations evaluated were predicted to have a statistically significant effect on protein function when assessed by this method (table S3).",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s10]",
+          "role": "reports"
+        },
+        {
+          "quote": "Table 2 row — NF1 | Point mutations^: 16/105 | 15% | Amplifications&: 0/22 | 0% | Homozygous deletions&: 0/22 0% | 15% | 0.04",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 9 · references · Table 2 · sentence p9.s6]",
+          "role": "supports"
+        },
+        {
+          "quote": "Table 2 row — EGFR | Point mutations^: 15/105 | 14% | Amplifications&: 5/22 | 23% | Homozygous deletions&: 0/22 0% | 37% | <0.01",
+          "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 9 · references · Table 2 · sentence p9.s4]",
+          "role": "supports"
+        }
+      ],
+      "data": [],
+      "issues": [],
+      "raw_verdict": "supported",
+      "recomputed": null,
+      "status": "CANNOT BE ASSESSED",
+      "basis": "text only",
+      "status_detail": "the paper states this; the tool found nothing independent in the paper or its data to check it against",
+      "notes": [],
+      "found_elsewhere": [],
+      "figure_checks": []
+    }
+  ],
+  "status_counts": {
+    "VERIFIED": 5,
+    "CONTRADICTED": 0,
+    "CANNOT BE ASSESSED": 10
+  },
+  "data_and_code_check": {
+    "verified": [
+      {
+        "what": "11/22 = 50.0% vs deletion_pct = 50",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 2 (CDKN2A), column 'deletion_pct']"
+      },
+      {
+        "what": "37/105 = 35.2% vs point_mutation_pct = 35",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 3 (TP53), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 3 (TP53), column 'deletion_pct']"
+      },
+      {
+        "what": "15/105 = 14.3% vs point_mutation_pct = 14",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 4 (EGFR), column 'point_mutation_pct']"
+      },
+      {
+        "what": "5/22 = 22.7% vs amplification_pct = 23",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 4 (EGFR), column 'amplification_pct']"
+      },
+      {
+        "what": "27/105 = 25.7% vs point_mutation_pct = 26",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 5 (PTEN), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 5 (PTEN), column 'deletion_pct']"
+      },
+      {
+        "what": "16/105 = 15.2% vs point_mutation_pct = 15",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 6 (NF1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "3/22 = 13.6% vs amplification_pct = 14",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 7 (CDK4), column 'amplification_pct']"
+      },
+      {
+        "what": "8/105 = 7.6% vs point_mutation_pct = 8",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 8 (RB1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "1/22 = 4.5% vs deletion_pct = 5",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 8 (RB1), column 'deletion_pct']"
+      },
+      {
+        "what": "12/105 = 11.4% vs point_mutation_pct = 11",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 9 (IDH1), column 'point_mutation_pct']"
+      },
+      {
+        "what": "10/105 = 9.5% vs point_mutation_pct = 10",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 10 (PIK3CA), column 'point_mutation_pct']"
+      },
+      {
+        "what": "8/105 = 7.6% vs point_mutation_pct = 8",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/table_2_frequently_altered_genes.csv, row 11 (PIK3R1), column 'point_mutation_pct']"
+      }
+    ],
+    "failed": [],
+    "reproduced_numbers": [],
+    "conflicts": [],
+    "recomputations": [],
+    "statistics": [
+      {
+        "kind": "majority",
+        "what": "'a majority' is said of 64%, 68%, 50%; 50% is not more than half",
+        "consistent": false,
+        "severity": "minor",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]",
+        "script": "",
+        "reported": "a majority of tumors (64%, 68%, and 50%",
+        "recomputed": "",
+        "direction": "",
+        "new_computation": false,
+        "note": "",
+        "term": "",
+        "rough": "",
+        "claims": [],
+        "backs_claims": []
+      },
+      {
+        "kind": "k-of-n",
+        "what": "18/149 = 12.08% vs 12.0% written",
+        "consistent": true,
+        "severity": "",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s29]",
+        "script": "",
+        "reported": "18 of 149 GBMs (12%)",
+        "recomputed": "12.08%",
+        "direction": "",
+        "new_computation": false,
+        "note": "",
+        "term": "",
+        "rough": "",
+        "claims": [],
+        "backs_claims": []
+      }
+    ],
+    "could_not_run": [
+      {
+        "file": "data/ParsonsGBM08.rda",
+        "why": "binary .rda object; needs its native tool (not opened)"
+      }
+    ],
+    "code": [],
+    "files_read": [
+      "data/figure_2_idh1_survival_summary.csv",
+      "data/table_2_frequently_altered_genes.csv"
+    ],
+    "file_sources": {
+      "data/figure_2_idh1_survival_summary.csv": "Extract from publication",
+      "data/table_2_frequently_altered_genes.csv": "Extract from publication"
+    },
+    "tables_read": [
+      {
+        "table": "data/figure_2_idh1_survival_summary.csv",
+        "rows": 2,
+        "columns": 3
+      },
+      {
+        "table": "data/table_2_frequently_altered_genes.csv",
+        "rows": 10,
+        "columns": 9
+      }
+    ],
+    "supplements_read": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "text": "Wording: 'a majority' is said of 64%, 68%, 50%; 50% is not more than half.",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]"
+      }
+    ],
+    "missing_information": [
+      {
+        "text": "2 of 13 pages of paper.pdf are images without a text layer (figures or scanned pages); their content could not be read, and the review rests on the text pages.",
+        "cite": "[04_Parsons_2008_Glioblastoma · paper.pdf]",
+        "kind": "context"
+      },
+      {
+        "text": "data/ParsonsGBM08.rda: binary .rda object; needs its native tool (not opened)",
+        "cite": "[04_Parsons_2008_Glioblastoma · data/ParsonsGBM08.rda]"
+      },
+      {
+        "text": "Not in the supplied folder (its README): The original supporting methods, figures, and tables are listed on the journal’s supplementary-material page. A downloadable copy could not be verified during assembly. Science supporting material",
+        "cite": "[04_Parsons_2008_Glioblastoma · README.md, line 9]",
+        "kind": "availability"
+      },
+      {
+        "text": "data/figure_2_idh1_survival_summary.csv was extracted from the paper itself (Sample sizes and median survival from the Figure 2 caption. Individual event times and censoring are unavailable in this extract.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[04_Parsons_2008_Glioblastoma · sources.csv · data/figure_2_idh1_survival_summary.csv]",
+        "kind": "context"
+      },
+      {
+        "text": "data/table_2_frequently_altered_genes.csv was extracted from the paper itself (Published Table 2, including tumor counts and alteration frequencies. See the article for definitions and footnotes.): agreement with it confirms the transcription, not an independent analysis.",
+        "cite": "[04_Parsons_2008_Glioblastoma · sources.csv · data/table_2_frequently_altered_genes.csv]",
+        "kind": "context"
+      }
+    ],
+    "methods_concerns": []
+  },
+  "questions_for_authors": [
+    "'a majority' is said of 64%, 68%, 50%; 50% is not more than half: is \"a majority\" the intended word? [04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s31]",
+    "Can the analysis code be shared, and the data the supplied files do not hold, so the main results can be reproduced end to end?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "low",
+    "reason": "Headline claim 2 is stated, but the tool found no independent passage or data cell that checks it: This comprehensive analysis led to the discovery of a variety of genes that were not known to be altered in… 5 of 15 main claims VERIFIED, 0 CONTRADICTED, 10 CANNOT BE ASSESSED (2 of them verified in part); 1 documented problem(s). Most claims (8 of 15) could not be checked by the tool: a limit of the check, not a fault found in the paper."
+  },
+  "stats": {
+    "seconds": 3.6,
+    "sentences": 229,
+    "pages": 11,
+    "verdicts": {
+      "Supported": 13,
+      "Partially supported": 2,
+      "Not supported": 0,
+      "Cannot be assessed": 0
+    },
+    "statuses": {
+      "VERIFIED": 5,
+      "CONTRADICTED": 0,
+      "CANNOT BE ASSESSED": 10
+    },
+    "scanned_pages": 2
+  },
+  "citation_check": {
+    "checked": 78,
+    "confirmed": 78,
+    "page_corrected": 0,
+    "unresolved": []
+  },
+  "judged_by": "rules"
+}
