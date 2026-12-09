@@ -251,7 +251,7 @@ details.fold > summary::after { font-size: 1.2em; }
 .two > div { display: grid; grid-template-columns: minmax(120px, 13em) 1fr; gap: var(--space-sm); align-items: baseline; }
 .two dt { font-size: var(--text-sm); color: var(--color-ink-2); }
 .two dd { margin: 0; font: 700 var(--text-md)/1.3 var(--font-body); }
-.two.big2 dd { font: 700 1.35rem/1.25 var(--font-display); }
+.two.big2 dd { font: 700 var(--text-md)/1.3 var(--font-body); }
 .fname { display: block; font: 400 var(--text-xs)/1.4 var(--font-body); color: var(--color-ink-3); margin-top: 4px; }
 .pg.loading { min-height: 60vh; background: linear-gradient(90deg, var(--color-paper-2) 25%, var(--color-paper-3) 50%, var(--color-paper-2) 75%); background-size: 200% 100%; animation: sh 1.4s linear infinite; }
 @media (max-width: 600px) { .two > div { grid-template-columns: 1fr; gap: 0; } }
@@ -359,9 +359,10 @@ const T = {
   en: {
     loc: "en-US", hero: "Does this study hold up?",
     numLabel: "The numbers", desLabel: "How the study was done",
-    num: { ok: "Add up", minor: "Add up, except minor issues", doubt: "Some may be wrong", little: "Little could be checked" },
+    num: { ok: "Add up", minor: "Mostly add up", doubt: "Some may be wrong", little: "Little could be checked" },
+    answer: { holds: "Holds up", numbers: "Its numbers hold up", half: "Holds up only in part", wrong: "Some results may be wrong", no: "Does not hold up", unknown: "Too little could be checked to say" },
     des: { ok: "No serious problems", doubts: "Serious doubts", bad: "Serious problems", none: "Not judged by the free check" },
-    sureShort: (c) => `AI review · how sure: ${c}`,
+    sureShort: (c) => `How sure the AI is of this review: ${c}`,
     dropDesk: "Drop the paper here: a PDF or its folder", dropTouch: "Add the paper: a PDF or its folder",
     choosePdfs: "Choose PDF", chooseFolder: "Choose folder",
     modeLegend: "How to check", modeFree: "Free check", modeFreeSub: "Rules only, no AI",
@@ -398,7 +399,7 @@ const T = {
     inputs: (i, ai) => `Checked with: ${[i.pdf ? "the paper" : "", i.data ? `${i.data} data ${i.data === 1 ? "file" : "files"} (used for ${i.data_used || 0} ${i.data_used === 1 ? "claim" : "claims"})` : "", i.code ? `${i.code} code ${i.code === 1 ? "file" : "files"}` : ""].filter(Boolean).join(" + ")} · ${ai ? "with AI (Claude Haiku)" : "free check, no AI"}`,
     oneLine: "In one sentence", conclusion: "Conclusion of the AI review", about: "The paper's summary", important: "What matters most",
     claimsTitle: (n) => `Every claim, one by one (${n})`, all: "All",
-    groups: { bad: "Doesn't add up", okc: "Correct, with a reservation", ok: "Correct", na: "Couldn't be checked" },
+    groups: { bad: "Doesn't add up", okc: "Correct, with a reservation", over: "Overstated", ok: "Correct", na: "Couldn't be checked" },
     groupsFree: { ok: "Consistent with the rest of the paper", okc: "Consistent, with a reservation" },
     caveat: "But:", why: "Why:", math: "Show the calculation", seeClaim: "Where it says it", seeProof: "What backs it", seeSource: "Where it says it",
     assume: "Assumes the ± values are standard errors and a simple two-group Z test.",
@@ -417,9 +418,10 @@ const T = {
   es: {
     loc: "es-ES", hero: "¿Se sostiene este estudio?",
     numLabel: "Los números", desLabel: "Cómo se hizo el estudio",
-    num: { ok: "Cuadran", minor: "Cuadran, salvo detalles", doubt: "Algunos pueden estar mal", little: "Se pudo comprobar poco" },
+    num: { ok: "Cuadran", minor: "Casi todos cuadran", doubt: "Algunos pueden estar mal", little: "Se pudo comprobar poco" },
+    answer: { holds: "Se sostiene", numbers: "Sus números se sostienen", half: "Se sostiene solo en parte", wrong: "Algunos resultados pueden estar mal", no: "No se sostiene", unknown: "Se pudo comprobar demasiado poco para decirlo" },
     des: { ok: "Sin problemas graves", doubts: "Dudas serias", bad: "Problemas graves", none: "No lo evalúa la revisión gratuita" },
-    sureShort: (c) => `Revisión con IA · seguridad: ${c}`,
+    sureShort: (c) => `Seguridad de la IA en esta revisión: ${c}`,
     dropDesk: "Arrastra aquí el artículo: un PDF o su carpeta", dropTouch: "Añade el artículo: un PDF o su carpeta",
     choosePdfs: "Elegir PDF", chooseFolder: "Elegir carpeta",
     modeLegend: "Cómo revisarlo", modeFree: "Revisión gratuita", modeFreeSub: "Sin IA · las citas del artículo quedan en inglés",
@@ -456,7 +458,7 @@ const T = {
     inputs: (i, ai) => `Revisado con: ${[i.pdf ? "el artículo" : "", i.data ? `${i.data} ${i.data === 1 ? "archivo" : "archivos"} de datos (usados en ${i.data_used || 0} ${i.data_used === 1 ? "afirmación" : "afirmaciones"})` : "", i.code ? `${i.code} de código` : ""].filter(Boolean).join(" + ")} · ${ai ? "con IA (Claude Haiku)" : "revisión gratuita, sin IA"}`,
     oneLine: "En una frase", conclusion: "Conclusión de la revisión con IA", about: "Resumen del artículo", important: "Lo más importante",
     claimsTitle: (n) => `Cada afirmación, una por una (${n})`, all: "Todas",
-    groups: { bad: "No cuadra", okc: "Correcto, con una reserva", ok: "Correcto", na: "No se pudo comprobar" },
+    groups: { bad: "No cuadra", okc: "Correcto, con una reserva", over: "Exagera", ok: "Correcto", na: "No se pudo comprobar" },
     groupsFree: { ok: "Coincide con el resto del artículo", okc: "Coincide, con una reserva" },
     caveat: "Pero:", why: "Por qué:", math: "Ver el cálculo", seeClaim: "Dónde lo dice", seeProof: "Qué lo respalda", seeSource: "Dónde lo dice",
     assume: "Supone que los valores ± son errores estándar y una prueba Z simple entre dos grupos.",
@@ -499,18 +501,19 @@ function rulePlain(text) {
   if (!text) return "";
   return String(text).split(/(?<=\.)\s+/).map((s) => { for (const [rx, tr] of RULE) if (rx.test(s.trim())) return s.trim().replace(rx, tr[lang]); return s; }).filter(Boolean).join(" ").trim();
 }
-function problemPlain(text) {
+function problemPlain(text, scan) {
   const t = String(text || "");
   let m = t.match(/^Statistics do not add up: (.+?) = ([\d.]+) \(between [^)]*\);\s*the paper writes (\w+) = ([\d.]+)/);
   if (m) {
     const stronger = /understates/.test(t);
     return { why: lang === "es"
-        ? "Una cifra estadística del artículo no se puede reproducir con sus propios números."
-        : "A statistic in the paper can't be reproduced from its own numbers.",
+        ? (stronger ? "Una cifra estadística del artículo no se puede reproducir con sus propios números. Rehecha, el resultado sale aún más claro, así que la conclusión no cambia." : "Una cifra estadística del artículo no se puede reproducir con sus propios números.")
+        : (stronger ? "A statistic in the paper can't be reproduced from its own numbers. Redone, the result comes out even clearer, so the conclusion stands." : "A statistic in the paper can't be reproduced from its own numbers."),
       math: `${m[1]} = ${m[2]}\n${lang === "es" ? "el artículo pone" : "the paper writes"} ${m[3]} = ${m[4]}`, assume: true };
   }
   m = t.match(/^Statistics do not add up: ([\d.,]+) \(([\d.]+)\): \1 is ([\d.]+)% of the column's ([\d,]+), not ([\d.]+)%/);
-  if (m) return { why: lang === "es" ? `Una cifra de una tabla no cuadra: ${m[1]} es el ${fmtNum(m[3])}% de ${m[4]}, no el ${fmtNum(m[5])}% que pone la tabla.` : `A figure in a table doesn't add up: ${m[1]} is ${m[3]}% of ${m[4]}, not the ${m[5]}% the table shows.`, math: "" };
+  if (m) return { why: (lang === "es" ? `Una cifra de una tabla no cuadra: ${m[1]} es el ${fmtNum(m[3])}% de ${m[4]}, no el ${fmtNum(m[5])}% que pone la tabla.` : `A figure in a table doesn't add up: ${m[1]} is ${m[3]}% of ${m[4]}, not the ${m[5]}% the table shows.`)
+      + (scan ? (lang === "es" ? " Puede que el escaneo del PDF haya cortado la cifra: compruébalo en la página." : " The PDF scan may have cut the number: check it on the page.") : ""), math: "" };
   m = t.match(/^Wording: '([^']+)' is said of ([^;]+?); ([\d.]+%) is not more than half/);
   if (m) return { why: lang === "es" ? `Exagera: llama «${m[1]}» a ${m[2]}, pero ${m[3]} no es más de la mitad.` : `It overstates: it calls ${m[2]} '${m[1]}', but ${m[3]} is not more than half.`, math: "" };
   return { why: t, math: "" };
@@ -725,10 +728,19 @@ function noticeText(note) {
 }
 const errIc = (probs) => probs.length && probs.every((x) => x.impact === "holds") ? "warn" : "bad";
 const NUMC = { ok: "v-ok", minor: "v-ok", doubt: "v-bad", little: "v-na" }, DESC = { ok: "v-ok", doubts: "v-warn", bad: "v-bad", none: "v-na" };
-function twoPart(rv, big, extra) {
+const ANSC = { holds: "v-ok", numbers: "v-ok", half: "v-warn", wrong: "v-bad", no: "v-bad", unknown: "v-na" };
+function answerOf(rv) {
   const n = rv.numbers || "ok", d = rv.design || "none";
-  return `<dl class="two${big ? " big2" : ""}"><div><dt>${esc(L().numLabel)}</dt><dd class="${NUMC[n]}">${esc(L().num[n])}</dd></div>
-    <div><dt>${esc(L().desLabel)}</dt><dd class="${DESC[d]}">${esc(L().des[d])}</dd></div></dl>${extra || ""}`;
+  if (d === "bad") return "no";
+  if (n === "doubt") return "wrong";
+  if (n === "little") return "unknown";
+  if (d === "doubts") return "half";
+  return d === "none" ? "numbers" : "holds";
+}
+function twoPart(rv, big, extra, low) {
+  const n = rv.numbers || "ok", d = rv.design || "none", a = answerOf(rv);
+  return `<p class="${big ? "big" : "verdict"} ${ANSC[a]}">${esc(L().answer[a])}</p><dl class="two${big ? " big2" : ""}"><div><dt>${esc(L().numLabel)}</dt><dd class="${NUMC[n]}">${esc(L().num[n])}</dd></div>
+    <div><dt>${esc(L().desLabel)}</dt><dd class="${low && d === "ok" ? "v-na" : DESC[d]}">${esc(L().des[d])}</dd></div></dl>${extra || ""}`;
 }
 function trio(p, ai) {
   const c = p.counts || {}, probs = (p.reader && p.reader.problems) || [];
@@ -802,10 +814,11 @@ function renderReport(r) {
   $("rStatus").hidden = !note;
   $("rStatus").textContent = note;
   const oneLine = P && P.one_line ? `<p class="oneline"><b>${esc(L().oneLine)}:</b> ${esc(unprefix(P.one_line))}</p>` : "";
-  const groupOf = (x) => x.status === "CONTRADICTED" ? "bad" : x.status === "VERIFIED" ? (x.caveat ? "okc" : "ok") : "na";
+  const OVER = /overstat|exaggerat|too strong|exager/i;
+  const groupOf = (x) => x.status === "CONTRADICTED" ? "bad" : x.status === "VERIFIED" ? (OVER.test(`${x.why} ${x.caveat}`) ? "over" : "ok") : "na";
   const extra = probs.filter((p) => !p.n);
   const sizes = { bad: r.claims.filter((x) => groupOf(x) === "bad").length + extra.length };
-  for (const k of ["okc", "ok", "na"]) sizes[k] = r.claims.filter((x) => groupOf(x) === k).length;
+  for (const k of ["okc", "over", "ok", "na"]) sizes[k] = r.claims.filter((x) => groupOf(x) === k).length;
   const totalN = r.claims.length + extra.length, correct = sizes.ok + sizes.okc;
   const nErr = probs.length - holds;
   const errLine = (nErr ? `<li><i class="ic bad">✕</i><span>${esc(L().errLine(nErr))}</span></li>` : "")
@@ -814,18 +827,18 @@ function renderReport(r) {
 ;
   const ptsLine = (rv.points || []).length ? `<li><i class="ic warn">!</i><span>${esc(L().expertLine(rv.points.length))}</span></li>` : "";
   const designFirst = ["doubts", "bad"].includes(rv.design) && holds === probs.length;
-  $("rAnswer").innerHTML = `${twoPart(rv, true, ai ? `<p class="badges"><span class="pill">${esc(L().sureShort(L().sure[r.confidence] || r.confidence))}</span></p>` : "")}
+  $("rAnswer").innerHTML = `${twoPart(rv, true, ai ? `<p class="badges"><span class="pill">${esc(L().sureShort(L().sure[r.confidence] || r.confidence))}</span></p>` : "", r.confidence === "low")}
 ${waiting ? sk(1) : oneLine}
     <ul>
       ${designFirst ? ptsLine + errLine : errLine + ptsLine}
-      <li><i class="ic ok">✓</i><span>${esc(L().checkedLine(sizes.bad + correct, totalN, correct, ai, sizes.okc))}</span></li>
+      <li><i class="ic ok">✓</i><span>${esc(L().checkedLine(sizes.bad + correct + sizes.over, totalN, correct, ai, r.claims.filter((x) => groupOf(x) === "ok" && x.caveat).length))}</span></li>
       ${r.cited ? `<li><i class="ic ${r.confirmed === r.cited ? "ok" : "warn"}">✓</i><span>${esc(L().quotesLine(r.confirmed, r.cited))}</span></li>` : ""}
     </ul>
     ${ai ? `<p class="tech">${esc(L().techLine(TECH[lang][r.decision] || r.decision))}</p>` : ""}`;
   // what matters most: errors, then the expert's main concerns
   const imp = [];
   probs.forEach((p, i) => {
-    const pp = problemPlain(p.text), txt = unprefix((P && P.problems && P.problems[i]) || pp.why);
+    const pp = problemPlain(p.text, p.scan), txt = unprefix((P && P.problems && P.problems[i]) || pp.why);
     const ic = p.impact === "holds" ? "warn" : "bad";
     imp.push(`<li class="item ${ic}"><i class="ic ${ic}">${ic === "warn" ? "!" : "✕"}</i><div class="body">${p.n ? `<a class="num" href="#c${p.n}" data-jump="${p.n}">#${p.n}</a> ` : ""}${esc(txt)} <span class="badge ${p.impact}">${esc(L().impact[p.impact])}</span>
       ${mathBox(pp)}</div><div class="acts">${seeBtn(p.cite, r)}</div></li>`);
@@ -836,7 +849,7 @@ ${waiting ? sk(1) : oneLine}
   $("rConclusionBox").hidden = !rv.conclusion;
   if (rv.conclusion) $("rConclusion").innerHTML = `<p class="para">${esc(unprefix((P && P.conclusion) || rv.conclusion.text))}</p><div class="acts" style="margin-top:8px">${seeBtn(rv.conclusion.cite, r, L().seeSource)}</div>`;
   // every claim, numbered, in four groups; errors not tied to a claim go with the wrong ones
-  const G = [["bad", errIc(probs) === "warn" ? "!" : "✕", errIc(probs)], ["okc", "✓", "ok"], ["ok", "✓", "ok"], ["na", "?", "na"]];
+  const G = [["bad", errIc(probs) === "warn" ? "!" : "✕", errIc(probs)], ["over", "!", "warn"], ["ok", "✓", "ok"], ["na", "?", "na"]];
   const gname = (k) => (!ai && L().groupsFree[k]) || L().groups[k];
   $("claimsTitle").textContent = L().claimsTitle(totalN);
   $("filters").innerHTML = [["all", L().all, totalN]].concat(G.map(([k]) => [k, gname(k), sizes[k]]))
@@ -859,11 +872,11 @@ ${waiting ? sk(1) : oneLine}
     const list = r.claims.filter((x) => groupOf(x) === k);
     const ex = k === "bad" ? extra : [];
     if (!list.length && !ex.length) continue;
-    const items = ex.map((p) => { const pp = problemPlain(p.text); const i = probs.indexOf(p); const pic = p.impact === "holds" ? "warn" : "bad";
+    const items = ex.map((p) => { const pp = problemPlain(p.text, p.scan); const i = probs.indexOf(p); const pic = p.impact === "holds" ? "warn" : "bad";
       return `<li class="claim"><i class="ic ${pic}">${pic === "warn" ? "!" : "✕"}</i><div class="head"><span class="txt">${esc(unprefix((P && P.problems && P.problems[i]) || pp.why))}</span></div>
         ${mathBox(pp)}<div class="acts">${seeBtn(p.cite, r)}</div></li>`; }).join("") + list.map((x) => claimHtml(x, k, mark, ic)).join("");
     const head = `<i class="ic ${ic}">${mark}</i>${esc(gname(k))} · ${list.length + ex.length}`;
-    if (filter === "all" && k === "na" && list.length > 3) html += `<li class="group"><details class="fold"><summary>${head}</summary><ul class="claims">${items}</ul></details></li>`;
+    if (filter === "all" && !["bad", "over"].includes(k) && list.length > 3) html += `<li class="group"><details class="fold"><summary>${head}</summary><ul class="claims">${items}</ul></details></li>`;
     else { if (filter === "all") html += `<li class="group">${head}</li>`; html += items; }
   }
   $("claims").innerHTML = html;

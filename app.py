@@ -94,6 +94,11 @@ def reader_view(d: dict) -> dict:
     for p in problems:  # an overstated word or a mistyped table cell is not a wrong result
         if p["text"].startswith("Wording:") or re.search(r"% of the column's", p["text"]):
             p["impact"] = "holds"
+        m = re.search(r"([\d,]+) is [\d.]+% of the column's ([\d,]+), not ([\d.]+)%", p["text"])
+        if m:  # a count far too small for its percentage: the scan probably cut the cell's first digits
+            n, col, pct = (float(x.replace(",", "")) for x in m.groups())
+            if n and pct * col / 100 > 10 * n:
+                p["scan"] = True
         if p["text"].startswith("A published correction"):  # the authors' own fix: say it short
             p["impact"] = "holds"
             p["text"] = re.split(r"(?<=[.:])\s", p["text"], 1)[0].rstrip(":") + "."
