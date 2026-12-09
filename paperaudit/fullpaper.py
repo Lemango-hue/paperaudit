@@ -218,14 +218,16 @@ def apply(ans, doc: Document, claims: list[dict], pid: str, paper_file: str, tar
                 "cite": f"[{pid} · {getattr(s, 'cite_file', '') or paper_file} · p. {s.page} · {s.section} · sentence {s.id}]"})
         before = c.get("fullpaper")
         c["fullpaper_parts"] = {"shown": list(shown), "missing": list(missing)}  # for the figure look
+        c.setdefault("rationale_first_look", c.get("rationale", ""))  # the verdict step's words, kept for the record
         if shown and not missing:
             c["fullpaper"] = "all"
-            c["rationale"] = (f"Every part is shown elsewhere in the paper ({', '.join(s.id for s in used)}). "
-                              + str(c.get("rationale", ""))).strip()
+            # this check has the last word: the first look's "only part of it" would contradict the status
+            c["rationale"] = f"Every part is shown elsewhere in the paper: {'; '.join(shown)} ({', '.join(s.id for s in used)})."
         elif shown:
             c["fullpaper"] = "some"
             c["fullpaper_missing"] = "; ".join(missing)
             c["fullpaper_shown"] = "; ".join(shown)
+            c["rationale"] = f"Only part of it is shown elsewhere in the paper: {'; '.join(shown)}. Not shown: {'; '.join(missing)}."
         else:
             c["fullpaper"] = "none"
             c["fullpaper_missing"] = "; ".join(missing)
@@ -331,10 +333,12 @@ def apply_figure(ans, ref: str, page: int, claims: list[dict], pid: str, paper_f
         c["fullpaper_missing"] = "; ".join(fp["missing"])
         if not fp["missing"]:
             c["fullpaper"] = "all"
-            c["rationale"] = (f"Every part is shown elsewhere in the paper or in its figures ({label} read from the "
-                              f"image: {seen}). " + str(c.get("rationale", ""))).strip()
+            c["rationale"] = (f"Every part is shown elsewhere in the paper or in its figures: {'; '.join(fp['shown'])} "
+                              f"({label} read from the image: {seen}).")
         elif fp["shown"]:
             c["fullpaper"] = "some"
+            c["rationale"] = (f"Only part of it is shown elsewhere in the paper or in its figures: {'; '.join(fp['shown'])}. "
+                              f"Not shown: {'; '.join(fp['missing'])}.")
     return added
 
 
