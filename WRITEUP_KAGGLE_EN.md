@@ -9,7 +9,7 @@ PROJECT LINKS:
 - GitHub: https://github.com/Lemango-hue/paperaudit
 - Video: https://youtu.be/fSwqLKiml1g
 
-â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ BODY (paste from here) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+──────────────── BODY (paste from here) ────────────────
 
 ## What it does
 
@@ -29,7 +29,7 @@ The rule that drives the design is that **nothing is cited that the system did n
 2. **Claims.** A model lists the paper's own findings with the ids of the sentences that state them. Background, recommendations and sentences cut by a page break are left out. Every assertive sentence of the abstract and conclusion is audited even if the model skipped it.
 3. **Evidence.** BM25, number matching and a section prior, following "Table 2" or "Fig. 3" to the caption and its rows. A quote is kept only if it is literally in the cited sentence.
 4. **Data.** CSV, XLSX and XLS become located facts: cells, counts, sums, means and fractions such as 37/105. A number counts as *reproduced* only when the row and column that hold it are named.
-5. **Statistics without a model.** It recomputes P against its test statistic, the Z that two estimates imply, whether an estimate falls inside its confidence interval, k of n against the percentage, the Cochran-Armitage trend test and the 2Ã—2 chi-square. Each recomputation is saved as `reproduction/reproduce_NN.py` so it can be run again.
+5. **Statistics without a model.** It recomputes P against its test statistic, the Z that two estimates imply, whether an estimate falls inside its confidence interval, k of n against the percentage, the Cochran-Armitage trend test and the 2×2 chi-square. Each recomputation is saved as `reproduction/reproduce_NN.py` so it can be run again.
 6. **The authors' code, run.** Their R and Python scripts run in a scratch copy with a time limit. CRAN packages are installed once, a hard-coded `setwd()` is made harmless, and a missing input file is fetched from the repository the paper cites. What the scripts print becomes citable evidence, and so do the outputs already stored in notebooks and logs. What cannot run is explained: the package, the missing file or the error.
 7. **Code against the methods.** A model compares what the methods section says with what the code does. Each difference quotes the paper sentence and the code line, and both are found again in their files.
 8. **What the paper cites but does not include is fetched**: Zenodo, Figshare, Dryad, OSF, Dataverse, GEO, ArrayExpress and GitHub, but only repositories the paper itself names. What cannot be fetched (dbGaP, EGA, "available on request") is listed with the reason.
@@ -59,17 +59,24 @@ The rule that drives the design is that **nothing is cited that the system did n
   - logistic regression in the abstract, against modified Poisson in the methods;
   - a permutation test whose code shuffles the whole SNP table where the paper says only female SNPs;
   - a one-tailed P where the paper says two-tailed.
-- **Statistics:** Strittmatter et al. (1993) report Z = 2.44, but their own estimates (0.50 Â± 0.06 against 0.16 Â± 0.03) give Z â‰ˆ 5.1. The difference holds, but the paper understates it.
+- **Statistics:** Strittmatter et al. (1993) report Z = 2.44, but their own estimates (0.50 ± 0.06 against 0.16 ± 0.03) give Z ≈ 5.1. The difference holds, but the paper understates it.
 - **Tests:** 146 automated tests, plus a self-test that runs without an API key.
 
 ## Run details
 
-- **Models:** Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, through the Anthropic API (`anthropic` SDK).
+- **Models:** Claude Haiku 5.5 (`claude-haiku-5-5`), Claude Sonnet 5.5 (`claude-sonnet-5-5`) and Claude Opus 5.5 (`claude-opus-5-5`), through the Anthropic API (official `anthropic` Python SDK). The key is read from the environment variable `ANTHROPIC_API_KEY`; nothing else needs configuring.
 - **External services:** the Anthropic API, and the public repository APIs used to fetch the data each paper cites.
-- **Per paper:** about 70 s and $0.28â€“0.34.
+- **Per paper:** about 70 s and $0.28–0.34.
 - **Starter collection (5 papers):** 347 s and $1.41 in total.
 - **Without a model:** `--llm none` reviews with rules only, in about a minute and a half, at $0 and without an API key.
 - **Requirements:** Python 3.12; R is optional and only needed to run the authors' scripts.
+
+## Credits
+
+- **Models:** Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5 (Anthropic). No other model was used in the reported runs.
+- **Libraries:** PyMuPDF, openpyxl, xlrd, requests, NumPy, SciPy, the `anthropic` SDK and pytest; optionally R and the CRAN packages a paper's own scripts load.
+- **Code:** everything in `paperaudit/` was written for this project; no third-party reviewing code is reused.
+- **Data:** the hackathon's starter collection, open-access papers from PLOS and arXiv for testing (the planted errors are ours), and the public datasets and code that each paper itself cites, which belong to their authors.
 
 ## One documented failure
 

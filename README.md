@@ -35,7 +35,7 @@ No API key, no GPU, no model: three commands on the hackathon's starter collecti
 competition into `kaggle_data/AI_Robotix_Hackathon_Papers`; it is not redistributed here).
 
 ```bash
-git clone https://github.com/Lemango-hue/paperaudit && cd paperaudit
+git clone -c core.longpaths=true https://github.com/Lemango-hue/paperaudit && cd paperaudit
 pip install -r requirements.txt
 python review.py kaggle_data/AI_Robotix_Hackathon_Papers --out out/ --llm none
 #   done in ~1.5 min -> out/ (5 dossiers, collection_summary.md, run_details.json); cost $0
@@ -317,7 +317,7 @@ Measured on the 5-paper starter collection (`run_details.json` is written by eve
 Costs are the API's own usage counts times $4/$20 (Opus 5.5) and $0.10/$0.50 (Haiku 5.5) per million input/output
 tokens; every run writes them to `run_details.json`, with the calls and tokens of each step (`usage_by_step`) and of
 the referee (`referee_usage`). Figures are read from page images only with Claude.
-Software: Python 3.12, PyMuPDF, openpyxl, xlrd, requests, anthropic (see `requirements.txt`); optional: R 4.x (`Rscript` on PATH, or `PAPERAUDIT_RSCRIPT`) to run the authors' R scripts (tested with R 4.6.2). No GPU is needed
+Software: Python 3.12, PyMuPDF, openpyxl, xlrd, requests, NumPy, SciPy, anthropic (see `requirements.txt`); optional: R 4.x (`Rscript` on PATH, or `PAPERAUDIT_RSCRIPT`) to run the authors' R scripts (tested with R 4.6.2). No GPU is needed
 for `--llm none` or `--llm anthropic`. Network access is used only for the model API and for fetching what a paper
 cites (public repository APIs: Zenodo, Figshare, Dryad, OSF, Harvard Dataverse, GitHub, GitLab, Hugging Face, NCBI GEO,
 EBI ArrayExpress/BioStudies, doi.org).
@@ -327,7 +327,7 @@ EBI ArrayExpress/BioStudies, doi.org).
 * **Models:** Claude Haiku 5.5, Claude Sonnet 5.5 and Claude Opus 5.5 (Anthropic API, official `anthropic` Python SDK); optional local
   models through Ollama or Hugging Face transformers (not used in the measured runs).
 * **Libraries:** PyMuPDF (PDF text, positions and page images), openpyxl and xlrd (spreadsheets), requests (HTTP),
-  NumPy, pytest; optionally R and the CRAN packages a paper's own scripts load. All code in `paperaudit/` was written for this project; no third-party reviewing code is reused.
+  NumPy and SciPy (statistics), pytest; optionally R and the CRAN packages a paper's own scripts load. All code in `paperaudit/` was written for this project; no third-party reviewing code is reused.
 * **Data:** the hackathon's starter collection (five papers and their supplied data). The extra test papers in
   `bench/` were open-access articles from PLOS and arXiv (listed in `papers3/manifest.json`); the planted errors in
   them are ours. Fetched resources belong to their authors and repositories, under their own licences.
