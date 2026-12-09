@@ -1,0 +1,56 @@
+{
+ "pid": "04_Parsons_2008_Glioblastoma",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/04_Parsons_2008_Glioblastoma.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "IDH1 mutations were associated with an increase in overall survival.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s35]",
+     "text": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s36]",
+     "text": "this association between IDH1 mutation and improved survival was noted even in the subgroup of young patients with TP53 mutations (P < 0.02, log-rank test)."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s35]",
+     "text": "Third, patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1 (Fig. 2, P < 0.001, log-rank test)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s35). The paper reports a significantly longer median overall survival for IDH1-mutant patients (3.8 vs 1.1 years, P<0.001), which directly matches the claim that IDH1 mutations were associated with increased overall survival. The claim is correlational, but 'associated with' wording matches the paper's own framing. The cited passages state the result"
+  },
+  {
+   "id": 2,
+   "claim": "Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s34]",
+     "text": "(mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs,"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s33]",
+     "text": "In patients under 35 years of age, nearly 50% (9 of 19) had mutations in IDH1."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s32]",
+     "text": "First, mutations in IDH1 preferentially occurred in younger GBM patients, with a mean age of 33 years for IDH1-mutated patients, as opposed to 53 years for patients with wild-type IDH1 (P < 0.001, t test, Table 4)."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s33]",
+     "text": "In patients under 35 years of age, nearly 50% (9 of 19) had mutations in IDH1."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s34]",
+     "text": "Second, mutations in IDH1 were found in nearly all of the patients with secondary GBMs (mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs, P < 0.001, binomial test)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s32, p4.s33, p4.s34). The passages report that 9 of 19 young patients (under 35, nearly 50%) and 5 of 6 secondary GBMs carried IDH1 mutations, which matches 'a large fraction of young patients' and 'most patients with secondary GBMs'. The cited passages state the result."
+  }
+ ]
+}

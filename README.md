@@ -291,6 +291,15 @@ page and panel ("[… · p. 3 · Figure 2B (read from the image)]"). What is rea
 that differs is shown but never makes a claim CONTRADICTED on its own; a claim that only its own sentence states is
 VERIFIED by its figure only when every number the claim gives is among the values read.
 
+**13b. Every part, checked against the whole paper (`fullpaper.py`).** The verdict step sees a few retrieved
+passages per claim, which leaves a claim shown pages later as "cannot be assessed" and lets a claim of several parts
+pass as VERIFIED when one part is shown. Here the second-opinion model (Sonnet 5.5) reads the whole paper with its
+sentence ids and splits each claim into its parts. A claim is VERIFIED only when every part is shown by another
+sentence of the results or methods, a table row, a figure caption or the data; a restatement in the abstract,
+introduction or discussion never counts, and a part with figures needs a sentence that holds them. Otherwise it is
+verified in part and the dossier names the missing part. Claims it judges are never made CONTRADICTED here.
+`PAPERAUDIT_FULLPAPER=0` turns it off.
+
 **14. The expert assessment (`senior.py`).** The checks above say what the evidence backs; a senior referee also
 judges the science. The strongest model of the run (Claude Opus 5.5) reads the whole paper with every sentence
 numbered, plus the results of the checks, and writes an overall assessment, whether the conclusions follow from the
@@ -308,6 +317,11 @@ screen is the recommendation, the status counts, the citation check and the thre
 sections are folded.
 
 ## Results
+
+Blind expert audit of the verdicts on 15 real papers (`bench/fullpaper`): separate Claude Opus 5.5 judges read each
+paper in full and checked every VERIFIED claim, not knowing which version of the tool produced it. Before the
+part-by-part check, 25 of 59 VERIFIED claims were backed in every part (the rest only in part, none wrong); with it,
+49 of 57 (86 %), still none wrong.
 
 Planted-error tests (the errors are inserted at random, seeded; the answer key is scored automatically).
 

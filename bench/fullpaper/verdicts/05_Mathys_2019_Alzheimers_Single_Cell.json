@@ -1,0 +1,4 @@
+{"pid": "05_Mathys_2019_Alzheimers_Single_Cell", "items": [
+{"id": 1, "judgment": "correct", "why": "Results p4.s88 (Fig. 3d hypergeometric overrepresentation, FDR-filtered) reports that the AD-associated subpopulations Ex4, Ast1, Oli0 and Mic1 are enriched with female cells, and p4.s89 adds controls, which backs the abstract claim."},
+{"id": 2, "judgment": "correct", "why": "Although the claim's own sentence (p2.s150) is cited, p2.s135 (75%/95% of DEGs down in neurons vs 53-63% up in glia) and p2.s144 (APOE up in microglia, down in astrocytes, FDR P<0.01) independently show direction depending on cell type."}
+]}

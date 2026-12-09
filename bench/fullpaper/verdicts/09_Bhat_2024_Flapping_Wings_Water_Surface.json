@@ -1,0 +1,5 @@
+{"pid": "09_Bhat_2024_Flapping_Wings_Water_Surface", "items": [
+{"id": 1, "judgment": "correct", "why": "The conclusion (p10.s3) places the peaks at t/T = 0.25, while results p7.s11 state the peaks were reached before t/T = 0.25, a real internal inconsistency."},
+{"id": 2, "judgment": "correct", "why": "Results p7.s17-s19 show CL and CD decrease as h/c increases (about 50% change in peaks), i.e. forces are enhanced nearer the surface, consistent with the up-to-60% mean change."},
+{"id": 3, "judgment": "partly", "why": "The experimental setup near the surface is backed by methods (p3.s14, p5.s13), but Re = 3400 is only restated in the introduction (p3.s7) and the methods give no computed value."}
+]}

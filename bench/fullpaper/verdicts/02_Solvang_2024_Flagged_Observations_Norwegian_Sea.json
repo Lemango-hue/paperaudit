@@ -1,0 +1,8 @@
+{"pid": "02_Solvang_2024_Flagged_Observations_Norwegian_Sea", "items": [
+{"id": 1, "judgment": "correct", "why": "Methods p6.s21-p6.s22 define the put procedure for recent observations consecutively above or below the predicted trend, and results (e.g. p13.s5) apply it to flag tendencies."},
+{"id": 2, "judgment": "correct", "why": "Methods p3.s26 give the state space form and p4.s38/p4.s43 (and p8.s10) show the Kalman filter used for state/trend estimation and prediction."},
+{"id": 3, "judgment": "correct", "why": "p6.s18 defines forecast bands around the multistep predictions and p8.s12/p11.s19 show recent observations outside the bands being identified as FOs."},
+{"id": 4, "judgment": "correct", "why": "Results p8.s12-p8.s13 report that for the seven-years prediction only 2014 and 2015 fall outside the 70% and 80% forecast bands."},
+{"id": 5, "judgment": "correct", "why": "Results p11.s25, p13.s5 and p13.s7 report several put values well below the 0.05^j threshold defined in p7.s3; 'conservative' is only the authors' framing of that threshold."},
+{"id": 6, "judgment": "correct", "why": "Methods p3.s4 state the procedure starts with trend estimation and p3.s12/p5.s30 specify the stochastic dth-order difference trend model used."}
+]}

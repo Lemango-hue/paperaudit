@@ -1,0 +1,15 @@
+{"claims": [
+{"n": 1, "parts": [{"part": "n = 74 products, selected based on availability", "sentences": ["p3.s17"]}, {"part": "included fish caught in the Baltic region and products imported from Vietnam, China, Norway and EU countries", "sentences": ["p3.s18"]}]},
+{"n": 2, "parts": [{"part": "Enterococcus present in 58.1% of samples (43 of 74)", "sentences": ["p5.s22"]}]},
+{"n": 3, "parts": [{"part": "55% in frozen fish", "sentences": ["p5.s24"]}, {"part": "70.6% in fresh/raw fish", "sentences": ["p5.s25"]}, {"part": "30% in thawed fish", "sentences": ["p5.s26"]}, {"part": "50% in smoked fish", "sentences": ["p5.s27"]}]},
+{"n": 4, "parts": [{"part": "34.4% in MAP fish", "sentences": ["p5.s29"]}, {"part": "75% in unit-packaged fish", "sentences": ["p5.s31"]}, {"part": "76.9% in fish sold in bulk", "sentences": ["p5.s30"]}]},
+{"n": 5, "parts": [{"part": "counts ranged from not detected", "sentences": ["p6.s3"]}, {"part": "up to 4.27-log cfu/g", "sentences": ["p6.s1"]}]},
+{"n": 7, "parts": [{"part": "tests conducted on 24 strains", "sentences": ["p5.s3", "p6.s5"]}, {"part": "varied sensitivity to tetracycline (4 sensitive, 5 intermediate, 15 resistant)", "sentences": ["p7.s5", "p6.s8"]}]},
+{"n": 8, "parts": [{"part": "no significant difference by origin (F = 0.2027; p = 0.8175)", "sentences": []}, {"part": "no significant difference by degree of processing (F = 0.5110; p = 0.6773)", "sentences": []}, {"part": "no significant difference by packaging method (F = 0.1457; p = 0.8649)", "sentences": []}]},
+{"n": 9, "parts": [{"part": "no statistically significant differences in enterococci count by origin, processing or packaging", "sentences": []}, {"part": "tested with ANOVA at p < 0.05", "sentences": ["p5.s10", "p5.s12"]}]},
+{"n": 10, "parts": [{"part": "resistance detected, especially to tetracycline", "sentences": ["p6.s8", "p7.s5"]}, {"part": "requires careful monitoring and action to limit health risks", "sentences": []}]},
+{"n": 11, "parts": [{"part": "resistant Enterococcus found in fish products", "sentences": ["p6.s8", "p6.s9"]}, {"part": "aquatic products may serve as a reservoir for pathogenic Enterococcus", "sentences": []}]},
+{"n": 12, "parts": [{"part": "significant variability in antibiotic sensitivity", "sentences": ["p6.s11"]}, {"part": "particularly regarding ampicillin", "sentences": ["p6.s11"]}]},
+{"n": 13, "parts": [{"part": "resistance detected, especially to tetracycline", "sentences": ["p6.s8", "p7.s5"]}, {"part": "requires careful monitoring and action to limit health risks", "sentences": []}]},
+{"n": 14, "parts": [{"part": "multidrug-resistant strains present in tested fish", "sentences": ["p6.s9"]}, {"part": "they can become a source of resistance genes for other bacteria", "sentences": []}]}
+]}

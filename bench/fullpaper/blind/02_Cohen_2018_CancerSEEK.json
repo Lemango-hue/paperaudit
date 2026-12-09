@@ -1,0 +1,85 @@
+{
+ "pid": "02_Cohen_2018_CancerSEEK",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/02_Cohen_2018_CancerSEEK.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "CancerSEEK localized the cancer to a small number of anatomic sites in a median of 83% of the patients.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s30]",
+     "text": "we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients"
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s30]",
+     "text": "Without any clinical information about the patients, we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients (P < 10−77 one-sided binomial test) (Fig. 3 and table S8)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s30). The results state that the cancer was localized to two anatomic sites in a median of 83% of the patients with positive tests. \"A small number of anatomic sites\" is an acceptable paraphrase of \"two\". The abstract's \"patients\" is implicitly the positive-test cancer patients, which the passages identify. The cited passages state the result."
+  },
+  {
+   "id": 2,
+   "claim": "CancerSEEK, a blood test assessing circulating protein levels and mutations in cell-free DNA, can detect eight common cancer types.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s24]",
+     "text": "We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+     "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%"
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+     "text": "The median performance among the eight cancer types assessed was 70%."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s9]",
+     "text": "We used log ratios to evaluate mutations and incorporated them into a logistic regression algorithm that took into account both mutation data and protein biomarker levels to score CancerSEEK test results (supplementary materials)."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s7]",
+     "text": "The presence of a mutation in an assayed gene or an elevation in the level of any of these proteins would classify a patient as positive."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s32]",
+     "text": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s9, p3.s7, p3.s32). The passages describe CancerSEEK as a blood test combining protein levels and cell-free DNA mutations, applied to patients with eight cancer types and reporting detection sensitivity for each. The claim's wording 'can detect' matches the reported per-type sensitivities, though the performance is moderate (median 70%, specificity >9"
+  },
+  {
+   "id": 3,
+   "claim": "CancerSEEK tests were positive in a median of 70% of the eight cancer types among 1005 patients with nonmetastatic, clinically detected cancers.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+     "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%"
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+     "text": "The median performance among the eight cancer types assessed was 70%."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s32]",
+     "text": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s25]",
+     "text": "We then used CancerSEEK to study 1005 patients who had been diagnosed with stage I to III cancers of the ovary, liver, stomach, pancreas,"
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s2]",
+     "text": "No patient received neo-adjuvant chemotherapy before blood sample collection, and none had evident distant metastasis at the time of study entry."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s32, p2.s25, p2.s2). Key figures of the claim were not found in the backing passages. Multiple passages report the median sensitivity across the eight cancer types as 70%, matching the claim. The 1005-patient cohort is described in p2.s25 as stage I to III patients, consistent with nonmetastatic clinically detected cancers."
+  }
+ ]
+}

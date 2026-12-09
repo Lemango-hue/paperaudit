@@ -291,6 +291,9 @@ def independent_evidence(c: dict, peers: dict | None = None) -> list[dict]:
     for e in c.get("evidence") or []:
         if not str(e.get("role", "")).startswith(("supports", "reports")) or _is_own_sentence(c, e):
             continue
+        if e.get("found_by") == "full-paper look":  # checked when it was added: another part of the paper shows it
+            out.append(e)
+            continue
         q = e.get("quote", "")
         m = _SID.search(e.get("cite", ""))
         # a neighbouring claim's sentence does not check this claim (one paragraph repeating itself), except the
@@ -483,6 +486,19 @@ def _status(c: dict, hits: list[dict] | None = None, corrected: dict | None = No
     """(status, basis, detail) of one claim in the hackathon's three labels: a claim verified only in part is
     CANNOT BE ASSESSED as a whole, its detail saying what part was verified (see _status4)."""
     status, basis, detail = _status4(c, hits, corrected, backing, peers)
+    fp = c.get("fullpaper")  # the part-by-part look over the whole paper (fullpaper.py) has the last word on the text
+    if fp and status != "CONTRADICTED":
+        if fp == "all":
+            if status != "VERIFIED" or str(basis) in ("text only", "no evidence found", "figure only"):
+                basis = "shown elsewhere in the paper"
+            status = "VERIFIED"
+            detail = detail if str(basis) != "shown elsewhere in the paper" else "every part of it is shown elsewhere in the paper"
+        elif fp == "some":
+            status = _IN_PART
+            detail = (f"shown elsewhere in the paper: {c.get('fullpaper_shown', '')}; not shown: "
+                      f"{c.get('fullpaper_missing', '') or 'the rest'}")
+        elif fp == "none" and status in ("VERIFIED", _IN_PART):
+            status, detail = "CANNOT BE ASSESSED", CIRCULAR
     if status == _IN_PART:
         status = "CANNOT BE ASSESSED"
         detail = f"{IN_PART_NOTE}: " + (detail or "the evidence backs only part of the claim; the rest could not be "
@@ -1792,6 +1808,19 @@ def review_paper(folder: str | Path, llm: LLM | str | None = "auto", max_claims:
         "_doc": doc,  # kept in memory for the collection summary; not serialised
     }
     refresh_status(out)
+    # a second look over the whole paper for the claims only their own sentence states (see fullpaper.py)
+    if llm and not unreadable and os.environ.get("PAPERAUDIT_FULLPAPER", "1").strip() != "0":
+        from .fullpaper import targets_of
+
+        targets = targets_of(out["claims"], CIRCULAR)
+        if targets:
+            try:
+                from .fullpaper import second_look
+
+                if second_look(llm, doc, out["claims"], pid, paper_rel, targets):
+                    refresh_status(out)
+            except Exception as e:
+                warn(f"full-paper look: {type(e).__name__}: {str(e)[:160]}")
     # the expert assessment: the strongest model's critique, every point quoting the sentence it rests on
     if llm and not unreadable and os.environ.get("PAPERAUDIT_SENIOR", "1").strip() != "0":
         try:

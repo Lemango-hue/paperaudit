@@ -1,0 +1,10 @@
+{"pid": "01_Meigs_2008_Type_2_Diabetes", "items": [
+{"id": 1, "judgment": "correct", "why": "Table 4 shows NRI 2.60% (P=0.22) for model 2 and 2.13% (P=0.17) for model 3, i.e. at most 2.6% with P of at least 0.17."},
+{"id": 2, "judgment": "correct", "why": "Table 3 Model 3 (simple clinical risk factors) row gives C statistic 0.900 vs 0.901 with P for difference 0.49."},
+{"id": 3, "judgment": "correct", "why": "Methods state that 18 SNPs were selected and genotyped (17 from GWAS plus rs689, iPLEX), and that 2377 participants had complete data (p3.s4, Table 1 footnote)."},
+{"id": 4, "judgment": "correct", "why": "Results p5.s22 and the Table 1 footnote give 255 cases, and methods/Fig 1 caption state 28 years of follow-up."},
+{"id": 5, "judgment": "correct", "why": "Table 3 Model 1 rows give C statistic 0.534 vs 0.581 and P for difference 0.01."},
+{"id": 6, "judgment": "correct", "why": "Table 3 Model 2 rows give C statistic 0.595 vs 0.615 and P for difference 0.11."},
+{"id": 7, "judgment": "partly", "why": "The evidence shows a maximum NRI of 4.1% (Table 4, model 1), slightly above the claimed 'at most 4%', so the claim holds only after rounding."},
+{"id": 8, "judgment": "correct", "why": "Table 3 Model 1 genotype score rows give odds ratio 1.12 and 95% CI 1.07 to 1.17."}
+]}

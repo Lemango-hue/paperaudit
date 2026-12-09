@@ -1,0 +1,374 @@
+{
+ "01_Fournier_2019_Unpaid_Work_Science_Professions#1": {
+  "n": 8,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Fournier_2019_Unpaid_Work_Science_Professions#2": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Fournier_2019_Unpaid_Work_Science_Professions#3": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Fournier_2019_Unpaid_Work_Science_Professions#4": {
+  "n": 14,
+  "status": "VERIFIED",
+  "fp": "none",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Fournier_2019_Unpaid_Work_Science_Professions#5": {
+  "n": 13,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#1": {
+  "n": 13,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#2": {
+  "n": 8,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "paper's own transcription"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#3": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#4": {
+  "n": 3,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#5": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "paper's own transcription"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#6": {
+  "n": 7,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "paper's own transcription"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#7": {
+  "n": 9,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "01_Meigs_2008_Type_2_Diabetes#8": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Cohen_2018_CancerSEEK#1": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Cohen_2018_CancerSEEK#2": {
+  "n": 1,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Cohen_2018_CancerSEEK#3": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#1": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#2": {
+  "n": 3,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#3": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#4": {
+  "n": 14,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#5": {
+  "n": 12,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea#6": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "03_Kotze_2021_Rabies_Elimination_Model#1": {
+  "n": 8,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "03_Strittmatter_1993_APOE_Alzheimers#1": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "03_Strittmatter_1993_APOE_Alzheimers#2": {
+  "n": 6,
+  "status": "CONTRADICTED",
+  "fp": "",
+  "basis": "statistics recomputed"
+ },
+ "04_Nunes_2020_Heterogeneity_Normative_Models#1": {
+  "n": 12,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "04_Nunes_2020_Heterogeneity_Normative_Models#2": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "04_Nunes_2020_Heterogeneity_Normative_Models#3": {
+  "n": 10,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "04_Nunes_2020_Heterogeneity_Normative_Models#4": {
+  "n": 7,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "04_Parsons_2008_Glioblastoma#1": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "04_Parsons_2008_Glioblastoma#2": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#1": {
+  "n": 8,
+  "status": "CONTRADICTED",
+  "fp": "",
+  "basis": "data cell"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#2": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#3": {
+  "n": 11,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "data cell"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#4": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "recomputed from data"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#5": {
+  "n": 13,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda#6": {
+  "n": 1,
+  "status": "CONTRADICTED",
+  "fp": "",
+  "basis": "text only"
+ },
+ "05_Mathys_2019_Alzheimers_Single_Cell#1": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "05_Mathys_2019_Alzheimers_Single_Cell#2": {
+  "n": 10,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#1": {
+  "n": 7,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#2": {
+  "n": 1,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "recomputed from data"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#3": {
+  "n": 15,
+  "status": "CONTRADICTED",
+  "fp": "",
+  "basis": "text only"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#4": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#5": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "recomputed from data"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#6": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "recomputed from data"
+ },
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland#7": {
+  "n": 3,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "recomputed from data"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#1": {
+  "n": 2,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#2": {
+  "n": 7,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#3": {
+  "n": 1,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#4": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#5": {
+  "n": 3,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences#6": {
+  "n": 9,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size#1": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size#2": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size#3": {
+  "n": 10,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size#4": {
+  "n": 13,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "09_Bhat_2024_Flapping_Wings_Water_Surface#1": {
+  "n": 9,
+  "status": "CONTRADICTED",
+  "fp": "",
+  "basis": "text only"
+ },
+ "09_Bhat_2024_Flapping_Wings_Water_Surface#2": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "09_Bhat_2024_Flapping_Wings_Water_Surface#3": {
+  "n": 6,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "10_Riitters_2023_Landscape_Pattern_Mapping#1": {
+  "n": 4,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "10_Riitters_2023_Landscape_Pattern_Mapping#2": {
+  "n": 5,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ },
+ "10_Riitters_2023_Landscape_Pattern_Mapping#3": {
+  "n": 11,
+  "status": "VERIFIED",
+  "fp": "all",
+  "basis": "shown elsewhere in the paper"
+ }
+}

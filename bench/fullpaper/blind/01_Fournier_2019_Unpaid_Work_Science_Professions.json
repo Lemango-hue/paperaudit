@@ -1,0 +1,115 @@
+{
+ "pid": "01_Fournier_2019_Unpaid_Work_Science_Professions",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/01_Fournier_2019_Unpaid_Work_Science_Professions.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "A greater proportion of unpaid than paid workers were female (58.0% vs. 48.8%), high SES (37.8% vs. 31.8%), and had a good degree (66.1% vs. 60.6%).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s5]",
+     "text": "A greater proportion of unpaid than paid workers were female (58.0% vs. 48.8%), known to be high SES (37.8% vs. 31.8%), and known to have secured a good degree (66.1% versus 60.6%)."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 6 · methods · Table 2 · sentence p6.s3]",
+     "text": "Female | All: 58.0 | 48.8"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 6 · methods · Table 2 · sentence p6.s6]",
+     "text": "High SES | All: 37.8 | 31.8"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 6 · methods · Table 2 · sentence p6.s15]",
+     "text": "Good Degree | All: 66.1 | 60.6"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 8 · body · sentence p8.s2]",
+     "text": "Table row — All science graduates Science graduates with a first degree, responding to survey All Complete SES and Degree class information 6 month survey 3.5 year survey 6 month survey 3.5 year survey (1) (2) (3) (4) (5) Demographics: High SES 27.8 33.3 36.2 55.3 56.9 Low SES 23.9 26.9 24.5 44.7 43.1 SES Not classified 18.8 16.5 14.8 x x SES Not collected 29.9 23.3 21.5 x x Male 53.2 51.6 48.8 50.4 47.6 Female 46.8 48.4 51.2 49.6 52.4 Good Degree x 63.2 67.3 66.0 70.0 Lower Degree x 34.3 30.3 32.0 28.0 Degree class unclass’ x 2.5 2.4 2.0 2.0 White British 80.9 83.2 79.4 86.1 84.5 Black Brit’ inc.mixed 3.1 2.6 3.7 2.1 2.3 Asian Brit’ inc.mixed 10.0 9.6 9.9 8.0 7.3 Other ethnicity 5.9 4.6 7.0 3.7 5.9 N 692,470 442,335 25,755 266,090 16,410 Labour market outcomes 6 months after graduation: Unpaid work x 1.8 1.8 2.0 1.9 Paid work x 63.7 60.8 63.5 60.0 Further study x 19.9 23.4 20.1 24.5 Something else x 14.5 14.0 13.9 13.6 N 692,470 442,335 25,755 266,090 16,410 Conditional on being in paid or unpaid work after 6 months, in known STEM/non- STEM field: Unpaid work x 2.7 2.8 3.0 3.1 Paid work x 97.3 97.2 97.0 96.9 Personal connections x 19.0 19.4 19.2 19.5 STEM x 25.1 29.7 23.7 28.7 Unpaid and Personal connections x 0.8 0.8 0.9 0.9 Unpaid and STEM x 0.6 0.7 0.6 0.8 Paid and Personal connections x 18.2 18.6 18.4 18.7 Paid and STEM x 24.5 29.0 23.1 28.2 N 275,020 16,110 162,560 10,150: Note: All 3.5 year survey respondents also participated in the 6 month survey. Degree class not included in the data extract for"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 8 · body · sentence p8.s3]",
+     "text": "Table row — All science graduates Science graduates with a first degree, responding to survey All Complete SES and Degree class information 6 month survey 3.5 year survey 6 month survey 3.5 year survey (1) (2) (3) (4) (5) Demographics: High SES 27.8 33.3 36.2 55.3 56.9 Low SES 23.9 26.9 24.5 44.7 43.1 SES Not classified 18.8 16.5 14.8 x x SES Not collected 29.9 23.3 21.5 x x Male 53.2 51.6 48.8 50.4 47.6 Female 46.8 48.4 51.2 49.6 52.4 Good Degree x 63.2 67.3 66.0 70.0 Lower Degree x 34.3 30.3 32.0 28.0 Degree class unclass’ x 2.5 2.4 2.0 2.0 White British 80.9 83.2 79.4 86.1 84.5 Black Brit’ inc.mixed 3.1 2.6 3.7 2.1 2.3 Asian Brit’ inc.mixed 10.0 9.6 9.9 8.0 7.3 Other ethnicity 5.9 4.6 7.0 3.7 5.9 N 692,470 442,335 25,755 266,090 16,410 Labour market outcomes 6 months after graduation: Unpaid work x 1.8 1.8 2.0 1.9 Paid work x 63.7 60.8 63.5 60.0 Further study x 19.9 23.4 20.1 24.5 Something else x 14.5 14.0 13.9 13.6 N 692,470 442,335 25,755 266,090 16,410 Conditional on being in paid or unpaid work after 6 months, in known STEM/non- STEM field: Unpaid work x 2.7 2.8 3.0 3.1 Paid work x 97.3 97.2 97.0 96.9 Personal connections x 19.0 19.4 19.2 19.5 STEM x 25.1 29.7 23.7 28.7 Unpaid and Personal connections x 0.8 0.8 0.9 0.9 Unpaid and STEM x 0.6 0.7 0.6 0.8 Paid and Personal connections x 18.2 18.6 18.4 18.7 Paid and STEM x 24.5 29.0 23.1 28.2 N 275,020 16,110 162,560 10,150: those not responding to the survey."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s3, p6.s6, p6.s15). The claim's percentages match the Table 2 'All' rows exactly (female 58.0 vs 48.8, high SES 37.8 vs 31.8, good degree 66.1 vs 60.6), and the results text reports the same figures. The claim is descriptive and does not add causal language. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 2,
+   "claim": "Initially taking unpaid work was associated with lower earnings and lower persistence in STEM compared with paid work.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+     "text": "graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 8 · methods · Figure 2 · sentence p8.s1]",
+     "text": "Taking unpaid work, regardless of how it was obtained, had a negative association with salary. Taking unpaid work only has a negative association with persistence in STEM when not found through personal connections."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s12]",
+     "text": "Science graduates who were in unpaid work six months after graduation and paid work after 3.5 years had a significantly lower annual income at the later point, compared to those who initially took paid work, but they were not significantly less likely to be working in STEM."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+     "text": "After controlling for degree class, sex, SES, ethnicity, and cohort of graduation in a Tobit regression, graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position (p < 0.001, Table B in S1 File)."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+     "text": "After controlling for degree class, sex, SES, and cohort of graduation in a linear regression, science degree holders who were doing unpaid work six months after graduation and were in paid work 3.5 years after gradation were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work, but this difference was not statistically significant (p = 0.106, Table B in S1 File)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s12, p10.s13, p10.s14). The earnings association is directly supported by the reported 22.5% lower salary for unpaid workers, but the persistence finding is not a general negative association: the paper's own results say unpaid work was negatively associated with STEM persistence only when not found through personal connections, and the overall persi"
+  },
+  {
+   "id": 3,
+   "claim": "Obtaining a position in STEM six months after graduation was associated with higher rates of persistence in STEM compared with a position outside STEM for both paid and unpaid workers.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s17]",
+     "text": "This positive association between being initially and subsequently in a STEM position holds separately for both paid and unpaid workers (51.6 percentage points, p < 0.001; and 27.6%, p = 0.001 respectively;"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s17]",
+     "text": "This positive association between being initially and subsequently in a STEM position holds separately for both paid and unpaid workers (51.6 percentage points, p < 0.001; and 27.6%, p = 0.001 respectively; Fig 2; Table B in S1 File)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p12.s17). The passage p12.s17 reports a positive STEM-to-STEM persistence association for both paid (51.6 pp) and unpaid (27.6 pp) workers, with the unpaid difference smaller, matching the claim's 'considerably smaller' qualifier in the abstract. The associations are regression-based and correlational, but the claim itself uses 'associated with' language"
+  },
+  {
+   "id": 4,
+   "claim": "Paid workers who found their six-month position through personal connections earned 4.2% less three years later than paid workers who found it through other means.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s4]",
+     "text": "In contrast, paid workers who found their 6-month position through personal connections earned 4.2% less, three years later, than those who were in paid work found through other means (p = 0.001; Fig 2; Table B in S1 File)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "The paper directly reports the 4.2% lower earnings (p = 0.001) for paid workers finding positions via personal connections, matching the claim. However, the result is a conditional, multivariate regression estimate from observational data, so causal-sounding or unqualified phrasing would overstate it; the claim omits the 'conditional on controls' qualifier."
+  },
+  {
+   "id": 5,
+   "claim": "Unpaid workers who found their six-month position through personal connections have very similar earnings three years later to unpaid workers who found it by other means.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s2]",
+     "text": "Unpaid workers who found their 6-month position through personal connections have very similar earnings three years later to unpaid workers who found their 6-month position by other means."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s3]",
+     "text": "These earn 24.9% and 22.6% less than the base category of former paid workers who did not find their position through personal connections (Fig 2, p-value of both conditional marginal differences <0.001, p-value of difference = 0.740)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p12.s3). The claim matches p12.s2, which is marked as reporting the data, so it counts as the result itself. The passages give no coefficient, p-value, or confidence interval for the unpaid-worker earnings comparison, so 'very similar' rests on the authors' wording alone. The paper states this; the tool found nothing independent to check it against."
+  }
+ ]
+}

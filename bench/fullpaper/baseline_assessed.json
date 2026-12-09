@@ -1,0 +1,1550 @@
+{
+ "01_Fournier_2019_Unpaid_Work_Science_Professions": [
+  {
+   "n": 1,
+   "claim": "We compared the success of UK science graduates who took paid or unpaid work six-months after graduation in obtaining a high salary or working in a STEM (Science, Technology Engineering and Mathematics) field 3.5 years later.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report the comparison of paid versus unpaid six-month workers on later high salary (lower earnings for unpaid, significant) and STEM employment at 3.5 years (not significant), so the claim describing the comparison is backed, though the outcome of 'high salary' is framed as income in the paper and the associations are observational. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s12]",
+     "text": "Science graduates who were in unpaid work six months after graduation and paid work after 3.5 years had a significantly lower annual income at the later point, compared to those who initially took paid work, but they were not significantly less likely to be working in STEM."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s13]",
+     "text": "graduates who had initially taken unpaid work, but three years later were in paid employment, had 22.5% lower gross salary compared with graduates who had initially taken a paid position"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+     "text": "were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work, but this difference was not statistically significant (p = 0.106, Table B in S1 File)."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s1]",
+     "text": "Table B: Multivariate regression of labour market outcomes 3.5 years after graduation on demographic and job characteristics 6 months after graduation."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 10,
+   "claim": "Graduates who initially took unpaid work and were in paid work 3.5 years later were 5.1 percentage points less likely to be in a STEM occupation than those initially in paid work, a difference not statistically significant (p = 0.106).",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The claim's wording matches the results sentence p10.s14 exactly in value (5.1 pp), direction, controls, and p-value (0.106). No other passage gives a different value for this comparison; the other p-values (0.205, 0.970) refer to different subgroup comparisons. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 10 · results · sentence p10.s14]",
+     "text": "After controlling for degree class, sex, SES, and cohort of graduation in a linear regression, science degree holders who were doing unpaid work six months after graduation and were in paid work 3.5 years after gradation were 5.1 percentage points less likely to be employed in a STEM occupation than graduates who were initially in paid work, but this difference was not statistically significant (p = 0.106, Table B in S1 File)."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s3]",
+     "text": "Table row — Dependent variables→ | Outcome 3.5 years after graduation: Real ln salary1 | In STEM workforce"
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · supplements/S1_File_supplementary_text_and_tables.pdf · p. 3 · body · sentence p3.s5]",
+     "text": "Table row — Overall | Outcome 3.5 years after graduation: By use of personal connect’s | By initial STEM occupation | Overall By use of personal connect’s | By initial STEM occupation"
+    }
+   ],
+   "data": []
+  }
+ ],
+ "02_Solvang_2024_Flagged_Observations_Norwegian_Sea": [
+  {
+   "n": 2,
+   "claim": "The procedure first applies a structural time series model including a stochastic trend model to estimate the long-term trend.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The methods passages describe a two-step procedure in which a stochastic trend model (dth-order difference, state-space form) is first used for trend estimation, followed by flagged-observation analysis, matching the claim's sequencing and model type. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 3 · methods · sentence p3.s12]",
+     "text": "we introduce a stochastic trend model given by a dthorder difference equation model and a method for estimating the trend"
+    },
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 3 · methods · sentence p3.s4]",
+     "text": "The statistical method includes first a procedure for trend estimation and second a procedure for FO analysis based on multistep ahead prediction values."
+    },
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s2]",
+     "text": "We have introduced a time series analysis procedure for making predictions for a specific time period using a structural time series model including a trend model."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 3,
+   "claim": "The model adopts a state space representation, and the trend component is estimated by a Kalman filter algorithm.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The methods and discussion explicitly state the model uses a state space representation with the trend estimated via the Kalman filter algorithm (with a fixed-interval smoother for the smoothed trend), matching the claim. Minor nuance: the Kalman filter output is used for prediction and the smoother for the smoothed trend, but both are part of the stated procedure. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 2 · introduction · sentence p2.s15]",
+     "text": "‘structural time series modelling’, which is using a state space representation where the state of each component is estimated by the Kalman filter algorithm [22]."
+    },
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s5]",
+     "text": "The trend was estimated using a stochastic trend model and observed time series data, and the specific-years-ahead predictions were systematically calculated according to the iterative procedure of the Kalman filter algorithm."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 11,
+   "claim": "Put should not be used in testing for statistical significance, but as a tool for prioritisation and communication for integrated ecosystem assessment groups.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The discussion and introduction describe put as a prioritisation and communication tool for IEA groups and state the procedure does not involve null hypothesis testing, matching the claim. However, the paper elsewhere says put can be compared with a 0.05 threshold, which somewhat conflicts with the claim's 'should not be used in testing' wording. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 2 · introduction · sentence p2.s22]",
+     "text": "FO analysis is a practical tool for IAE groups for prioritizing time series for in depth analyses, communication, and other purposes."
+    },
+    {
+     "where": "[02_Solvang_2024_Flagged_Observations_Norwegian_Sea · paper.pdf · p. 14 · discussion · sentence p14.s8]",
+     "text": "Thus, FO analysis corresponds to a scoping exercise in an IEA that aims at guiding the assessment work and that can also be used for communication purposes."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "03_Kotze_2021_Rabies_Elimination_Model": [],
+ "04_Nunes_2020_Heterogeneity_Normative_Models": [
+  {
+   "n": 2,
+   "claim": "The paper extends the normative modeling framework with an approach for measuring the amount of heterogeneity in a cohort.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages consistently state that the paper introduces a new heterogeneity measure (ENDevs) for normative modeling that quantifies the amount of heterogeneity in a cohort, and that no prior approach existed. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 2 · introduction · sentence p2.s11]",
+     "text": "To our knowledge, this is the first such explicitly defined heterogeneity measurement approach for the normative modeling framework."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 2 · introduction · sentence p2.s10]",
+     "text": "We therefore introduce a Re´nyi heterogeneity measurement for normative modeling studies, the effective number of deviation patterns (ENDevs), which estimates the number of distinct ways in which a cohort deviates from the normative distribution."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s25]",
+     "text": "we have extended the popular and useful normative modeling approach with a heterogeneity measure identifying the ENDevs."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 3,
+   "claim": "The heterogeneity measure is based on the Rényi heterogeneity method, which generalizes diversity measurement paradigms used across multiple scientific disciplines.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper explicitly states its heterogeneity measure is based on RRH, and that RRH generalizes heterogeneity/diversity measures used across disciplines such as ecology, economics, and statistical physics. The claim's core statement is directly backed, though the generalization claim rests partly on cited prior work. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s2]",
+     "text": "Our method exploits a potential synergy between normative modeling [1] and representational Re´nyi heterogeneity (RRH) [22]."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s4]",
+     "text": "Furthermore, RRH was shown to generalize heterogeneity measures used across multiple disciplines, such as ecology [15, 18], economics [19], and statistical physics [24]."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s26]",
+     "text": "Our measure is based on RRH and thus inherits its well understood properties, while ensuring that our definition of heterogeneity remains consistent with how heterogeneity is defined across other scientific disciplines"
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 4 · body · sentence p4.s59]",
+     "text": "In terms of representational Re´nyi heterogeneity [22], Eqs 7–10 measure the effective number of distinct observations in a cohort with respect to the representation Z\u0003 generated by the normative model."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 10,
+   "claim": "In the synthetic experiment, a clinical cohort will have a lower ENDevs than a sample of individuals drawn from the distribution of normative variation.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The discussion states explicitly that in the fully synthetic experiment, out-of-range (clinical) samples showed smaller ENDevs than within-distribution samples, which matches the claim's direction. However, the passages give no numeric ENDevs values or statistics for the synthetic comparison, and the claim's own sentence (p5.s26) is not independent evidence. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 5 · results · sentence p5.s26]",
+     "text": "Our first experiment used synthetic data to provide a simple illustration of how a “clinical” or “target” cohort will have a lower ENDevs than a sample of individuals drawn from the distribution of normative variation."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s9]",
+     "text": "In the fully synthetic and MNIST experiments, samples drawn from outside the normative range showed smaller ENDevs than samples drawn from within the normative distribution."
+    },
+    {
+     "where": "[04_Nunes_2020_Heterogeneity_Normative_Models · paper.pdf · p. 12 · discussion · sentence p12.s8]",
+     "text": "In all applications within our study, the ENDevs was lower for groups hypothesized to lie outside of some normative range."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "05_Kibone_2023_Hypertension_Rheumatic_Uganda": [
+  {
+   "n": 1,
+   "claim": "Multivariable logistic regression was performed using STATA 16 to determine factors associated with HBP in patients with RMDs.",
+   "status": "CONTRADICTED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The methods say factors associated with HBP were determined by modified Poisson regression with prevalence ratios, chosen specifically to avoid the odds ratios a logistic model would produce. This conflicts with the claim of logistic regression, although the Table 2 caption calls the analysis logistic. The paper's own evidence contradicts the claim.",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]",
+     "text": "Modified Poisson regression was used to determine the factors associated with HBP and association was measured using the prevalence ratio"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 2,
+   "claim": "Among 100 Ugandan patients with rheumatic and musculoskeletal disorders (RMDs) enrolled at the Rheumatology Clinic of Mulago National Referral Hospital, 84% were female, with mean age 52.1 (SD 13.8) years and median BMI 28 kg/m2.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "The results text, abstract and Table 1 all report 100 enrolled participants, 84% female (n=84), mean age 52.1 (SD 13.8), and median BMI 28 kg/m2 at the Mulago clinic, matching the claim. The RMD population and site are described in the methods passage. The cited passages state the result and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s25]",
+     "text": "The majority of participants were female (84%, n = 84), with mean age of 52.1(SD: 13.8) years and median BMI of 28 kg/m2 (IQR: 24.8 kg/m2-32.9 kg/m2)."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+     "text": "Body mass index, kg/m2, median (IQR)* | All (n = 100) n(%): 28(24.8–32.9)"
+    }
+   ],
+   "data": [
+    {
+     "number": "84%",
+     "how": "recomputed",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: percentage of patients who are female (Gender == 'F') = 84 (recomputed)]"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "claim": "The prevalence of hypertension (HTN) was 47% (n = 47, 95% CI: 37.2–56.8), and none of these patients had their hypertension under control.",
+   "status": "CONTRADICTED",
+   "basis": "data cell",
+   "detail": "",
+   "rationale": "The claim's own results sentence gives these figures. The discussion contradicts the 'none under control' part: it reports that 44.7% had their hypertension under control. The paper's own evidence contradicts the claim.",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+     "text": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]",
+     "text": "only 44.7% of participants had it under control."
+    }
+   ],
+   "data": [
+    {
+     "number": "47%",
+     "how": "percent",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: 47/100 rows with Current hypertension = 'Yes']"
+    },
+    {
+     "number": "47,",
+     "how": "count",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: 47 rows with Current hypertension = 'Yes']"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "claim": "Individuals with HBP were older (p = 0.001), had higher BMI (p<0.001), and had higher median waist-to-hip ratio (0.86 vs 0.8, p = 0.009) than those without HBP.",
+   "status": "VERIFIED",
+   "basis": "data cell",
+   "detail": "",
+   "rationale": "The WHR (0.86 vs 0.80, p=0.009) and BMI (30.9 vs 24.9, p<0.001) values match Table 1 exactly. Age is supported by the p=0.001 entries and the mean age of 55.7 (HBP) vs 46.0 (without), though the Table 1 extraction is garbled and the age p-value is only visible in fragments. The paper states this and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+     "text": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001) and median waist-to-hip ratio (0.86 vs 0.8, p = 0.009) compared to those without Table 1."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s16]",
+     "text": "HBP: 0.86(0.8–0.9) | 0.80(0.8–0.9) | p-value: 0.009"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+     "text": "HBP: 30.9(27.2–35.3) | 24.9(22.5–27.9) | p-value: <0.001"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.86",
+     "how": "cell",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 50 (>=53), column 'Waist-Hip ratio']"
+    },
+    {
+     "number": "0.8",
+     "how": "cell",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 8 (>53), column 'Waist-Hip ratio']"
+    }
+   ]
+  }
+ ],
+ "06_Kukulowicz_2024_Enterococcus_Fish_Poland": [
+  {
+   "n": 1,
+   "claim": "The selection of products (n = 74) was based on their availability and included both fish caught in the Baltic region and products imported from, Vietnam, China, Norway, and European Union (EU) countries.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "Methods state that the 74 products were selected by availability and comprised domestic Baltic Sea catches plus imports from Vietnam, China, Norway and the EU, matching the claim. Minor wording differences (e.g., 'such as') are not material. The cited passages state the result and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s17]",
+     "text": "The analyzed products (n = 74, Table 1) were acquired based on their availability in the Tri-City region (Fig 1)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s18]",
+     "text": "Some of the products originated from domestic catches in the Baltic Sea Region, while the remaining aquatic products were imported from countries such as Vietnam, China, Norway, and the EU."
+    }
+   ],
+   "data": [
+    {
+     "number": "74",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: number of product rows with a recorded ORIGIN (sample selection size) = 74 (recomputed)]"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claim": "Enterococcus spp. were present in 58.1% of the fish samples analyzed (43 of 74).",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Table 2 reports 43 positive of 74 samples (58.1%), matching the claim exactly, and the ~42% negative figure in the results text is consistent with this. The 32.4% (n=24) figure refers to isolates selected for antibiotic testing, a different quantity, so it does not contradict the claim. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s22]",
+     "text": "Number of positive/negative samples: 43(74)– 58.1%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s3]",
+     "text": "Approximately 42% of the samples showed no presence of these bacteria."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 3,
+   "claim": "Enterococcus occurrence was 55% in frozen fish, 70.6% in fresh/raw fish, 30% in thawed fish, and 50% in smoked fish.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "Table 2 reports positive counts and percentages for frozen (11/20 = 55%), fresh/raw (24/34 = 70.6%), thawed (3/10 = 30%), and smoked (5/10 = 50%) samples, exactly matching the claimed values. The paper states this and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s25]",
+     "text": "Origin: FS | Number of positive/negative samples: 24 (34)– 70.6%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s24]",
+     "text": "Origin: F | Number of positive/negative samples: 11(20)– 55.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s26]",
+     "text": "Origin: DF | Number of positive/negative samples: 3(10)– 30.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s27]",
+     "text": "Origin: S | Number of positive/negative samples: 5(10)– 50.0%"
+    }
+   ],
+   "data": [
+    {
+     "number": "55%",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1], data/S1_Dataset_minimal_data_set.xlsx [positive samples ]: percentage of frozen (MoS = F) fish samples with Enterococcus detected, computed as positive rows over all frozen rows = 55 (recomputed)]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claim": "Enterococcus occurrence was 34.4% in modified atmosphere packaged fish, 75% in unit-packaged fish, and 76.9% in fish sold in bulk.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "Table 2 rows report exactly the claimed percentages for MAP (34.4%), UP (75.0%) and SB (76.9%), matching the claim's values. The paper states this and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s29]",
+     "text": "Number of positive/negative samples: 11(32)– 34.4%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s31]",
+     "text": "Number of positive/negative samples: 12(16)– 75.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s30]",
+     "text": "Number of positive/negative samples: 20(26)– 76.9%"
+    }
+   ],
+   "data": [
+    {
+     "number": "34.4%",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: percentage of MAP-packaged fish rows with Enterococcus count > 0 (the UP and SB figures of 75% and 76.9% follow the same method: 12/16 and 20/26) = 34.38 (recomputed)]"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claim": "Enterococcus counts in the examined fish ranged from not detected to 4.27-log cfu/g.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "The results section states the range from not detected to 4.27-log cfu/g, and p6.s1 confirms 4.27 as the maximum, consistent with the claim. The abstract gives 4.28, a minor rounding discrepancy that does not change the claimed range. The paper states this and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s17]",
+     "text": "The count of Enterococcus spp. in the examined fish and seafood samples ranged from not detected to 4.27-log cfu/g. The lowest average values were obtained for DF, followed by those originating from EC and packaged using the MAP system, at 1.36±0.62, 1.94±0.62 and 1.90±0.83 log cfu/"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s1]",
+     "text": "The highest level (4.27 log cfu/g) of contamination with Enterococcus bacteria was found in individually packaged frozen salmon from Poland,"
+    }
+   ],
+   "data": [
+    {
+     "number": "4.27",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: log10 of the maximum Enterococcus count (cfu/g) across all samples = 4.27 (recomputed)]"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "claim": "The conducted statistical analysis did not show statistically significant differences in the count of enterococci based on the origin, degree of processing, or packaging (p < 0.05).",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Results report ANOVA main-effect tests for origin, processing degree, and packaging with all p-values above 0.05, matching the claim's non-significance finding. The claim's '(p < 0.05)' parenthetical is slightly confusing since it describes the threshold rather than the reported results, but the substance matches. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s2]",
+     "text": "The conducted statistical analysis did not show statistically significant differences in the count of enterococci based on the origin (F = 0.2027; p = 0.8175), degree of processing (F = 0.5110; p = 0.6773), or packaging method (F = 0.1457; p = 0.8649)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s12]",
+     "text": "The remaining dependencies were found to be not statistically significant (p > 0.05)."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 15,
+   "claim": "The lowest mean Enterococcus counts were found in thawed fish (1.36±0.62 log cfu/g), followed by fish originating from EC (1.94±0.62 log cfu/g) and fish packaged by MAP (1.90±0.83 log cfu/g).",
+   "status": "CONTRADICTED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The DF and MAP values in Table 2 match the claim. The EC SD in Table 2 is 0.74, not the claimed 0.62. The paper's own evidence contradicts the claim.",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s17]",
+     "text": "The count of Enterococcus spp. in the examined fish and seafood samples ranged from not detected to 4.27-log cfu/g. The lowest average values were obtained for DF, followed by those originating from EC and packaged using the MAP system, at 1.36±0.62, 1.94±0.62 and 1.90±0.83 log cfu/"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s26]",
+     "text": "1.36±0.62"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s20]",
+     "text": "1.94±0.74"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s29]",
+     "text": "1.90±0.83"
+    }
+   ],
+   "data": []
+  }
+ ],
+ "07_Schwartz_2022_Gender_Mentoring_Life_Sciences": [
+  {
+   "n": 1,
+   "claim": "Student and mentor gender are both associated with differences in rates of student's continuation to positions that allow formal academic mentorship.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Multiple results passages report that both trainee gender and mentor gender are associated with differences in continuation to academic mentorship positions, matching the claim's direction and scope. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s9]",
+     "text": "trainees of men mentors have higher continuation rates than trainees of women mentors."
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s6]",
+     "text": "Being a man or the trainee of a man was also associated with greater continuation rates."
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 2 · introduction · sentence p2.s24]",
+     "text": "we find that both student and mentor gender are associated with different rates of trainee advancement to an academic mentorship role"
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s8]",
+     "text": "women graduate students and postdocs have lower continuation rates than men,"
+    }
+   ],
+   "data": []
+  }
+ ],
+ "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size": [
+  {
+   "n": 1,
+   "claim": "In this study, we tested this hypothesis by studying genetic variants associated with five sexually differentiated human phenotypes: height, body mass, hip circumference, body fat percentage, and waist circumference.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages state directly that the study analyzed GWAS summary statistics for exactly the five named phenotypes (height, body mass, hip circumference, body fat percentage, waist circumference), matching the claim. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 3 · results · sentence p3.s6]",
+     "text": "We analyzed genome-wide association study (GWAS) summary statistics for the following five sexually differentiated anthropometric phenotypes"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s7]",
+     "text": "We chose five sexually differentiated anthropometric phenotypes from the GWAS summary statistics for analysis"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "The identified SexDiff-associated variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report that SexDiff-associated SNPs have larger effect-size ratios in the expected sex, with permutation tests versus all phenotype-associated SNPs, which backs the claim. However, the passages do not clearly show the separate control for lower trait variance that the claim's 'and not merely' wording implies, and the abstract's 'disproportionately' framing is somewhat stronger than the effect-ratio comparison. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s16]",
+     "text": "Before proceeding, we sought to confirm that these identified variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value, and not merely with lower trait value variance."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s11]",
+     "text": "Each of the five sets of female SexDiff-associated SNPs had strongly positive average ratios, meaning that the female effect sizes for these SNPs were larger than the male effect sizes, and vice versa for the male SexDiff-associated SNPs"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s14]",
+     "text": "Mean log2 ratios for each of the 10 SexDiff-associated SNPs were also significantly different from the corresponding mean log2 ratios of the phenotype-associated SNPs"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s15]",
+     "text": "These results confirm that our statistical process successfully and reliably identifies SNPs with sex disproportionate effects on phenotypic trait variation."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 9,
+   "claim": "We then used the singleton density score statistic, which quantifies recent (within the last ~3,000 years; post-agriculture adoption in Britain) changes in the frequencies of alleles underlying polygenic traits, to identify a signature of recent positive selection on alleles associated with greater body fat percentage in females (permutation test; P = 0.0038; FDR = 0.0380), directionally opposite to that predicted by the sex differences reduction hypothesis.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report the same P = 0.0038 and FDR = 0.038 (abstract rounds to 0.0380) for the female body fat SexDiff SNPs with elevated trait-SDS, and state the direction is opposite to the sex differences reduction prediction. Minor issue: the claim's wording 'signature of recent positive selection' is slightly stronger than the paper's own hedge that it cannot definitively conclude selection acted directly on the trait. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s13]",
+     "text": "the average trait-SDS value for the set of female SexDiff-associated SNPs for this phenotype was significantly elevated (n = 9 pruned SNPs; average trait-SDS = 0.827; P = 0.0038; FDR = 0.038)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s14]",
+     "text": "the average frequencies of alleles associated with greater body fat percentage in females have increased in frequency over the past ~3,000 years at a faster rate than expected"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s15]",
+     "text": "the direction of polygenic adaptation in the population we studied would actually be opposite to expectations under hypotheses of recent adaptive reductions in anthropometric trait sex differences"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 13,
+   "claim": "After confirming the biological plausibility of these loci, we used a population genomics approach to study the recent (over the past ~3,000 years) evolutionary histories of these loci in this population.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages show a biological plausibility check (GO enrichment, GWAS pleiotropy) followed by population genomic analysis (SDS, a ~3,000-year selection statistic) of the SexDiff-associated SNPs in the British population, matching the claim's sequence and scope. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s18]",
+     "text": "We next tested whether the SexDiff-associated SNPs identified in our analyses are significantly enriched for signatures of recent (~3,000 years) positive selection, using the Singleton Density Score statistic (SDS) [20]."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s20]",
+     "text": "In order to confirm the biological plausibility of our SexDiff-associated SNPs, we tested whether regions of the genome functionally linked to sexual differentiation are more likely than expected by chance"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s2]",
+     "text": "We confirmed the biological plausibility of these results by showing that genes with known roles in sexual differentiation are significantly enriched for SexDiff-associated SNPs."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 14 · methods · sentence p14.s9]",
+     "text": "To test the hypothesis that SexDiff-associated SNPs have been affected by recent (past ~3,000 years) positive selection in recent human evolution, we used the Singleton Density Score (SDS) statistic [20]."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "09_Bhat_2024_Flapping_Wings_Water_Surface": [
+  {
+   "n": 1,
+   "claim": "Motivated by underwater, amphibian robots and several underwater experimental studies on flapping wings, our study investigated the effects of the proximity of flapping wings to the water surface at low Reynolds numbers (Re = 3400).",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages confirm the study examined proximity of an underwater flapping wing to the water surface at Re = 3400, motivated by amphibian robots and underwater flapping-wing studies. The motivation phrasing is a framing statement rather than a result, but the core claim matches the methods and results. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s7]",
+     "text": "A rectangular wing was flapped symmetrically underwater at the Reynolds number of Re = 3400"
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s6]",
+     "text": "The present study involves an experimental investigation of the proximity of the water surface on an underwater flapping wing."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+     "text": "our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "The aerodynamic performance of a flapping wing in close proximity to the water surface was investigated experimentally at Re = 3400.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages state that an experimental study of a flapping wing near the water surface was conducted at Re = 3400, with measured force coefficients showing significant proximity effects, matching the claim. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s7]",
+     "text": "A rectangular wing was flapped symmetrically underwater at the Reynolds number of Re = 3400 with kinematics similar to those of hovering bees and wasps."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s6]",
+     "text": "The present study involves an experimental investigation of the proximity of the water surface on an underwater flapping wing."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · methods · sentence p3.s14]",
+     "text": "Experiments were conducted on an underwater flapping wing placed in a water tank."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+     "text": "Overall, our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 7,
+   "claim": "The wing was prescribed to undergo symmetric hovering kinematics with the stroke amplitude of 75˚ and pitch amplitude of 45˚.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The methods text directly states the stroke amplitude of 75˚ and pitch amplitude of 45˚ for the prescribed kinematics, and the paper describes the hovering kinematics as symmetric/normal; the claim matches these values. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 4 · methods · sentence p4.s26]",
+     "text": "The stroke amplitude of ϕA = 75˚, pitch amplitude ψA = 45˚, and flapping frequency of f = 0.125 Hz were fixed."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 4 · methods · sentence p4.s23]",
+     "text": "normal hovering kinematics were applied, in which the wing moved along a horizontal flapping stroke without any deviation from the stroke plane."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 9,
+   "claim": "The peak instantaneous lift and drag coefficients were observed at time t/T = 0.25.",
+   "status": "CONTRADICTED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The results say the peaks were reached before t/T = 0.25, not at t/T = 0.25. The claim states that exact time. The paper's own evidence contradicts the claim.",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "Note that the peak values of CL and CD were observed to be reached before t/T = 0.25."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 14,
+   "claim": "CL and CD reach their maximum close to midstroke, where the pitch angle is 45 degrees and the stroke velocity is maximum.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The results passage p7.s8 states the claim directly, and p7.s15 independently links the CL peak at midstroke to a 45° pitch angle. p7.s10 places the deceleration point at t/T = 0.25, consistent with the velocity maximum at midstroke. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s8]",
+     "text": "CL and CD values reach the maximum close to the midstroke, where the instantaneous pitch angle is ψ = 45˚ and the flapping stroke velocity approaches the maximum."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s15]",
+     "text": "Thus, CL is expected to reach its peak at the midstroke when _ is maximum and α = 45˚, as has been observed in the current case."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "10_Riitters_2023_Landscape_Pattern_Mapping": [
+  {
+   "n": 1,
+   "claim": "GraySpatCon calculates and maps a variety of landscape pattern metrics from both the patch-corridor-matrix and landscape gradient conceptual models using either categorical or numeric maps.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages state that GraySpatCon computes 51 metrics for categorical or numeric inputs and maps them via moving windows, and that metrics are derived from both conceptual models (patch-corridor-matrix and gradient, via the introduction). Minor overstatement: not every metric applies to every data type, and the paper's own example maps only five metrics. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · introduction · sentence p2.s7]",
+     "text": "to support analysis of a wide range of landscape pattern metrics used by landscape ecologists, including metrics applicable to categorical or numeric raster input data."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 3 · methods · sentence p3.s8]",
+     "text": "Because quantized numeric data are ordinal and therefore categorical, all the metrics can be calculated for a given input map."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s13]",
+     "text": "The 51 GraySpatCon metrics are calculated from frequencies of input pixel values and/or pixel value adjacencies, and GraySpatCon is designed primarily for moving window analyses which produce continuous maps of pattern metrics."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 2,
+   "claim": "The 51 GraySpatCon metrics are calculated from the frequencies of input pixel values and/or the pixel value adjacencies in an analysis region.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Methods text directly states that the 51 metrics are calculated from pixel value frequencies and/or adjacencies in the analysis window, matching the claim; Table 2 entries are consistent with this. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s13]",
+     "text": "The 51 GraySpatCon metrics are calculated from frequencies of input pixel values and/or pixel value adjacencies,"
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 2 · methods · sentence p2.s19]",
+     "text": "Depending on the metric, the moving window algorithm tracks the changing pixel values in a window (summarized in a frequency distribution) and/or the changing pixel value adjacencies in a window (summarized in an adjacency matrix, also known as a co-occurrence matrix)."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · supplements/S1_File_GuidosToolbox_guide.pdf · p. 6 · body · sentence p6.s3]",
+     "text": "• M x = GraySpatCon metric: 1, 2, 3, …, 51 (see Section 4) • F x = output map precision: 1 = 8-bit, 2 = 32-bit float."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 5,
+   "claim": "In the R desktop environment, we demonstrate several metrics using an example map of percent tree cover and illustrate a multi-scale moving window analysis to identify scale domains.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages show several metrics (five landscape metrics, Gini-Simpson) demonstrated on a percent tree cover map, with a multi-window scalogram (Fig 6) illustrating scale domains, and the analyses run in R. The claim's wording matches the described demonstrations. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · sentence p10.s4]",
+     "text": "conducted all trials in the R desktop environment [64] using the map of percent tree cover described above"
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s6]",
+     "text": "Fig 5 illustrates the effect of changing the window size on the Gini-Simpson diversity metric as applied to the map of percent tree cover."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 10 · results · Figure 6 · sentence p10.s1]",
+     "text": "The plausible scale domain is a range of observation scales over which the maximum value is relatively stable."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 9 · results · sentence p9.s9]",
+     "text": "The example in Fig 6 used the maximum metric value over all windows to illustrate a simple scalogram."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "01_Meigs_2008_Type_2_Diabetes": [
+  {
+   "n": 4,
+   "claim": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001).",
+   "status": "VERIFIED",
+   "basis": "statistics recomputed (rough check)",
+   "detail": "rough check assuming independent observations (the paper accounts for related persons); points the same way as, but does not reproduce, the published P: 17.7 ± 2.7 vs 17.1 ± 2.6 with n = 255 and 2122 (n taken from the paper: 255 cases of 2377 participants): two-sample t = 3.37, P = 0.00086 (between 7.9e-05 and 0.0062 once the inputs' rounding is allowed for); the paper writes P < 0.001 (reproduction/reproduce_01.py)",
+   "rationale": "The results section of the paper reports exactly the same means, SDs, and P value as the claim, verbatim. The claim is a direct restatement of this reported result. The paper states this; the check rests on the statistics recomputed (rough check) below.",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s25]",
+     "text": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001),"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "The C statistic for the sex-adjusted model improved significantly from 0.534 without the genotype score to 0.581 with the score (P = 0.01).",
+   "status": "VERIFIED",
+   "basis": "paper's own transcription",
+   "detail": "",
+   "rationale": "The sex-adjusted C statistics of 0.534 without and 0.581 with the genotype score, with P = 0.01, are reported consistently in the abstract, results text, and Table 3. The claim's wording 'improved significantly' matches the reported P value. The cited passages state the result and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s28]",
+     "text": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "C statistic | 0.534 | 0.581"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s13]",
+     "text": "P value for difference | 0.01"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.534",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.581",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.01",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'p_value_for_difference']"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "claim": "In the model adjusted for sex and family history of diabetes, the genotype score did not significantly improve the C statistic (0.595 without versus 0.615 with the score, P = 0.11).",
+   "status": "VERIFIED",
+   "basis": "paper's own transcription",
+   "detail": "",
+   "rationale": "The Table 3 C statistics (0.595 without, 0.615 with the score) and the P value for the difference (0.11) match the claim, and the results text states the improvement was not significant in the sex- and family-history-adjusted model. The table layout places the P value under this model only by inference, since the row is not explicitly labelled with its model. The cited passages state the result and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s29]",
+     "text": "In a model adjusted for sex and self-reported family history of diabetes, the C statistic was modest without the genotype score (0.595) and did not improve significantly with the score."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "C statistic 0.595 0.615"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s30]",
+     "text": "P value for difference 0.11"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.595",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.615",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.11",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'p_value_for_difference']"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "claim": "In the model adjusted for the common clinical risk factors, the genotype score did not significantly improve the C statistic (0.900 without versus 0.901 with the score, P = 0.49).",
+   "status": "VERIFIED",
+   "basis": "paper's own transcription",
+   "detail": "",
+   "rationale": "Table 3 (Model 3, adjusted for simple clinical risk factors) reports a C statistic of 0.900 without and 0.901 with the genotype score, with P = 0.49 for the difference, and the text states it did not improve significantly. The cited passages state the result and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s30]",
+     "text": "C statistic | 0.900 | 0.901"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s32]",
+     "text": "P value for difference | 0.49"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s1]",
+     "text": "Model 3: adjusted for simple clinical risk factors"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s12]",
+     "text": "Bwithout the genotype score (0.900) and did not improve significantly with the score,"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.900",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.901",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.49",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'p_value_for_difference']"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "claim": "The genotype score was associated with a 12% increase in the relative risk of diabetes per risk allele, a very modest but significant association.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The 12% per risk allele figure is stated for the sex-adjusted model (p5.s28), and the discussion states the association remained significant after adjustment. The 11% figure refers to a different, more adjusted model, so it is a different quantity and not a contradiction. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s28]",
+     "text": "the relative risk for diabetes increased by 12% per risk allele."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 10 · discussion · sentence p10.s5]",
+     "text": "Adjustment for family history and common risk factors did not diminish the size or significance of this association."
+    }
+   ],
+   "data": []
+  }
+ ],
+ "02_Cohen_2018_CancerSEEK": [
+  {
+   "n": 1,
+   "claim": "CancerSEEK, a blood test assessing circulating protein levels and mutations in cell-free DNA, can detect eight common cancer types.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages describe CancerSEEK as a blood test combining protein levels and cell-free DNA mutations, applied to patients with eight cancer types and reporting detection sensitivity for each. The claim's wording 'can detect' matches the reported per-type sensitivities, though the performance is moderate (median 70%, specificity >99%), so the claim is a fair but somewhat general summary. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 1 · abstract · sentence p1.s24]",
+     "text": "We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+     "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%"
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+     "text": "The median performance among the eight cancer types assessed was 70%."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 5,
+   "claim": "CancerSEEK localized the cancer to a small number of anatomic sites in a median of 83% of the patients.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The results state that the cancer was localized to two anatomic sites in a median of 83% of the patients with positive tests. \"A small number of anatomic sites\" is an acceptable paraphrase of \"two\". The abstract's \"patients\" is implicitly the positive-test cancer patients, which the passages identify. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s30]",
+     "text": "we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "The sensitivity of amplicon-based detection follows a fractional power law with the number of amplicons, plateauing at about 60 amplicons.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The results text and the Fig. 1 caption both report the power-law relationship and the plateau at ~60 amplicons. The claim restates this and adds nothing the passages do not cover. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s17]",
+     "text": "Using publicly available sequencing data, we found that there was a fractional power law relationship between the number of amplicons required and the sensitivity of detection, with a plateau at ~60 amplicons (Fig. 1)."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s33]",
+     "text": "The sensitivity of detection increases with the number of amplicons but plateaus at ~60 amplicons."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 8,
+   "claim": "The 61-amplicon panel detected at least one mutation in 82%, two mutations in 47%, and more than two mutations in 8% of the 805 cancers evaluated.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The claim's numbers (82%, 47%, 8%, 805 cancers, 61-amplicon panel) match the reported results verbatim, and the figure caption corroborates the 82% figure. The passages do not separately corroborate the 47% and 8% values, but nothing contradicts them. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · sentence p2.s22]",
+     "text": "In practice, the panel performed considerably better, detecting at least one mutation in 82%, two mutations in 47%, and more than two mutations in 8% of the 805 cancers evaluated in our study (Fig. 1, colored dots; fig. S1; and table S2)."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s33]",
+     "text": "Colored dots indicate the fraction of cancers detected by using the 61-amplicon panel used in 805 cancers evaluated in our study, which averaged 82%."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 14,
+   "claim": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%.",
+   "status": "VERIFIED",
+   "basis": "figure read from the image",
+   "detail": "Figure 2C shows it: The eight bars read ~98, 98, 72, 72, 69, 65, 59, 33%, giving a median of about 70%, consistent with the 70% stated in the caption.",
+   "rationale": "The figure caption and results sentence both report the median sensitivity across the eight cancer types as 70%, matching the claim exactly. The paper states this; the tool found nothing independent to check it against.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+     "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C)."
+    },
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · Figure 2 · sentence p3.s32]",
+     "text": "The median performance among the eight cancer types assessed was 70%."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 15,
+   "claim": "The median sensitivity of CancerSEEK ranged from 98% in ovarian cancers to 33% in breast cancers.",
+   "status": "VERIFIED",
+   "basis": "recomputed from data",
+   "detail": "",
+   "rationale": "The claim's numbers (98% ovarian, 33% breast, range across the eight cancer types) match the results sentence exactly, and the Fig. 2C caption supports the per-tumor-type presentation. The paper states this and the data reproduce its numbers.",
+   "evidence": [
+    {
+     "where": "[02_Cohen_2018_CancerSEEK · paper.pdf · p. 3 · body · sentence p3.s15]",
+     "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C)."
+    }
+   ],
+   "data": [
+    {
+     "number": "33%",
+     "how": "recomputed",
+     "where": "[02_Cohen_2018_CancerSEEK · data/supplementary_tables_S1_to_S11.xlsx [Table S4]: CancerSEEK test sensitivity (% positive) among breast cancer patients, all stages = 33.49 (recomputed)]"
+    }
+   ]
+  }
+ ],
+ "03_Strittmatter_1993_APOE_Alzheimers": [
+  {
+   "n": 1,
+   "claim": "Apolipoprotein E is immunochemically localized to senile plaques, vascular amyloid, and neurofibrillary tangles of Alzheimer disease.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Multiple results and discussion passages report immunostaining of ApoE in senile plaques, vascular amyloid, and neurofibrillary tangles in Alzheimer disease tissue, matching the claim. The neurofibrillary tangle attribution is hedged in one results passage ('may represent'), a minor caveat. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 4 · discussion · sentence p4.s32]",
+     "text": "ApoE is found in senile plaques, in neurofibrillary tangles, and-at the sites of congophilic angiopathy of Alzheimer disease"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s9]",
+     "text": "Antiserum to ApoE stained amyloid plaques in tissues from Alzheimer disease patients and an aged lemur"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 1 · introduction · sentence p1.s35]",
+     "text": "senile plaques, vascular amyloid, and neurofibrillary tangles in vivo contain ApoE;"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 2,
+   "claim": "Apolipoprotein E in cerebrospinal fluid binds to synthetic βA4 peptide with high avidity.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper reports in vitro binding of CSF ApoE to immobilized Aβ4 peptide that survived stringent SDS washing, and explicitly describes this as high-avidity binding; the claim matches the reported in vitro result. Minor caveat: the 'high avidity' characterization rests on a qualitative stringency-wash assay rather than quantitative affinity measurements, and the binding is to immobilized peptide, not free peptide. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · discussion · sentence p3.s65]",
+     "text": "Using this technique, we have demonstrated high-avidity binding of ApoE in CSF to ,BA4 peptide."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s4]",
+     "text": "ApoE in CSF remained bound to immobilized (A4-(1-40), fA4-(1-28), andj'A4-(12-28) after incubation and washing with phosphate-buffer saline plus 5% SDS."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 1 · introduction · sentence p1.s35]",
+     "text": "We show here that (i) ApoE in cerebrospinal fluid (CSF) binds with high avidity to immobilized ,BA4 peptide"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 4,
+   "claim": "The gene for apolipoprotein E is located on chromosome 19q13.2, within the region previously associated with linkage of late-onset familial Alzheimer diseas.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper states APOE lies at 19q13.2 and that the 19q13.1-q13.3 region had previously been linked to late-onset familial Alzheimer disease, so the claim's two components are both directly stated in the discussion. The citation for the location is to external work (ref 1), but the statement itself is made by the paper. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 4 · discussion · sentence p4.s38]",
+     "text": "APOE is on the proximal long arm of chromosome 19, at 19q13.2 (1)."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 4 · discussion · sentence p4.s39]",
+     "text": "genetic markers from chromosome 19q13.1-q13.3 had previously suggested linkage to late-onset familial Alzheimer disease."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 5,
+   "claim": "There is a highly significant association of apolipoprotein E type 4 allele (APOE-e4) with late-onset familial Alzheimer disease.",
+   "status": "VERIFIED",
+   "basis": "statistics recomputed (rough check)",
+   "detail": "rough check assuming independent observations (alleles are not independent: two per person; the sample includes related persons); points the same way as, but does not reproduce, the published result: E4: 86/166 (familial_alzheimers) vs 30/182 (study_controls): chi-square(1) = 48.75, P = 2.9e-12, odds ratio 5.45 (reproduction/reproduce_05.py)",
+   "rationale": "The data show a significant e4 overrepresentation (0.50 vs 0.16, P=0.014) in familial AD, mostly late-onset. But P=0.014 is moderate rather than 'highly significant', and 2 of 30 families were early-onset.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s60]",
+     "text": "differed significantly from the frequency found in the 91 controls (0.16 ± 0.03; Z = 2.44, P"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s61]",
+     "text": "= 0.014)."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "The APOE-e4 allele frequency was 0.50 ± 0.06 in 30 randomly selected affected patients from different Alzheimer disease families, compared with 0.16 ± 0.03 in 91 age-matched unrelated controls (Z = 2.44, P = 0.014).",
+   "status": "CONTRADICTED",
+   "basis": "statistics recomputed",
+   "detail": "internal statistics do not add up — see reproduction/reproduce_02.py",
+   "rationale": "The claimed numbers (0.50 ± 0.06 in 30 patients, 0.16 ± 0.03 in 91 controls, Z = 2.44, P = 0.014) match the results and abstract verbatim, and the methods confirm the random selection of one patient per family. The claim's 'age-matched' description of controls is reported in the results but the methods only say 'unrelated grandparents'. The paper states this and its numbers match the paper's own transcription of its table (not an independent reproduction).",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s60]",
+     "text": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequency found in the 91 controls (0.16 ± 0.03; Z = 2.44, P"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s61]",
+     "text": "= 0.014). The allele frequency of APOE-E4 found in our control population was similar to that found in a larger population study (20)."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 2 · methods · sentence p2.s29]",
+     "text": "Affected individuals used in the allele association study were randomly selected subjects from each of 30 families with familial Alzheimer disease."
+    }
+   ],
+   "data": [
+    {
+     "number": "0.50",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'reported_e4_allele_frequency']"
+    },
+    {
+     "number": "0.06",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'reported_plus_minus_value']"
+    },
+    {
+     "number": "30",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'people']"
+    },
+    {
+     "number": "0.16",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 3 (Age-matched unrelated study controls), column 'reported_e4_allele_frequency']"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "claim": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper pairs a significant E4 association in familial AD with ApoE localization to lesions and discussion of E4's functional role, which supports a hedged 'suggested' claim. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 4 · discussion · sentence p4.s35]",
+     "text": "may provide insight into the functional role ofApoE-E4 in Alzheimer disease"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s60]",
+     "text": "the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequency found in the 91 controls"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 4 · discussion · sentence p4.s33]",
+     "text": "suggests a functional pathogenetic role for ApoE."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 9,
+   "claim": "ApoE in CSF remained bound to immobilized βA4-(1-40), βA4-(1-28), and βA4-(12-28) after washing with phosphate-buffered saline plus 5% SDS.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The figure legends show ApoE detected by immunoblot after SDS elution/wash on the 1-40, 1-28 and 12-28 peptides, and the text says ApoE remained bound after the SDS wash. The first reviewer's concern is mostly wording: in the SDS lanes, 'elution' refers to the wash step used in the methods, and the ApoE is still seen on the peptides. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s4]",
+     "text": "ApoE in CSF remained bound to immobilized (A4-(1-40), fA4-(1-28), andj'A4-(12-28) after incubation and washing with phosphate-buffer saline plus 5% SDS."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s33]",
+     "text": "after incubation with immobilized SA4-(1-40), ,A4-(1-28), even-hydropathy peptide (E.H.), ethanolamine (Eth), or the hydropathic mimic (H.M.; see Fig. 3) and elution with phosphate-buffered saline containing 5% SDS."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s8]",
+     "text": "This peptide also bound ApoE after washing with phosphatebuffered saline plus 5% SDS (Fig. 2)."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 2 · results · sentence p2.s60]",
+     "text": "after incubation with immobilized ,A4-(12-28) or the even-hydropathy peptide (E.H.; see Fig. 3) and elution with phosphate-buffered saline alone (lanes 1) or containing 5% SDS (lanes 2),"
+    }
+   ],
+   "data": []
+  }
+ ],
+ "04_Parsons_2008_Glioblastoma": [
+  {
+   "n": 1,
+   "claim": "To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages state that 20,661 genes were analyzed in 22 GBM samples, that copy number alterations were assessed with high-density oligonucleotide microarrays, and that expression was profiled by SAGE/next-generation sequencing on the same samples, matching the claim. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s6]",
+     "text": "Here, we have analyzed 20,661 protein coding genes in 22 human GBM samples."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s7]",
+     "text": "we have also performed a genome-wide analysis of focal copy number alterations, including amplifications and homozygous deletions, using high-density oligonucleotide microarrays on the same GBM tumors."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s8]",
+     "text": "we have examined the expression profiles of these same samples using serial analysis of gene expression (SAGE) and next-generation sequencing technologies."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 2,
+   "claim": "The comprehensive analysis led to the discovery of a variety of genes not previously known to be altered in GBMs.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "Multiple body passages state that the analysis identified a variety of genes not previously linked to GBMs, with IDH1 as the leading example; the claim matches this directly, though the evidence is qualitative and relies on supplementary tables. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s12]",
+     "text": "these results have identified a variety of new genes and signaling pathways not previously implicated in GBMs"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s19]",
+     "text": "The CANgene list (table S7) included a number of individual genes that had not previously been linked to GBMs."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s29]",
+     "text": "the discovery of IDH1 and other genes previously not known to play a role in human tumors (table S7)"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 4,
+   "claim": "Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report that 9 of 19 young patients (under 35, nearly 50%) and 5 of 6 secondary GBMs carried IDH1 mutations, which matches 'a large fraction of young patients' and 'most patients with secondary GBMs'. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s34]",
+     "text": "(mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs,"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s33]",
+     "text": "In patients under 35 years of age, nearly 50% (9 of 19) had mutations in IDH1."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 5,
+   "claim": "IDH1 mutations were associated with an increase in overall survival.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper reports a significantly longer median overall survival for IDH1-mutant patients (3.8 vs 1.1 years, P<0.001), which directly matches the claim that IDH1 mutations were associated with increased overall survival. The claim is correlational, but 'associated with' wording matches the paper's own framing. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s35]",
+     "text": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 4 · body · sentence p4.s36]",
+     "text": "this association between IDH1 mutation and improved survival was noted even in the subgroup of young patients with TP53 mutations (P < 0.02, log-rank test)."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 6,
+   "claim": "Unbiased genomic analyses are valuable for characterizing human brain cancer and IDH1 alteration is a potentially useful genetic alteration for classification and targeted therapy of GBMs.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The claim is an interpretive, hedged statement ('potentially useful'). The paper supports the value of unbiased genomic analysis and IDH1 as a classification marker. The targeted-therapy part is only hedged and not tested, but the claim's wording is equally hedged. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s29]",
+     "text": "validates the utility of genome-wide genetic analysis of tumors in general and opens new avenues of basic and clinical brain tumor research."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s24]",
+     "text": "Our study revealed IDH1 mutation to be a novel and potentially more specific marker for secondary GBM."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s22]",
+     "text": "detection of mutations in IDH1 is likely to be clinically useful."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 5 · body · sentence p5.s15]",
+     "text": "The comprehensive nature of our study allowed us to identify IDH1 as an unexpected target of genetic alteration in patients with GBM."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 8,
+   "claim": "The 993 somatic mutations were distributed relatively evenly among the 21 remaining tumors, with a mean of 47 mutations per tumor, representing 1.51 mutations per Mb of GBM tumor genome sequenced.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passage reports the same figures: 993 mutations excluding Br27P, which is consistent with Table 1, and 993/21 ≈ 47 per tumor. The 1.5 per Mb rate matches the Discovery Screen figure. The 'relatively evenly' description is qualitative, and the per-tumor counts in table S3 are not among the passages, so the evenness itself is not quantified here. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 2 · body · sentence p2.s29]",
+     "text": "The 993 somatic mutations were observed to be distributed relatively evenly among the 21 remaining tumors (table S3), with a mean of 47 mutations per tumor, representing 1.51 mutations per Mb of GBM tumor genome sequenced."
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 8 · references · Table 1 · sentence p8.s9]",
+     "text": "Number of somatic mutations (excluding Br27P) | 20,661: 2,325 993"
+    },
+    {
+     "where": "[04_Parsons_2008_Glioblastoma · paper.pdf · p. 3 · body · sentence p3.s4]",
+     "text": "the overall mutation frequency in the Discovery Screen of 1.5 mutations per Mb"
+    }
+   ],
+   "data": []
+  }
+ ],
+ "05_Mathys_2019_Alzheimers_Single_Cell": [
+  {
+   "n": 1,
+   "claim": "Analysis of 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer's disease pathology identified transcriptionally distinct subpopulations across six major brain cell types, including those associated with pathology and characterized by regulators of myelination, inflammation, and neuron survival.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report 80,660 single-nucleus transcriptomes from 48 individuals with varying AD pathology, six major cell types, and pathology-associated subpopulations; the myelination/neuron-survival gene characterization is supported by the DEG discussion, though inflammation-related subpopulation characterization is less directly shown in the passages. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 1 · introduction · sentence p1.s20]",
+     "text": "here we profile 80,660 droplet-based single-nucleus cortical transcriptomes across 48 individuals with varying degrees of AD pathology"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s51]",
+     "text": "well as 40 transcriptionally distinct subpopulations of cells, some of which are preferentially overrepresented in AD pathology and"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s148]",
+     "text": "LINGO1, which was upregulated in excitatory neurons and oligodendrocytes and is a negative regulator of neuronal survival, axonal integrity, and oligodendrocyte differentiation and myelination26,27;"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s65]",
+     "text": "the cellular subpopulations Ex4, In0, Ast1, and Oli0 were associated with cells that were isolated from subjects with AD-pathology traits—that"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 2,
+   "claim": "The strongest disease-associated changes appear early in pathological progression and are highly cell-type specific.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The passages report that early-pathology changes were large and cell-type specific (95-96% of DEGs in neurons or a single glial type) and that late-stage upregulated genes were shared across cell types with a stress-response association, matching the claim. Minor issue: the 'strongest' changes being early is inferred from DEG counts comparisons rather than an explicit magnitude ranking, and the 95% vs 96% figures differ slightly between passages (same quantity described in different sections, likely rounding/different gene sets). The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 3 · body · sentence p3.s89]",
+     "text": "suggesting that major transcriptional changes appear early in pathological progression."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 3 · body · sentence p3.s88]",
+     "text": "Both up- and downregulated DEGs were highly cell-type specific, with nearly all genes (96%) perturbed either in neurons (excitatory and inhibitory) or in a single glial cell type."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s56]",
+     "text": "Whereas perturbations in gene expression were largely cell-type specific at an early stage of pathology, genes upregulated in late-stage pathology tended to be common across cell types and were associated with a global stress response."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 3,
+   "claim": "Genes upregulated at late stages of pathology are common across cell types and primarily involved in the global stress response.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The results and discussion state that late-stage upregulated genes are shared across cell types and linked to a generalized stress response, matching the claim. Minor overstatement: 'primarily' is stronger than the paper's 'associated with' and 'also associated with autophagy, apoptosis', and the shared set is only 11 genes in the GO analysis. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s56]",
+     "text": "genes upregulated in late-stage pathology tended to be common across cell types and were associated with a global stress response."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 3 · body · sentence p3.s90]",
+     "text": "Comparison of the late-pathology and early-pathology groups revealed common upregulated genes that were shared across cell types"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 3 · body · sentence p3.s92]",
+     "text": "Shared upregulated genes are involved in protein folding (for example, HSP90AA1 and HSPA1A),"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 4,
+   "claim": "Female cells are overrepresented in disease-associated subpopulations.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The paper reports, via hypergeometric overrepresentation tests, that AD-pathology-associated subpopulations are enriched with female cells, and controls for individual contribution and pathology severity. The claim matches this directly. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s88]",
+     "text": "AD-pathology-associated cell subpopulations (Ex4, Ast1, Oli0, and Mic1) were enriched with female cells,"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s89]",
+     "text": "This overrepresentation of female cells was not a result of the disproportionate cell contribution of particular individuals"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s63]",
+     "text": "We observed that cells isolated from female individuals were overrepresented in many of the AD-pathology-associated cell subpopulations;"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 7,
+   "claim": "The study identified 1,031 unique DEGs implicating all major cell types between AD-pathology and no-pathology individuals.",
+   "status": "VERIFIED",
+   "basis": "figure read from the image",
+   "detail": "Figure 1H shows it: Panel h is labelled 'Genes (n = 1,031)' with DEG bars for all six cell types, and panel b gives DEG counts for every cell type.",
+   "rationale": "The number 1,031 unique DEGs spanning all major cell types is reported directly in the results sentence and consistently in the Fig. 1h caption (n = 1,031 DEGs). The only issue is that the claim restates the result sentence itself, but the figure caption independently corroborates the count. The paper states this; the tool found nothing independent to check it against.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s134]",
+     "text": "We compared levels of gene expression in cells isolated from AD-pathology versus no-pathology individuals by cell type (Methods), and identified 1,031 unique differentially expressed genes (DEGs) that implicated all major cell types (Fig. 1a, b, Supplementary Table 2)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s127]",
+     "text": "h, Binary plots indicating with bars whether a gene (column) is a DEG in a given cell type (rows) or not (n = 1,031 DEGs)."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 11,
+   "claim": "RT–qPCR in NeuN-positive nuclei corroborated significant differential expression for five of the six genes tested, including both upregulated and downregulated genes.",
+   "status": "VERIFIED",
+   "basis": "figure read from the image",
+   "detail": "Figure 1C shows it: qPCR bars show significance for BEX1 (*), STMN1 (**), BEX3 (***), LINGO1 (*), MTRNR2L8 (*) and NS for DHFR, giving five of six genes significant.",
+   "rationale": "The results sentence reports exactly the claimed outcome, and the Fig. 1c caption describes the design (NeuN+ FACS nuclei, n = 8 vs 8, two-tailed t-test, with an NS category), which is consistent with some genes being significant and others not. However, the passages do not show the per-gene P values, so the five-of-six count rests on the authors' own statement. The paper states this; the tool found nothing independent to check it against.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s139]",
+     "text": "Quantitative PCR with reverse transcription (RT–qPCR) in nuclei staining positive for the neuronal marker NeuN (isolated by fluorescence-activated cell sorting) corroborated significant differential expression for five of the six genes tested, including both upregulated and downregulated genes (Fig. 1c)."
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 13,
+   "claim": "Bulk data are dominated by expression changes observed at the single-cell level in excitatory neurons and oligodendrocytes, so changes in other cell types, particularly microglia, are not well captured.",
+   "status": "VERIFIED",
+   "basis": "text only",
+   "detail": "",
+   "rationale": "The claim is a reported result from the paper's own analysis. Fig. 1f's caption describes the global consistency analysis, the Methods describe the resampling approach, and the discussion repeats the conclusion. The claim matches the paper's statements closely. The cited passages state the result.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s141]",
+     "text": "In addition, a rank permutation test (Methods) revealed that bulk data are dominated by expression changes observed at the single-cell level in excitatory neurons and oligodendrocytes (Fig. 1f)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s142]",
+     "text": "Consequently, changes in other cell types are not well captured, with microglia particularly underrepresented."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s51]",
+     "text": "bulk RNA is dominated by expression signals of neurons and oligodendrocytes),"
+    }
+   ],
+   "data": []
+  },
+  {
+   "n": 15,
+   "claim": "APOE is strongly upregulated in microglia but downregulated in astrocytes in AD pathology.",
+   "status": "VERIFIED",
+   "basis": "figure read from the image",
+   "detail": "Figure 1G shows it: APOE differential z-score is positive for Mic (about 3, ***) and negative for Ast (about -1.5, *).",
+   "rationale": "The results sentence and the Fig. 1g caption report the data directly: APOE is up in microglia and down in astrocytes in AD-pathology versus no-pathology individuals. The first reviewer's concerns are mostly beyond what the claim asserts. The paper states this; the tool found nothing independent to check it against.",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s144]",
+     "text": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregulated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon ranksum test) (Fig. 1g), which is consistent with studies of AD in human induced pluripotent stem cells22 and in mouse models23–25."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s127]",
+     "text": "g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no-pathology individuals) and astrocytes"
+    }
+   ],
+   "data": []
+  }
+ ]
+}

@@ -21,3 +21,11 @@ video/
 app_runs/
 .venv/
 ui_tests/
+
+# full-paper benchmark: prompts hold the papers' full text; earlier rounds kept locally
+bench/fullpaper/prompts/
+bench/fullpaper/after/
+bench/fullpaper/judge/
+bench/fullpaper/v1/
+bench/fullpaper/v2/
+bench/fullpaper/v3/

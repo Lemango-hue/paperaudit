@@ -1,0 +1,77 @@
+{
+ "pid": "03_Strittmatter_1993_APOE_Alzheimers",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/03_Strittmatter_1993_APOE_Alzheimers.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Apolipoprotein E in cerebrospinal fluid binds to synthetic βA4 peptide with high avidity.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · discussion · sentence p3.s65]",
+     "text": "Using this technique, we have demonstrated high-avidity binding of ApoE in CSF to ,BA4 peptide."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s4]",
+     "text": "ApoE in CSF remained bound to immobilized (A4-(1-40), fA4-(1-28), andj'A4-(12-28) after incubation and washing with phosphate-buffer saline plus 5% SDS."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 1 · introduction · sentence p1.s35]",
+     "text": "We show here that (i) ApoE in cerebrospinal fluid (CSF) binds with high avidity to immobilized ,BA4 peptide"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s4]",
+     "text": "ApoE in CSF remained bound to immobilized (A4-(1-40), fA4-(1-28), andj'A4-(12-28) after incubation and washing with phosphate-buffer saline plus 5% SDS."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s2]",
+     "text": "Guanidine hydrochloride did not elute ApoE from the 3A4-(12-28) peptide but did elute virtually all the ApoE bound to the even-hydropathy control peptide (Fig. 1 Lower, lanes 4)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s4, p3.s2). The paper reports in vitro binding of CSF ApoE to immobilized Aβ4 peptide that survived stringent SDS washing, and explicitly describes this as high-avidity binding; the claim matches the reported in vitro result. Minor caveat: the 'high avidity' characterization rests on a qualitative stringency-wash assay rather than quantitative affinit"
+  },
+  {
+   "id": 2,
+   "claim": "The APOE-e4 allele frequency was 0.50 ± 0.06 in 30 randomly selected affected patients from different Alzheimer disease families, compared with 0.16 ± 0.03 in 91 age-matched unrelated controls (Z = 2.44, P = 0.014).",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s60]",
+     "text": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequency found in the 91 controls (0.16 ± 0.03; Z = 2.44, P"
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 3 · results · sentence p3.s61]",
+     "text": "= 0.014). The allele frequency of APOE-E4 found in our control population was similar to that found in a larger population study (20)."
+    },
+    {
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · paper.pdf · p. 2 · methods · sentence p2.s29]",
+     "text": "Affected individuals used in the allele association study were randomly selected subjects from each of 30 families with familial Alzheimer disease."
+    }
+   ],
+   "data": [
+    {
+     "number": "0.50",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'reported_e4_allele_frequency']"
+    },
+    {
+     "number": "0.06",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'reported_plus_minus_value']"
+    },
+    {
+     "number": "30",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 2 (Affected people, one from each family), column 'people']"
+    },
+    {
+     "number": "0.16",
+     "how": "cell",
+     "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 3 (Age-matched unrelated study controls), column 'reported_e4_allele_frequency']"
+    }
+   ],
+   "tool_reason": "The claimed numbers (0.50 ± 0.06 in 30 patients, 0.16 ± 0.03 in 91 controls, Z = 2.44, P = 0.014) match the results and abstract verbatim, and the methods confirm the random selection of one patient per family. The claim's 'age-matched' description of controls is reported in the results but the methods only say 'unrelated grandparents'. The paper states this and its numbers match the paper's own t"
+  }
+ ]
+}

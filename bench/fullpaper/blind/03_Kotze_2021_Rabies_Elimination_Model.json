@@ -1,0 +1,35 @@
+{
+ "pid": "03_Kotze_2021_Rabies_Elimination_Model",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/03_Kotze_2021_Rabies_Elimination_Model.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Smaller sub-populations have higher probabilities for elimination at the",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 15 · discussion · sentence p15.s4]",
+     "text": "smaller dog populations have higher probabilities for elimination [30]."
+    },
+    {
+     "where": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 13 · results · sentence p13.s15]",
+     "text": "Ecologies that combined a low initial incidence (small, new outbreaks) with low infectivity (low contact rates between dogs) and small sub-populations maximised the probability for elimination (Fig 13)."
+    },
+    {
+     "where": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 10 · results · sentence p10.s7]",
+     "text": "Generally, the probability for elimination, P(elim.) decreased exponentially as the population size increased (see Fig 1)."
+    },
+    {
+     "where": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 11 · results · sentence p11.s3]",
+     "text": "which increasing population from 200 to 16,200 resulted in a decrease of P(elim.) from 0.84 to 0.04."
+    },
+    {
+     "where": "[03_Kotze_2021_Rabies_Elimination_Model · paper.pdf · p. 11 · results · sentence p11.s4]",
+     "text": "Population sizes of 600 or less could reliably affect elimination (>90%) when other independent variables were held at their default values."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s7, p11.s3, p11.s4). The passages report from the model that small sub-populations maximise elimination probability, which supports the claim, but the claim is a truncated sentence and the evidence is mainly a modelling result that the paper itself frames as 'further support'; the claim is stated without the conditions (vaccination coverage, infectiv"
+  }
+ ]
+}

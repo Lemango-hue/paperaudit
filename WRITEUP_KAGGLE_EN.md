@@ -38,8 +38,9 @@ paperaudit is an assistant for a human reviewer, not a judge. It finds where to 
 6. **The authors' code, run.** Their R and Python scripts run in a scratch copy with a time limit. CRAN packages are installed once, a hard-coded `setwd()` is made harmless, and a missing input file is fetched from the repository the paper cites. What the scripts print becomes citable evidence, and so do the outputs already stored in notebooks and logs. What cannot run is explained: the package, the missing file or the error.
 7. **Code against the methods.** A model compares what the methods section says with what the code does. Each difference quotes the paper sentence and the code line, and both are found again in their files.
 8. **What the paper cites but does not include is fetched**: Zenodo, Figshare, Dryad, OSF, Dataverse, GEO, ArrayExpress and GitHub, but only repositories the paper itself names. What cannot be fetched (dbGaP, EGA, "available on request") is listed with the reason.
-9. **An expert assessment held to the same rule.** Claude Opus 5.5 reads the whole paper and writes a senior referee's assessment. Every point must quote a numbered sentence, and a point without a quote is dropped.
-10. **It always delivers.** A rule-based pass writes every dossier first, and the model pass replaces them one by one. If a model does not answer, the rule-based version stays.
+9. **Every part, checked against the whole paper.** Sonnet 5.5 reads the whole paper with its sentence ids and splits each claim into its parts ("4.2% lower earnings" and "mostly women"). A claim is Verified only when every part is shown by another sentence of the results or methods, a table row, a figure caption or the data. A restatement in the abstract, introduction or discussion never counts, and a part with figures needs a sentence that holds them. Otherwise the claim is verified in part and the dossier names the missing part. Every sentence it cites is checked like any other citation.
+10. **An expert assessment held to the same rule.** Claude Opus 5.5 reads the whole paper and writes a senior referee's assessment. Every point must quote a numbered sentence, and a point without a quote is dropped.
+11. **It always delivers.** A rule-based pass writes every dossier first, and the model pass replaces them one by one. If a model does not answer, the rule-based version stays.
 
 ## Design choices
 
@@ -52,6 +53,9 @@ paperaudit is an assistant for a human reviewer, not a judge. It finds where to 
 
 ## Results
 
+- **Blind expert audit of the verdicts on 15 real papers:** separate Claude Opus 5.5 judges read each paper in full and checked every Verified claim without knowing which version of the tool produced it.
+  - Before the part-by-part check, 25 of 59 Verified claims were backed in every part; the rest only in part, none wrong.
+  - With it, 49 of 57 (86%), still none wrong.
 - **Randomly planted errors**, scored automatically:
   - with every check on: 33 of 33 caught (100%), and 0 of 114 clean claims accused;
   - 8 seeds on the starter collection: 98% of 130 errors caught, and 0 of 460 clean claims accused;

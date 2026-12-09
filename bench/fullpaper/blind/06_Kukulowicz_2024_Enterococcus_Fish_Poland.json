@@ -1,0 +1,225 @@
+{
+ "pid": "06_Kukulowicz_2024_Enterococcus_Fish_Poland",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/06_Kukulowicz_2024_Enterococcus_Fish_Poland.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Tests conducted on 24 strains isolated from samples showed their varied sensitivity to tetracyclines.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · methods · sentence p5.s3]",
+     "text": "For all obtained microbiological isolates (n = 24), antimicrobial susceptibility was carried out using four antimicrobial agents"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s9]",
+     "text": "four to tetracycline and vancomycin."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s10]",
+     "text": "Three strains isolated from FS exhibited susceptibility to all tested antibiotics."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · methods · sentence p5.s3]",
+     "text": "For all obtained microbiological isolates (n = 24), antimicrobial susceptibility was carried out using four antimicrobial agents (BioMaxima S.A, Gdansk, Poland) including ampicillin (10 μg), erythromycin (15 μg), tetracycline (30 μg), and vancomycin (30 μg)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s5]",
+     "text": "Out of the 74 analyzed samples, 32.4% (n = 24) exhibited growth of Enterococcus spp., allowing for the preparation of an appropriate suspension (density of 0.5 on the McFarland scale), and antibiotic resistance was assessed for these isolated strains (Fig 2)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 7 · discussion · sentence p7.s5]",
+     "text": "Table 3 row — ANTIBIOTIC (antibiotic content in disk): tetracycline (30μg) | NUMBER OF STRAINS SHOWING:: 4 | 5 | 15"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s3, p6.s5, p7.s5, p6.s8). The passages show 24 Enterococcus strains from fish were tested for susceptibility including tetracycline, with varied patterns of resistance and susceptibility across strains, which matches the claim's wording of varied sensitivity to tetracyclines. The paper states this; the tool found nothing independent to check it agains"
+  },
+  {
+   "id": 2,
+   "claim": "The selection of products (n = 74) was based on their availability and included both fish caught in the Baltic region and products imported from, Vietnam, China, Norway, and European Union (EU) countries.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s17]",
+     "text": "The analyzed products (n = 74, Table 1) were acquired based on their availability in the Tri-City region (Fig 1)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s18]",
+     "text": "Some of the products originated from domestic catches in the Baltic Sea Region, while the remaining aquatic products were imported from countries such as Vietnam, China, Norway, and the EU."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s17]",
+     "text": "The analyzed products (n = 74, Table 1) were acquired based on their availability in the Tri-City region (Fig 1)."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 3 · methods · sentence p3.s18]",
+     "text": "Some of the products originated from domestic catches in the Baltic Sea Region, while the remaining aquatic products were imported from countries such as Vietnam, China, Norway, and the EU."
+    }
+   ],
+   "data": [
+    {
+     "number": "74",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: number of product rows with a recorded ORIGIN (sample selection size) = 74 (recomputed)]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s17, p3.s18). Methods state that the 74 products were selected by availability and comprised domestic Baltic Sea catches plus imports from Vietnam, China, Norway and the EU, matching the claim. Minor wording differences (e.g., 'such as') are not material. The cited passages state the result and the data reproduce its numbers."
+  },
+  {
+   "id": 3,
+   "claim": "The lowest mean Enterococcus counts were found in thawed fish (1.36±0.62 log cfu/g), followed by fish originating from EC (1.94±0.62 log cfu/g) and fish packaged by MAP (1.90±0.83 log cfu/g).",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s17]",
+     "text": "The count of Enterococcus spp. in the examined fish and seafood samples ranged from not detected to 4.27-log cfu/g. The lowest average values were obtained for DF, followed by those originating from EC and packaged using the MAP system, at 1.36±0.62, 1.94±0.62 and 1.90±0.83 log cfu/"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s26]",
+     "text": "1.36±0.62"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s20]",
+     "text": "1.94±0.74"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s29]",
+     "text": "1.90±0.83"
+    }
+   ],
+   "data": [],
+   "tool_reason": "The DF and MAP values in Table 2 match the claim. The EC SD in Table 2 is 0.74, not the claimed 0.62. The paper's own evidence contradicts the claim."
+  },
+  {
+   "id": 4,
+   "claim": "Enterococcus spp. were present in 58.1% of the fish samples analyzed (43 of 74).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s22]",
+     "text": "Number of positive/negative samples: 43(74)– 58.1%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s3]",
+     "text": "Approximately 42% of the samples showed no presence of these bacteria."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s22]",
+     "text": "Table 2 row — Origin: total | Number of positive/negative samples: 43(74)– 58.1% | mean±SD [log cfu/g]: 2.11±0.87"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s22). Table 2 reports 43 positive of 74 samples (58.1%), matching the claim exactly, and the ~42% negative figure in the results text is consistent with this. The 32.4% (n=24) figure refers to isolates selected for antibiotic testing, a different quantity, so it does not contradict the claim. The cited passages state the result."
+  },
+  {
+   "id": 5,
+   "claim": "Enterococcus counts in the examined fish ranged from not detected to 4.27-log cfu/g.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s17]",
+     "text": "The count of Enterococcus spp. in the examined fish and seafood samples ranged from not detected to 4.27-log cfu/g. The lowest average values were obtained for DF, followed by those originating from EC and packaged using the MAP system, at 1.36±0.62, 1.94±0.62 and 1.90±0.83 log cfu/"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s1]",
+     "text": "The highest level (4.27 log cfu/g) of contamination with Enterococcus bacteria was found in individually packaged frozen salmon from Poland,"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s3]",
+     "text": "Among the examined fish samples, approximately 9.5% exhibited enterococci counts ranging from 3.23 to 4.27-log cfu/g. Approximately 42% of the samples showed no presence of these bacteria."
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 6 · results · sentence p6.s1]",
+     "text": "g, respectively. The highest level (4.27 log cfu/g) of contamination with Enterococcus bacteria was found in individually packaged frozen salmon from Poland, followed by bulk-sold fresh shrimp (3.84 log cfu/g) and individually packaged frozen hake (3.62 log cfu/g) from the AC."
+    }
+   ],
+   "data": [
+    {
+     "number": "4.27",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: log10 of the maximum Enterococcus count (cfu/g) across all samples = 4.27 (recomputed)]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s3, p6.s1). The results section states the range from not detected to 4.27-log cfu/g, and p6.s1 confirms 4.27 as the maximum, consistent with the claim. The abstract gives 4.28, a minor rounding discrepancy that does not change the claimed range. The paper states this and the data reproduce its numbers."
+  },
+  {
+   "id": 6,
+   "claim": "Enterococcus occurrence was 34.4% in modified atmosphere packaged fish, 75% in unit-packaged fish, and 76.9% in fish sold in bulk.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s29]",
+     "text": "Number of positive/negative samples: 11(32)– 34.4%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s31]",
+     "text": "Number of positive/negative samples: 12(16)– 75.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s30]",
+     "text": "Number of positive/negative samples: 20(26)– 76.9%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s29]",
+     "text": "Table 2 row — Origin: MAP | Number of positive/negative samples: 11(32)– 34.4% | mean±SD [log cfu/g]: 1.90±0.83"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s31]",
+     "text": "Table 2 row — Origin: UP | Number of positive/negative samples: 12(16)– 75.0% | mean±SD [log cfu/g]: 2.12±0.87"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s30]",
+     "text": "Table 2 row — Origin: SB | Number of positive/negative samples: 20(26)– 76.9% | mean±SD [log cfu/g]: 2.28±0.92"
+    }
+   ],
+   "data": [
+    {
+     "number": "34.4%",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1]: percentage of MAP-packaged fish rows with Enterococcus count > 0 (the UP and SB figures of 75% and 76.9% follow the same method: 12/16 and 20/26) = 34.38 (recomputed)]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s29, p5.s31, p5.s30). Table 2 rows report exactly the claimed percentages for MAP (34.4%), UP (75.0%) and SB (76.9%), matching the claim's values. The paper states this and the data reproduce its numbers."
+  },
+  {
+   "id": 7,
+   "claim": "Enterococcus occurrence was 55% in frozen fish, 70.6% in fresh/raw fish, 30% in thawed fish, and 50% in smoked fish.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s25]",
+     "text": "Origin: FS | Number of positive/negative samples: 24 (34)– 70.6%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s24]",
+     "text": "Origin: F | Number of positive/negative samples: 11(20)– 55.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s26]",
+     "text": "Origin: DF | Number of positive/negative samples: 3(10)– 30.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · Table 2 · sentence p5.s27]",
+     "text": "Origin: S | Number of positive/negative samples: 5(10)– 50.0%"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s24]",
+     "text": "Table 2 row — Origin: F | Number of positive/negative samples: 11(20)– 55.0% | mean±SD [log cfu/g]: 2.32±1.01"
+    },
+    {
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · paper.pdf · p. 5 · results · sentence p5.s25]",
+     "text": "Table 2 row — Origin: FS | Number of positive/negative samples: 24 (34)– 70.6% | mean±SD [log cfu/g]: 2.14±0.87"
+    }
+   ],
+   "data": [
+    {
+     "number": "55%",
+     "how": "recomputed",
+     "where": "[06_Kukulowicz_2024_Enterococcus_Fish_Poland · data/S1_Dataset_minimal_data_set.xlsx [Arkusz1], data/S1_Dataset_minimal_data_set.xlsx [positive samples ]: percentage of frozen (MoS = F) fish samples with Enterococcus detected, computed as positive rows over all frozen rows = 55 (recomputed)]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s24, p5.s25, p5.s26, p5.s27). Table 2 reports positive counts and percentages for frozen (11/20 = 55%), fresh/raw (24/34 = 70.6%), thawed (3/10 = 30%), and smoked (5/10 = 50%) samples, exactly matching the claimed values. The paper states this and the data reproduce its numbers."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "pid": "09_Bhat_2024_Flapping_Wings_Water_Surface",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/09_Bhat_2024_Flapping_Wings_Water_Surface.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "The peak instantaneous lift and drag coefficients were observed at time t/T = 0.25.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "Note that the peak values of CL and CD were observed to be reached before t/T = 0.25."
+    }
+   ],
+   "data": [],
+   "tool_reason": "The results say the peaks were reached before t/T = 0.25, not at t/T = 0.25. The claim states that exact time. The paper's own evidence contradicts the claim."
+  },
+  {
+   "id": 2,
+   "claim": "The study revealed an enhancement in aerodynamic forces closer to the water surface.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s22]",
+     "text": "this data clearly shows a significant influence of the proximity of the wing to the water surface on the aerodynamic forces."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+     "text": "our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s10]",
+     "text": "the experiments show enhancements in the lift and drag forces acting on the wing when it moves closer to the surface in both arrangements."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s17]",
+     "text": "In both SLE and STE arrangements, as the wing moves away from the surface, indicated by an increase in h=\u0016c, the values of CL and CD start to decrease."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s19]",
+     "text": "However, the overall change in the peak values is approximately 50%, which is significant."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s17, p7.s19). Multiple results passages report that proximity to the water surface significantly influences forces and that the experiments show enhancements when the wing approaches the surface in both arrangements, supporting the claim. However, the passages describe a different trend very close to the surface and sudden force enhancements, so the c"
+  },
+  {
+   "id": 3,
+   "claim": "The aerodynamic performance of a flapping wing in close proximity to the water surface was investigated experimentally at Re = 3400.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s7]",
+     "text": "A rectangular wing was flapped symmetrically underwater at the Reynolds number of Re = 3400 with kinematics similar to those of hovering bees and wasps."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · introduction · sentence p3.s6]",
+     "text": "The present study involves an experimental investigation of the proximity of the water surface on an underwater flapping wing."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · methods · sentence p3.s14]",
+     "text": "Experiments were conducted on an underwater flapping wing placed in a water tank."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 9 · results · sentence p9.s10]",
+     "text": "Overall, our measurements show a significant influence of the proximity of the water surface on the lift and drag coefficients."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 3 · methods · sentence p3.s14]",
+     "text": "Experiments were conducted on an underwater flapping wing placed in a water tank."
+    },
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 5 · methods · sentence p5.s13]",
+     "text": "In each arrangement, the clearance between the water surface and the topmost wing edge h was initially fixed and the wing was allowed to flap for 10 cycles."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s14, p5.s13, p4.s26, p4.s6). The passages state that an experimental study of a flapping wing near the water surface was conducted at Re = 3400, with measured force coefficients showing significant proximity effects, matching the claim. The cited passages state the result."
+  }
+ ]
+}

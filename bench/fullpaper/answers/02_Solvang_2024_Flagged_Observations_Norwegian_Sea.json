@@ -1,0 +1,17 @@
+{"claims": [
+{"n": 1, "parts": [{"part": "FO analysis applied to all available time series", "sentences": ["p7.s10", "p11.s13"]}, {"part": "helps identify series to prioritize in an IEA", "sentences": ["p13.s5", "p13.s7"]}]},
+{"n": 2, "parts": [{"part": "structural time series model with stochastic trend model estimates the long-term trend", "sentences": ["p3.s12", "p5.s30"]}]},
+{"n": 3, "parts": [{"part": "model adopts a state space representation", "sentences": ["p3.s26"]}, {"part": "trend component estimated by Kalman filter algorithm", "sentences": ["p4.s38", "p4.s43"]}]},
+{"n": 4, "parts": [{"part": "Kalman filter gives one- or multi-step-ahead predictions", "sentences": ["p5.s33", "p5.s34"]}, {"part": "using all past information from the data", "sentences": ["p5.s37", "p5.s40"]}]},
+{"n": 5, "parts": [{"part": "forecast bands estimated around predicted trends", "sentences": ["p6.s18"]}, {"part": "observations outside the bands identified as flagged observations", "sentences": ["p8.s12", "p8.s13"]}]},
+{"n": 6, "parts": [{"part": "procedure assesses whether all recent observations together deviate from predicted trend (unexpected tendency)", "sentences": ["p6.s21", "p6.s22"]}]},
+{"n": 7, "parts": [{"part": "flagged observations provide basis for communicating with managers and stakeholders", "sentences": []}]},
+{"n": 8, "parts": [{"part": "FO analysis corresponds to a scoping exercise guiding assessment work", "sentences": []}, {"part": "can also be used for communication", "sentences": []}]},
+{"n": 9, "parts": [{"part": "Bayesian state space framework used", "sentences": []}, {"part": "more theoretically appropriate than Box Jenkins for short marine time series", "sentences": []}]},
+{"n": 10, "parts": [{"part": "no null hypothesis statistical testing when the trend is estimated", "sentences": []}]},
+{"n": 11, "parts": [{"part": "put should not be used for testing statistical significance", "sentences": []}, {"part": "put is a tool for prioritisation and communication", "sentences": []}]},
+{"n": 12, "parts": [{"part": "several unexpected tendencies identified in the examples", "sentences": ["p13.s5", "p13.s7", "p11.s19"]}, {"part": "threshold for put is conservative (0.05j)", "sentences": ["p7.s3"]}]},
+{"n": 13, "parts": [{"part": "FO analysis focuses on deviations from expected trend for most recent years", "sentences": ["p3.s6"]}, {"part": "gives a different perspective than anomaly plots", "sentences": []}]},
+{"n": 14, "parts": [{"part": "with seven-years prediction, observations from two years fall outside the expected trend", "sentences": ["p8.s12", "p8.s13"]}]},
+{"n": 15, "parts": [{"part": "FO analysis gives an overview of recent dynamics of all measured elements, highlighting variables with unexpected change", "sentences": ["p11.s19", "p13.s5"]}, {"part": "should facilitate dialogue between scientists and stakeholders", "sentences": []}]}
+]}

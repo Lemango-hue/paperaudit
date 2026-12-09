@@ -389,6 +389,72 @@ class Guarded(LLM):
         return self._call(self.inner.complete_json_images, system, user, images, max_tokens, retries)
 
 
+class SessionLLM(LLM):
+    """Claude through the local Claude Code command line (`claude -p`), billed to the signed-in Claude plan instead of
+    an API key: for testing the pipeline without spending API credit. ANTHROPIC_API_KEY is removed from the child's
+    environment so the plan's sign-in is used. Tools are off; images are written to a temporary folder and the model
+    may only Read that folder. The tokens it reports are tracked at API prices, as an estimate of what the API would
+    cost."""
+    ALIASES = {"claude-haiku-5-5": "haiku", "claude-sonnet-5-5": "sonnet", "claude-opus-5-5": "opus"}
+    vision = True
+
+    def __init__(self, model: str | None = None):
+        import shutil
+
+        self.model = model or os.environ.get("PAPERAUDIT_MODEL", DEFAULT_MODEL)
+        self.exe = shutil.which("claude") or shutil.which("claude.cmd") or shutil.which("claude.exe")
+        if not self.exe:
+            raise RuntimeError("the claude command line is not installed")
+        self.referee = None
+        self.price = PRICES.get(self.model, (0.0, 0.0))
+        self.name = f"session:{self.model}"
+
+    def _run(self, system: str, user: str, tools: str = "", add_dir: str = "") -> str:
+        import json as _json
+        import subprocess
+
+        env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
+        cmd = [self.exe, "-p", "--model", self.ALIASES.get(self.model, self.model), "--output-format", "json",
+               "--no-session-persistence", "--system-prompt", system, "--tools", tools or ""]
+        if add_dir:
+            cmd += ["--add-dir", add_dir, "--allowedTools", "Read"]
+        last = None
+        for attempt in range(3):
+            r = subprocess.run(cmd, input=user, capture_output=True, text=True, encoding="utf-8", env=env,
+                               timeout=900)
+            try:
+                out = _json.loads(r.stdout)
+            except ValueError:
+                last = RuntimeError(f"claude -p gave no JSON (exit {r.returncode}): {(r.stderr or r.stdout)[:200]}")
+                continue
+            u = out.get("usage") or {}
+            self.track(u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
+                       u.get("output_tokens", 0), step=_step_of(system), cached=u.get("cache_read_input_tokens", 0))
+            if out.get("is_error"):
+                last = RuntimeError(f"claude -p error: {str(out.get('result'))[:200]}")
+                continue
+            return str(out.get("result") or "")
+        raise last
+
+    def complete(self, system: str, user, max_tokens: int = 2048) -> str:
+        if not isinstance(user, str):
+            user = "\n".join(b.get("text", "") for b in user if isinstance(b, dict))
+        return self._run(system if isinstance(system, str) else str(system), user)
+
+    def complete_images(self, system: str, user: str, images: list, max_tokens: int = 2048) -> str:
+        import tempfile
+
+        with tempfile.TemporaryDirectory(prefix="pa_img_") as d:
+            paths = []
+            for i, png in enumerate(images):
+                f = os.path.join(d, f"page_{i + 1}.png")
+                with open(f, "wb") as fh:
+                    fh.write(png)
+                paths.append(f)
+            note = "Read these page images first (in order), then answer:\n" + "\n".join(paths) + "\n\n"
+            return self._run(system, note + user, tools="Read", add_dir=d)
+
+
 def make_llm(backend: str = "auto", model: str | None = None, preflight: bool = True) -> Optional[LLM]:
     """The model backend, or None for rules only. With preflight, one tiny request checks that the backend
     answers; if it does not (missing package, bad key, no server), the run goes on with rules and says why
@@ -417,13 +483,14 @@ def make_llm(backend: str = "auto", model: str | None = None, preflight: bool = 
             warn(f"{llm.name} did not answer ({type(e).__name__}: {str(e)[:160]}); continuing with rules")
             BACKEND_NOTE = f"{llm.name} did not answer the preflight request ({type(e).__name__}); rules used"
             return None
-    if isinstance(llm, AnthropicLLM):
+    if isinstance(llm, (AnthropicLLM, SessionLLM)):
+        kind = type(llm)
         # the referee: a stronger model that checks every "contradicted" of the main one and reads figures
         # (PAPERAUDIT_REFEREE=none to switch it off; the same model as the main one means no referee)
         ref = os.environ.get("PAPERAUDIT_REFEREE", REFEREE_MODEL).strip()
         if ref and ref.lower() != "none" and ref != llm.model:
             try:
-                llm.referee = Guarded(AnthropicLLM(ref))
+                llm.referee = Guarded(kind(ref))
             except Exception as e:
                 warn(f"referee {ref} unavailable ({type(e).__name__}); none used")
         # the second opinion: a stronger model re-judges a claim the main one found backed only in part or not at all
@@ -431,7 +498,7 @@ def make_llm(backend: str = "auto", model: str | None = None, preflight: bool = 
         sec = os.environ.get("PAPERAUDIT_SECOND", SECOND_MODEL).strip()
         if sec and sec.lower() != "none" and sec != llm.model:
             try:
-                llm.second = Guarded(AnthropicLLM(sec))
+                llm.second = Guarded(kind(sec))
             except Exception as e:
                 warn(f"second opinion {sec} unavailable ({type(e).__name__}); none used")
     BACKEND_NOTE = f"{llm.name}" + (f" (referee {llm.referee.name})" if getattr(llm, "referee", None) else "")
@@ -559,6 +626,8 @@ def _auto_without_env(model: str | None, preflight: bool) -> Optional[LLM]:
 def _build(backend: str, model: str | None) -> Optional[LLM]:
     if backend == "anthropic":
         return AnthropicLLM(model)
+    if backend == "session":
+        return SessionLLM(model)
     if backend == "ollama":
         return OllamaLLM(model)
     if backend in ("openai", "vllm"):

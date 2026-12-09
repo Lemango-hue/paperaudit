@@ -1,0 +1,60 @@
+{
+ "pid": "05_Mathys_2019_Alzheimers_Single_Cell",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/05_Mathys_2019_Alzheimers_Single_Cell.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Female cells are overrepresented in disease-associated subpopulations.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s88]",
+     "text": "AD-pathology-associated cell subpopulations (Ex4, Ast1, Oli0, and Mic1) were enriched with female cells,"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s89]",
+     "text": "This overrepresentation of female cells was not a result of the disproportionate cell contribution of particular individuals"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 5 · discussion · sentence p5.s63]",
+     "text": "We observed that cells isolated from female individuals were overrepresented in many of the AD-pathology-associated cell subpopulations;"
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 4 · body · sentence p4.s88]",
+     "text": "We identified robust differences in the association of AD pathology between cells from female versus male individuals (Fig. 3d)— AD-pathology-associated cell subpopulations (Ex4, Ast1, Oli0, and Mic1) were enriched with female cells, whereas no-pathology subpopulations (Ex6, Ast0, and Oli1) were enriched with male cells."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s88). The paper reports, via hypergeometric overrepresentation tests, that AD-pathology-associated subpopulations are enriched with female cells, and controls for individual contribution and pathology severity. The claim matches this directly. The cited passages state the result."
+  },
+  {
+   "id": 2,
+   "claim": "The response to AD pathology is heterogeneous between cell types, with changes in gene expression, including directionality, conditional on cell type.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s137]",
+     "text": "These contrasting observations on the number and dominant directionality of DEGs reveal a heterogeneous response to AD pathology between cell types—a recurrent theme that we observed throughout the study."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s150]",
+     "text": "Overall, these results indicate that all major cell types are affected at the transcriptional level by AD pathology, and that single-cell-level resolution is critical because changes in gene expression—including directionality—can be conditional on cell type."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 3 · body · sentence p3.s94]",
+     "text": "In contrast with upregulated genes, downregulated genes mostly showed cell-type-specific changes."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s135]",
+     "text": "Neurons showed a strong signature of repression—75% of DEGs in excitatory and 95% in inhibitory neurons were downregulated— whereas most DEGs in oligodendrocytes, astrocytes, and microglia were upregulated (53–63%)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s144]",
+     "text": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregulated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon ranksum test) (Fig. 1g), which is consistent with studies of AD in human induced pluripotent stem cells22 and in mouse models23–25."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p2.s135, p2.s144). The passages report differing DEG numbers and dominant directionality across cell types, plus cell-type-specific shifts in directionality (e.g., OPCs), which backs the heterogeneity claim. The first reviewer's causal concern is minor, because 'conditional on' here means statistical dependence, not causation. The paper states this; the "
+  }
+ ]
+}

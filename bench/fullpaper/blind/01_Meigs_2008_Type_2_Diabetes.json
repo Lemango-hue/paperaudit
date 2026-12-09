@@ -1,0 +1,316 @@
+{
+ "pid": "01_Meigs_2008_Type_2_Diabetes",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/01_Meigs_2008_Type_2_Diabetes.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "In models adjusted for sex and family history or for simple clinical risk factors, the genotype score appropriately reclassified no more than 2.6% of participants (P≥0.17).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s16]",
+     "text": "In the models adjusted for sex and family history or for simple clinical risk factors, the genotype score appropriately reclassified smaller proportions of participants (≤2.6%, P≥0.17)."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s38]",
+     "text": "P value | 0.17"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s24]",
+     "text": "Table row — Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*: Net reclassification improvement — % | 2.60"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s37]",
+     "text": "Table row — Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*: Net reclassification improvement — % 2.13"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s25]",
+     "text": "Table row — Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*: P value 0.22"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s38]",
+     "text": "Table row — Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*: P value | 0.17"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p9.s24, p9.s37, p9.s25, p9.s38). The claim restates the paper's results sentence (≤2.6%, P≥0.17) for the sex/family-history and simple-clinical-risk-factor models, and a Table 4 P value of 0.17 is consistent with the P≥0.17 bound. The individual reclassification percentages for these models are not visible in the table fragments, so the 2.6% figure rests"
+  },
+  {
+   "id": 2,
+   "claim": "In the model adjusted for the common clinical risk factors, the genotype score did not significantly improve the C statistic (0.900 without versus 0.901 with the score, P = 0.49).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s30]",
+     "text": "C statistic | 0.900 | 0.901"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s32]",
+     "text": "P value for difference | 0.49"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s1]",
+     "text": "Model 3: adjusted for simple clinical risk factors"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s12]",
+     "text": "Bwithout the genotype score (0.900) and did not improve significantly with the score,"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s30]",
+     "text": "Table row — Table 3. (Continued.): C statistic | 0.900 | 0.901"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 8 · results · sentence p8.s1]",
+     "text": "Table row — Table 3. (Continued.): Model Prediction Model Without Genotype Score With Genotype Score Model 3: adjusted for simple clinical risk factors"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.900",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.901",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.49",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'p_value_for_difference']"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s30, p8.s1, p8.s32). Table 3 (Model 3, adjusted for simple clinical risk factors) reports a C statistic of 0.900 without and 0.901 with the genotype score, with P = 0.49 for the difference, and the text states it did not improve significantly. The cited passages state the result and its numbers match the paper's own transcription of its table (not an "
+  },
+  {
+   "id": 3,
+   "claim": "We genotyped single-nucleotide polymorphisms (SNPs) at 18 loci associated with diabetes in 2377 participants of the Framingham Offspring Study.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 3 · methods · sentence p3.s11]",
+     "text": "Genotype Frequencies, and Individual Associations with Diabetes among Participants in the Framingham Offspring Study for 18 Single-Nucleotide Polymorphisms (SNPs)"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 4 · methods · sentence p4.s6]",
+     "text": "We used two recent diabetes genomewide association studies10,13 to select 17 SNPs confirmed to be associated with type 2 diabetes in populations of European ancestry."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 4 · methods · sentence p4.s8]",
+     "text": "Using these 18 SNPs, we constructed a genotype score ranging from 0 to 36 on the basis of the number of risk alleles."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 4 · methods · sentence p4.s9]",
+     "text": "Genotyping was performed with the use of iPLEX (Sequenom).24"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 3 · methods · sentence p3.s4]",
+     "text": "For 2377 of these participants, complete phenotypic and follow-up data over the course of one or more observational periods were available, as well as complete information on at least 15 of 18 genotyped SNPs."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 2 · methods · sentence p2.s26]",
+     "text": "* The sample comprised 2377 participants for whom no data were missing, with 6130 person-examinations and 255 cases of diabetes observed over three periods (35 cases in the first period, 40 in the second, and 180 in the third)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s6, p4.s8, p4.s9, p3.s4, p2.s26). The table titles support 18 SNPs analysed in Framingham Offspring participants, but no passage gives the sample size of 2377."
+  },
+  {
+   "id": 4,
+   "claim": "There were 255 new cases of diabetes during 28 years of follow-up.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s22]",
+     "text": "Through the end of follow-up, 255 cases of diabetes accumulated over 6130 person-examinations."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 2 · methods · sentence p2.s26]",
+     "text": "with 6130 person-examinations and 255 cases of diabetes observed over three periods"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s22]",
+     "text": "Through the end of follow-up, 255 cases of diabetes accumulated over 6130 person-examinations."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 2 · methods · sentence p2.s26]",
+     "text": "* The sample comprised 2377 participants for whom no data were missing, with 6130 person-examinations and 255 cases of diabetes observed over three periods (35 cases in the first period, 40 in the second, and 180 in the third)."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · methods · sentence p5.s4]",
+     "text": "We used pooled logistic-regression models with generalized estimating equations to examine the association between the genotype score and the risk that diabetes would develop over the course of 28 years."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s5]",
+     "text": "Panel A shows the distribution of participants in the Framingham Offspring Study according to genotype score, stratified according to persons in whom diabetes developed over a period of 28 years of follow-up and those in whom diabetes did not develop."
+    }
+   ],
+   "data": [
+    {
+     "number": "255",
+     "how": "sum",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/figure_1b_diabetes_incidence_counts.csv, column 'incident_diabetes_cases': sum of 3 values]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s22, p2.s26, p5.s4, p6.s5). Key figures of the claim were not found in the backing passages. Multiple passages report 255 cases of diabetes over the 28-year follow-up, consistent with the claim. The count is across three examination periods and 6130 person-examinations, which the claim omits but does not contradict."
+  },
+  {
+   "id": 5,
+   "claim": "The C statistic for the sex-adjusted model improved significantly from 0.534 without the genotype score to 0.581 with the score (P = 0.01).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s28]",
+     "text": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "C statistic | 0.534 | 0.581"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s13]",
+     "text": "P value for difference | 0.01"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: C statistic | 0.534 | 0.581"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s4]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: Model Prediction Model Without Genotype Score With Genotype Score Model 1: adjusted for sex Male sex vs. female sex"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s13]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: P value for difference | 0.01"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.534",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.581",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.01",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'p_value_for_difference']"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s11, p7.s4, p7.s13). The sex-adjusted C statistics of 0.534 without and 0.581 with the genotype score, with P = 0.01, are reported consistently in the abstract, results text, and Table 3. The claim's wording 'improved significantly' matches the reported P value. The cited passages state the result and its numbers match the paper's own transcription of"
+  },
+  {
+   "id": 6,
+   "claim": "In the model adjusted for sex and family history of diabetes, the genotype score did not significantly improve the C statistic (0.595 without versus 0.615 with the score, P = 0.11).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 5 · results · sentence p5.s29]",
+     "text": "In a model adjusted for sex and self-reported family history of diabetes, the C statistic was modest without the genotype score (0.595) and did not improve significantly with the score."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "C statistic 0.595 0.615"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s30]",
+     "text": "P value for difference 0.11"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s28]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: C statistic 0.595 0.615"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s17]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: Model 2: adjusted for sex and self-reported family history"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s30]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: P value for difference 0.11"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.595",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'c_statistic_without_score']"
+    },
+    {
+     "number": "0.615",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'c_statistic_with_score']"
+    },
+    {
+     "number": "0.11",
+     "how": "cell",
+     "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'p_value_for_difference']"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s28, p7.s17, p7.s30). The Table 3 C statistics (0.595 without, 0.615 with the score) and the P value for the difference (0.11) match the claim, and the results text states the improvement was not significant in the sex- and family-history-adjusted model. The table layout places the P value under this model only by inference, since the row is not expli"
+  },
+  {
+   "id": 7,
+   "claim": "The genotype score appropriately reclassified at most 4% of subjects.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s15]",
+     "text": "the genotype score appropriately reclassified 4.1% of the participants (P = 0.004),"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s16]",
+     "text": "appropriately reclassified smaller proportions of participants (≤2.6%, P≥0.17)."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s15]",
+     "text": "In the model that was adjusted for sex alone, the genotype score appropriately reclassified 4.1% of the participants (P = 0.004), primarily by reclassifying lower-risk persons into higher-risk categories."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 6 · results · sentence p6.s16]",
+     "text": "In the models adjusted for sex and family history or for simple clinical risk factors, the genotype score appropriately reclassified smaller proportions of participants (≤2.6%, P≥0.17)."
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 9 · results · sentence p9.s11]",
+     "text": "Table row — Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*: Net reclassification improvement — % 4.1"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s15, p6.s16, p9.s11). Key figures of the claim were not found in the backing passages. The maximum across models is 4.1% (sex-only model), and the other models are ≤2.6%. 4.1% is consistent with 'at most 4%' under rounding."
+  },
+  {
+   "id": 8,
+   "claim": "The sex-adjusted odds ratio for diabetes was 1.12 per risk allele (95% confidence interval, 1.07 to 1.17).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s8]",
+     "text": "Odds ratio — 1.12"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s9]",
+     "text": "95% CI | — | 1.07–1.17"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s8]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: Odds ratio — 1.12"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s4]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: Model Prediction Model Without Genotype Score With Genotype Score Model 1: adjusted for sex Male sex vs. female sex"
+    },
+    {
+     "where": "[01_Meigs_2008_Type_2_Diabetes · paper.pdf · p. 7 · results · sentence p7.s9]",
+     "text": "Table row — Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*: 95% CI | — | 1.07–1.17"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s8, p7.s4, p7.s9). Table 3 reports an odds ratio of 1.12 with a 95% CI of 1.07–1.17 in the same table block, which matches the claimed value and interval. The passages do not explicitly label that cell as the sex-adjusted per-risk-allele model, so the match relies on table layout. The paper states this; the tool found nothing independent to check it a"
+  }
+ ]
+}

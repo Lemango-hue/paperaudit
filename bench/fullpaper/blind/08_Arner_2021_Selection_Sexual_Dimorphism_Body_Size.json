@@ -1,0 +1,130 @@
+{
+ "pid": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "Genes with known roles in sexual differentiation are significantly enriched for co-localization with SexDiff-associated SNPs compared to phenotype-associated SNPs without sex differences (2.73-fold enrichment; permutation test; P = 0.0041).",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s19]",
+     "text": "resulting in an enrichment ratio = 2.73 (0.0556/0.0204)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s5]",
+     "text": "The observed proportion of GO:0007548 genes is very unlikely to be explained by chance at the most stringent FDR<0.001 threshold (P = 0.0041; Fig 2B),"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s19]",
+     "text": "In contrast, the 108,882 non-SexDiff-associated but still phenotypeassociated SNPs for this same FDR threshold were located within or nearby 52 unique GO:0007548 genes and 2,544 total genes, for a proportion of 0.0204, resulting in an enrichment ratio = 2.73 (0.0556/0.0204)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s5]",
+     "text": "The observed proportion of GO:0007548 genes is very unlikely to be explained by chance at the most stringent FDR<0.001 threshold (P = 0.0041; Fig 2B), with increasing probability for the FDR thresholds of 0.005, 0.01, and 0.05 (P = 0.0513, P = 0.0829, and P = 0.2111, respectively; S1 Fig)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s3]",
+     "text": "We repeated this process 10,000 times for each FDR cutoff and compared the resulting distributions to the actual number of GO:0007548 genes co-localized with at least one SexDiffassociated SNP to calculate empirical P-values."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s19, p6.s5, p6.s3). The 2.73-fold enrichment and P = 0.0041 from the permutation test at FDR<0.001 are directly reported in the results and figure caption, matching the claim. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 2,
+   "claim": "The identified SexDiff-associated variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s16]",
+     "text": "Before proceeding, we sought to confirm that these identified variants are disproportionately associated with greater phenotype effect sizes in the sex with the stronger association value, and not merely with lower trait value variance."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s11]",
+     "text": "Each of the five sets of female SexDiff-associated SNPs had strongly positive average ratios, meaning that the female effect sizes for these SNPs were larger than the male effect sizes, and vice versa for the male SexDiff-associated SNPs"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s14]",
+     "text": "Mean log2 ratios for each of the 10 SexDiff-associated SNPs were also significantly different from the corresponding mean log2 ratios of the phenotype-associated SNPs"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s15]",
+     "text": "These results confirm that our statistical process successfully and reliably identifies SNPs with sex disproportionate effects on phenotypic trait variation."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s11]",
+     "text": "Each of the five sets of female SexDiff-associated SNPs had strongly positive average ratios, meaning that the female effect sizes for these SNPs were larger than the male effect sizes, and vice versa for the male SexDiff-associated SNPs (Fig 3A)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s12]",
+     "text": "Mean log2 ratios were significantly different from 0 for each of the 10 SexDiff-associated SNP subset (one-sided t-tests; P = 3.3x10-5 and lower; FDR = 3.3x10-5 and lower; S3 and S4 Tables)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p8.s11, p8.s12, p8.s13, p8.s14). The passages report that SexDiff-associated SNPs have larger effect-size ratios in the expected sex, with permutation tests versus all phenotype-associated SNPs, which backs the claim. However, the passages do not clearly show the separate control for lower trait variance that the claim's 'and not merely' wording implies,"
+  },
+  {
+   "id": 3,
+   "claim": "There is no evidence of positive selection on sex difference-associated alleles for any other studied trait.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s13]",
+     "text": "our failure to reject the null hypothesis for each of these four traits should not be interpreted as evidence that no selection on them occurred."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s14]",
+     "text": "we did find evidence that the average frequencies of alleles disproportionately associated with greater female body fat percentage significantly increased over the past ~3,000 years, a pattern consistent with polygenic adaptation."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s14]",
+     "text": "a potential signature of polygenic selection on this sub-trait."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s12]",
+     "text": "For nine of the comparisons, trait-SDS distributions for the sets of pruned SexDiff-associated SNPs were not significantly different (following FDR adjustment for ten tests) from those for SNPs associated with the corresponding general phenotype (Fig 3B and S5 Table)."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 10 · results · sentence p10.s18]",
+     "text": "Absolute iHS values were not significantly different for any of the sets of SexDiff-associated SNPs relative to the corresponding phenotype-associated SNPs (S2 Fig and S7 Table)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p10.s12, p10.s18). The passages indicate null results for the other traits, but the paper explicitly cautions that failure to reject the null is not evidence of no selection, and it reports a positive signal for female body fat percentage. The claim's unqualified 'no evidence' wording is closer to the abstract's phrasing, but the passages do not fully es"
+  },
+  {
+   "id": 4,
+   "claim": "After confirming the biological plausibility of these loci, we used a population genomics approach to study the recent (over the past ~3,000 years) evolutionary histories of these loci in this population.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 8 · results · sentence p8.s18]",
+     "text": "We next tested whether the SexDiff-associated SNPs identified in our analyses are significantly enriched for signatures of recent (~3,000 years) positive selection, using the Singleton Density Score statistic (SDS) [20]."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 12 · methods · sentence p12.s20]",
+     "text": "In order to confirm the biological plausibility of our SexDiff-associated SNPs, we tested whether regions of the genome functionally linked to sexual differentiation are more likely than expected by chance"
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 11 · discussion · sentence p11.s2]",
+     "text": "We confirmed the biological plausibility of these results by showing that genes with known roles in sexual differentiation are significantly enriched for SexDiff-associated SNPs."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 14 · methods · sentence p14.s9]",
+     "text": "To test the hypothesis that SexDiff-associated SNPs have been affected by recent (past ~3,000 years) positive selection in recent human evolution, we used the Singleton Density Score (SDS) statistic [20]."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 5 · results · sentence p5.s8]",
+     "text": "Prior to conducting evolutionary analyses on the anthropometric trait SexDiff-associated SNPs, we assessed their biological plausibility in two ways."
+    },
+    {
+     "where": "[08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size · paper.pdf · p. 6 · results · sentence p6.s5]",
+     "text": "The observed proportion of GO:0007548 genes is very unlikely to be explained by chance at the most stringent FDR<0.001 threshold (P = 0.0041; Fig 2B), with increasing probability for the FDR thresholds of 0.005, 0.01, and 0.05 (P = 0.0513, P = 0.0829, and P = 0.2111, respectively; S1 Fig)."
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p5.s8, p6.s5, p8.s18, p14.s9). The passages show a biological plausibility check (GO enrichment, GWAS pleiotropy) followed by population genomic analysis (SDS, a ~3,000-year selection statistic) of the SexDiff-associated SNPs in the British population, matching the claim's sequence and scope. The cited passages state the result."
+  }
+ ]
+}
