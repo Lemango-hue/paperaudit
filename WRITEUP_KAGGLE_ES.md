@@ -69,6 +69,10 @@ paperaudit es un ayudante del revisor humano, no un juez. Encuentra dónde mirar
 - **Auditoría ciega de los veredictos en 15 papers reales:** jueces aparte (Claude Opus 5.5) leyeron cada paper completo y revisaron cada afirmación Verified sin saber qué versión de la herramienta la produjo.
   - Antes de la comprobación por partes, 25 de 59 Verified estaban respaldadas en todas sus partes; el resto solo en parte, ninguna falsa.
   - Con ella, 49 de 57 (86 %), y ninguna falsa. Otra ronda de jueces a ciegas, ya con las figuras leídas, dio 57 de 60 (95 %), ninguna falsa: los jueces varían, así que léase entre 86 y 95 %.
+- **Prueba a ciegas en 8 papers que la herramienta nunca había visto** (un estudio de casos y controles de epidemiología, dos estudios clínicos, una revisión, un estudio cualitativo de políticas, un software de astrofísica, uno de aprendizaje automático y un paper retractado):
+  - de las afirmaciones marcadas Verified, 37 de 49 (76 %) estaban respaldadas en todas sus partes y el resto en parte; ninguna falsa. En papers nuevos, esta es la cifra honesta.
+  - las dos marcadas Contradicted eran errores reales: el resumen dice 43 pacientes de un tipo; los resultados y la tabla, 45.
+  - el paper retractado no se avisaba al principio; ahora un paper marcado RETRACTED en su primera página se recomienda rechazar, y el dossier dice por qué.
 - **Errores plantados al azar** y puntuados de forma automática:
   - con todo activado: 33 de 33 detectados (100 %), y 0 de 114 afirmaciones limpias acusadas;
   - con 8 semillas en la colección inicial: 98 % de 130 errores, y 0 de 460 afirmaciones limpias acusadas;

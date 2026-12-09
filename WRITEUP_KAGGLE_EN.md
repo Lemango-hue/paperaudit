@@ -56,6 +56,10 @@ paperaudit is an assistant for a human reviewer, not a judge. It finds where to 
 - **Blind expert audit of the verdicts on 15 real papers:** separate Claude Opus 5.5 judges read each paper in full and checked every Verified claim without knowing which version of the tool produced it.
   - Before the part-by-part check, 25 of 59 Verified claims were backed in every part; the rest only in part, none wrong.
   - With it, 49 of 57 (86%), still none wrong. A second blind judging, with the figures read, gave 57 of 60 (95%), none wrong: judges differ, so read it as 86 to 95%.
+- **Blind test on 8 papers the tool had never seen** (an epidemiology case-control study, two clinical studies, a review, a qualitative policy study, an astrophysics software paper, a machine-learning paper and a retracted paper):
+  - of the claims marked Verified, 37 of 49 (76%) were backed in every part and the rest in part; none wrong. On unseen papers this is the honest figure.
+  - both claims marked Contradicted were real errors: the abstract says 43 patients of one kind, the results and the table say 45.
+  - the retracted paper was not flagged at first; now a paper marked RETRACTED on its first page is recommended for rejection, and the dossier says why.
 - **Randomly planted errors**, scored automatically:
   - with every check on: 33 of 33 caught (100%), and 0 of 114 clean claims accused;
   - 8 seeds on the starter collection: 98% of 130 errors caught, and 0 of 460 clean claims accused;

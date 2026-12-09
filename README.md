@@ -325,6 +325,12 @@ part-by-part check, 25 of 59 VERIFIED claims were backed in every part (the rest
 49 of 57 (86 %), still none wrong. A second blind judging, with the figures read, gave 57 of 60 (95 %), none wrong;
 judges differ, so read it as 86 to 95 %.
 
+Blind test on 8 papers the tool had never seen (`bench/general`: epidemiology, two clinical studies, a review, a
+qualitative study, astrophysics software, machine learning, a retracted paper): of the claims marked VERIFIED, 37 of
+49 (76 %) were backed in every part and the rest in part, none wrong; both CONTRADICTED were real errors (the abstract
+says 43 patients of one kind, the results and the table 45). A paper marked RETRACTED on its first page is now
+recommended for rejection.
+
 Planted-error tests (the errors are inserted at random, seeded; the answer key is scored automatically).
 
 | test | detection | false alarms |
