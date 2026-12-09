@@ -41,6 +41,8 @@ table row highlighted. Past checks stay in **Previous checks**; the technical do
 click away. Video: https://youtu.be/vUmAmYq0uBk. It is the same `review.py`, run on your computer (`app.py`, Python
 standard library only, bound to 127.0.0.1); the key stays in memory and is never written to disk.
 
+Prefer the terminal? Everything the app does is also two commands: see **Install** and **Run** below.
+
 ## Install (one command)
 
 You need **git** and **Python 3.10+** (results were measured with 3.12). The setup script makes its own `.venv`,
