@@ -1,0 +1,15 @@
+{"claims": [
+{"n": 1, "parts": [{"part": "test assesses circulating protein levels and cfDNA mutations", "sentences": ["p3.s9", "p3.s7"]}, {"part": "can detect eight common cancer types", "sentences": ["p3.s32"]}]},
+{"n": 2, "parts": [{"part": "tests positive in a median of 70% of eight cancer types", "sentences": ["p3.s32"]}, {"part": "1005 patients with cancers of eight types", "sentences": ["p2.s25"]}, {"part": "nonmetastatic, clinically detected cancers", "sentences": ["p2.s2"]}]},
+{"n": 3, "parts": [{"part": "sensitivities ranged from 69 to 98% for five cancer types", "sentences": []}, {"part": "no screening tests available for average-risk individuals for these types", "sentences": []}]},
+{"n": 4, "parts": [{"part": "specificity greater than 99%", "sentences": ["p3.s32"]}, {"part": "only 7 of 812 healthy controls scored positive", "sentences": []}]},
+{"n": 5, "parts": [{"part": "localized cancer to a small number of anatomic sites in median of 83% of patients", "sentences": ["p3.s30"]}]},
+{"n": 6, "parts": [{"part": "sensitivity plateaus at about 60 amplicons", "sentences": ["p2.s33"]}, {"part": "fractional power law relationship with number of amplicons", "sentences": []}]},
+{"n": 7, "parts": [{"part": "more amplicons beyond plateau would not detect substantially more cancers", "sentences": ["p2.s33"]}, {"part": "would increase probability of false positives", "sentences": []}]},
+{"n": 8, "parts": [{"part": "at least one mutation in 82% of 805 cancers", "sentences": ["p2.s33"]}, {"part": "two mutations in 47%", "sentences": []}, {"part": "more than two mutations in 8%", "sentences": []}]},
+{"n": 9, "parts": [{"part": "panel detected a larger fraction of tumors than COSMIC predicted", "sentences": ["p2.s21"]}, {"part": "because the PCR-based assay was more sensitive than conventional genome-wide sequencing", "sentences": []}]},
+{"n": 11, "parts": [{"part": "plasma DNA divided into multiple replicate aliquots", "sentences": ["p2.s30"]}, {"part": "increased signal-to-noise ratio", "sentences": []}, {"part": "allowed identification of lower-prevalence mutations than evaluating all DNA at once", "sentences": []}]},
+{"n": 12, "parts": [{"part": "39 proteins reproducibly evaluated", "sentences": []}, {"part": "eight of them particularly useful for discriminating patients from controls", "sentences": ["p3.s12"]}]},
+{"n": 14, "parts": [{"part": "median sensitivity among eight cancer types was 70%", "sentences": ["p3.s32"]}]},
+{"n": 15, "parts": [{"part": "98% in ovarian cancers", "sentences": []}, {"part": "33% in breast cancers", "sentences": []}]}
+]}

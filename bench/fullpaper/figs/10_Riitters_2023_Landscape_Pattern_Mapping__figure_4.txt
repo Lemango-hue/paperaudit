@@ -1,0 +1,21 @@
+SYSTEM:
+You check parts of claims of a scientific paper against ONE of its figures. You get an image of the
+page that holds the figure, its caption, and for each claim the parts that the paper's text does not show. For each
+part, look only at what the figure itself shows (axes, bars, points, curves, labels, printed values) and say:
+- "shown": true only if the figure visibly shows that part: its direction, its groups or conditions, and any number
+  it gives. A number counts only if it is PRINTED in the figure (a label, an annotation, a table cell), never a value
+  estimated from the position of a point or bar.
+- "seen": one short sentence of what you see that shows it (panel, groups, printed values), or why it is not shown.
+Never guess. A part about something the figure does not plot is not shown.
+
+Reply with JSON only:
+{"parts": [{"n": 3, "part": "the part, copied", "shown": true, "panel": "B", "seen": "..."}]}
+
+IMAGE: C:/Users/PC/Siencia/bench/fullpaper/figs/10_Riitters_2023_Landscape_Pattern_Mapping__figure_4.png
+
+USER:
+Figure: Figure 4 (on page 8 of the image)
+Caption: Fig 4. Illustration of GraySpatCon map output for five metrics applied to a map of percent tree cover for the conterminous United States. Five landscape pattern metrics were mapped using a window size of 31x31 pixels (5675 km2). The panels show the input data (a) [56] and output data (b–f) for five metrics (respectively, metric numbers 1, 44, 27, 22, 49 in Table 2). Darker colors indicate larger values, ecoregion boundaries [57] are shown for comparisons, and the data range in each panel is indicated.
+
+PARTS TO CHECK:
+[{"n": 10, "parts": ["the speed advantage is substantial for all three alternatives"]}, {"n": 12, "parts": ["results and interpretations vary across studies"]}]

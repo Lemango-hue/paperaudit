@@ -28,6 +28,7 @@
      "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: 47 rows with Current hypertension = 'Yes']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "The claim's own results sentence gives these figures. The discussion contradicts the 'none under control' part: it reports that 44.7% had their hypertension under control. The paper's own evidence contradicts the claim."
   },
   {
@@ -45,6 +46,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s2). The table row and results text indicate 61 participants had HBP out of a total of 100 (Table 1 'Yes (n = 61)'), so 61% prevalence is directly established by the paper's own counts, consistent with the discussion statement. The paper states this; the tool found nothing independent to check it against."
   },
   {
@@ -89,6 +91,7 @@
      "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 8 (>53), column 'Waist-Hip ratio']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p6.s10, p7.s12, p7.s16). The WHR (0.86 vs 0.80, p=0.009) and BMI (30.9 vs 24.9, p<0.001) values match Table 1 exactly. Age is supported by the p=0.001 entries and the mean age of 55.7 (HBP) vs 46.0 (without), though the Table 1 extraction is garbled and the age p-value is only visible in fragments. The paper states this and the data reproduce its numbers"
   },
   {
@@ -128,6 +131,7 @@
      "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: percentage of patients who are female (Gender == 'F') = 84 (recomputed)]"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p4.s23, p3.s2, p4.s25, p6.s17). The results text, abstract and Table 1 all report 100 enrolled participants, 84% female (n=84), mean age 52.1 (SD 13.8), and median BMI 28 kg/m2 at the Mulago clinic, matching the claim. The RMD population and site are described in the methods passage. The cited passages state the result and the data reproduce its numbers."
   },
   {
@@ -149,6 +153,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s34). The passages report a strong obesity–HBP association and describe a multivariable Poisson model, which together back the claim's direction. However, none of the passages gives the adjusted prevalence ratio, confidence interval, or explicitly states the obesity term remained significant after adjustment, so the word 'independently' is not directl"
   },
   {
@@ -162,6 +167,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "The methods say factors associated with HBP were determined by modified Poisson regression with prevalence ratios, chosen specifically to avoid the odds ratios a logistic model would produce. This conflicts with the claim of logistic regression, although the Table 2 caption calls the analysis logistic. The paper's own evidence contradicts the claim."
   }
  ]

@@ -1,9 +1,9 @@
 {"pid": "06_Kukulowicz_2024_Enterococcus_Fish_Poland", "items": [
-{"id": 1, "judgment": "correct", "why": "Table 3 tetracycline row (4 sensitive, 5 intermediate, 15 resistant of 24 strains) independently shows varied susceptibility."},
-{"id": 2, "judgment": "partly", "why": "Methods sentences p3.s17-18 merely restate the claim; the data recomputation confirms only n = 74, not the selection basis or the origin countries."},
-{"id": 3, "judgment": "correct", "why": "Text gives EC as 1.94±0.62 but Table 2 gives 1.94±0.74, a real internal inconsistency (and EC 1.94 > MAP 1.90 contradicts the stated ordering)."},
-{"id": 4, "judgment": "correct", "why": "Table 2 total row reports 43(74) positive = 58.1%, matching the claim."},
-{"id": 5, "judgment": "correct", "why": "p6.s1 and the recomputed data maximum give 4.27 log cfu/g and p6.s3 reports ~42% with none detected; only the abstract's 4.28 differs slightly."},
-{"id": 6, "judgment": "correct", "why": "Table 2 rows MAP 11/32 = 34.4%, UP 12/16 = 75.0%, SB 20/26 = 76.9% match, and the data recompute 34.4%."},
-{"id": 7, "judgment": "correct", "why": "Table 2 rows F 55.0%, FS 70.6%, DF 30.0%, S 50.0% match exactly, with 55% recomputed from the data."}
+{"id": 1, "judgment": "correct", "why": "Methods p5.s3 confirms 24 isolates tested and Table 3 tetracycline row (4 sensitive, 5 intermediate, 15 resistant) shows varied susceptibility."},
+{"id": 2, "judgment": "correct", "why": "Text p5.s17 gives EC as 1.94±0.62 while Table 2 (p5.s20) gives 1.94±0.74, a real internal inconsistency (and EC/MAP ordering is also odd)."},
+{"id": 3, "judgment": "correct", "why": "Methods p3.s17-s18 and Table 1 (15+26+33=74) independently state n=74, selection by availability, Baltic and Vietnam/China/Norway/EU origins."},
+{"id": 4, "judgment": "correct", "why": "Table 2 rows give MAP 11/32=34.4%, UP 12/16=75.0%, SB 20/26=76.9%, matching the claim."},
+{"id": 5, "judgment": "correct", "why": "Table 2 rows give F 55.0%, FS 70.6%, DF 30.0%, S 50.0%, matching the claim."},
+{"id": 6, "judgment": "correct", "why": "Table 2 total row reports 43/74 = 58.1%, and p6.s3 (~42% negative) is consistent."},
+{"id": 7, "judgment": "correct", "why": "p6.s1 gives the 4.27 maximum, p6.s3 reports ~42% with no bacteria detected, and the dataset recomputes 4.27 (abstract's 4.28 is a minor rounding slip)."}
 ]}

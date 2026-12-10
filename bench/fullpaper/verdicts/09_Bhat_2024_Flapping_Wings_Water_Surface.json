@@ -1,5 +1,5 @@
 {"pid": "09_Bhat_2024_Flapping_Wings_Water_Surface", "items": [
-{"id": 1, "judgment": "correct", "why": "The conclusion (p10.s3) places the peaks at t/T = 0.25, while results p7.s11 state the peaks were reached before t/T = 0.25, a real internal inconsistency."},
-{"id": 2, "judgment": "correct", "why": "Results p7.s17-s19 show CL and CD decrease as h/c increases (about 50% change in peaks), i.e. forces are enhanced nearer the surface, consistent with the up-to-60% mean change."},
-{"id": 3, "judgment": "partly", "why": "The experimental setup near the surface is backed by methods (p3.s14, p5.s13), but Re = 3400 is only restated in the introduction (p3.s7) and the methods give no computed value."}
+{"id": 1, "judgment": "correct", "why": "Results p7.s17 and p7.s19 report CL and CD decreasing as h/c increases, with about a 50% change in peaks, so forces are higher near the surface (the slight SLE lift drop below h/c=0.07 is a minor nuance)."},
+{"id": 2, "judgment": "correct", "why": "Methods p3.s14 and p5.s13 describe the water-tank experiments with varied surface clearance, and Table 1 row p4.s6 (cited in the reason) gives Re = 3400."},
+{"id": 3, "judgment": "correct", "why": "The conclusion (p10.s3) places the peaks at t/T = 0.25, while results p7.s11 says they were reached before t/T = 0.25, a real internal inconsistency."}
 ]}

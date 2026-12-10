@@ -4,6 +4,37 @@
  "items": [
   {
    "id": 1,
+   "claim": "APOE is strongly upregulated in microglia but downregulated in astrocytes in AD pathology.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s144]",
+     "text": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregulated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon ranksum test) (Fig. 1g), which is consistent with studies of AD in human induced pluripotent stem cells22 and in mouse models23–25."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s127]",
+     "text": "g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no-pathology individuals) and astrocytes"
+    }
+   ],
+   "data": [],
+   "figure_readings": [
+    {
+     "figure": "Figure 1G",
+     "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png",
+     "what_the_tool_read": "Panel g shows APOE differential z-score box for Mic positive and high (marked significant), AD-pathology vs no-pathology.",
+     "for_part": "APOE strongly upregulated in microglia"
+    },
+    {
+     "figure": "Figure 1G",
+     "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png",
+     "what_the_tool_read": "Panel g shows the Ast box for APOE at a negative differential z-score.",
+     "for_part": "APOE downregulated in astrocytes"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper or in its figures (Figure 1G read from the image: Panel g shows the Ast box for APOE at a negative differential z-score.). The results sentence and the Fig. 1g caption report the data directly: APOE is up in microglia and down in astrocytes in AD-pathology versus no-pathology individuals. The first reviewer's concerns are mostly beyond what the claim asse"
+  },
+  {
+   "id": 2,
    "claim": "Female cells are overrepresented in disease-associated subpopulations.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -25,10 +56,40 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p4.s88). The paper reports, via hypergeometric overrepresentation tests, that AD-pathology-associated subpopulations are enriched with female cells, and controls for individual contribution and pathology severity. The claim matches this directly. The cited passages state the result."
   },
   {
-   "id": 2,
+   "id": 3,
+   "claim": "The study identified 1,031 unique DEGs implicating all major cell types between AD-pathology and no-pathology individuals.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s134]",
+     "text": "We compared levels of gene expression in cells isolated from AD-pathology versus no-pathology individuals by cell type (Methods), and identified 1,031 unique differentially expressed genes (DEGs) that implicated all major cell types (Fig. 1a, b, Supplementary Table 2)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · Figure 1 · sentence p2.s127]",
+     "text": "h, Binary plots indicating with bars whether a gene (column) is a DEG in a given cell type (rows) or not (n = 1,031 DEGs)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s127]",
+     "text": "Fig. 1 | Cell-type-specific gene-expression changes in AD pathology. a, Genes most upregulated: excitatory (Ex) and inhibitory (In) neurons, astrocytes (Ast), oligodendrocytes (Oli), oligodendrocyte precursor cells (Opc), and microglia (Mic). b, DEG counts for each cell type (two-sided Wilcoxon rank-sum test, FDR < 0.01, log2(mean gene expression in AD-pathology/mean gene expression in no-pathology) > 0.25, Poisson mixed-model FDR < 0.05). The intensity of the blue colour and the size of the squares are proportional to entry values. c, RT–qPCR validation. snRNA-seq differential scores for excitatory- and inhibitory-neuron DEGs (z-score, Poisson mixed model) (left) and qPCR validation (right). NeuN-positive nuclei were isolated by fluorescence-activated cell sorting (n = 8 AD-pathology individuals and n = 8 no-pathology individuals). Data are mean ± s.e.m.; ***P < 0.001, **P < 0.01, *P < 0.05; NS, P > 0.05 (Student’s two-tailed t-test). d, e, Differential scores (z-scores, Poisson mixed model) for the top DEGs from snRNA-seq (d), and the corresponding values from bulk RNA-seq (e) (ROSMAP cohorts; n = 484, P < 0.01). f, Global consistency analysis of snRNA-seq versus bulk RNAseq. Agreement or disagreement was estimated by deviation from random expectation (z-score) of single-cell DEG average rank scores in the ranked list of genes from bulk differential analysis. g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no-pathology individuals) and astrocytes (n = 1,830 cells, 24 AD-pathology individuals; n = 1,562 cells, 24 no-pathology individuals; z-score, Poisson mixed model; ***P = 0.001, *P = 0.05, corresponding P value calculated from two-sided, standard normal distribution). h, Binary plots indicating with bars whether a gene (column) is a DEG in a given cell type (rows) or not (n = 1,031 DEGs). Right, six genes associated with myelination and/or axon regeneration."
+    }
+   ],
+   "data": [],
+   "figure_readings": [
+    {
+     "figure": "Figure 1B",
+     "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png",
+     "what_the_tool_read": "Panel b prints DEG counts (down/up) for Ex, In, Ast, Oli, Opc and Mic, all nonzero.",
+     "for_part": "DEGs implicate all major cell types"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper or in its figures (Figure 1B read from the image: Panel b prints DEG counts (down/up) for Ex, In, Ast, Oli, Opc and Mic, all nonzero.). The number 1,031 unique DEGs spanning all major cell types is reported directly in the results sentence and consistently in the Fig. 1h caption (n = 1,031 DEGs). The only issue is that the claim restates the result senten"
+  },
+  {
+   "id": 4,
    "claim": "The response to AD pathology is heterogeneous between cell types, with changes in gene expression, including directionality, conditional on cell type.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -54,7 +115,43 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p2.s135, p2.s144). The passages report differing DEG numbers and dominant directionality across cell types, plus cell-type-specific shifts in directionality (e.g., OPCs), which backs the heterogeneity claim. The first reviewer's causal concern is minor, because 'conditional on' here means statistical dependence, not causation. The paper states this; the "
+  },
+  {
+   "id": 5,
+   "claim": "RT–qPCR in NeuN-positive nuclei corroborated significant differential expression for five of the six genes tested, including both upregulated and downregulated genes.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 2 · body · sentence p2.s139]",
+     "text": "Quantitative PCR with reverse transcription (RT–qPCR) in nuclei staining positive for the neuronal marker NeuN (isolated by fluorescence-activated cell sorting) corroborated significant differential expression for five of the six genes tested, including both upregulated and downregulated genes (Fig. 1c)."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 9 · methods · sentence p9.s25]",
+     "text": "NeuN-positive nuclei were then directly sorted into RNA lysis buffer (Qiagen, 74134) using fluorescence-activated cell sorting."
+    },
+    {
+     "where": "[05_Mathys_2019_Alzheimers_Single_Cell · paper.pdf · p. 9 · methods · sentence p9.s27]",
+     "text": "For gene-expression analysis, cDNA was quantitatively amplified on a thermal cycler (BioRad) using SsoFast EvaGreen Supermix (BioRad; 1725202) and gene-specific primers (DHFR forward, GCTGGAGTATTGATCCCGCC, DHFR reverse, CTGGACTATGTTCCGCCCAC; STMN1 forward, ATACACT GCCTGTCGCTTGT, STMN1 reverse, CTTTTGACCGAGGGCTGAGA; MTRNR2L8 forward, ATTGACCTGCCCGTGAAGAG, MTRNR2L8 reverse, AGGGCCTGTGGACTTGTTAAG; LINGO1 forward, ACCGCATC AAAACGCTCAAC, LINGO1 reverse, CTAGCGGGATGAGCTTCAGG; BEX3 forward, ATGGGCCATACCCAATAGGC, BEX3 reverse, AGAGAGCTCC CCCATAAGGA; BEX1 forward, CGTCACTCGTGTCTCGCTAC, BEX1 reverse, CCATTACTCCTGGGCCTATCC; RPL13 forward, CCTTTCCGCTCGG CTGTTTT, RPL13 reverse, GGCCTTACGTCTGCGGATCT)."
+    }
+   ],
+   "data": [],
+   "figure_readings": [
+    {
+     "figure": "Figure 1C",
+     "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png",
+     "what_the_tool_read": "Panel c qPCR bars carry significance stars for five genes (BEX1, STMN1, BEX3, LINGO1, MTRNR2L8) and 'NS' for DHFR.",
+     "for_part": "significant differential expression for five of six genes"
+    },
+    {
+     "figure": "Figure 1C",
+     "page_image": "C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png",
+     "what_the_tool_read": "The snRNA-seq z-score heatmap in panel c has both red (positive) and blue (negative) cells across genes.",
+     "for_part": "includes both upregulated and downregulated genes"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper or in its figures (Figure 1C read from the image: The snRNA-seq z-score heatmap in panel c has both red (positive) and blue (negative) cells across genes.). The results sentence reports exactly the claimed outcome, and the Fig. 1c caption describes the design (NeuN+ FACS nuclei, n = 8 vs 8, two-tailed t-test, with an NS category), which is consistent with"
   }
  ]
 }

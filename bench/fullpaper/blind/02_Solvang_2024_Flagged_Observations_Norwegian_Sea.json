@@ -33,6 +33,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p6.s21, p6.s22). The paper describes and applies a procedure (put) that assesses whether all recent observations consecutively lie above or below the predicted trend, flagging an unexpected tendency; the claim matches this method description and its use in examples. The paper states this; the tool found nothing independent to check it against."
   },
   {
@@ -62,6 +63,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s26, p4.s38, p4.s43). The methods and discussion explicitly state the model uses a state space representation with the trend estimated via the Kalman filter algorithm (with a fixed-interval smoother for the smoothed trend), matching the claim. Minor nuance: the Kalman filter output is used for prediction and the smoother for the smoothed trend, but bo"
   },
   {
@@ -95,6 +97,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p6.s18, p8.s12, p8.s13). The method of estimating forecast bands around predicted trends and flagging recent observations falling outside them is described and applied in several case results (e.g., 2014/2015 outside FBs for seven-year prediction, RFW outside 80%/95% FBs), matching the claim's 'may be identified' wording. The paper states this; the tool "
   },
   {
@@ -120,6 +123,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p8.s12, p8.s13). The seven-years prediction results report exactly two years (2014 and 2015) falling outside the prediction bands, which matches the claim's count of two years outside the expected trend. The paper states this; the tool found nothing independent to check it against."
   },
   {
@@ -153,6 +157,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p13.s5, p13.s7, p11.s19, p7.s3). The passages report several flagged unexpected declines (BWW, MacB) with put below the 0.053 threshold, which backs the claim that unexpected tendencies were identified despite a conservative threshold. However, the claim's 'despite the conservative threshold' framing is an interpretation, and the passages do not clearly "
   },
   {
@@ -182,6 +187,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s12, p5.s30). The methods passages describe a two-step procedure in which a stochastic trend model (dth-order difference, state-space form) is first used for trend estimation, followed by flagged-observation analysis, matching the claim's sequencing and model type. The cited passages state the result."
   }
  ]

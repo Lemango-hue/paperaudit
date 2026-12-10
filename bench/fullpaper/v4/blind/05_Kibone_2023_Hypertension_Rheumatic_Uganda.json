@@ -1,0 +1,168 @@
+{
+ "pid": "05_Kibone_2023_Hypertension_Rheumatic_Uganda",
+ "paper_text_file": "C:/Users/PC/Siencia/bench/fullpaper/prompts/05_Kibone_2023_Hypertension_Rheumatic_Uganda.txt",
+ "items": [
+  {
+   "id": 1,
+   "claim": "The prevalence of hypertension (HTN) was 47% (n = 47, 95% CI: 37.2–56.8), and none of these patients had their hypertension under control.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s33]",
+     "text": "The prevalence of HTN was 47% (n = 47, 95% CI: 37.2–56.8), and none had it under control."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · discussion · sentence p5.s9]",
+     "text": "only 44.7% of participants had it under control."
+    }
+   ],
+   "data": [
+    {
+     "number": "47%",
+     "how": "percent",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: 47/100 rows with Current hypertension = 'Yes']"
+    },
+    {
+     "number": "47,",
+     "how": "count",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: 47 rows with Current hypertension = 'Yes']"
+    }
+   ],
+   "tool_reason": "The claim's own results sentence gives these figures. The discussion contradicts the 'none under control' part: it reports that 44.7% had their hypertension under control. The paper's own evidence contradicts the claim."
+  },
+  {
+   "id": 2,
+   "claim": "The prevalence of high blood pressure (HBP) among patients with RMDs was 61%.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s2]",
+     "text": "Yes (n = 61) n(%)"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · sentence p7.s2]",
+     "text": "Table 1 row — HBP: Yes (n = 61) n(%) | No (n = 39) n(%)"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s2). The table row and results text indicate 61 participants had HBP out of a total of 100 (Table 1 'Yes (n = 61)'), so 61% prevalence is directly established by the paper's own counts, consistent with the discussion statement. The paper states this; the tool found nothing independent to check it against."
+  },
+  {
+   "id": 3,
+   "claim": "Individuals with HBP were older (p = 0.001), had higher BMI (p<0.001), and had higher median waist-to-hip ratio (0.86 vs 0.8, p = 0.009) than those without HBP.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 5 · results · sentence p5.s4]",
+     "text": "Individuals with HBP were older (p = 0.001) and had higher BMI (p<0.001) and median waist-to-hip ratio (0.86 vs 0.8, p = 0.009) compared to those without Table 1."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s16]",
+     "text": "HBP: 0.86(0.8–0.9) | 0.80(0.8–0.9) | p-value: 0.009"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+     "text": "HBP: 30.9(27.2–35.3) | 24.9(22.5–27.9) | p-value: <0.001"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 6 · discussion · sentence p6.s10]",
+     "text": "Table 1 row — Age category, years: 18–25 | 52.1 (13.8): 4(4.0) | 55.7(1.6): 1(1.6) | 46.0(2.3): 3(7.7) | 0.001: 0.015"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · sentence p7.s12]",
+     "text": "Table 1 row — Variable: Body mass index, kg/m2, median (IQR)* | All (n = 100) n(%): 28(24.8–32.9) | HBP: 30.9(27.2–35.3) | 24.9(22.5–27.9) | p-value: <0.001"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · sentence p7.s16]",
+     "text": "Table 1 row — Variable: Waist-Hip ratio* | All (n = 100) n(%): 0.90(0.8–0.9) | HBP: 0.86(0.8–0.9) | 0.80(0.8–0.9) | p-value: 0.009"
+    }
+   ],
+   "data": [
+    {
+     "number": "0.86",
+     "how": "cell",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 50 (>=53), column 'Waist-Hip ratio']"
+    },
+    {
+     "number": "0.8",
+     "how": "cell",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN], row 8 (>53), column 'Waist-Hip ratio']"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p6.s10, p7.s12, p7.s16). The WHR (0.86 vs 0.80, p=0.009) and BMI (30.9 vs 24.9, p<0.001) values match Table 1 exactly. Age is supported by the p=0.001 entries and the mean age of 55.7 (HBP) vs 46.0 (without), though the Table 1 extraction is garbled and the age p-value is only visible in fragments. The paper states this and the data reproduce its numbers"
+  },
+  {
+   "id": 4,
+   "claim": "Among 100 Ugandan patients with rheumatic and musculoskeletal disorders (RMDs) enrolled at the Rheumatology Clinic of Mulago National Referral Hospital, 84% were female, with mean age 52.1 (SD 13.8) years and median BMI 28 kg/m2.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s25]",
+     "text": "The majority of participants were female (84%, n = 84), with mean age of 52.1(SD: 13.8) years and median BMI of 28 kg/m2 (IQR: 24.8 kg/m2-32.9 kg/m2)."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · Table 1 · sentence p7.s12]",
+     "text": "Body mass index, kg/m2, median (IQR)* | All (n = 100) n(%): 28(24.8–32.9)"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s23]",
+     "text": "However, only 100 participants met the eligibility criteria and were enrolled, resulting in a positive response rate of 100/110."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 3 · methods · sentence p3.s2]",
+     "text": "The study was conducted in the Rheumatology Clinic of Mulago National Referral Hospital (MNRH), Kampala, Uganda."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · results · sentence p4.s25]",
+     "text": "The majority of participants were female (84%, n = 84), with mean age of 52.1(SD: 13.8) years and median BMI of 28 kg/m2 (IQR: 24.8 kg/m2-32.9 kg/m2)."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 6 · discussion · sentence p6.s17]",
+     "text": "Table 1 row — Age category, years: Female | 52.1 (13.8): 84(84.0) | 55.7(1.6): 52(85.3) | 46.0(2.3): 32(82.1) | 0.001: 0.671"
+    }
+   ],
+   "data": [
+    {
+     "number": "84%",
+     "how": "recomputed",
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · data/S1_Dataset.xlsx [HTN]: percentage of patients who are female (Gender == 'F') = 84 (recomputed)]"
+    }
+   ],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s23, p3.s2, p4.s25, p6.s17). The results text, abstract and Table 1 all report 100 enrolled participants, 84% female (n=84), mean age 52.1 (SD 13.8), and median BMI 28 kg/m2 at the Mulago clinic, matching the claim. The RMD population and site are described in the methods passage. The cited passages state the result and the data reproduce its numbers."
+  },
+  {
+   "id": 5,
+   "claim": "Obesity was independently associated with HBP among patients with RMDs.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s2]",
+     "text": "obesity exhibited a 1.5 times stronger association with HBP compared to overweight participants."
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 8 · discussion · sentence p8.s3]",
+     "text": "The strong association between obesity and HBP underscores the importance of lifestyle modifications,"
+    },
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 7 · discussion · sentence p7.s34]",
+     "text": "Table 2 row — Variable: Obese | Adjusted prevalence ratio (95% Confidence Interval): 3.7 (1.79–7.52)"
+    }
+   ],
+   "data": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s34). The passages report a strong obesity–HBP association and describe a multivariable Poisson model, which together back the claim's direction. However, none of the passages gives the adjusted prevalence ratio, confidence interval, or explicitly states the obesity term remained significant after adjustment, so the word 'independently' is not directl"
+  },
+  {
+   "id": 6,
+   "claim": "Multivariable logistic regression was performed using STATA 16 to determine factors associated with HBP in patients with RMDs.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[05_Kibone_2023_Hypertension_Rheumatic_Uganda · paper.pdf · p. 4 · methods · sentence p4.s3]",
+     "text": "Modified Poisson regression was used to determine the factors associated with HBP and association was measured using the prevalence ratio"
+    }
+   ],
+   "data": [],
+   "tool_reason": "The methods say factors associated with HBP were determined by modified Poisson regression with prevalence ratios, chosen specifically to avoid the odds ratios a logistic model would produce. This conflicts with the claim of logistic regression, although the Table 2 caption calls the analysis logistic. The paper's own evidence contradicts the claim."
+  }
+ ]
+}

@@ -33,6 +33,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p9.s24, p9.s37, p9.s25, p9.s38). The claim restates the paper's results sentence (≤2.6%, P≥0.17) for the sex/family-history and simple-clinical-risk-factor models, and a Table 4 P value of 0.17 is consistent with the P≥0.17 bound. The individual reclassification percentages for these models are not visible in the table fragments, so the 2.6% figure rests"
   },
   {
@@ -82,6 +83,7 @@
      "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 4 (Clinical risk factors), column 'p_value_for_difference']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p8.s30, p8.s1, p8.s32). Table 3 (Model 3, adjusted for simple clinical risk factors) reports a C statistic of 0.900 without and 0.901 with the genotype score, with P = 0.49 for the difference, and the text states it did not improve significantly. The cited passages state the result and its numbers match the paper's own transcription of its table (not an "
   },
   {
@@ -115,6 +117,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p4.s6, p4.s8, p4.s9, p3.s4, p2.s26). The table titles support 18 SNPs analysed in Framingham Offspring participants, but no passage gives the sample size of 2377."
   },
   {
@@ -154,6 +157,7 @@
      "where": "[01_Meigs_2008_Type_2_Diabetes · data/figure_1b_diabetes_incidence_counts.csv, column 'incident_diabetes_cases': sum of 3 values]"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p5.s22, p2.s26, p5.s4, p6.s5). Key figures of the claim were not found in the backing passages. Multiple passages report 255 cases of diabetes over the 28-year follow-up, consistent with the claim. The count is across three examination periods and 6130 person-examinations, which the claim omits but does not contradict."
   },
   {
@@ -203,6 +207,7 @@
      "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 2 (Sex), column 'p_value_for_difference']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s11, p7.s4, p7.s13). The sex-adjusted C statistics of 0.534 without and 0.581 with the genotype score, with P = 0.01, are reported consistently in the abstract, results text, and Table 3. The claim's wording 'improved significantly' matches the reported P value. The cited passages state the result and its numbers match the paper's own transcription of"
   },
   {
@@ -252,6 +257,7 @@
      "where": "[01_Meigs_2008_Type_2_Diabetes · data/table_3_model_discrimination.csv, row 3 (Sex and self-reported family history), column 'p_value_for_difference']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s28, p7.s17, p7.s30). The Table 3 C statistics (0.595 without, 0.615 with the score) and the P value for the difference (0.11) match the claim, and the results text states the improvement was not significant in the sex- and family-history-adjusted model. The table layout places the P value under this model only by inference, since the row is not expli"
   },
   {
@@ -281,6 +287,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p6.s15, p6.s16, p9.s11). Key figures of the claim were not found in the backing passages. The maximum across models is 4.1% (sex-only model), and the other models are ≤2.6%. 4.1% is consistent with 'at most 4%' under rounding."
   },
   {
@@ -310,6 +317,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s8, p7.s4, p7.s9). Table 3 reports an odds ratio of 1.12 with a 95% CI of 1.07–1.17 in the same table block, which matches the claimed value and interval. The passages do not explicitly label that cell as the sex-adjusted per-risk-allele model, so the match relies on table layout. The paper states this; the tool found nothing independent to check it a"
   }
  ]

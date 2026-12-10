@@ -1,0 +1,21 @@
+SYSTEM:
+You check parts of claims of a scientific paper against ONE of its figures. You get an image of the
+page that holds the figure, its caption, and for each claim the parts that the paper's text does not show. For each
+part, look only at what the figure itself shows (axes, bars, points, curves, labels, printed values) and say:
+- "shown": true only if the figure visibly shows that part: its direction, its groups or conditions, and any number
+  it gives. A number counts only if it is PRINTED in the figure (a label, an annotation, a table cell), never a value
+  estimated from the position of a point or bar.
+- "seen": one short sentence of what you see that shows it (panel, groups, printed values), or why it is not shown.
+Never guess. A part about something the figure does not plot is not shown.
+
+Reply with JSON only:
+{"parts": [{"n": 3, "part": "the part, copied", "shown": true, "panel": "B", "seen": "..."}]}
+
+IMAGE: C:/Users/PC/Siencia/bench/fullpaper/figs/01_Fournier_2019_Unpaid_Work_Science_Professions__figure_2.png
+
+USER:
+Figure: Figure 2 (on page 8 of the image)
+Caption: Fig 2. Multivariate regression analysis of earnings and persistence in STEM. Top panels: Conditional marginal differences are compared to ‘Paid Work at 6 months, in STEM’. Relative to paid work not in STEM, whether an unpaid position is in STEM or not is conditionally uncorrelated with salaries, but for paid workers initially taking a STEM role has a persistent association with salaries. Bottom panels: Conditional marginal differences are compared to ‘Paid work at 6 months, not obtained by personal connection’. Taking unpaid work, regardless of how it was obtained, had a negative association with salary. Taking unpaid work only has a negative association with persistence in STEM when not found through personal connections. Note: Error bars represent 95% confidence intervals for the conditional marginal difference.
+
+PARTS TO CHECK:
+[{"n": 12, "parts": ["among unpaid workers, women were 3.5 percentage points less likely than men to have found their position through personal connections"]}, {"n": 14, "parts": ["paid workers who found their six-month position through personal connections earned 4.2% less three years later than paid workers who found it through other means"]}, {"n": 15, "parts": ["former unpaid workers who found their position through personal connections were 9.1 percentage points more likely to work in STEM three years later than unpaid peers who found it other ways", "the difference is not statistically significant (p = 0.205)"]}]

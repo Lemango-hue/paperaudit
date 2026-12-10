@@ -4,39 +4,6 @@
  "items": [
   {
    "id": 1,
-   "claim": "GraySpatCon has been implemented in the GuidosToolbox desktop application, allowing novice users to interactively explore its functionality.",
-   "tool_says": "VERIFIED",
-   "evidence": [
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s4]",
-     "text": "we strongly suggest to first use GraySpatCon via its implementation in the free and open-source image analysis software application GTB (GuidosToolbox) [54]."
-    },
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s42]",
-     "text": "The implementation of GraySpatCon in GTB is described further in the GraySpatCon Guide (S1 File),"
-    },
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 7 · results · Figure 3 · sentence p7.s32]",
-     "text": "Popup window used to set GraySpatCon parameters in the GuidosToolbox application (S1 File)."
-    },
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s4]",
-     "text": "While it is possible for a user to compile and execute a stand-alone application (S1 File), we strongly suggest to first use GraySpatCon via its implementation in the free and open-source image analysis software application GTB (GuidosToolbox) [54]."
-    },
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s39]",
-     "text": "GraySpatCon with a dedicated popup window (Fig 3)."
-    },
-    {
-     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s5]",
-     "text": "GTB contains a wide variety of generic raster image processing routines, which are packaged into an interactive desktop application for either Linux, macOS, or MS-Windows."
-    }
-   ],
-   "data": [],
-   "tool_reason": "Every part is shown elsewhere in the paper (p4.s4, p5.s39, p4.s5, p5.s40). The passages state GraySpatCon is implemented in the GTB desktop application with a parameter popup and a usage guide, and GTB is an interactive desktop application. The 'novice users' part is only reflected in the abstract's own wording, not verified by passages beyond the implied interactive interface. The paper states th"
-  },
-  {
-   "id": 2,
    "claim": "In the R desktop environment, we demonstrate several metrics using an example map of percent tree cover and illustrate a multi-scale moving window analysis to identify scale domains.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -66,10 +33,11 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s31, p8.s1, p8.s4, p9.s7, p10.s1, p9.s8, p12.s1). The passages show several metrics (five landscape metrics, Gini-Simpson) demonstrated on a percent tree cover map, with a multi-window scalogram (Fig 6) illustrating scale domains, and the analyses run in R. The claim's wording matches the described demonstrations. The cited passages state the result."
   },
   {
-   "id": 3,
+   "id": 2,
    "claim": "In the global analysis comparisons, GraySpatCon was substantially faster than landscapemetrics for two of the three metrics tested.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -99,7 +67,42 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p11.s16, p11.s5, p11.s7, p11.s9). Table 4 gives global-analysis times for three metrics. For the siei metric GraySpatCon is about 50 times faster (0.16 s vs 8.11 s), and for contag it is about 2 times faster (0.17 s vs 0.36 s). For pr the times are nearly identical (0.17 s vs 0.18 s), so the claim that two of three are substantially faster matches the ta"
+  },
+  {
+   "id": 3,
+   "claim": "GraySpatCon has been implemented in the GuidosToolbox desktop application, allowing novice users to interactively explore its functionality.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s4]",
+     "text": "we strongly suggest to first use GraySpatCon via its implementation in the free and open-source image analysis software application GTB (GuidosToolbox) [54]."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s42]",
+     "text": "The implementation of GraySpatCon in GTB is described further in the GraySpatCon Guide (S1 File),"
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 7 · results · Figure 3 · sentence p7.s32]",
+     "text": "Popup window used to set GraySpatCon parameters in the GuidosToolbox application (S1 File)."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s4]",
+     "text": "While it is possible for a user to compile and execute a stand-alone application (S1 File), we strongly suggest to first use GraySpatCon via its implementation in the free and open-source image analysis software application GTB (GuidosToolbox) [54]."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 5 · methods · sentence p5.s39]",
+     "text": "GraySpatCon with a dedicated popup window (Fig 3)."
+    },
+    {
+     "where": "[10_Riitters_2023_Landscape_Pattern_Mapping · paper.pdf · p. 4 · methods · sentence p4.s5]",
+     "text": "GTB contains a wide variety of generic raster image processing routines, which are packaged into an interactive desktop application for either Linux, macOS, or MS-Windows."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p4.s4, p5.s39, p4.s5, p5.s40). The passages state GraySpatCon is implemented in the GTB desktop application with a parameter popup and a usage guide, and GTB is an interactive desktop application. The 'novice users' part is only reflected in the abstract's own wording, not verified by passages beyond the implied interactive interface. The paper states th"
   }
  ]
 }

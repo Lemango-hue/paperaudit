@@ -29,6 +29,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s4, p3.s2). The paper reports in vitro binding of CSF ApoE to immobilized Aβ4 peptide that survived stringent SDS washing, and explicitly describes this as high-avidity binding; the claim matches the reported in vitro result. Minor caveat: the 'high avidity' characterization rests on a qualitative stringency-wash assay rather than quantitative affinit"
   },
   {
@@ -71,6 +72,7 @@
      "where": "[03_Strittmatter_1993_APOE_Alzheimers · data/reported_e4_frequency_one_patient_per_family.csv, row 3 (Age-matched unrelated study controls), column 'reported_e4_allele_frequency']"
     }
    ],
+   "figure_readings": [],
    "tool_reason": "The claimed numbers (0.50 ± 0.06 in 30 patients, 0.16 ± 0.03 in 91 controls, Z = 2.44, P = 0.014) match the results and abstract verbatim, and the methods confirm the random selection of one patient per family. The claim's 'age-matched' description of controls is reported in the results but the methods only say 'unrelated grandparents'. The paper states this and its numbers match the paper's own t"
   }
  ]

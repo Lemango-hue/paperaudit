@@ -1,4 +1,7 @@
 {"pid": "05_Mathys_2019_Alzheimers_Single_Cell", "items": [
-{"id": 1, "judgment": "correct", "why": "Results p4.s88 (Fig. 3d hypergeometric overrepresentation, FDR-filtered) reports that the AD-associated subpopulations Ex4, Ast1, Oli0 and Mic1 are enriched with female cells, and p4.s89 adds controls, which backs the abstract claim."},
-{"id": 2, "judgment": "correct", "why": "Although the claim's own sentence (p2.s150) is cited, p2.s135 (75%/95% of DEGs down in neurons vs 53-63% up in glia) and p2.s144 (APOE up in microglia, down in astrocytes, FDR P<0.01) independently show direction depending on cell type."}
+{"id": 1, "judgment": "correct", "why": "Fig. 1g image shows the Mic APOE box at a positive z-score with *** and the Ast box negative, matching the caption and the results text."},
+{"id": 2, "judgment": "correct", "why": "Results p4.s88 (Fig. 3d hypergeometric enrichment) reports AD-pathology subpopulations Ex4, Ast1, Oli0 and Mic1 enriched with female cells, with p4.s89 ruling out individual-contribution artefacts."},
+{"id": 3, "judgment": "correct", "why": "Fig. 1b image prints nonzero up/down DEG counts for all six cell types and the Fig. 1h caption gives n = 1,031 DEGs, independent of the results sentence."},
+{"id": 4, "judgment": "correct", "why": "p2.s135 shows opposite dominant directionality (neurons 75-95% down vs glia 53-63% up) and p2.s144/Fig. 1g show APOE moving in opposite directions in microglia and astrocytes."},
+{"id": 5, "judgment": "correct", "why": "Fig. 1c qPCR panel shows significance stars for BEX1, STMN1, BEX3, LINGO1 and MTRNR2L8 and NS for DHFR, with three genes down and two up in AD (the tool used the heatmap for direction, but the bars confirm it)."}
 ]}

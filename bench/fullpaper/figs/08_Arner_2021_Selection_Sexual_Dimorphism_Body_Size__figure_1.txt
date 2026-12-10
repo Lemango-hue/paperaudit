@@ -1,0 +1,21 @@
+SYSTEM:
+You check parts of claims of a scientific paper against ONE of its figures. You get an image of the
+page that holds the figure, its caption, and for each claim the parts that the paper's text does not show. For each
+part, look only at what the figure itself shows (axes, bars, points, curves, labels, printed values) and say:
+- "shown": true only if the figure visibly shows that part: its direction, its groups or conditions, and any number
+  it gives. A number counts only if it is PRINTED in the figure (a label, an annotation, a table cell), never a value
+  estimated from the position of a point or bar.
+- "seen": one short sentence of what you see that shows it (panel, groups, printed values), or why it is not shown.
+Never guess. A part about something the figure does not plot is not shown.
+
+Reply with JSON only:
+{"parts": [{"n": 3, "part": "the part, copied", "shown": true, "panel": "B", "seen": "..."}]}
+
+IMAGE: C:/Users/PC/Siencia/bench/fullpaper/figs/08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size__figure_1.png
+
+USER:
+Figure: Figure 1 (on page 4 of the image)
+Caption: Fig 1. SexDiff-associated SNPs for five anthropometric phenotypes. (A) Manhattan plot depicting -log10 P-values for the association of each genome-wide SNP with female height. The black line corresponds to the genome-wide significance threshold of P = 5x10-8. (B) Manhattan plot for SNP associations with male height. (C) For each of the 67,738 SNPs significantly associated with female and/or male height, we used the equation shown to test whether the SNP was disproportionately associated with height between the sexes (height SexDiff-associated SNPs). The plot depicts -log10 P-values for the t-SexDiff statistic. Gray
+
+PARTS TO CHECK:
+[{"n": 15, "parts": ["677 height, 541 body mass, 808 hip circumference, 439 body fat percentage, 551 waist circumference SexDiff SNPs at FDR<0.001"]}]

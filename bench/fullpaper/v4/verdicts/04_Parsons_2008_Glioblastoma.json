@@ -1,0 +1,4 @@
+{"pid": "04_Parsons_2008_Glioblastoma", "items": [
+{"id": 1, "judgment": "correct", "why": "p4.s35 reports median overall survival of 3.8 vs 1.1 years for IDH1-mutant vs wild-type (P<0.001, log-rank, Fig 2)."},
+{"id": 2, "judgment": "correct", "why": "p4.s33 (9 of 19 patients under 35) and p4.s34 (5 of 6 secondary GBMs) back both parts of the claim."}
+]}

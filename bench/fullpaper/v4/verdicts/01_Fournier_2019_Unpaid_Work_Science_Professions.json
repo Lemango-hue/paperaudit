@@ -1,0 +1,7 @@
+{"pid": "01_Fournier_2019_Unpaid_Work_Science_Professions", "items": [
+{"id": 1, "judgment": "correct", "why": "Table 2 rows give exactly 58.0 vs 48.8 (female), 37.8 vs 31.8 (high SES) and 66.1 vs 60.6 (good degree), with differences and standard errors."},
+{"id": 2, "judgment": "partly", "why": "Lower earnings is backed (22.5% lower, p<0.001), but the cited evidence shows the STEM persistence gap of 5.1 pp was not significant (p=0.106; p10.s12 says not significantly less likely), so 'lower persistence' is not supported."},
+{"id": 3, "judgment": "correct", "why": "Results sentence p12.s17 reports a significant positive association for both paid (51.6 pp, p<0.001) and unpaid workers (27.6, p=0.001), referencing Fig 2 and Table B."},
+{"id": 4, "judgment": "partly", "why": "The only evidence is p12.s4, which is the claim's own sentence; no independent table row or figure value is cited."},
+{"id": 5, "judgment": "correct", "why": "p12.s3 gives independent figures (24.9% and 22.6% less than the base, p-value of difference 0.740), showing similar earnings."}
+]}

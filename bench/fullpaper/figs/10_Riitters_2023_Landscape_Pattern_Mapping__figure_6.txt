@@ -1,0 +1,21 @@
+SYSTEM:
+You check parts of claims of a scientific paper against ONE of its figures. You get an image of the
+page that holds the figure, its caption, and for each claim the parts that the paper's text does not show. For each
+part, look only at what the figure itself shows (axes, bars, points, curves, labels, printed values) and say:
+- "shown": true only if the figure visibly shows that part: its direction, its groups or conditions, and any number
+  it gives. A number counts only if it is PRINTED in the figure (a label, an annotation, a table cell), never a value
+  estimated from the position of a point or bar.
+- "seen": one short sentence of what you see that shows it (panel, groups, printed values), or why it is not shown.
+Never guess. A part about something the figure does not plot is not shown.
+
+Reply with JSON only:
+{"parts": [{"n": 3, "part": "the part, copied", "shown": true, "panel": "B", "seen": "..."}]}
+
+IMAGE: C:/Users/PC/Siencia/bench/fullpaper/figs/10_Riitters_2023_Landscape_Pattern_Mapping__figure_6.png
+
+USER:
+Figure: Figure 6 (on page 10 of the image)
+Caption: Fig 6. Illustration of a scalogram showing the maximum Gini-Simpson diversity metric over all windows, over a range of observation scales (window sizes) for a map of percent tree cover (c.f., Fig 5). The observation scale is indicated by the side length of the moving window, for example an observation scale of 15 corresponds to a window size of 15x15 pixels. The plausible scale domain is a range of observation scales over which the maximum value is relatively stable.
+
+PARTS TO CHECK:
+[{"n": 14, "parts": ["maximum metric value is stable from 11x11 to 25x25", "this suggests a plausible scale domain"]}, {"n": 15, "parts": ["can identify scale domains over which pattern-process relationships may be stable"]}]

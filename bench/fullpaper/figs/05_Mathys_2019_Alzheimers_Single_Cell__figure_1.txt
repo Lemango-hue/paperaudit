@@ -1,0 +1,21 @@
+SYSTEM:
+You check parts of claims of a scientific paper against ONE of its figures. You get an image of the
+page that holds the figure, its caption, and for each claim the parts that the paper's text does not show. For each
+part, look only at what the figure itself shows (axes, bars, points, curves, labels, printed values) and say:
+- "shown": true only if the figure visibly shows that part: its direction, its groups or conditions, and any number
+  it gives. A number counts only if it is PRINTED in the figure (a label, an annotation, a table cell), never a value
+  estimated from the position of a point or bar.
+- "seen": one short sentence of what you see that shows it (panel, groups, printed values), or why it is not shown.
+Never guess. A part about something the figure does not plot is not shown.
+
+Reply with JSON only:
+{"parts": [{"n": 3, "part": "the part, copied", "shown": true, "panel": "B", "seen": "..."}]}
+
+IMAGE: C:/Users/PC/Siencia/bench/fullpaper/figs/05_Mathys_2019_Alzheimers_Single_Cell__figure_1.png
+
+USER:
+Figure: Figure 1 (on page 2 of the image)
+Caption: Fig. 1 | Cell-type-specific gene-expression changes in AD pathology. a, Genes most upregulated: excitatory (Ex) and inhibitory (In) neurons, astrocytes (Ast), oligodendrocytes (Oli), oligodendrocyte precursor cells (Opc), and microglia (Mic). b, DEG counts for each cell type (two-sided Wilcoxon rank-sum test, FDR < 0.01, log2(mean gene expression in AD-pathology/mean gene expression in no-pathology) > 0.25, Poisson mixed-model FDR < 0.05). The intensity of the blue colour and the size of the squares are proportional to entry values. c, RT–qPCR validation. snRNA-seq differential scores for excitatory- and inhibitory-neuron DEGs (z-score, Poisson mixed model) (left) and qPCR validation (right). NeuN-positive nuclei were isolated by fluorescence-activated cell sorting (n = 8 AD-pathology individuals and n = 8 no-pathology individuals). Data are mean ± s.e.m.; ***P < 0.001, **P < 0.01, *P < 0.05; NS, P > 0.05 (Student’s two-tailed t-test). d, e, Differential scores (z-scores, Poisson mixed model) for the top DEGs from snRNA-seq (d), and the corresponding values from bulk RNA-seq (e) (ROSMAP cohorts; n = 484, P < 0.01). f, Global consistency analysis of snRNA-seq versus bulk RNAseq. Agreement or disagreement was estimated by deviation from random expectation (z-score) of single-cell DEG average rank scores in the ranked list of genes from bulk differential analysis. g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no-pa
+
+PARTS TO CHECK:
+[{"n": 7, "parts": ["DEGs implicate all major cell types"]}, {"n": 8, "parts": ["75% of DEGs in excitatory and 95% in inhibitory neurons downregulated", "most DEGs in oligodendrocytes, astrocytes and microglia upregulated (53-63%)"]}, {"n": 9, "parts": ["fewer DEGs in non-neuronal populations", "this probably reflects reduced power in lower-abundance cell types"]}, {"n": 11, "parts": ["significant differential expression for five of six genes", "includes both upregulated and downregulated genes"]}, {"n": 12, "parts": ["bulk RNA-seq from ROSMAP cohorts n = 484 analysed", "bulk data validated the snRNA-seq DEGs"]}, {"n": 13, "parts": ["bulk data dominated by changes in excitatory neurons and oligodendrocytes", "changes in other cell types, particularly microglia, not well captured"]}, {"n": 14, "parts": ["bulk RNA-seq cannot capture DEGs with opposite directionality in different cell types"]}, {"n": 15, "parts": ["APOE strongly upregulated in microglia", "APOE downregulated in astrocytes"]}]

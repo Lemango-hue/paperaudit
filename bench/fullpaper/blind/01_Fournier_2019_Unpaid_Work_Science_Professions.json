@@ -33,6 +33,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p6.s3, p6.s6, p6.s15). The claim's percentages match the Table 2 'All' rows exactly (female 58.0 vs 48.8, high SES 37.8 vs 31.8, good degree 66.1 vs 60.6), and the results text reports the same figures. The claim is descriptive and does not add causal language. The paper states this; the tool found nothing independent to check it against."
   },
   {
@@ -62,6 +63,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p10.s12, p10.s13, p10.s14). The earnings association is directly supported by the reported 22.5% lower salary for unpaid workers, but the persistence finding is not a general negative association: the paper's own results say unpaid work was negatively associated with STEM persistence only when not found through personal connections, and the overall persi"
   },
   {
@@ -79,6 +81,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p12.s17). The passage p12.s17 reports a positive STEM-to-STEM persistence association for both paid (51.6 pp) and unpaid (27.6 pp) workers, with the unpaid difference smaller, matching the claim's 'considerably smaller' qualifier in the abstract. The associations are regression-based and correlational, but the claim itself uses 'associated with' language"
   },
   {
@@ -89,9 +92,14 @@
     {
      "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s4]",
      "text": "In contrast, paid workers who found their 6-month position through personal connections earned 4.2% less, three years later, than those who were in paid work found through other means (p = 0.001; Fig 2; Table B in S1 File)."
+    },
+    {
+     "where": "[01_Fournier_2019_Unpaid_Work_Science_Professions · paper.pdf · p. 12 · results · sentence p12.s3]",
+     "text": "These earn 24.9% and 22.6% less than the base category of former paid workers who did not find their position through personal connections (Fig 2, p-value of both conditional marginal differences <0.001, p-value of difference = 0.740)."
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "The paper directly reports the 4.2% lower earnings (p = 0.001) for paid workers finding positions via personal connections, matching the claim. However, the result is a conditional, multivariate regression estimate from observational data, so causal-sounding or unqualified phrasing would overstate it; the claim omits the 'conditional on controls' qualifier."
   },
   {
@@ -109,6 +117,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p12.s3). The claim matches p12.s2, which is marked as reporting the data, so it counts as the result itself. The passages give no coefficient, p-value, or confidence interval for the unpaid-worker earnings comparison, so 'very similar' rests on the authors' wording alone. The paper states this; the tool found nothing independent to check it against."
   }
  ]

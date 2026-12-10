@@ -1,5 +1,5 @@
 {"pid": "02_Cohen_2018_CancerSEEK", "items": [
-{"id": 1, "judgment": "correct", "why": "Results sentence p3.s30 reports localization to two anatomic sites in a median of 83% of the 626 positive patients, matching the claim."},
-{"id": 2, "judgment": "correct", "why": "Methods p3.s7/p3.s9 show the test combines cfDNA mutations and protein levels, and p3.s15/Fig 2C report detection sensitivity in each of the eight cancer types (33-98%); the abstract sentence p1.s24 is a restatement but the body evidence suffices."},
-{"id": 3, "judgment": "correct", "why": "p3.s15 and the Fig 2 caption give the 70% median sensitivity across eight types, and p2.s25/p2.s2 establish the 1005 stage I-III patients without evident distant metastasis."}
+{"id": 1, "judgment": "correct", "why": "Results sentence p3.s30 reports localization to two anatomic sites in a median of 83% of the 626 test-positive patients, matching the abstract claim."},
+{"id": 2, "judgment": "correct", "why": "Methods/results (p3.s7, p3.s9, p2.s32, p3.s15, Fig 2C) show a plasma test combining protein levels and cfDNA mutations with measured sensitivity in all eight cancer types; the abstract sentence p1.s24 cited is not independent but the rest suffices."},
+{"id": 3, "judgment": "correct", "why": "p3.s15 reports median sensitivity 70% across the eight types (P<10^-96), and p2.s25/p2.s2 establish the 1005 stage I-III patients without distant metastasis."}
 ]}

@@ -34,3 +34,7 @@ bench/general/text/
 
 # copies of third-party repositories fetched during a review: not redistributed (and their paths are too long for Windows ZIP extraction)
 examples/**/fetched/
+bench/fullpaper/v5/
+bench/fullpaper/confirm/
+bench/fullpaper/figs/*.png
+resumen_*.html

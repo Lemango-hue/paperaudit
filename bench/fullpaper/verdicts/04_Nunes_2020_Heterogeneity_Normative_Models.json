@@ -1,6 +1,6 @@
 {"pid": "04_Nunes_2020_Heterogeneity_Normative_Models", "items": [
-{"id": 1, "judgment": "correct", "why": "p9.s10 (Fig 3A result) shows the unaffected subsample's deviant features spread inconsistently over more features, backing the p5.s22 expectation, though only in synthetic data."},
-{"id": 2, "judgment": "correct", "why": "Method sentences p3.s60 and p4.s59 define ENDevs as a cohort heterogeneity measure for normative models, which is the stated extension; the other cites only restate it."},
-{"id": 3, "judgment": "correct", "why": "p10.s5 reports that Fig 3E shows the affected group's ENDevs is lower than that of the unaffected subsample in the synthetic experiment."},
-{"id": 4, "judgment": "correct", "why": "p10.s8 (Fig 4) shows ENDevs peaks when clinical and normative digit classes match, so it is lower under systematic difference in the cVAE/MNIST setting, though the tool's own reason wrongly says this result is missing."}
+{"id": 1, "judgment": "correct", "why": "p9.s10 reports from the synthetic results that c-deviant features in the unaffected subsample span more features, inconsistently across subjects, which is independent of the hypothesis sentence p5.s22."},
+{"id": 2, "judgment": "correct", "why": "The method sections (p3.s60, p4.s59) actually define the ENDevs heterogeneity measure for normative models, which backs the contribution claim beyond the intro/discussion restatements."},
+{"id": 3, "judgment": "correct", "why": "p10.s5 reports that Fig 3E shows the affected group's ENDevs is lower than the unaffected subsample's in the synthetic experiment."},
+{"id": 4, "judgment": "correct", "why": "p10.s8 reports that in the cVAE/MNIST experiment peak ENDevs occur when clinical and normative digit classes match, i.e. lower ENDevs for systematically different classes."}
 ]}

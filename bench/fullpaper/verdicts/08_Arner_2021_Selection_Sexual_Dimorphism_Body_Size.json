@@ -1,6 +1,6 @@
 {"pid": "08_Arner_2021_Selection_Sexual_Dimorphism_Body_Size", "items": [
-{"id": 1, "judgment": "correct", "why": "Results p5.s17-s19 give 9/162=0.0556 vs 52/2544=0.0204 (ratio ~2.73) and p6.s3-s5 report the 10,000-permutation P = 0.0041 at FDR<0.001."},
-{"id": 2, "judgment": "correct", "why": "Results p8.s11-s14 show female/male SexDiff SNPs have log2 effect-size ratios favoring the expected sex, significant vs 0 and vs phenotype-associated SNPs."},
-{"id": 3, "judgment": "correct", "why": "p10.s12 shows the other nine SDS comparisons non-significant after FDR and p10.s18 shows no iHS differences, matching the claim's 'no evidence' (the p11.s13 caveat does not contradict it)."},
-{"id": 4, "judgment": "correct", "why": "Results p5.s8-p6.s13 report the plausibility checks and p8.s16-s22 then apply SDS (~3,000 years) to British UK10K data, matching the described sequence."}
+{"id": 1, "judgment": "correct", "why": "Results show the plausibility check (GO enrichment P=0.0041, p5.s8/p6.s5) followed by SDS analysis of ~3,000-year selection (p8.s18, p14.s9), matching the claimed sequence."},
+{"id": 2, "judgment": "correct", "why": "Results p5.s17/p5.s19 give 0.0556/0.0204 = 2.73 and p6.s3/p6.s5 report the 10,000-permutation test with P=0.0041 at FDR<0.001."},
+{"id": 3, "judgment": "correct", "why": "p8.s11-s14 report positive/negative log2 female/male effect ratios for female/male SexDiff SNPs, significant by t-test and versus phenotype-associated SNPs by permutation."},
+{"id": 4, "judgment": "correct", "why": "p10.s12 reports the other nine trait-SDS comparisons were non-significant after FDR (only female body fat significant) and p10.s18 finds no iHS differences, supporting 'no evidence' for other traits."}
 ]}

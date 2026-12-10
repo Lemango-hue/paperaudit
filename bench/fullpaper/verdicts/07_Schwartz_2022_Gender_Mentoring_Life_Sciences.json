@@ -1,8 +1,8 @@
 {"pid": "07_Schwartz_2022_Gender_Mentoring_Life_Sciences", "items": [
-{"id": 1, "judgment": "partly", "why": "Only qualitative narrative sentences (p7.s6, discussion p9.s9) restate the direction; no coefficient, rate or figure value is cited."},
-{"id": 2, "judgment": "correct", "why": "p8.s3-s5 give awardee vs top-decile percentages of men students (61% vs 50%, p = 6.1e-22) and p9.s3 a regression effect of award."},
-{"id": 3, "judgment": "partly", "why": "Evidence is the qualitative results sentence p7.s6 plus intro/discussion restatements, with no quantitative effects for trainee or mentor gender cited."},
-{"id": 4, "judgment": "correct", "why": "p7.s25 reports no relationship between homophily and any status metric (linear regression, p >= 0.05), matching the hedged 'on average' claim."},
-{"id": 5, "judgment": "correct", "why": "p7.s11 reports up to a 49% reduction in the mentor-gender effect when controlling for status (p < 0.002 for all metrics except trainee count)."},
-{"id": 6, "judgment": "correct", "why": "p3.s23 states homophily was positive in all fields and all years (median 20.5%), backing the claim beyond the restated p3.s22."}
+{"id": 1, "judgment": "correct", "why": "Results p7.s6 (with Fig 3 regression) states being the trainee of a man is associated with greater continuation, the converse of the claim."},
+{"id": 2, "judgment": "correct", "why": "Results p7.s6 reports both trainee gender and mentor gender are associated with continuation rates; other cited lines are intro/discussion restatements but not needed."},
+{"id": 3, "judgment": "correct", "why": "p7.s21 defines the NAS/HHMI/Nobel group and p8.s3-s5 and p9.s3 give higher men-student percentages than top-decile mentors with tests."},
+{"id": 4, "judgment": "correct", "why": "Beyond the restated p3.s22, results p3.s23 reports homophily positive in all fields and years (median 20.5%), supporting the claim."},
+{"id": 5, "judgment": "correct", "why": "Results p7.s8-s11 report that adding status metrics reduced the mentor-gender effect by up to 49% (p<0.002 for all but trainee count)."},
+{"id": 6, "judgment": "correct", "why": "Results p7.s25 shows no relationship between homophily and any individual or aggregate status metric (linear regression, p>0.05)."}
 ]}

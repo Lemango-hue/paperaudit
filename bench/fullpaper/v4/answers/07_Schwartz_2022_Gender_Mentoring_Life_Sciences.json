@@ -1,0 +1,16 @@
+{"claims": [
+{"n": 1, "parts": [{"part": "student (trainee) gender is associated with continuation to academic mentorship", "sentences": ["p7.s6"]}, {"part": "mentor gender is associated with continuation to academic mentorship", "sentences": ["p7.s6"]}]},
+{"n": 2, "parts": [{"part": "trainees of women mentors are less likely to continue as academic mentors than trainees of men mentors", "sentences": ["p7.s6"]}]},
+{"n": 3, "parts": [{"part": "mentor-gender association reduced substantially after controlling for mentor status", "sentences": ["p7.s8", "p7.s9", "p7.s11"]}, {"part": "several measurements of mentor status were controlled for", "sentences": ["p5.s9"]}]},
+{"n": 4, "parts": [{"part": "men mentors have higher funding, trainee count and h-index than women mentors", "sentences": ["p5.s19"]}, {"part": "mentor-gender effect is reduced when accounting for mentor status", "sentences": ["p7.s7", "p7.s11"]}, {"part": "the effect of mentor gender is explained (at least partially) by gender disparities in resources", "sentences": []}]},
+{"n": 6, "parts": [{"part": "homophily showed no relationship with mentor status for any individual or aggregate status metric", "sentences": ["p7.s25", "p7.s24"]}]},
+{"n": 7, "parts": [{"part": "NAS, HHMI or Nobel award recipients train a higher percentage of men students than top-status mentors without awards", "sentences": ["p8.s3", "p8.s4", "p7.s26"]}, {"part": "effect of award on fraction of men students in regression", "sentences": ["p9.s3"]}]},
+{"n": 8, "parts": [{"part": "gender inequities in mentors' access to resources and prestige", "sentences": ["p5.s19", "p5.s20"]}, {"part": "these inequities contribute to women's attrition from independent research positions", "sentences": []}]},
+{"n": 9, "parts": [{"part": "homophily occurs in all general research areas examined", "sentences": ["p3.s23"]}]},
+{"n": 10, "parts": [{"part": "homophily positive in all fields and all years", "sentences": []}, {"part": "median homophily across all fields and years = 20.5%", "sentences": []}]},
+{"n": 11, "parts": [{"part": "73 narrow fields with any women mentors", "sentences": ["p15.s25"]}, {"part": "median homophily 20.3%", "sentences": []}]},
+{"n": 12, "parts": [{"part": "homophily varied considerably across research areas", "sentences": []}, {"part": "strongest in humanities and social sciences, least in physical sciences and engineering", "sentences": []}]},
+{"n": 13, "parts": [{"part": "homophily within a research area uncorrelated with its gender composition", "sentences": []}]},
+{"n": 14, "parts": [{"part": "narrow research areas with at least 1,000 students (n = 29)", "sentences": ["p15.s25"]}, {"part": "homophily vs fraction of women students r = 0.36, p = 0.06", "sentences": []}, {"part": "homophily vs fraction of women mentors r = 0.37, p = 0.05", "sentences": []}]},
+{"n": 15, "parts": [{"part": "homophily decreasing over time in some fields", "sentences": ["p4.s8"]}, {"part": "6 of 7 broad research areas showed a significant linear decrease in homophily 2000 to 2020", "sentences": []}]}
+]}

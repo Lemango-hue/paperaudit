@@ -4,19 +4,6 @@
  "items": [
   {
    "id": 1,
-   "claim": "The peak instantaneous lift and drag coefficients were observed at time t/T = 0.25.",
-   "tool_says": "CONTRADICTED",
-   "evidence": [
-    {
-     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
-     "text": "Note that the peak values of CL and CD were observed to be reached before t/T = 0.25."
-    }
-   ],
-   "data": [],
-   "tool_reason": "The results say the peaks were reached before t/T = 0.25, not at t/T = 0.25. The claim states that exact time. The paper's own evidence contradicts the claim."
-  },
-  {
-   "id": 2,
    "claim": "The study revealed an enhancement in aerodynamic forces closer to the water surface.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -42,10 +29,11 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s17, p7.s19). Multiple results passages report that proximity to the water surface significantly influences forces and that the experiments show enhancements when the wing approaches the surface in both arrangements, supporting the claim. However, the passages describe a different trend very close to the surface and sudden force enhancements, so the c"
   },
   {
-   "id": 3,
+   "id": 2,
    "claim": "The aerodynamic performance of a flapping wing in close proximity to the water surface was investigated experimentally at Re = 3400.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -75,7 +63,22 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s14, p5.s13, p4.s26, p4.s6). The passages state that an experimental study of a flapping wing near the water surface was conducted at Re = 3400, with measured force coefficients showing significant proximity effects, matching the claim. The cited passages state the result."
+  },
+  {
+   "id": 3,
+   "claim": "The peak instantaneous lift and drag coefficients were observed at time t/T = 0.25.",
+   "tool_says": "CONTRADICTED",
+   "evidence": [
+    {
+     "where": "[09_Bhat_2024_Flapping_Wings_Water_Surface · paper.pdf · p. 7 · results · sentence p7.s11]",
+     "text": "Note that the peak values of CL and CD were observed to be reached before t/T = 0.25."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "The results say the peaks were reached before t/T = 0.25, not at t/T = 0.25. The claim states that exact time. The paper's own evidence contradicts the claim."
   }
  ]
 }

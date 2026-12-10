@@ -327,7 +327,7 @@ sections are folded.
 Blind expert audit of the verdicts on 15 real papers (`bench/fullpaper`): separate Claude Opus 5.5 judges read each
 paper in full and checked every VERIFIED claim, not knowing which version of the tool produced it. Before the
 part-by-part check, 25 of 59 VERIFIED claims were backed in every part (the rest only in part, none wrong); with it,
-49 of 57 (86 %), still none wrong. A second blind judging, with the figures read, gave 57 of 60 (95 %), none wrong;
+49 of 57 (86 %), still none wrong (`bench/fullpaper/v4`). A second blind judging, with the figures read, gave 57 of 60 (95 %), none wrong (`bench/fullpaper/verdicts`);
 judges differ, so read it as 86 to 95 %.
 
 Blind test on 8 papers the tool had never seen (`bench/general`: epidemiology, two clinical studies, a review, a

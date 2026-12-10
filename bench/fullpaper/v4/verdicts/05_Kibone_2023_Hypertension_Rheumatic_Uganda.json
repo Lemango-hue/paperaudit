@@ -1,0 +1,8 @@
+{"pid": "05_Kibone_2023_Hypertension_Rheumatic_Uganda", "items": [
+{"id": 1, "judgment": "correct", "why": "Results p4.s33 says none of the hypertensive patients had BP under control, while discussion p5.s9 says 44.7% did, so the paper is internally inconsistent."},
+{"id": 2, "judgment": "correct", "why": "Table 1 gives HBP Yes n=61 out of All n=100, which independently gives 61%."},
+{"id": 3, "judgment": "correct", "why": "Table 1 rows give BMI 30.9 vs 24.9 (p<0.001), WHR 0.86 vs 0.80 (p=0.009) and mean age 55.7 vs 46.0 (p=0.001), covering all three parts despite garbled extraction."},
+{"id": 4, "judgment": "correct", "why": "Table 1 (female 84/100, mean age 52.1 SD 13.8, median BMI 28), the enrolment sentence, the methods setting and the recomputed 84% from data back every part."},
+{"id": 5, "judgment": "correct", "why": "Table 2 multivariable model gives obese adjusted PR 3.7 (1.79-7.52), a CI excluding 1, which shows an independent association."},
+{"id": 6, "judgment": "correct", "why": "Methods p4.s3 says modified Poisson regression with prevalence ratios, not logistic regression (and p3.s20 says STATA 17, not 16), so the abstract statement is inconsistent with the paper."}
+]}

@@ -1,0 +1,16 @@
+{"claims":[
+{"n":1,"parts":[{"part":"investigated effects of flapping wing proximity to the water surface","sentences":["p5.s12","p5.s13"]},{"part":"Re = 3400","sentences":["p4.s26","p4.s6"]},{"part":"motivated by underwater amphibian robots and underwater experimental studies","sentences":[]}]},
+{"n":2,"parts":[{"part":"mean lift and drag coefficients decreased with distance from the surface in both orientations","sentences":["p7.s17","p9.s9"]},{"part":"decrease is significant","sentences":["p7.s19","p7.s22"]},{"part":"by up to 60%","sentences":[]}]},
+{"n":3,"parts":[{"part":"peak mean lift coefficient in upright orientation at h/c = 0.07","sentences":["p9.s6"]},{"part":"mean lift slightly decreased very close to the surface","sentences":[]}]},
+{"n":4,"parts":[{"part":"aerodynamic forces enhanced closer to the water surface","sentences":["p7.s17","p7.s19"]}]},
+{"n":5,"parts":[{"part":"STE mean CL decreases monotonically with h/c","sentences":[]},{"part":"SLE differs, with a peak at h/c = 0.07","sentences":["p9.s6"]}]},
+{"n":6,"parts":[{"part":"experimental investigation of a flapping wing near the water surface","sentences":["p3.s14","p5.s13"]},{"part":"Re = 3400","sentences":["p4.s26","p4.s6"]}]},
+{"n":7,"parts":[{"part":"stroke amplitude 75 deg and pitch amplitude 45 deg","sentences":["p4.s26","p4.s6"]},{"part":"hovering kinematics","sentences":["p4.s23"]},{"part":"symmetric kinematics","sentences":[]}]},
+{"n":8,"parts":[{"part":"time traces of CL and CD show similar trends irrespective of h/c","sentences":[]},{"part":"magnitudes reduce as h/c increases","sentences":["p7.s17"]},{"part":"approach values of a normal hovering wing at large h/c","sentences":["p7.s18","p9.s9"]}]},
+{"n":10,"parts":[{"part":"SLE mean CL peaks at h/c = 0.07","sentences":["p9.s6"]},{"part":"lower mean CL closer to the surface than the peak","sentences":[]}]},
+{"n":11,"parts":[{"part":"cycle-averaged lift and drag coefficients decreased with h/c","sentences":["p7.s17","p9.s9"]},{"part":"SLE highest mean lift at h/c = 0.07","sentences":["p9.s6"]},{"part":"lower mean lift closer to the surface","sentences":[]}]},
+{"n":12,"parts":[{"part":"up to 60% enhancement in aerodynamic forces","sentences":[]},{"part":"forces enhanced when wing moves closer to the surface","sentences":["p7.s17","p7.s19"]}]},
+{"n":13,"parts":[{"part":"time variations of CL and CD similar to previous studies with similar kinematics","sentences":[]}]},
+{"n":14,"parts":[{"part":"CL and CD reach maximum close to midstroke","sentences":["p7.s11","p7.s15"]},{"part":"pitch angle is 45 degrees there","sentences":[]},{"part":"stroke velocity is maximum there","sentences":[]}]},
+{"n":15,"parts":[{"part":"translational contribution to CL is proportional to stroke angular velocity and sin(2 alpha)","sentences":[]},{"part":"both are maximal at midstroke so CL peaks there","sentences":[]}]}
+]}

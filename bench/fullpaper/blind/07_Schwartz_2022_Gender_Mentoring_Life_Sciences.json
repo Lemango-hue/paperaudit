@@ -17,10 +17,41 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s6). The passages report that trainees of men mentors have higher continuation rates, so the basic direction is supported in the life sciences. However, the passages do not give the raw effect size or the regression coefficients, and the claim's scope (all fields vs. life sciences) and its 'reduced substantially' qualifier cannot be verified from the "
   },
   {
    "id": 2,
+   "claim": "Student and mentor gender are both associated with differences in rates of student's continuation to positions that allow formal academic mentorship.",
+   "tool_says": "VERIFIED",
+   "evidence": [
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s9]",
+     "text": "trainees of men mentors have higher continuation rates than trainees of women mentors."
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s6]",
+     "text": "Being a man or the trainee of a man was also associated with greater continuation rates."
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 2 · introduction · sentence p2.s24]",
+     "text": "we find that both student and mentor gender are associated with different rates of trainee advancement to an academic mentorship role"
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s8]",
+     "text": "women graduate students and postdocs have lower continuation rates than men,"
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s6]",
+     "text": "Being a man or the trainee of a man was also associated with greater continuation rates."
+    }
+   ],
+   "data": [],
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s6). Multiple results passages report that both trainee gender and mentor gender are associated with differences in continuation to academic mentorship positions, matching the claim's direction and scope. The cited passages state the result."
+  },
+  {
+   "id": 3,
    "claim": "Mentors who are NAS members, HHMI grantees, or Nobel laureates train men graduate students at higher rates than their most successful colleagues.",
    "tool_says": "VERIFIED",
    "evidence": [
@@ -50,69 +81,30 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p8.s3, p8.s4, p7.s26, p9.s3). The paper reports that award-holding mentors (NAS, HHMI, Nobel) train a greater percentage of men students than the highest-status non-prizewinners, which supports the comparison. However, the claim's 'at higher rates' comparison is framed against 'most successful colleagues' generally, and the evidence is a descriptive comp"
   },
   {
-   "id": 3,
-   "claim": "Student and mentor gender are both associated with differences in rates of student's continuation to positions that allow formal academic mentorship.",
-   "tool_says": "VERIFIED",
-   "evidence": [
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s9]",
-     "text": "trainees of men mentors have higher continuation rates than trainees of women mentors."
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s6]",
-     "text": "Being a man or the trainee of a man was also associated with greater continuation rates."
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 2 · introduction · sentence p2.s24]",
-     "text": "we find that both student and mentor gender are associated with different rates of trainee advancement to an academic mentorship role"
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · discussion · sentence p9.s8]",
-     "text": "women graduate students and postdocs have lower continuation rates than men,"
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s6]",
-     "text": "Being a man or the trainee of a man was also associated with greater continuation rates."
-    }
-   ],
-   "data": [],
-   "tool_reason": "Every part is shown elsewhere in the paper (p7.s6). Multiple results passages report that both trainee gender and mentor gender are associated with differences in continuation to academic mentorship positions, matching the claim's direction and scope. The cited passages state the result."
-  },
-  {
    "id": 4,
-   "claim": "On average, gender homophily in graduate training is unrelated to mentor status.",
+   "claim": "Gender homophily occurs among all general research areas examined.",
    "tool_says": "VERIFIED",
    "evidence": [
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s25]",
-     "text": "did not show a relationship with mentor status for any individual status metric or the aggregate status metric"
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s22]",
+     "text": "Gender homophily occurs among all general research areas we examined (Fig 1A and 1B)."
     },
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 12 · discussion · sentence p12.s10]",
-     "text": "We show that homophily is unrelated to markers of mentor status, with the exception of receipt of a prestigious award."
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s23]",
+     "text": "In all fields and all years, homophily was positive, indicating a tendency for mentors and students of the same gender to associate"
     },
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 1 · abstract · sentence p1.s14]",
-     "text": "A notable exception to this trend is the special case of scientists having been granted an outstanding distinction,"
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · results · sentence p9.s3]",
-     "text": "showed an effect for award (β = 0.077, p = 2.1 × 10−7)"
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s25]",
-     "text": "The degree of homophily, which collapsed across both men and women mentors, did not show a relationship with mentor status for any individual status metric or the aggregate status metric (Fig 5B, p\u00150.05, linear regression predicting homophily from mentor status bin)."
-    },
-    {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s24]",
-     "text": "Higher status—as measured by funding rate, h-index, trainee count, institution rank, or the aggregate status metric—did not show a consistent relationship with the percentage of men students trained by men or women mentors (Fig 5A)."
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s23]",
+     "text": "In all fields and all years, homophily was positive, indicating a tendency for mentors and students of the same gender to associate (median homophily across all fields and years = 20.5%)."
     }
    ],
    "data": [],
-   "tool_reason": "Every part is shown elsewhere in the paper (p7.s25, p7.s24). The paper reports homophily is unrelated to mentor status on average, but explicitly notes an exception for prestigious awards (significant effect on percentage of men students), so the unqualified claim omits this condition."
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p3.s23). The paper states homophily is positive in all fields and years and that it varies in magnitude across research areas, which supports the claim that homophily occurs in all general areas. However, the passages do not give per-area values or significance tests for each area, and the claim's own sentence is the only direct statement, so the evidenc"
   },
   {
    "id": 5,
@@ -145,28 +137,42 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p7.s8, p7.s9, p7.s11, p5.s9). The paper reports that controlling for mentor status substantially reduces the mentor-gender effect, with up to 49% reduction, but the reduction is 'up to' a maximum, applies to life sciences only, and not all metrics reach significance (trainee count excluded), so 'substantially across several measures' is somewhat broader "
   },
   {
    "id": 6,
-   "claim": "Gender homophily occurs among all general research areas examined.",
+   "claim": "On average, gender homophily in graduate training is unrelated to mentor status.",
    "tool_says": "VERIFIED",
    "evidence": [
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s22]",
-     "text": "Gender homophily occurs among all general research areas we examined (Fig 1A and 1B)."
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s25]",
+     "text": "did not show a relationship with mentor status for any individual status metric or the aggregate status metric"
     },
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s23]",
-     "text": "In all fields and all years, homophily was positive, indicating a tendency for mentors and students of the same gender to associate"
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 12 · discussion · sentence p12.s10]",
+     "text": "We show that homophily is unrelated to markers of mentor status, with the exception of receipt of a prestigious award."
     },
     {
-     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 3 · results · sentence p3.s23]",
-     "text": "In all fields and all years, homophily was positive, indicating a tendency for mentors and students of the same gender to associate (median homophily across all fields and years = 20.5%)."
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 1 · abstract · sentence p1.s14]",
+     "text": "A notable exception to this trend is the special case of scientists having been granted an outstanding distinction,"
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 9 · results · sentence p9.s3]",
+     "text": "showed an effect for award (β = 0.077, p = 2.1 × 10−7)"
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s25]",
+     "text": "The degree of homophily, which collapsed across both men and women mentors, did not show a relationship with mentor status for any individual status metric or the aggregate status metric (Fig 5B, p\u00150.05, linear regression predicting homophily from mentor status bin)."
+    },
+    {
+     "where": "[07_Schwartz_2022_Gender_Mentoring_Life_Sciences · paper.pdf · p. 7 · results · sentence p7.s24]",
+     "text": "Higher status—as measured by funding rate, h-index, trainee count, institution rank, or the aggregate status metric—did not show a consistent relationship with the percentage of men students trained by men or women mentors (Fig 5A)."
     }
    ],
    "data": [],
-   "tool_reason": "Every part is shown elsewhere in the paper (p3.s23). The paper states homophily is positive in all fields and years and that it varies in magnitude across research areas, which supports the claim that homophily occurs in all general areas. However, the passages do not give per-area values or significance tests for each area, and the claim's own sentence is the only direct statement, so the evidenc"
+   "figure_readings": [],
+   "tool_reason": "Every part is shown elsewhere in the paper (p7.s25, p7.s24). The paper reports homophily is unrelated to mentor status on average, but explicitly notes an exception for prestigious awards (significant effect on percentage of men students), so the unqualified claim omits this condition."
   }
  ]
 }

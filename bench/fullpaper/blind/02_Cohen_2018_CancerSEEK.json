@@ -17,6 +17,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s30). The results state that the cancer was localized to two anatomic sites in a median of 83% of the patients with positive tests. \"A small number of anatomic sites\" is an acceptable paraphrase of \"two\". The abstract's \"patients\" is implicitly the positive-test cancer patients, which the passages identify. The cited passages state the result."
   },
   {
@@ -50,6 +51,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s9, p3.s7, p3.s32). The passages describe CancerSEEK as a blood test combining protein levels and cell-free DNA mutations, applied to patients with eight cancer types and reporting detection sensitivity for each. The claim's wording 'can detect' matches the reported per-type sensitivities, though the performance is moderate (median 70%, specificity >9"
   },
   {
@@ -79,6 +81,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p3.s32, p2.s25, p2.s2). Key figures of the claim were not found in the backing passages. Multiple passages report the median sensitivity across the eight cancer types as 70%, matching the claim. The 1005-patient cohort is described in p2.s25 as stage I to III patients, consistent with nonmetastatic clinically detected cancers."
   }
  ]

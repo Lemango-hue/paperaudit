@@ -21,6 +21,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p4.s35). The paper reports a significantly longer median overall survival for IDH1-mutant patients (3.8 vs 1.1 years, P<0.001), which directly matches the claim that IDH1 mutations were associated with increased overall survival. The claim is correlational, but 'associated with' wording matches the paper's own framing. The cited passages state the result"
   },
   {
@@ -50,6 +51,7 @@
     }
    ],
    "data": [],
+   "figure_readings": [],
    "tool_reason": "Every part is shown elsewhere in the paper (p4.s32, p4.s33, p4.s34). The passages report that 9 of 19 young patients (under 35, nearly 50%) and 5 of 6 secondary GBMs carried IDH1 mutations, which matches 'a large fraction of young patients' and 'most patients with secondary GBMs'. The cited passages state the result."
   }
  ]
